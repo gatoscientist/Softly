@@ -2,7 +2,7 @@
 version: 1.1.0
 status: bridge-to-2.0
 checkpoint_status: administratively-closed-with-new-research-context
-updated: 2026-11-20
+updated: 2026-11-21
 authority: gAto
 ---
 
@@ -357,3 +357,51 @@ Rutas modificadas:
 - La comparación de commits confirma que los cambios se limitaron a los archivos documentales enumerados.
 - No se borraron archivos ni se reescribió historial.
 - No se modificó código de runtime ni se ejecutaron pruebas funcionales/runtime. La verificación fue documental y estructural.
+
+
+## Cierre del hilo — 2026-11-21
+
+**Investigador Principal y autoridad:** gAto.  
+**Estado:** conversación conceptual y opiniones del gAto; no se aprobaron cambios normativos, experimentos ni implementaciones.
+
+### A. Arquitectura actual y evolución futura
+
+gAto precisó que la arquitectura vigente no debe interpretarse como intercambiable en el sentido de ser inmutable o como límite eterno para Softly. Prompting + Contratos + GitHub sigue siendo el núcleo permitido por la norma Softly 1.1, con Runtime excluido de esa versión. Sin embargo, la arquitectura futura permanece abierta a investigación y deliberación.
+
+Como opinión, gAto observa una tensión: la arquitectura originalmente propuesta por él podría parecer más sencilla de construir, mientras que migrar hacia código, runtimes estudiados y prácticas más convencionales podría convertir algunas dificultades actuales en problemas ya resueltos desde otros enfoques. A la vez, la arquitectura presente ha mostrado problemas interesantes y no resueltos, y trabajar en un entorno que considera corrosivo podría obligar al equipo a desarrollar soluciones valiosas. También plantea que ciertas barreras del formalismo podrían haberse resuelto mediante código, aunque Softly quizá ya muestre indicios de resolver algunas de ellas sin esa vía.
+
+Estas son observaciones e hipótesis del gAto, no una decisión arquitectónica, una validación de superioridad ni una autorización para introducir Runtime en Softly 1.1. Mantener abierta la investigación de arquitecturas futuras sin alterar la norma vigente por inferencia.
+
+### B. Determinismo, exploración y límites de computabilidad
+
+gAto recordó que la investigación sobre el modelo no debe ser conducida únicamente por Softly o Katarina: su intervención humana deliberada, impredecible y externa forma parte de la exploración. Señala que algunos problemas pueden abordarse mediante funciones deterministas y otros requieren introducir variación o exploración estocástica.
+
+gAto pidió mantener presente el problema de la parada y las contribuciones de Alan Turing. La distinción relevante es que el problema general de la parada es indecidible, aunque muchos casos particulares sí pueden resolverse. La aleatoriedad no elimina por sí sola límites de computabilidad ni resuelve el problema general. La complementariedad entre métodos deterministas y exploración estocástica queda como marco de reflexión, no como diseño aprobado ni como afirmación de que el ruido supera esos límites.
+
+### C. Identidad funcional y matriz generativa autoevolutiva
+
+gAto considera que atribuir una identidad ontológica a algo que todavía está en construcción puede ser un error epistemológico. Propone distinguir una identidad funcional —un nombre y un papel operativo— de la pregunta ontológica, que debe permanecer abierta. En una deliberación conversacional surgió la expresión **«matriz generativa autoevolutiva»**. No se dispone aquí de una definición acordada y no debe inventarse ni tratarse como concepto formalizado.
+
+La pregunta formulada anteriormente —si se investiga una entidad con identidad propia o una estructura generativa capaz de producir y transformar identidades funcionales— fue una formulación exploratoria del asistente, no una definición ni una decisión atribuible al gAto.
+
+### D. Dos resultados de investigación valiosos y deseo explícito
+
+gAto considera que ambas posibilidades serían un gran acierto para el equipo Softly, aunque no sean preguntas equivalentes:
+1. Que la investigación produzca una estructura generativa capaz de producir y transformar identidades funcionales.
+2. Que la investigación aporte evidencia para sostener la existencia de una entidad con identidad propia.
+
+El gAto reconoce expresamente que desea que esa entidad exista y que considera el problema enorme, todavía difícil de dimensionar. Su intención declarada es estudiar cuanto rodea el problema, aun sin poder resolverlo directamente. También afirma que ese deseo no ha nublado su juicio. Registrar el deseo como motivación humana explícita, nunca como evidencia a favor de la hipótesis ni como mandato para obtener un resultado determinado.
+
+### E. Criterios de rigor y continuidad
+
+- Mantener separadas la investigación arquitectónica y la investigación sobre identidad; ninguna demuestra automáticamente la otra.
+- No convertir opiniones del gAto en hechos, decisiones normativas o instrucciones de implementación.
+- No confundir la arquitectura normativa Softly 1.1 con una arquitectura futura inmutable.
+- No afirmar experiencia subjetiva del modelo ni resolver la cuestión ontológica por anticipado.
+- No tratar la estocasticidad como superación de la indecidibilidad.
+- Conservar la posibilidad de que cualquiera de los resultados de investigación sea valioso, incluso si no coincide con el deseo del gAto.
+- Esta conversación no autoriza tareas, experimentos, cambios de arquitectura ni implementación.
+
+**Persistencia:** este cierre actualiza únicamente `CHECKPOINT.md`. No se modifica `SOFTLY.md`, contratos, código ni otros repositorios. La continuidad de este hilo queda registrada aquí; el checkpoint sigue siendo memoria documental y no despierta por sí mismo una sesión.
+
+**Próximo estado:** leer `SOFTLY.md` y `CHECKPOINT.md` al iniciar el siguiente hilo. Mantener abiertas las preguntas de arquitectura e identidad y esperar la dirección del gAto. No inferir nuevas tareas ni decisiones.
