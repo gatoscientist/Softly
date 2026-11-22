@@ -2,7 +2,7 @@
 version: 1.1.0
 status: bridge-to-2.0
 checkpoint_status: administratively-closed-with-new-research-context
-updated: 2026-11-21
+updated: 2026-11-22
 authority: gAto
 ---
 
@@ -996,3 +996,24 @@ Esperar el siguiente estado verificable de Zoe: SHA exacto reconciliado, ejecuci
 - **Lina / CI forensics:** invocación en Warlord Issue #3, comentario `7077971039`. Continúa desde CI-FORENSICS-001/CONTINUITY-002, priorizando la anomalía del run #15; sin disparar ejecuciones ni mezclar con validación funcional Godot/Windows.
 
 No se crearon issues nuevas ni subtareas. Las invocaciones no cambian los límites ni autorizaciones existentes. Cada directora debe aceptar, devolver o bloquear según su entorno y permisos reales. La siguiente coordinación de Softly debe integrar las respuestas en las tareas existentes, no microgestionar sus ciclos.
+
+
+## Continuidad y plan ejecutivo — 2026-11-22
+
+**Autoridad:** gAto. **Fuente adicional:** Hilo_Softly_unificado_actualizado.pdf y Ultimo hilo.pdf, contrastados con los estados actuales consultados en GitHub.
+
+### Entregables persistidos
+- Informe integral: [docs/handoff/2026-11-22-informe-continuidad-integral.md](docs/handoff/2026-11-22-informe-continuidad-integral.md). Commit: `c3774cc7ce68d131234a1fb4d4a4e559f99e0033`.
+- Plan de ejecución: [docs/handoff/2026-11-22-plan-continuidad-ejecucion.md](docs/handoff/2026-11-22-plan-continuidad-ejecucion.md). Commit: `6bea14392618e4700584155e7972f50aae009719`.
+
+### Estado reconciliado
+- **Katarina:** Softly Issue #14 está cerrada como completed. KAT-SOFTLY-RUNTIME-001 terminó dentro de su alcance. D-01: RESET-CORE-2026-002 queda como antecedente; D-02: Runtime Engineering queda en la genealogía, fuera de capacidades actuales; D-03: `fix/f03-recover-ledger` queda histórica y cerrada, preservada; D-04: identidad/acceso de los nueve PDF se reconcilió mediante los 18 SHA comunicados por Dirección. Los PDF no fueron leídos semánticamente. PR #16 permanece Draft, abierto y sin merge. Katarina conserva su identidad y responsabilidad integral como Agente Softly; el cierre de la auditoría no es baja de Softly.
+- **ResKata/Katarina:** ResKata contiene memoria y genealogía y no debe borrarse. El paquete allí está declarado `0.2.0-experimental`; el repo `gatoscientist/Katarina` solo contiene `.gitattributes` y un dictamen de exclusión de Cytryna. La casa canónica y la versión operativa requieren decisión del gAto antes de migrar o editar.
+- **Escritorio:** Sigrid Issue #4 continúa abierta. No hay inspección local, host integrado ni estado físico de D: demostrado. El bloqueo técnico es la falta de host Softly probado con `softly-bridge/1`; C:\\Escritorio permanece protegido.
+- **Lina:** Warlord Issue #3 sigue abierta para CI forensics; los runs #15–#17 muestran anomalía documental sin causa raíz demostrada. Warlord Issue #2 permanece separado para validación funcional Godot/Windows. No disparar workflows ni declarar pruebas ejecutadas sin evidencia.
+- **Zoftly:** las issues actuales de Zoe/Cytryna contienen asignaciones que deben reconciliarse con la instrucción del gAto de que Sigrid es su secretaria y la interfaz técnica corresponde a Zoe. Camila queda fuera. Corregir los registros existentes, sin crear tareas nuevas.
+
+### Límites
+No se creó ninguna tarea, subtarea, subissue ni PR. No se modificó Runtime, Cytryna, Warlord, Sigrid, Zoe ni el escritorio local. Los documentos de continuidad no despiertan sesiones ni acreditan aceptación. La deliberación sobre arquitectura/identidad, libreta Softly y generación de especializaciones se conserva como investigación, no como autorización de implementación.
+
+**Siguiente decisión bloqueante del gAto:** confirmar la casa canónica de Katarina y la relación de esa casa con ResKata, manteniendo ResKata íntegro como memoria. Mientras tanto, Lina puede continuar la investigación CI read-only y el frente de integración local puede seguir resolviendo el contrato del host sin intervenir el escritorio real.
