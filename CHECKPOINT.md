@@ -826,3 +826,76 @@ Recomendación vigente:
 5. No hace falta una nueva decisión arquitectónica del gAto con el estado actual. Un papiro breve de continuidad para Sigrid podría ser útil si el gAto decide entregárselo, pero no se ha redactado ni enviado uno nuevo en este cierre.
 
 **Verificación de este registro:** se recuperó el CHECKPOINT vigente antes de editarlo; SHA previo `01b74703d0b6b8e57bf54a91759aab626f1b2871`. Este apartado registra hechos consultados en GitHub, datos comunicados por el gAto y límites de verificación. No afirma ejecución local, creación de directorios, aceptación del sincronizador ni cierre de la tarea de Zoe.
+
+
+## Cierre de hilo — continuidad Sigrid/Zoe y coordinación del puente local (2026-11-22)
+
+**Autoridad e investigador principal:** gAto.  
+**Estado:** continuidad documentada; dos nuevos mandatos publicados; ejecución local todavía bloqueada.
+
+### 1. Gobernanza comprobada
+
+Antes de registrar este cierre se releerion desde GitHub:
+- `SOFTLY.md`, blob SHA `29e966aae62529b04a0f2adbbee8082823e136a0`.
+- `CHECKPOINT.md`, blob SHA anterior a este cierre: `cda28857340ceaf98c9f79efbef629fc29763efb`.
+
+También se consultaron las gobernanzas de Sigrid (`gatoscientist/Sigrid/Sigrid.md`, blob `42288f2f9ca77557c0b6ddd6d1a8cdff3ee6b1be`) y Zoe (`gatoscientist/Zoe/ZOE.md`, blob `f4e6ca6f49155f96ac6dfa9620b2d7ed6450993a`).
+
+No se modificó `SOFTLY.md`, contratos ni la arquitectura normativa de Softly 1.1.
+
+### 2. Informe de Sigrid
+
+Sigrid publicó `reports/SIG-DESKTOP-CONTINUITY-004.md` en `gatoscientist/Sigrid`:
+- Commit: `ddfb329ba58c2b9042a215fa7494667e04e98aa7`.
+- Blob SHA verificado: `e311e48ea2a4f85464e12c0b08024998a475d631`.
+- Estado declarado: `blocked-local-inspection-unavailable`.
+
+El informe distingue correctamente entre revisión documental realizada y recuperación física no ejecutada. No hay evidencia local del estado de `D:\Sigrid` ni de `ControlPlane`. No se repitió el bootstrap, no se modificó D: y no se inició inventario ni sincronización.
+
+### 3. Informe de Zoe y revisión del script
+
+Zoe reportó avance en la rama `zoe/desktop-mirror-sync-v1`, con PR #2 aún Draft y sin merge según su informe. Reportó HEAD `3d44df43eb8355df68f9d5c001f1c60e41b94964`, y el run `45002539039` como fallido en Linux y Windows, sin steps, logs ni artefactos disponibles. Por tanto, no está demostrado que los tests hayan fallado: solo consta el estado fallido de ambos jobs, sin causa identificable.
+
+Se recuperó directamente desde GitHub el script `gatoscientist/Zoe/scripts/Invoke-SigridSyncWindowsValidation.ps1`, blob SHA `897a4d7dbec3e513ade8c548aae35b031ac377f4`. La revisión estática identificó una brecha concreta:
+- Los informes JSON/Markdown se generan en `finally`.
+- El commit/push de evidencia solo se intenta si `$Status -eq 'tests_executed_on_exact_sha'`.
+- Si la validación falla o queda bloqueada, la evidencia no se publica.
+- Los logs temporales se eliminan al final; la copia dentro del informe solo queda local mientras no se publique.
+
+Esto es un hallazgo de revisión estática del script; no se ejecutó el script ni se probó su comportamiento en Windows.
+
+### 4. Nuevos papiros publicados y verificados
+
+**Sigrid**
+- Archivo: `reports/SIG-DESKTOP-CONTINUITY-005.md`.
+- Repositorio/rama: `gatoscientist/Sigrid`, `main`.
+- Commit: `985588e9f7c7bb66f26252154a9e94b313a7fd6a`.
+- Blob SHA: `e907b5fcbb51be52c29f3cfc22180be6f2f36895`.
+- URL: https://github.com/gatoscientist/Sigrid/blob/main/reports/SIG-DESKTOP-CONTINUITY-005.md
+- Mandato: coordinar con Zoe un único puente local autenticado; definir contrato mínimo, alcance inicial de solo lectura, autenticación y flujo de evidencia; evitar mecanismos paralelos; retomar recuperación física solo cuando el puente exista.
+
+**Zoe**
+- Archivo: `reports/ZOE-SIGRID-SYNC-004.md`.
+- Repositorio/rama: `gatoscientist/Sigrid`, `zoe/desktop-mirror-sync-v1`.
+- Commit: `26f388e5ff9fea9f21e020bf971286bca15fb2ba`.
+- Blob SHA: `01864a04afafaaf9f4de46812668eec81a0bd3e7`.
+- URL: https://github.com/gatoscientist/Sigrid/blob/zoe/desktop-mirror-sync-v1/reports/ZOE-SIGRID-SYNC-004.md
+- Mandato: corregir el flujo para publicar evidencia tanto en éxito como en fallo; conservar stdout, stderr, códigos de salida, SHA y logs; probar éxito, fallo de test, preflight y publicación; preservar cambios preexistentes; coordinar el contrato del puente con Sigrid.
+
+Ambos documentos se recuperaron nuevamente desde GitHub y se comprobaron sus blobs y commits. No se fusionó ningún PR ni se cambió `main` de Warlord.
+
+### 5. Estado conjunto y límites
+
+- Sigrid tiene mandato de coordinación del puente; no dispone todavía de evidencia de acceso local.
+- Zoe tiene mandato de corregir la publicación durable de evidencia y coordinar el contrato técnico del puente.
+- La recuperación física de D: sigue sin ejecutarse ni aceptarse.
+- El sincronizador sigue sin aceptación; no hay pruebas reproducibles aprobadas en esta evidencia.
+- No ejecutar scripts contra el escritorio real, no habilitar mutaciones Windows y no reinicializar D:.
+- Los papiros y commits no despiertan sesiones automáticamente. El gAto debe invocarlas; ellas deben leer los mandatos y responder con evidencia.
+- No trasladar al gAto la tarea de copiar logs o transportar resultados.
+
+### 6. Próximo estado
+
+Esperar las respuestas de Sigrid y Zoe a los dos mandatos publicados. Contrastar sus decisiones y entregables con sus papiros, gobernanzas y evidencia GitHub. No crear mandatos adicionales ni iniciar implementación por inferencia.
+
+**Declaración de integridad:** este cierre conserva informes comunicados, archivos recuperados y revisión estática realizada. No afirma ejecución local, pruebas Windows exitosas, puente disponible ni aceptación funcional.
