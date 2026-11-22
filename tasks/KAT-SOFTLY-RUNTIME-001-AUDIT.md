@@ -119,10 +119,11 @@ No se modificaron informes, decisiones históricas, schemas, contratos canónico
 
 - D-01: vigencia formal de RESET-CORE-2026-002 frente a su clasificación como histórico en archive/v1.0-legacy/README.md.
 - D-02: vigencia del registro de taxonomía 1.1.0 que conserva la antigua especialidad Runtime Engineering de Katarina.
+- D-03: estado de la rama fix/f03-recover-ledger, que conserva Runtime Mini 0.2 y no tiene PR asociado en la consulta.
 - Confirmar aceptación del inventario y de los cambios de índice del PR Draft.
 
 
-## 9. Cobertura adicional de ramas y referencias Git
+## 8. Cobertura adicional de ramas y referencias Git
 
 Se enumeraron las 10 ramas visibles al momento de la consulta: main, ocho ramas preexistentes y la rama de auditoría creada para este PR. Los ocho árboles preexistentes no principales respondieron truncated=false. El análisis de sus nombres/rutas y extensiones encontró Runtime y código solo en dos ramas. La inspección de contenido de ramas fue selectiva, no completa.
 
@@ -173,8 +174,8 @@ Las ocho ramas preexistentes no principales contienen 1.668 entradas blob en tot
 No se ha leído el contenido completo de las 1.651 entradas blob restantes de ramas no principales. Tampoco se han inspeccionado todos los commits, tags, diffs completos entre ramas ni los artefactos PDF/TXT de todas las ramas. El análisis de ramas está limitado a árboles, rutas, extensiones, estados de PR y los 17 archivos seleccionados descritos arriba. Por ello, no se puede afirmar que todas las referencias Runtime de todas las ramas estén clasificadas ni que la retirada sea completa a nivel de repositorio Git.
 
 
-## 8. Dictamen
+## 9. Dictamen
 
 No se encontró Runtime implementado u operativo en la instantánea actual de main. La exclusión normativa de Softly 1.1 está expresada correctamente en SOFTLY.md y CHECKPOINT.md. Se identificaron y corrigieron referencias de índice que podían presentar decisiones y experimentos Runtime históricos como vigentes o enlazar artefactos ausentes. Las referencias de investigación se preservan como conocimiento no normativo. Dos cuestiones de autoridad/vigencia se elevan a Dirección.
 
-La auditoría documental y estática de main está completa. La auditoría de repositorio completo NO está terminada: se enumeraron y analizaron por árbol las ramas, pero no se revisó el contenido de todos los blobs de las ramas no principales. No se inspeccionaron todos los commits, tags, repositorios externos, instalaciones locales ni artefactos binarios. La ausencia de Runtime en main no acredita su ausencia en todas las refs. La tarea no debe declararse aceptada ni cerrada hasta completar la cobertura pendiente, revisar el PR y resolver D-01/D-03 por Dirección.
+La auditoría documental y estática de main está completa. La auditoría de repositorio completo NO está terminada: se enumeraron y analizaron por árbol las ramas, pero no se revisó el contenido de todos los blobs de las ramas no principales. No se inspeccionaron todos los commits, tags, repositorios externos, instalaciones locales ni artefactos binarios. La ausencia de Runtime en main no acredita su ausencia en todas las refs. La tarea no debe declararse aceptada ni cerrada hasta completar la cobertura pendiente, revisar el PR y resolver D-01/D-02/D-03 por Dirección.
