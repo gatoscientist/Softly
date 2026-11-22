@@ -970,7 +970,7 @@ Esperar el siguiente estado verificable de Zoe: SHA exacto reconciliado, ejecuci
 - No se autoriza escribir en C:\\Escritorio, crear/reparar D:, clonar ni sincronizar. La disponibilidad del puente aún no está demostrada.
 
 ### Zoe — foco Zoftly
-- Zoe se libera temporalmente de la ingeniería del sincronizador del escritorio espejo y concentra su trabajo en Zoe Issue #10 / Cytryna Issue #15: exponer el diagnóstico tipado de solo lectura e integrarlo con la GUI, coordinando con Camila y bajo integración transversal de Katarina.
+- Zoe se libera temporalmente de la ingeniería del sincronizador del escritorio espejo y concentra su trabajo en Zoe Issue #10 / Cytryna Issue #15: exponer el diagnóstico tipado de solo lectura e integrarlo con la GUI, bajo integración transversal de Katarina. La responsabilidad técnica de GUI queda sin titular designado hasta resolución de Katarina.
 - Se añadieron comentarios de reorientación a ambas issues: Zoe #10 (comentario `7077948967`) y Cytryna #15 (comentario `7077949379`).
 - Sigrid Issue #1 queda marcada PARKED. Su código, rama y PR #2 se preservan sin merge, borrado ni reescritura. PR #2 continúa abierto Draft; HEAD verificado `fb6b323fee817a0863059af1a06672b360ee21e7`.
 - Sigrid Issue #6 (SIG-SYNC-REVIEW-002) se cerró como `not_planned` por reorientación de prioridad. Esto no acepta el sincronizador ni altera la revisión SIG-SYNC-REVIEW-001 ya completada.
@@ -991,7 +991,7 @@ Esperar el siguiente estado verificable de Zoe: SHA exacto reconciliado, ejecuci
 
 - **Sigrid / DEV-INT:** invocación en Sigrid Issue #4, comentario `7077969600`. Debe retomar la dirección de la integración local única, read-only y autenticada, reutilizando el contrato existente de Zoe. No tocar C:\\Escritorio ni crear/reparar D:.
 - **Zoe / Zoftly:** invocación en Zoe Issue #10, comentario `7077969952`. Se concentra en el contrato e interfaz del Director; el sincronizador del escritorio sigue estacionado y preservado en Sigrid Issue #1 / PR #2.
-- **Camila + Zoe + Katarina / Zoftly:** reactivación integrada en Cytryna Issue #15, comentario `7077970313`. Camila conserva GUI, Zoe Director, Katarina integración transversal y entrega. PR #14 está cerrado sin merge y no se presume vigente.
+- **Zoftly / Cytryna Issue #15:** reactivación integrada en comentario `7077970313`, posteriormente corregida por decisión del gAto. Camila deja de formar parte del equipo; no tiene autoridad ni responsabilidad vigente. Zoe conserva la autoridad técnica del Director. Katarina mantiene integración y entrega, y debe resolver la cobertura técnica de GUI, actualmente sin titular designado. Corrección publicada en comentario `7077985091` y cuerpo de Issue #15 actualizado. PR #14 permanece cerrado sin merge según la corrección más reciente registrada en la issue.
 - **Katarina / auditoría Softly:** invocación en Softly Issue #14, comentario `7077970709`. Continúa KAT-SOFTLY-RUNTIME-001 desde PR #16 e informe 002; debe consolidar PDF pendientes, decisiones reservadas y estado de cierre sin inventar contenido ni abrir tareas paralelas.
 - **Lina / CI forensics:** invocación en Warlord Issue #3, comentario `7077971039`. Continúa desde CI-FORENSICS-001/CONTINUITY-002, priorizando la anomalía del run #15; sin disparar ejecuciones ni mezclar con validación funcional Godot/Windows.
 
