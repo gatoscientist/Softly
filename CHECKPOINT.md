@@ -405,3 +405,55 @@ El gAto reconoce expresamente que desea que esa entidad exista y que considera e
 **Persistencia:** este cierre actualiza únicamente `CHECKPOINT.md`. No se modifica `SOFTLY.md`, contratos, código ni otros repositorios. La continuidad de este hilo queda registrada aquí; el checkpoint sigue siendo memoria documental y no despierta por sí mismo una sesión.
 
 **Próximo estado:** leer `SOFTLY.md` y `CHECKPOINT.md` al iniciar el siguiente hilo. Mantener abiertas las preguntas de arquitectura e identidad y esperar la dirección del gAto. No inferir nuevas tareas ni decisiones.
+
+
+## Continuidad conversacional — 2026-11-21 (espejo del escritorio y mandato a Zoe)
+
+**Autoridad:** gAto.  
+**Estado:** continuidad operativa conversacional; sin cambios de arquitectura Softly ni autorización para intervenir otros repositorios.
+
+### A. Espejo literal del Escritorio del gAto
+
+Objetivo vigente de la tarea externa: crear un espejo literal del contenido de `C:\\Escritorio\\Escritorio del gAto` en `gatoscientist/Escritorio-del-gAto`, con carpetas y archivos incorporados como contenido Git normal, no como submódulos/gitlinks.
+
+Estado observado en GitHub Desktop mediante captura compartida por gAto:
+- Repositorio seleccionado: `Escritorio-del-gAto`.
+- Rama local mostrada: `main`.
+- GitHub Desktop muestra aproximadamente 14.890 archivos modificados/añadidos.
+- La captura muestra `.gitattributes` y una advertencia de conversión LF/CRLF; esa advertencia no demuestra por sí sola un fallo.
+- El botón de commit está disponible; la captura no acredita que se haya creado el commit ni que se haya publicado.
+- El indicador muestra `Fetch origin: Never fetched`.
+- No está verificado en esa captura que `Warlord` y `Zoe` estén como directorios normales y no como entradas gitlink de modo `160000`.
+
+Historial conocido:
+- Hubo un commit anterior en el remoto donde `Warlord` y `Zoe` aparecieron como modo `160000`.
+- Después se reinicializó el repositorio local con `git init -b main` y se ejecutó `git add -A`.
+- PowerShell interrumpió el bloque al elevar una advertencia LF/CRLF como error; la captura posterior confirma que GitHub Desktop sí detecta miles de archivos añadidos.
+- No se ha confirmado commit nuevo ni push del estado reconstruido.
+
+**Próxima acción:** inspeccionar el índice y el estado local, especialmente las entradas `160000`, `.gitmodules` y metadatos `.git` anidados. No repetir `git init`, no reconstruir sin necesidad, no borrar metadatos de repositorios internos sin preservar su información y no publicar mediante force-push sin revisar el efecto. La tarea no se considera terminada hasta verificar el commit y `origin/main`.
+
+### B. Galatea y localización de mandatos
+
+gAto señaló que Galatea suele tener dificultades para encontrar su mandato porque, según su descripción, el entorno contiene una gran cantidad de mandatos y agentes distintos. Los números usados por gAto fueron ilustrativos, no una escala literal.
+
+La observación queda como problema de localización y descubrimiento de autoridad en el entorno. No se ha auditado la estructura documental ni se ha demostrado todavía la causa técnica. No añadir documentos ni rediseñar la gobernanza por inferencia.
+
+### C. Mandato entregado por gAto a Zoe
+
+gAto compartió una captura de un mensaje dirigido a Zoe con estas instrucciones:
+1. Zoe tiene prohibido contestar sin entender su gobernanza, indicada como `/ZOE.md`.
+2. Debe revisar todos los repositorios del gAto e informar cuáles están vacíos.
+3. El gAto le expresa que confía en ella.
+
+No hay todavía resultado de la revisión de Zoe en esta conversación. No afirmar que Zoe leyó su gobernanza, inspeccionó repositorios ni completó el encargo.
+
+### D. Límites de continuidad
+
+- Esta conversación no cambia la arquitectura normativa de Softly 1.1.
+- El encargo del espejo pertenece al repositorio externo `Escritorio-del-gAto`; no autoriza modificaciones en otros repositorios.
+- El mandato a Zoe es una instrucción del gAto a Zoe; no transfiere ese encargo a esta instancia.
+- La preocupación sobre Galatea es contexto conversacional, no una decisión de rediseño.
+- No se declara completado ninguno de los dos trabajos externos.
+
+**Próximo estado:** conservar estos antecedentes. Al retomar, leer `SOFTLY.md` y `CHECKPOINT.md`; esperar la dirección del gAto y no inferir acciones adicionales.
