@@ -751,3 +751,78 @@ El gAto informa que entregó/pegó los papiros a Zoe y Sigrid a las **03:32**. E
 ## Marca temporal — finalización reportada de Zoe y Sigrid (2026-11-22)
 
 El gAto informa que Zoe y Sigrid terminaron a las **03:34**, dos minutos después de la entrega de papiros registrada a las 03:32. Este horario y la finalización son datos comunicados por el gAto; no constituyen verificación independiente del estado de los entregables ni aceptación técnica o funcional. Se conserva la marca para reconstruir la cronología del ciclo. No implica fusión del PR, autorización para usar el escritorio real ni cambio de estado de las tareas.
+
+
+## Continuidad de escritorio Sigrid/Zoe — mandato D: y revisión de estado (2026-11-22)
+
+**Autoridad:** gAto.  
+**Estado:** mandato de autonomía confirmado; arquitectura funcional decidida; ejecución local y aceptación técnica pendientes.
+
+### 1. Mandato del gAto sobre D:
+
+El gAto confirmó expresamente que Sigrid dispone de la unidad completa `D:\\` para crear, diseñar, organizar y administrar autónomamente su espacio de trabajo presente y futuro. No necesita autorización por cada directorio ni por decisiones ordinarias dentro de esa unidad. La intención incluye que Sigrid ordene el espacio de trabajo, mantenga la réplica que considere necesaria y diseñe su propia arquitectura.
+
+La captura compartida por el gAto mostraba:
+- C: 237 GB totales, 22,5 GB disponibles.
+- D: 476 GB totales, 388 GB disponibles.
+
+Estos valores corresponden a la captura, no a una medición actual del volumen.
+
+La autonomía sobre D: no autoriza modificar el escritorio real en C:. La fuente permanece protegida y de solo lectura durante inspección/sincronización. Cualquier movimiento o eliminación de originales en C: requiere mandato separado y explícito. No se ha ejecutado ninguna operación local por esta conversación.
+
+### 2. Resolución funcional de Sigrid
+
+Sigrid comunicó la resolución `SIG-DESKTOP-MIRROR-005`, publicada en `gatoscientist/Sigrid/reports/SIG-DESKTOP-MIRROR-005.md`.
+
+Verificación GitHub realizada en esta conversación:
+- Archivo recuperado; blob SHA `d9b4a3721aacc38fe1f11c78c40308596fa77a9a`.
+- Estado documental: `approved-functional-design-pending-local-validation`.
+- Origen definido: `C:\\Escritorio` completo.
+- Incluye repositorios internos `Sigrid`, `Zoe`, `Escritorio del gAto` y otros proyectos bajo la raíz; no se excluyen por ser Git.
+- Contenedor propuesto: `D:\\Sigrid`.
+- Réplica: `D:\\Sigrid\\Replica\\Desktop`.
+- Espacio gestionado: `D:\\Sigrid\\Managed`.
+- Control plane: `D:\\Sigrid\\ControlPlane`.
+- Se describen políticas para linked worktrees, gitlinks, dependencias externas y objetos especiales/reparse points.
+- Scripts e informes de intervención local se ubicarían en el control plane independiente, nunca en el origen protegido.
+- El documento dice expresamente que esas rutas aún no se han creado ni validado; no hubo acceso local ni PowerShell desde esa sesión.
+- La primera intervención local propuesta debe validar volumen, capacidad, ACL, identidad de raíces, reparse points, ancestros y datos preexistentes; no debe iniciar la sincronización.
+
+Sigrid publicó coordinación para Zoe en PR #2, comentario:
+`https://github.com/gatoscientist/Sigrid/pull/2#issuecomment-7075961757`.
+La arquitectura funcional de origen y destino no requiere otra decisión del gAto con la evidencia disponible.
+
+### 3. Estado actual de Zoe y tareas GitHub
+
+Consulta independiente realizada en esta conversación:
+- Issue #1 de Sigrid, tarea de ingeniería `ZOE-SIGRID-SYNC-001`: **abierta**.
+- PR #2: **abierto, Draft, no fusionado**.
+- Rama: `zoe/desktop-mirror-sync-v1`.
+- HEAD consultado: `b28154063a4742a0f7378097b9472f1063ba2aeb`.
+- PR: 36 commits, 13 archivos modificados, 1038 adiciones, 0 eliminaciones en el momento de la consulta.
+- Zoe publicó ciclo 0.3 con corrección dirigida a AC-15: comparar el árbol esperado completo de réplica, detectar entradas ausentes/adicionales y evitar estado `verified` cuando queden operaciones incompletas.
+- La propia Issue #1 registra que no pudo clonar/ejecutar localmente por fallo DNS; GitHub Actions terminó en failure sin steps ni logs utilizables. No hay evidencia de suite aprobada ni de causa raíz atribuible.
+- AC-15 permanece parcial hasta obtener ejecución reproducible sobre el SHA correspondiente y auditoría independiente.
+- La Issue #1 registra que Zoe no inició P1 porque P0 no está demostrado como cerrado.
+- El PR mantiene la prohibición de ejecución sobre escritorio real, rutas reales y mutaciones Windows hasta que existan garantías.
+
+### 4. Issue #3 de Sigrid y el supuesto cierre de Zoe
+
+La Issue #3, `SIG-SYNC-REVIEW-001`, está cerrada con razón `completed`. Su única tarea era la revisión funcional de Sigrid. El comentario de cierre dice expresamente que la revisión terminó, que los hallazgos fueron comunicados en PR #2 y que la implementación de Zoe permanece abierta en Issue #1 / PR #2, sin aceptación funcional del sincronizador.
+
+Por tanto:
+- El cierre de Issue #3 **no cerró a Zoe ni canceló su trabajo**.
+- No se debe reabrir Issue #3 solo por confundir su cierre con el de Zoe.
+- No se debe crear una tarea duplicada para Zoe: su Issue #1 continúa vigente.
+- No se ha demostrado que Zoe haya sido cerrada, removida o que su rama/PR se hayan perdido.
+
+### 5. Siguiente acción y límites
+
+Recomendación vigente:
+1. No modificar ni reabrir nada de Zoe en GitHub. Su mandato de ingeniería sigue vigente en Issue #1 / PR #2.
+2. Sigrid puede continuar ejerciendo su mandato directivo y preparar la intervención local de validación/preparación de D:, con autonomía de diseño.
+3. No declarar creadas las carpetas ni disponible PowerShell; no existe evidencia local.
+4. No iniciar sincronización real hasta cumplir los criterios bloqueantes, obtener evidencia reproducible y aceptación funcional.
+5. No hace falta una nueva decisión arquitectónica del gAto con el estado actual. Un papiro breve de continuidad para Sigrid podría ser útil si el gAto decide entregárselo, pero no se ha redactado ni enviado uno nuevo en este cierre.
+
+**Verificación de este registro:** se recuperó el CHECKPOINT vigente antes de editarlo; SHA previo `01b74703d0b6b8e57bf54a91759aab626f1b2871`. Este apartado registra hechos consultados en GitHub, datos comunicados por el gAto y límites de verificación. No afirma ejecución local, creación de directorios, aceptación del sincronizador ni cierre de la tarea de Zoe.
