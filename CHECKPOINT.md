@@ -16,7 +16,20 @@ authority: gAto
 - La investigación, las reorientaciones y los cierres posteriores registrados más abajo conservan su valor histórico y documental; no se reactivan automáticamente.
 - No se infieren tareas, permisos ni compromisos a partir de menciones históricas.
 - No hay una implementación nueva autorizada por esta actualización.
-- **Próxima acción habilitada:** la siguiente instancia debe leer `SOFTLY.md`, este `CHECKPOINT.md` y el entregable de continuidad; después debe recuperar el foco y esperar la dirección de gAto.
+
+### Acceso local de Sigrid — incompatibilidad de arquitectura pendiente
+
+La [Issue #4 de Sigrid](https://github.com/gatoscientist/Sigrid/issues/4) mantiene como necesidad obtener acceso local para inspección estrictamente read-only del escritorio y del destino D:. Esa necesidad operativa no revoca ni modifica la exclusión de Runtime establecida por `SOFTLY.md`.
+
+Existe una incompatibilidad documental concreta: el contrato propuesto [SOFTLY-SIGRID-LOCAL-BRIDGE.md](https://github.com/gatoscientist/Zoe/blob/main/docs/integrations/SOFTLY-SIGRID-LOCAL-BRIDGE.md) asigna a Softly la propiedad del host y transporte local, pero `SOFTLY.md` excluye diseñar, implementar, invocar, probar o desplegar Runtime como parte de Softly 1.1. El contrato, además, declara que el puente no acredita disponibilidad ni implementación.
+
+**Estado:** bloqueo de gobernanza y arquitectura no resuelto. No se debe describirlo como una mera falta de entorno, ni presentar el puente como existente, ni interpretar la Issue #4 como autorización para incorporar Runtime a Softly 1.1.
+
+**Límite vigente:** no construir, activar ni probar un host/puente bajo la arquitectura Softly 1.1; tampoco escribir en `C:\\Escritorio`, crear o reparar D:, clonar ni sincronizar. La exclusión de Runtime permanece intacta.
+
+**Resolución requerida:** definir explícitamente si el acceso local será provisto por un entorno externo a Softly 1.1, sin convertirlo en Runtime de Softly, o si gAto desea deliberar una modificación de arquitectura/versionado. Hasta esa decisión, la integración local queda bloqueada; no crear issues ni subtareas adicionales.
+
+- **Próxima acción habilitada:** conservar la Issue #4 y el contrato como fuentes del bloqueo; presentar a gAto la decisión arquitectónica anterior. No iniciar implementación por inferencia.
 
 ## Marco normativo
 
