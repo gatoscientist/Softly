@@ -19,7 +19,7 @@ Se acepta KAT-SOFTLY-RUNTIME-001-CONTINUITY-002. La aceptación y el inicio de e
 | Informe de auditoría anterior | audit/kat-softly-runtime-001 | 88916a16e98c93f6d3239e679e114e8df2b27f7c | Conservado como versión anterior; sus conteos de cobertura quedan supersedidos por este informe. |
 
 **Issue #14:** abierta; sin assignees ni labels visibles en la consulta.  
-**PR #16:** abierto, Draft, no fusionado; 10 commits, 7 archivos cambiados; base main SHA 46a6c8fada0f01e9a1c67ea37da72b7a19561179; head audit/kat-softly-runtime-001 SHA cc75cda6818ddea310532b4f1b7c3d26344f1407. La bandera mergeable fue devuelta como false. No se intentó fusionar.
+**PR #16:** abierto, Draft, no fusionado; 12 commits, 8 archivos cambiados; base main SHA 46a6c8fada0f01e9a1c67ea37da72b7a19561179; head audit/kat-softly-runtime-001 SHA 36287ac7864ff653958cf41c2aa0abc505b60a4b. La bandera mergeable fue devuelta como false. No se intentó fusionar.
 
 El PR contiene seis archivos de entrega/auditoría más el propio papiro CONTINUITY-002, que constituye el séptimo archivo del diff. Los siete archivos fueron leídos y sus parches inspeccionados. Los enlaces relativos comprobables en los índices modificados resuelven correctamente.
 
@@ -40,7 +40,7 @@ Se consultaron las referencias de ramas, pull requests y tags. Todos los árbole
 | maintenance/softly-housekeeping-2026-11-20 | e8c03c0e2476ecdc7021b5c8b50a91064303aae2 | 209 / 173 / 36 | 1 / 17 |
 | migration/registry-v2-reset-core-002 | 9ed9fabcd44aa33d3e5f25b54c88751ef42c3ed2 | 280 / 230 / 50 | 13 / 104 |
 | recovery/AUD-20261116-001 | 8ea5952b657d26ff7fd8b5dd7cdcb5fa6eb5651d | 248 / 201 / 47 | 3 / 267 |
-| audit/kat-softly-runtime-001 | cc75cda6818ddea310532b4f1b7c3d26344f1407 | 214 / 177 / 37 | rama de entrega |
+| audit/kat-softly-runtime-001 | 36287ac7864ff653958cf41c2aa0abc505b60a4b | 215 / 178 / 37 | rama de entrega |
 
 Ahead/behind corresponde a la comparación Git de cada head contra main; no equivale a cantidad de archivos exclusivos ni a estado de aceptación.
 
@@ -52,7 +52,7 @@ La enumeración de refs devolvió diez heads de rama, nueve refs pull y cero tag
 - refs/pull/8/head y refs/pull/8/merge → 9ed9fabcd44aa33d3e5f25b54c88751ef42c3ed2 y a7c635d19760f90ffd2f5a1f7afdd627bb24f716.
 - refs/pull/9/head y refs/pull/9/merge → 4739ec3562b3229a32163b167630a39386dfa1e5 y 18127c68dd6e33152888b30a220a29ea17031522.
 - refs/pull/10/head y refs/pull/10/merge → 1e7ab79364e5efe34554adaae47243226d266e07 y 29e3892bf6e627a73dbd24fd64b9d3a68e17c3ef.
-- refs/pull/16/head y refs/pull/16/merge → cc75cda6818ddea310532b4f1b7c3d26344f1407 y e85ffce33bf85c320ab3d9268843255365c775bd.
+- refs/pull/16/head y refs/pull/16/merge → 36287ac7864ff653958cf41c2aa0abc505b60a4b y a5616db3281c4a236e6bda6afa7dda5d19aa8a62.
 
 Los cuatro árboles merge consultados respondieron truncated=false. Los árboles de PR #9, #10 y #16 no aportaron blobs nuevos respecto de los heads ya inventariados. El árbol sintético refs/pull/8/merge sí contiene un blob adicional: CHECKPOINT.md SHA deb196e844db8291c0a6f4a74708602f83862e04. Se leyó; confirma Prompting + Contratos + GitHub y Runtime excluido. No introduce código Runtime. Este blob se cuenta una sola vez en la deduplicación total.
 
@@ -64,13 +64,13 @@ Corrección metodológica del informe anterior:
 
 - Ocho ramas preexistentes no principales: 1.668 apariciones de blobs en sus árboles.
 - Esas apariciones se reducen a 160 contenidos únicos fuera de main al deduplicar por SHA.
-- La rama de auditoría aporta siete blobs únicos de los siete archivos que aparecen en el diff de PR #16.
+- La rama de auditoría aporta ocho blobs únicos de los ocho archivos que aparecen en el diff de PR #16.
 - refs/pull/8/merge aporta un blob adicional, CHECKPOINT.md SHA deb196e844db8291c0a6f4a74708602f83862e04.
-- Total: 343 contenidos únicos en los heads y merge refs examinados, incluidos 175 blobs de main.
-- 334/343 contenidos únicos fueron leídos: 175 de main y 159 fuera de main.
+- Total: 344 contenidos únicos en los heads y merge refs examinados, incluidos 175 blobs de main.
+- 335/344 contenidos únicos fueron leídos: 175 de main y 160 fuera de main.
 - Los nueve contenidos restantes son PDF binarios. Por tanto, no quedan 1.651 documentos distintos pendientes: esa cifra anterior contaba apariciones repetidas entre árboles.
 
-Distribución de los 168 contenidos únicos fuera de main: 142 Markdown, 9 PDF, 1 TXT, 4 JSONL, 7 JSON, 1 archivo .head y 4 Python. Los cuatro Python son las dos versiones de runtime.py y test_runtime.py en las ramas F-03 y recovery.
+Distribución de los 169 contenidos únicos fuera de main: 143 Markdown, 9 PDF, 1 TXT, 4 JSONL, 7 JSON, 1 archivo .head y 4 Python. Los cuatro Python son las dos versiones de runtime.py y test_runtime.py en las ramas F-03 y recovery.
 
 ## 3. Clasificación de hallazgos nuevos y reconciliados
 
@@ -145,9 +145,9 @@ No se encontró un PR asociado a fix/f03-recover-ledger. Los merge refs de PR #8
 
 1. Los diez árboles de ramas y los cuatro árboles de merge refs respondieron truncated=false.
 2. Se reconciliaron SHA de main, rama de auditoría, papiros, PR y refs pull.
-3. Deduplicación reproducible por Git Blob SHA: 343 contenidos únicos; 334 leídos; nueve PDF sin lectura binaria.
+3. Deduplicación reproducible por Git Blob SHA: 344 contenidos únicos; 335 leídos; nueve PDF sin lectura binaria.
 4. Los 175 blobs de main fueron leídos en la auditoría inicial.
-5. Los 159 blobs textuales únicos fuera de main fueron leídos en esta continuidad: 151 procedentes de ramas preexistentes, siete archivos del diff de PR #16 y un blob de merge sintético. Se inspeccionaron menciones y contexto, no solo nombres de rutas.
+5. Los 160 blobs textuales únicos fuera de main fueron leídos en esta continuidad: 151 procedentes de ramas preexistentes, ocho archivos del diff de PR #16 y un blob de merge sintético. Se inspeccionaron menciones y contexto, no solo nombres de rutas.
 6. Los siete JSON únicos fuera de main son sintácticamente válidos: 7/7.
 7. Los tres JSONL de actividad de ramas contienen 37/37 registros válidos; events.jsonl es un blob vacío, con cero registros. En main ya constaban 10/10 JSON y 29/29 registros JSONL válidos.
 8. Los enlaces locales de los índices modificados en PR #16 fueron verificados: 15/15 destinos enlazados existentes; el índice de protocolos no contiene enlaces Markdown.
@@ -159,7 +159,7 @@ No se encontró un PR asociado a fix/f03-recover-ledger. Los merge refs de PR #8
 El informe KAT-SOFTLY-RUNTIME-001-AUDIT.md conserva su corte original, pero sus cifras de cobertura de ramas quedaron supersedidas:
 
 - Su HEAD de auditoría 8a1cc91... ya no es el HEAD actual; la rama está en cc75cda...
-- El árbol de auditoría actual tiene 177 blobs, no 176.
+- El árbol de auditoría actual tiene 178 blobs; el corte previo registraba 176 y quedó supersedido por los cambios posteriores de continuidad.
 - Las 1.651 apariciones indicadas como pendientes no eran 1.651 contenidos únicos. La deduplicación actual identifica 343 SHA únicos entre los refs examinados y deja nueve blobs PDF sin lectura.
 
 Esta adenda no reescribe el informe anterior: aporta un corte versionado y reproducible.
