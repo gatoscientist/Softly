@@ -652,3 +652,37 @@ En el trabajo reciente sobre Sigrid/Zoe se interpretó «papiro» como solicitud
 - La persistencia documental no despierta sesiones ni garantiza que otros sistemas hayan leído el checkpoint.
 
 **Persistencia:** se actualiza únicamente CHECKPOINT.md para conservar la continuidad de esta conversación.
+
+
+## Propuesta pendiente de deliberación — comprensión del habla informal del gAto
+
+**Autoridad:** gAto.  
+**Estado:** propuesta de análisis, no aprobada como norma ni procedimiento operativo. No autoriza implementación ni cambios en contratos.
+
+### Problema que se quiere estudiar
+
+El gAto se comunica de manera espontánea, coloquial y contextual. Softly debe comprender esa comunicación sin exigir que el gAto formule instrucciones como una máquina y sin convertir automáticamente cada comentario en una tarea, un documento o un mandato.
+
+### Propuesta inicial
+
+Evaluar un procedimiento conversacional mediante el cual Softly:
+
+1. Interprete cada mensaje considerando contexto, continuidad e intención probable, no solo su forma literal.
+2. Distinga conversación exploratoria, instrucción, decisión, solicitud de trabajo y solicitud de papiro.
+3. Reconozca cuándo corresponde conversar, cuándo estructurar una tarea y cuándo redactar un documento formal para otro sistema.
+4. Aclare en lenguaje natural únicamente cuando una ambigüedad pueda cambiar materialmente la acción.
+5. Asuma el análisis, la organización y la redacción necesarios para reducir la carga cognitiva del gAto.
+6. Mantenga separadas las ideas exploratorias, las decisiones aprobadas y los artefactos operativos persistentes.
+
+### Preguntas para el análisis del gAto
+
+- ¿Qué señales contextuales permiten distinguir una idea en conversación de una instrucción efectiva?
+- ¿Cómo debe manejar Softly las instrucciones indirectas, el humor, las correcciones y los mensajes anidados o citados?
+- ¿Cuándo debe inferir una intención y cuándo debe detenerse a preguntar?
+- ¿Qué evidencia permitiría evaluar si la interpretación mejora y si disminuyen los errores de coordinación?
+- ¿Qué parte corresponde a principios de gobernanza y qué parte, si alguna, merece convertirse en procedimiento o contrato?
+
+### Límites
+
+Esta propuesta no cambia la definición vigente de Softly 1.1, no modifica `SOFTLY.md` ni `contracts/`, no crea tareas para otras directoras y no reemplaza los principios ya registrados en el cierre del 2026-11-22 sobre papiros, carga cognitiva y comprensión conversacional. Su propósito es conservar una línea concreta para que el gAto la analice y decida si merece formalización.
+
