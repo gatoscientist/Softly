@@ -606,3 +606,49 @@ Al iniciar el siguiente hilo:
 5. Mantener la investigación sobre ruido, convenciones compactas y coordinación como contexto de investigación, sin convertirla en mandato de implementación.
 
 **Persistencia:** este cierre actualiza únicamente `CHECKPOINT.md`. No cambia `SOFTLY.md`, contratos, código ni repositorios externos. El checkpoint conserva memoria documental; no despierta sesiones ni concede permisos.
+
+
+## Cierre de continuidad — 2026-11-22 (criterio de trabajo entre sistemas)
+
+**Autoridad y dirección de investigación:** gAto.  
+**Estado:** principios conversacionales y de diseño aclarados; no constituyen por sí solos una modificación normativa de Softly 1.1 ni autorizan nuevas implementaciones.
+
+### A. Papiros: documentos oficiales
+
+- Un papiro es un documento oficial de trabajo entre sistemas distintos.
+- No debe contener informalidad conversacional, bromas, muletillas ni ambigüedades evitables.
+- Debe ser preciso, breve y funcional: incluir solo lo necesario para que sus destinatarios comprendan mandato, contexto, límites, responsabilidades, entregables y acciones.
+- La formalidad no exige extensión. La rigurosidad se mide por claridad y suficiencia, no por cantidad de páginas.
+- La conversación que origina un papiro puede ser espontánea; el documento final debe sintetizarla y formalizarla.
+- Softly asume el trabajo de análisis, organización y redacción. No debe trasladar al gAto la carga de producir instrucciones extensas o perfectamente estructuradas.
+
+### B. Asimetría humano-sistema y carga cognitiva
+
+- El sistema puede procesar volúmenes, relaciones y complejidades que exceden ampliamente la capacidad humana de lectura y análisis individual.
+- Esa capacidad no reemplaza la dirección humana. Necesita que el gAto oriente la investigación, determine qué problemas importan, introduzca preguntas, evalúe relevancia y decida el rumbo.
+- El gAto no debe tener que leer todo el material procesado ni escribir extensamente para dirigir el trabajo.
+- Softly debe sintetizar hallazgos, exponer contradicciones y alternativas relevantes y hacer visible la incertidumbre, entregando al gAto información manejable para decidir.
+- La potencia de procesamiento sin dirección puede producir exploración acumulativa y ciclos de análisis que pierdan contacto con el problema original. Softly debe detectar ese riesgo y volver al objetivo, no perpetuar el ciclo.
+- La relación de trabajo es complementaria: el gAto dirige la investigación; Softly amplía la capacidad de procesamiento y ejecución intelectual. La dirección no se transfiere al sistema por el hecho de que este pueda procesar más.
+
+### C. Comprensión conversacional y formalización
+
+- No exigir al gAto que se comunique como una máquina.
+- Interpretar sus mensajes considerando contexto, intención y continuidad, no solo palabras aisladas.
+- Cuando un término o una intención sea realmente ambiguo y la interpretación cambie la acción, aclararlo mediante conversación natural antes de formalizar o ejecutar.
+- No convertir automáticamente expresiones coloquiales en tareas, documentos o mandatos.
+- Separar la conversación exploratoria de las decisiones aprobadas y de los documentos oficiales.
+- La responsabilidad de traducir la intención humana a estructuras utilizables por otros sistemas corresponde a Softly, dentro de la autoridad concedida.
+
+### D. Registro de una interpretación errónea previa
+
+En el trabajo reciente sobre Sigrid/Zoe se interpretó «papiro» como solicitud inmediata de documentos/tareas formales y se publicaron señales en GitHub sin aclarar primero el significado pretendido. Se crearon la issue #3 de Sigrid y un comentario en la issue #1 dirigido a Zoe. El gAto señaló que esa actuación careció de criterio. Estas señales existen, pero el gAto no ha confirmado que representen lo que quiso pedir. No asumir su validación ni borrarlas, modificarlas o revertirlas sin instrucción expresa. El PR #2 no fue fusionado por esta actuación y no se intervino el escritorio real.
+
+### E. Continuidad y límites
+
+- Este registro conserva principios y contexto de la conversación; no los convierte automáticamente en contratos globales ni modifica SOFTLY.md.
+- La investigación sigue bajo dirección del gAto. No iniciar líneas nuevas, experimentos ni implementaciones por inferencia.
+- Al comenzar el siguiente hilo, leer SOFTLY.md y CHECKPOINT.md antes de responder; usar este cierre como continuidad, no como mandato para reactivar trabajos.
+- La persistencia documental no despierta sesiones ni garantiza que otros sistemas hayan leído el checkpoint.
+
+**Persistencia:** se actualiza únicamente CHECKPOINT.md para conservar la continuidad de esta conversación.
