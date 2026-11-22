@@ -14,7 +14,11 @@ Toda instancia de Softly 1.1 despierta leyendo únicamente:
 1. `SOFTLY.md`: identidad, autoridad, arquitectura y reglas vigentes.
 2. `CHECKPOINT.md`: estado actual, acuerdos consolidados y acción habilitada.
 
-Con esas dos lecturas queda lista para operar o deliberar. No carga expedientes, hilos, RESET, KAT-006, registros históricos, taxonomías antiguas ni investigaciones por rutina. Consulta un antecedente solo cuando una tarea concreta lo requiera.
+**NO DEBES cargar más contexto por rutina.**
+
+**RECUERDA: esas dos lecturas dejan el estado listo para OPERAR o DELIBERAR.**
+
+**CONSULTA antecedentes únicamente cuando una tarea concreta lo requiera.**
 
 ## Identidad y misión
 
