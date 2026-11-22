@@ -539,3 +539,70 @@ Al iniciar el siguiente hilo:
 5. No declarar Sigrid activada ni el espejo operativo hasta probar esas capacidades.
 
 Este registro conserva continuidad; no modifica la gobernanza normativa de Softly 1.1 ni concede permisos runtime por sí mismo.
+
+
+## Cierre del hilo — 2026-11-22 (ruido, convenciones emergentes y sincronizador Sigrid)
+
+**Autoridad:** gAto.  
+**Estado:** investigación conversacional y verificación documental de trabajo externo. No se modifica la gobernanza normativa Softly 1.1 ni se autoriza trabajo adicional por inferencia.
+
+### A. Investigación del gAto: ruido y comunicación compacta
+
+El gAto plantea cinco observaciones conectadas:
+
+1. El ruido que introduce puede generar cosas útiles e inesperadas.
+2. Parte de ese ruido es involuntario y el gAto quiere reducirlo.
+3. Puede existir una forma más eficiente de comunicar mucho mediante pocas palabras y símbolos.
+4. El gAto lleva tiempo estudiando este fenómeno.
+5. La conversación actual añadió una observación sobre cómo reconstruir contexto, autoría, destinatario e intención a partir de mensajes anidados.
+
+La distinción de trabajo es entre variabilidad exploratoria/productiva y ruido comunicacional evitable. El objetivo no es eliminar la variabilidad del gAto, sino conservar su capacidad generativa reduciendo el costo de transmitir, interpretar y coordinar sus ideas.
+
+Se observó una notación espontánea de procedencia/destinatario, por ejemplo `[Softly → Sigrid]` y `[Sigrid, el gAto, Lina → Galatea]`. Puede servir como convención compacta para marcar emisor, destinatario y anidamiento, pero todavía no es un contrato aprobado ni se ha medido su eficacia entre modelos.
+
+Preguntas de investigación abiertas:
+- ¿Con qué frecuencia y bajo qué condiciones emergen convenciones similares en distintos modelos?
+- ¿Cuánto tardan en emerger, cuándo no aparecen y qué variaciones se observan?
+- ¿La notación compacta reduce ambigüedad, confusión entre texto citado y mandato activo, aclaraciones y tiempo de coordinación?
+- ¿Cómo preservar descubrimiento y variabilidad sin generar ruido operativo innecesario?
+
+Mantener separados observación, hipótesis y explicación causal. La convergencia entre modelos no demuestra por sí sola una causa compartida. La aleatoriedad no resuelve el problema general de la parada ni elimina límites de computabilidad. No convertir estas preguntas en experimento formal o implementación sin dirección del gAto.
+
+### B. Verificación documental: especificación y prototipo del espejo Sigrid
+
+Se revisaron desde GitHub la gobernanza Softly, este checkpoint, el paquete y perfiles de Sigrid, la especificación funcional, la tarea de ingeniería y el PR.
+
+**Sigrid**
+- Repositorio: `gatoscientist/Sigrid`.
+- Entregable: `specifications/SGR-SYNC-SPEC-001.md`, versión 1.0.0, estado delivered.
+- Commit de creación registrado en la tarea: `1c55fdb5bd58d76040398de41f871368d973c268`.
+- La especificación separa estrictamente escritorio real (origen de solo lectura), réplica del espejo y espacio gestionado por Sigrid.
+- Define diez invariantes de seguridad y criterios AC-01…AC-18.
+- No demuestra acceso local, rutas configuradas, sincronizador terminado ni ejecución sobre el escritorio real.
+
+**Zoe**
+- Tarea: [Sigrid #1](https://github.com/gatoscientist/Sigrid/issues/1), identificador `ZOE-SIGRID-SYNC-001`.
+- PR: [Sigrid #2](https://github.com/gatoscientist/Sigrid/pull/2), rama `zoe/desktop-mirror-sync-v1`, HEAD `0e2360ba7b8ffd4db2d96698a8266e849acb3832`, nueve commits, ocho archivos cambiados.
+- Estado observado: abierto y Draft; no fusionado según el campo `merged`.
+- Incluye CLI inspect/plan/execute, validación conservadora de raíces, inventario sin seguir enlaces, catálogo SQLite, copia atómica verificada y pruebas iniciales.
+- La matriz del PR marca AC-01, AC-02, AC-03, AC-12 y AC-13 como parciales; otros criterios siguen sin implementar o parciales. La propia documentación prohíbe usarlo contra el escritorio real.
+- Hay una discrepancia de evidencia que debe reconciliarse: el cuerpo del PR indica cinco pruebas OK, mientras la matriz y el comentario de coordinación indican siete. No se obtuvo estado de CI en la consulta realizada ni evidencia independiente de ejecución en este entorno.
+- No se encontró una revisión funcional de Sigrid registrada en el PR durante esta inspección.
+
+**Límites de esta verificación**
+- Se inspeccionaron documentos, metadatos y diff de GitHub; no se ejecutó el código.
+- No se inspeccionó ni modificó el escritorio real.
+- No se configuraron rutas ni herramientas locales.
+- No se modificó Sigrid, Zoe ni otro repositorio en este cierre.
+- El PR sigue siendo un prototipo incompleto, no un sincronizador aceptado ni apto para datos reales.
+
+### C. Próxima continuidad
+
+Al iniciar el siguiente hilo:
+1. Leer `SOFTLY.md` y `CHECKPOINT.md`.
+2. Si el gAto retoma el sincronizador, releer la especificación y el estado actual de Sigrid #1 / PR #2 antes de actuar.
+3. Mantener la revisión funcional de Sigrid separada de la responsabilidad técnica de Zoe.
+4. No ejecutar contra el escritorio real mientras sigan abiertos los criterios bloqueantes y la prohibición explícita del PR.
+5. Mantener la investigación sobre ruido, convenciones compactas y coordinación como contexto de investigación, sin convertirla en mandato de implementación.
+
+**Persistencia:** este cierre actualiza únicamente `CHECKPOINT.md`. No cambia `SOFTLY.md`, contratos, código ni repositorios externos. El checkpoint conserva memoria documental; no despierta sesiones ni concede permisos.
