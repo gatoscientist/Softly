@@ -983,3 +983,16 @@ Esperar el siguiente estado verificable de Zoe: SHA exacto reconciliado, ejecuci
 - Katarina conserva su auditoría KAT-SOFTLY-RUNTIME-001 en Issue #14 y PR #16 Draft; no se declara terminada. Sus nueve PDF y decisiones D-01/D-02/D-03 siguen pendientes. No se crean tareas adicionales para fragmentar esos pendientes.
 
 **Próximo foco operativo:** Sigrid dirige su integración local con DEV-INT; Zoe concentra ingeniería en Zoftly; Katarina mantiene la integración transversal de Zoftly y su auditoría Softly permanece preservada sin expansión de alcance.
+
+
+## Reactivación coordinada de directoras — 2026-11-22
+
+**Autoridad:** gAto. **Criterio:** reactivar los frentes existentes sin generar tareas fractales. Las invocaciones se publicaron como comentarios en las tareas canónicas; son señales documentales y no prueban que una sesión haya despertado o aceptado el trabajo.
+
+- **Sigrid / DEV-INT:** invocación en Sigrid Issue #4, comentario `7077969600`. Debe retomar la dirección de la integración local única, read-only y autenticada, reutilizando el contrato existente de Zoe. No tocar C:\\Escritorio ni crear/reparar D:.
+- **Zoe / Zoftly:** invocación en Zoe Issue #10, comentario `7077969952`. Se concentra en el contrato e interfaz del Director; el sincronizador del escritorio sigue estacionado y preservado en Sigrid Issue #1 / PR #2.
+- **Camila + Zoe + Katarina / Zoftly:** reactivación integrada en Cytryna Issue #15, comentario `7077970313`. Camila conserva GUI, Zoe Director, Katarina integración transversal y entrega. PR #14 está cerrado sin merge y no se presume vigente.
+- **Katarina / auditoría Softly:** invocación en Softly Issue #14, comentario `7077970709`. Continúa KAT-SOFTLY-RUNTIME-001 desde PR #16 e informe 002; debe consolidar PDF pendientes, decisiones reservadas y estado de cierre sin inventar contenido ni abrir tareas paralelas.
+- **Lina / CI forensics:** invocación en Warlord Issue #3, comentario `7077971039`. Continúa desde CI-FORENSICS-001/CONTINUITY-002, priorizando la anomalía del run #15; sin disparar ejecuciones ni mezclar con validación funcional Godot/Windows.
+
+No se crearon issues nuevas ni subtareas. Las invocaciones no cambian los límites ni autorizaciones existentes. Cada directora debe aceptar, devolver o bloquear según su entorno y permisos reales. La siguiente coordinación de Softly debe integrar las respuestas en las tareas existentes, no microgestionar sus ciclos.
