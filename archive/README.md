@@ -19,8 +19,8 @@ El archivo no es un vertedero: debe seguir siendo navegable.
 - [SOFTLY.v0.2.old.md](SOFTLY.v0.2.old.md): copia íntegra previa a la actualización del mandato, conservada como snapshot histórico deliberado.
 - [operating-model.old.md](operating-model.old.md): copia íntegra previa a la actualización del modelo operativo.
 
-Los archivos `.old` son respaldos históricos inmutables por convención; la fuente canónica vigente sigue siendo `SOFTLY.md` y `docs/operating-model.md`, respectivamente. Se conservan siguiendo el criterio L-01 aplicado en Laboratorio de Agentes: no confundir snapshot histórico con documento operativo.
+Los archivos .old son respaldos históricos inmutables por convención; la fuente canónica vigente sigue siendo SOFTLY.md y docs/operating-model.md, respectivamente. Se conservan siguiendo el criterio L-01 aplicado en Laboratorio de Agentes: no confundir snapshot histórico con documento operativo.
 
 ## Snapshot histórico del resultado Mini 0.1
 
-- [RES-20261114-001.v1.old.md](RES-20261114-001.v1.old.md): copia íntegra del resultado original de Mini 0.1, preservada antes de incorporar la adenda de cierre del Ciclo 1. Es un snapshot histórico deliberado; la fuente canónica vigente sigue siendo `experiments/results/RES-20261114-001-runtime-mini-katarina.md`.
+- [RES-20261114-001.v1.old.md](RES-20261114-001.v1.old.md): copia íntegra del resultado original de Mini 0.1, preservada antes de incorporar la adenda de cierre del Ciclo 1. Es un snapshot histórico deliberado. El informe original bajo experiments/results/ no está presente en main; este snapshot es la evidencia conservada en el árbol actual y no describe Runtime vigente de Softly 1.1.
