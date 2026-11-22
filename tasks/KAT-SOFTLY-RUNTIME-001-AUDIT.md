@@ -121,8 +121,60 @@ No se modificaron informes, decisiones históricas, schemas, contratos canónico
 - D-02: vigencia del registro de taxonomía 1.1.0 que conserva la antigua especialidad Runtime Engineering de Katarina.
 - Confirmar aceptación del inventario y de los cambios de índice del PR Draft.
 
+
+## 9. Cobertura adicional de ramas y referencias Git
+
+Se enumeraron las 10 ramas visibles al momento de la consulta: main, ocho ramas preexistentes y la rama de auditoría creada para este PR. Los ocho árboles preexistentes no principales respondieron truncated=false. El análisis de sus nombres/rutas y extensiones encontró Runtime y código solo en dos ramas. La inspección de contenido de ramas fue selectiva, no completa.
+
+| Rama | HEAD SHA | Entradas / blobs / directorios | Resultado del escaneo de rutas | Estado de contenido |
+|---|---|---:|---|---|
+| main | 46a6c8fada0f01e9a1c67ea37da72b7a19561179 | 212 / 175 / 37 | Sin código ni rutas Runtime. | Contenido completo: 175/175 blobs. |
+| cleanup/stigmergic-softly-2026-11-16 | 762fe1e94d748dbe60fe3582ee13517813972a9b | 289 / 240 / 49 | Sin código; contiene órdenes documentales de retiro Runtime. | 4 documentos seleccionados leídos; resto no revisado en contenido. |
+| fix/f03-recover-ledger | dc10693e48d2319b6f774e3a3b490a8683996d36 | 152 / 117 / 35 | Contiene softly-runtime/runtime.py, test_runtime.py, manifest.json, events.head y events.jsonl. | 6 documentos seleccionados leídos; resto no revisado en contenido. |
+| fix/registry-v2-regv2-2026-11-16 | 1e7ab79364e5efe34554adaae47243226d266e07 | 281 / 231 / 50 | Sin código ni rutas Runtime. | Solo árbol/rutas; contenido no revisado. |
+| governance/continuity-preservation-reset-002 | 4739ec3562b3229a32163b167630a39386dfa1e5 | 287 / 238 / 49 | Sin código ni rutas Runtime. | Solo árbol/rutas; contenido no revisado. |
+| governance/reset-002-continuity-preservation | 14c91c514cdc73e86cab51d4c5e127ed9e4383a1 | 287 / 238 / 49 | Sin código ni rutas Runtime. | Solo árbol/rutas; contenido no revisado. |
+| maintenance/softly-housekeeping-2026-11-20 | e8c03c0e2476ecdc7021b5c8b50a91064303aae2 | 209 / 173 / 36 | Sin código ni rutas Runtime. | Solo árbol/rutas; contenido no revisado. |
+| migration/registry-v2-reset-core-002 | 9ed9fabcd44aa33d3e5f25b54c88751ef42c3ed2 | 280 / 230 / 50 | Sin código ni rutas Runtime. | Solo árbol/rutas; contenido no revisado. |
+| recovery/AUD-20261116-001 | 8ea5952b657d26ff7fd8b5dd7cdcb5fa6eb5651d | 248 / 201 / 47 | Contiene softly-runtime/runtime.py, test_runtime.py, manifest.json, events.head y events.jsonl, además de ADR/protocolos/resultados Runtime Mini. | 7 documentos seleccionados leídos; resto no revisado en contenido. |
+| audit/kat-softly-runtime-001 | 8a1cc91eaebd031a3a4d01ccd3171a2c0eee24a6 | 213 / 176 / 37 | Rama creada para este entregable; sin Runtime. | Se releen los seis archivos del PR. |
+
+Las ocho ramas preexistentes no principales contienen 1.668 entradas blob en total. Se leyeron 17 archivos seleccionados de esas ramas (6 de fix/f03, 7 de recovery y 4 de cleanup); quedan 1.651 entradas blob de ramas sin revisión de contenido, con posibles duplicaciones entre árboles. La clasificación de rutas no sustituye el análisis de contenido pendiente.
+
+### B — Rama histórica preservada
+
+| ID | Ruta y SHA | Contexto | Fundamento | Acción |
+|---|---|---|---|---|
+| B-16 | recovery/AUD-20261116-001: softly-runtime/runtime.py — 77eac417b7a2b5a612b33803069997b13fe8bb61; softly-runtime/test_runtime.py — 3bc068907c7c2e5d061b90dbc9bdd35344fe7b7c; softly-runtime/manifest.json — 5ccf4e2969c0c548c8b755ed31a8822987e00880; events.head — 5e3f8f7bb1d656dedade88879ddf86a95550fea9; events.jsonl — e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 | Conserva Runtime Mini 0.2 y sus pruebas. El PR #4 está cerrado, sin merge, con título “SUPERSEDIDO”; su cuerpo dice que la rama se conserva como evidencia histórica. El SOFTLY.md de esta rama (ed10002b6b70bc03302fcecec6e73e39ec7914ea) dice que no se requiere Runtime; su CHECKPOINT.md (b7f58174b02a630f7d30f0371d4ea7b0cb65347a) registra el cierre administrativo y la preservación de la rama. | Código presente en una rama preservada, pero la rama está asociada a un PR cerrado como supersedido y no integrado. La presencia no demuestra proceso activo. | Clasificar B y preservar la rama, su PR, código y evidencia íntegros. No ejecutar ni borrar. |
+
+### B — Rama documental de retiro
+
+| ID | Ruta y SHA | Contexto | Fundamento | Acción |
+|---|---|---|---|---|
+| B-17 | cleanup/stigmergic-softly-2026-11-16: Katarinasay/inbox/ORDEN-RETIRADA-NO-RUNTIME-RESET-CORE-002.md — fa1da775bb0d31a1407bddf58fdbaffc4e0351e2; Audelinesay/inbox/ENCARGO-AUDITORIA-RETIRO-NO-RUNTIME-RESET-CORE-002.md — 06e5e4fbe05270917490a3c3031c280c9671e758; SOFTLY.md — 653ab24cbc5d3c5a3cf1c3140128ce58cfde78fd; CHECKPOINT.md — b7f58174b02a630f7d30f0371d4ea7b0cb65347a | Contiene una orden de retiro total y un encargo de auditoría que prohíben Runtime y exigen preservar ramas/evidencia. No contiene código Runtime. | Rama documental no integrada; sus referencias son antecedentes del proceso de retiro, no un componente Runtime. | Preservar; no tratar sus documentos como autorización adicional ni modificar la rama. |
+
+### D — Estado de rama sin resolución
+
+| ID | Ruta y SHA | Contexto | Fundamento de la ambigüedad | Decisión solicitada |
+|---|---|---|---|---|
+| D-03 | fix/f03-recover-ledger: softly-runtime/runtime.py — 07e0accab4398d984d7df8c4dda8bd44ebf0b4aa; softly-runtime/test_runtime.py — a5eb42d1ca29151728f270a2480005033cd4ecf4; softly-runtime/manifest.json — 5ccf4e2969c0c548c8b755ed31a8822987e00880; events.head — 5e3f8f7bb1d656dedade88879ddf86a95550fea9; events.jsonl — e69de29bb2d1d6434b8b29ae775ad8c2e48c5391; SOFTLY.md — 506e5238ec07e0060bccdfc8bf03a0a11326e951; logs/maintenance/2026-11-14-f03-recovery-review.md — 6360e22271b62691f84e3e5bb2915daa5b2d736d | La rama conserva Runtime Mini 0.2, suite de pruebas y cambios F-03 de recuperación del ledger. Su SOFTLY.md v0.2 declara Runtime parte del laboratorio. El último commit es del 2026-11-14T19:45:59Z y no aparece asociada a ningún PR en la lista consultada. El informe F-03 declara que no ejecutó la suite ni py_compile sobre esos blobs. | La rama no está integrada ni tiene PR, pero tampoco se encontró un cierre explícito de esa referencia. Una rama posterior de limpieza la trata como histórica, pero esa limpieza no está en main. No corresponde presumir que sea activa ni que esté cerrada. | Confirmar si fix/f03-recover-ledger es una rama histórica cerrada que debe preservarse o si sigue teniendo algún mandato activo. No modificar ni borrar la rama. |
+
+### Estado de los PRs existentes relacionados con ramas
+
+- PR #4: cerrado, no fusionado; rama recovery/AUD-20261116-001 preservada como supersedida.
+- PR #8: abierto, no fusionado; rama migration/registry-v2-reset-core-002. El árbol no muestra código Runtime.
+- PR #9: abierto Draft, no fusionado; rama governance/continuity-preservation-reset-002. El árbol no muestra código Runtime.
+- PR #10: abierto Draft, no fusionado; rama fix/registry-v2-regv2-2026-11-16. El árbol no muestra código Runtime.
+- fix/f03-recover-ledger no aparece asociada a PR abierto o cerrado en la consulta de PRs.
+- Las demás ramas preexistentes tampoco aparecen asociadas a los PRs listados, salvo las correspondencias indicadas.
+
+### Cobertura pendiente
+
+No se ha leído el contenido completo de las 1.651 entradas blob restantes de ramas no principales. Tampoco se han inspeccionado todos los commits, tags, diffs completos entre ramas ni los artefactos PDF/TXT de todas las ramas. El análisis de ramas está limitado a árboles, rutas, extensiones, estados de PR y los 17 archivos seleccionados descritos arriba. Por ello, no se puede afirmar que todas las referencias Runtime de todas las ramas estén clasificadas ni que la retirada sea completa a nivel de repositorio Git.
+
+
 ## 8. Dictamen
 
 No se encontró Runtime implementado u operativo en la instantánea actual de main. La exclusión normativa de Softly 1.1 está expresada correctamente en SOFTLY.md y CHECKPOINT.md. Se identificaron y corrigieron referencias de índice que podían presentar decisiones y experimentos Runtime históricos como vigentes o enlazar artefactos ausentes. Las referencias de investigación se preservan como conocimiento no normativo. Dos cuestiones de autoridad/vigencia se elevan a Dirección.
 
-La auditoría documental y estática de la instantánea consultada está completa. No es una auditoría de todas las ramas, commits, repositorios externos, instalaciones locales ni artefactos binarios; tampoco acredita eliminación física de Runtime fuera de main. La tarea no debe declararse aceptada ni cerrada hasta la revisión del PR y la resolución de D-01/D-02 por Dirección.
+La auditoría documental y estática de main está completa. La auditoría de repositorio completo NO está terminada: se enumeraron y analizaron por árbol las ramas, pero no se revisó el contenido de todos los blobs de las ramas no principales. No se inspeccionaron todos los commits, tags, repositorios externos, instalaciones locales ni artefactos binarios. La ausencia de Runtime en main no acredita su ausencia en todas las refs. La tarea no debe declararse aceptada ni cerrada hasta completar la cobertura pendiente, revisar el PR y resolver D-01/D-03 por Dirección.
