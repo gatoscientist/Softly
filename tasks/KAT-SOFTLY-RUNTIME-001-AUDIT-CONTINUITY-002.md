@@ -170,21 +170,22 @@ Esta adenda no reescribe el informe anterior: aporta un corte versionado y repro
 
 ## 7. Decisiones y bloqueos
 
-**Decisiones reservadas al gAto, sin resolver:**
-- D-01: vigencia formal de RESET-CORE-2026-002 frente a su clasificación histórica.
-- D-02: tratamiento del registro de taxonomía Katarina 1.1.0 con la antigua especialidad Runtime Engineering.
-- D-03: estado formal de fix/f03-recover-ledger.
+**Decisiones de Dirección recibidas:**
+- D-01 = C: RESET-CORE-2026-002 se conserva como antecedente de transición, sin autoridad operativa independiente.
+- D-02 = C: Runtime Engineering se conserva en la genealogía histórica y queda excluida de las capacidades y responsabilidades actuales de Katarina.
+- D-03 = A: fix/f03-recover-ledger se declara histórica y cerrada; rama, commits, código y evidencia se preservan íntegramente. No ejecutar ni reactivar Runtime.
 
-**Bloqueo técnico real:**
-- D-04: no hay acceso binario utilizable a los nueve PDF desde las acciones GitHub disponibles en esta sesión. Se necesita acceso a sus bytes o copias adjuntas para completar la clasificación de contenido. D-05 quedó resuelto al regenerarse refs/pull/16/merge.
+**D-04 — recuperación e identidad:**
+- Dirección informa recuperación de los nueve PDF en dos ubicaciones. Los 18 Git Blob SHA calculados (nueve por ubicación) coinciden con los nueve SHA originales registrados. La tabla de SHA está incorporada en la sección 9.
+- D-04 queda resuelto respecto del acceso e identidad. El contenido PDF no se inspeccionó ni clasificó, por instrucción expresa de no ampliar el alcance. D-05 quedó resuelto al regenerarse refs/pull/16/merge.
 
 ## 8. Dictamen de continuidad
 
-La exclusión normativa de Runtime en main está confirmada. No se encontró Runtime en la superficie activa de main ni en los árboles sintéticos de los PR abiertos #8, #9, #10 y #16. La rama recovery/AUD-20261116-001 conserva Runtime como legado de un PR cerrado y supersedido. La rama fix/f03-recover-ledger conserva código y documentos que presentan Mini 0.2 como prototipo de aquella etapa, pero su estado formal sigue ambiguo y requiere decisión explícita de gAto.
+La exclusión normativa de Runtime en main está confirmada. No se encontró Runtime en la superficie activa de main ni en los árboles sintéticos de los PR abiertos #8, #9, #10 y #16. La rama recovery/AUD-20261116-001 conserva Runtime como legado de un PR cerrado y supersedido. Por resolución D-03 = A, fix/f03-recover-ledger queda declarada histórica y cerrada; se preserva íntegramente y no se reactiva.
 
-La cobertura de texto de las refs consultadas está completa y deduplicada por SHA. La auditoría **no está terminada**: quedan nueve PDFs sin leer y D-01/D-02/D-03 pendientes de Dirección. No se declara ausencia de Runtime en refs o artefactos que no fueron accesibles.
+La cobertura de texto de las refs consultadas está completa y deduplicada por SHA. D-01, D-02 y D-03 están resueltas por Dirección. D-04 queda resuelto para recuperación e identidad de los nueve PDF según la concordancia de 18 SHA comunicada por Dirección; su contenido no se inspeccionó, por instrucción expresa. No se formula conclusión sobre documentos no examinados.
 
-**Siguiente acción habilitada:** obtener los nueve PDF en formato legible, clasificarlos y actualizar este informe en una nueva versión. Mantener intactas las ramas y los artefactos Runtime mientras D-03 siga sin resolución.
+**Estado de cierre:** auditoría documental cerrada dentro del alcance autorizado. PR #16 permanece abierto, Draft y sin merge. No se declara aceptado ni fusionado el PR. No queda otra acción técnica habilitada bajo KAT-SOFTLY-RUNTIME-001.
 
 *Nota pesadita de trazabilidad: un blob repetido siete veces sigue siendo un solo contenido; un PDF cuyo nombre parece obvio sigue sin estar leído.*
 
