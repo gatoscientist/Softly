@@ -4,7 +4,7 @@
 **Repositorio:** gatoscientist/Softly  
 **Rama de entrega:** audit/kat-softly-runtime-001  
 **Corte de referencias:** 2026-11-22  
-**Estado:** cobertura documental de refs casi completa; nueve blobs PDF pendientes de lectura binaria. No declarar auditoría terminada.
+**Estado:** auditoría documental cerrada dentro del alcance autorizado; decisiones D-01/02/03 resueltas y D-04 reconciliado por identidad SHA, sin inspección del contenido PDF.
 
 ## 1. Aceptación y reconciliación del mandato
 
@@ -187,3 +187,59 @@ La cobertura de texto de las refs consultadas está completa y deduplicada por S
 **Siguiente acción habilitada:** obtener los nueve PDF en formato legible, clasificarlos y actualizar este informe en una nueva versión. Mantener intactas las ramas y los artefactos Runtime mientras D-03 siga sin resolución.
 
 *Nota pesadita de trazabilidad: un blob repetido siete veces sigue siendo un solo contenido; un PDF cuyo nombre parece obvio sigue sin estar leído.*
+
+
+---
+
+## 9. Resolución final de Dirección y cierre de KAT-SOFTLY-RUNTIME-001
+
+**Corte de actualización:** 2026-11-22. Esta sección consolida y supersede las referencias anteriores a D-01, D-02, D-03 y D-04 que permanecían abiertas en el corte de continuidad 002.
+
+### 9.1 Decisiones explícitas de Dirección
+
+| Decisión | Resolución | Tratamiento final |
+|---|---|---|
+| D-01 | **C** | RESET-CORE-2026-002 se conserva como antecedente de transición, sin autoridad operativa independiente. No se modifica el documento ni la gobernanza. |
+| D-02 | **C** | Runtime Engineering se conserva en la genealogía histórica y queda excluida de las capacidades y responsabilidades actuales de Katarina. No se modifica el registro ni los schemas. |
+| D-03 | **A** | `fix/f03-recover-ledger` se declara histórica y cerrada. Se preservan íntegramente rama, commits, código y evidencia. No se autoriza ejecutar, probar, compilar, desplegar ni reactivar Runtime. No se altera la ref. |
+
+Estas decisiones provienen de instrucción explícita del gAto. No son inferencias de Katarina ni autorizan cambios adicionales en los artefactos citados.
+
+### 9.2 D-04 — recuperación e identidad de los nueve PDF
+
+Dirección informa que los nueve PDF fueron recuperados en dos ubicaciones y que los 18 Git Blob SHA calculados (nueve por ubicación) coinciden con los nueve SHA originales registrados en el inventario. La identidad queda reconciliada a nivel de SHA, sin inspección ni clasificación del contenido de los documentos.
+
+| PDF | Git Blob SHA original, coincidente en ambas ubicaciones |
+|---|---|
+| Arquitectura de Agentes Blandos.pdf | `c8d45d2e48d4605d75671f1afc0f635dad16303c` |
+| Auditoría TITAN.pdf | `f16511bace92cb0ba75a077f8110837f89952409` |
+| Auditoría de Fusión de Agentes.pdf | `cfd3479003c1b34d7f8a4682473812f051248096` |
+| Auditoría y refactorización de código Titan.pdf | `2fb15f8097cf866164088dcf3514ffaa06fc9eb7` |
+| Cytryna fusión de agentes blandos en el agente duro y costo de limpieza.pdf | `f771ad179983f2bfcbbef35b62e2ef774f7f702d` |
+| Informe_Auditoria_TITAN_2026-11-12.pdf | `0bb722f46ca991d833221c76b8c268736e02661b` |
+| Manual de Onboarding Multidisciplinario — Proyecto TITAN.pdf | `1f05e1c5e1615f510908f3148c5a4c8a9dbf792b` |
+| Revisión de código y consejos - Claude.pdf | `1ca24f0f994762aa475b3a2e19363afda4e793aa` |
+| Revisión de código y consejos.pdf | `da9d4f097c29139a61c7ff16c91f964280f85c27` |
+
+**Resultado D-04:** resuelto en cuanto a recuperación e identidad de los archivos. La comparación de 18 SHA se registra como evidencia comunicada por Dirección; las dos ubicaciones de recuperación no se identifican por ruta en esta instrucción y no se afirma una verificación independiente de sus bytes en esta sesión. Los PDF no fueron abiertos ni examinados por contenido: Dirección limitó expresamente la recuperación a resolver acceso e identidad y prohibió ampliar el alcance para investigarlos. Por tanto, no se formula conclusión alguna sobre su contenido.
+
+### 9.3 Cobertura y límites finales
+
+- Inventario Git del corte anterior: diez heads de rama, nueve refs pull y cero tags visibles; árboles examinados no truncados.
+- Deduplicación del corte: 344 SHA únicos; 335 contenidos textuales/binarios legibles examinados. Los nueve PDF estaban excluidos de lectura de contenido por la limitación de acceso del corte anterior.
+- D-04 deja de ser bloqueo de acceso/identidad. No se incrementa artificialmente la cifra de contenidos inspeccionados: los nueve PDF siguen sin revisión semántica, por instrucción expresa.
+- La recuperación de PDF no amplía el alcance a investigación TITAN, Cytryna, fusión de agentes ni análisis de onboarding.
+- No se ejecutó, importó, probó, compiló, desplegó ni reactivó Runtime.
+- No se modificaron ramas históricas, commits, código Runtime, schemas, contratos, gobernanza, KAT-006, `archive/v1.0-legacy/`, Cytryna ni gAtoSD. No se borraron refs ni se reescribió historia.
+
+### 9.4 PR #16 y entregable
+
+PR #16 permanece **abierto, Draft y sin merge**. La actualización de este informe se realiza en la rama de auditoría existente. No se solicita aprobación ni integración automática. El PR conserva sus ocho archivos propuestos; esta actualización modifica únicamente el informe de auditoría ya incluido en ese PR. El estado de mergeabilidad es una señal dinámica de GitHub y no constituye aceptación.
+
+### 9.5 Dictamen
+
+Las tres decisiones de Dirección están recibidas y asentadas; D-04 queda resuelto para recuperación e identidad mediante la concordancia de los 18 SHA comunicada por Dirección. Los límites de contenido no inspeccionado están explícitos y no se convierten en hallazgos sobre los PDF.
+
+**Estado de KAT-SOFTLY-RUNTIME-001: auditoría documental cerrada dentro del alcance autorizado, con los nueve PDF identificados pero no examinados por contenido.** No se declara aceptación de PR #16 ni se fusiona. La preservación histórica y la exclusión operativa de Runtime permanecen vigentes.
+
+**Única acción posterior:** ninguna acción técnica adicional de Katarina queda habilitada bajo esta tarea. Cualquier trabajo distinto requeriría un mandato separado de Dirección; no se abre tarea ni documento nuevo.
