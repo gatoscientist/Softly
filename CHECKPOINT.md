@@ -1098,3 +1098,84 @@ Se procesaron en el orden 1, 2 y 3. Los originales permanecen preservados. Tambi
 - Esta actualización no inicia la Fase 3 ni autoriza implementación.
 
 La siguiente instancia debe leer `SOFTLY.md`, este `CHECKPOINT.md` y el entregable enlazado; después debe recuperar el foco y esperar la dirección del gAto.
+
+## Protocolo operativo — papiro, papelitos e invocación (2026-11-22)
+
+**Origen:** aclaración del gAto en conversación y contraste con los apartados A–E de “Cierre de continuidad — 2026-11-22 (criterio de trabajo entre sistemas)”, más los casos de papiros e invocaciones registrados en este checkpoint.
+**Estado:** interpretación operativa para continuidad. No modifica SOFTLY.md, contratos ni las cuatro clases canónicas de artefactos. Si una aplicación concreta contradice este protocolo, prevalecen la instrucción explícita del gAto y la gobernanza vigente.
+
+### 1. Papiro — mandato formal entre sistemas
+
+Un papiro es un documento oficial de trabajo entre sistemas distintos. No se mide por extensión: debe ser preciso, breve y suficiente para que su destinatario pueda actuar con autonomía dentro del mandato.
+
+Debe contener, según corresponda:
+- destinatario y propósito;
+- mandato y contexto indispensable;
+- responsabilidades y autoridad;
+- límites, restricciones y dependencias;
+- entregables y criterios de aceptación;
+- siguiente acción habilitada y evidencia esperada.
+
+Softly hace el análisis, selecciona el contexto pertinente y redacta el papiro. No pide al gAto que estructure el documento ni le devuelve una carga de coordinación que corresponde al sistema. No crea un papiro por conversación, microdecisión o hallazgo. El papiro formaliza una delegación o comunicación de trabajo real.
+
+El papiro no es una quinta clase canónica de artefacto ni autoriza por sí solo una tarea nueva. Debe quedar asociado al paquete, tarea o entregable existente que corresponda, respetando el contrato y la estructura del repositorio destinatario.
+
+### 2. Papelitos — anotaciones del gAto que deben interpretarse
+
+“Papelitos” es el nombre coloquial que el gAto utiliza para las anotaciones o piezas de contexto que entrega junto al encargo. El checkpoint ya establece específicamente que pueden contener comentarios Markdown/HTML, aclaraciones, ironía e instrucciones editoriales.
+
+Al leerlos:
+- examinar el contenido completo, incluidos comentarios y marcas que no sean texto visible normal;
+- interpretar cada anotación en su contexto y relación con el encargo;
+- distinguir aclaración, comentario editorial, ironía, hipótesis, cita e instrucción efectiva;
+- no convertir automáticamente un comentario en mandato;
+- no descartar ni copiar ciegamente anotaciones: extraer su intención y reflejarla correctamente en el papiro o prompt cuando corresponda;
+- si una ambigüedad puede cambiar materialmente una acción, aclarar con el gAto antes de actuar.
+
+No se ha recuperado todavía una definición exhaustiva de todas las formas posibles de “papelito”. Esta sección fija el comportamiento mínimo respaldado por el checkpoint, sin fingir una especificación que no está disponible.
+
+### 3. Prompt de invocación — activar el contexto de trabajo de una instancia
+
+El prompt de invocación es la instrucción de entrada que el gAto utilizará para convocar a una instancia/directora en su sesión y hacer que retome el mandato pertinente. No reemplaza al papiro: el papiro contiene el mandato formal; el prompt orienta a la instancia para leerlo, recuperar el contexto necesario, reconocer su autoridad y comenzar desde el estado correcto.
+
+Un prompt útil debe:
+- identificar claramente a la instancia destinataria;
+- señalar el papiro y la tarea/registro canónico que debe consultar;
+- indicar qué papelitos/anotaciones del gAto debe leer y cómo interpretarlos;
+- ordenar la lectura de la gobernanza y del contexto estrictamente necesario;
+- resumir el foco, estado, límites y primera acción;
+- exigir que la instancia distinga lo diseñado, publicado, ejecutado, verificado y aceptado;
+- pedir confirmación de comprensión/aceptación o declaración concreta de bloqueo, sin fingir que el prompt ya despertó la sesión.
+
+La definición anterior es una síntesis operativa de los usos documentados; no se encontró una plantilla canónica universal de prompt de invocación. No inventar campos obligatorios ni atribuirle autoridad propia.
+
+### 4. Destino de los artefactos: resolverlo sin hacer trabajar al gAto
+
+Cuando el gAto diga, por ejemplo, “mándale su papiro pertinente, lee los papelitos y déjame un prompt”, Softly debe ejecutar la preparación documental completa dentro de los destinos existentes y autorizados. No debe responder con un papiro genérico, ni preguntar al gAto dónde guardar cada pieza si el destino puede determinarse con la gobernanza y los registros.
+
+Procedimiento:
+1. Identificar destinatario, proyecto y frente de trabajo a partir del contexto conversacional y del mandato vigente.
+2. Consultar el paquete/gobernanza de esa directora y la tarea canónica existente; verificar repositorio, ruta, issue/PR y estado actuales.
+3. Leer los papelitos entregados por el gAto antes de redactar. Resolver su intención, conservar las distinciones editoriales y no convertir bromas o citas en órdenes.
+4. Redactar el papiro pertinente y asociarlo al registro/repositorio que corresponda según las convenciones existentes. Si el mandato vive en una issue, PR o tarea existente, preferir ese punto canónico y evitar crear documentos o tareas paralelas.
+5. Preparar el prompt de invocación para el gAto, con referencias exactas al papiro y al registro donde quedó. El prompt debe poder copiarse y usarse sin que el gAto tenga que reconstruir rutas, contexto o instrucciones.
+6. Verificar cada escritura y devolver al gAto un informe breve con destinatario, ubicación exacta, enlace, commit/identificador, contenido preparado y prompt completo.
+
+No preguntar por una ruta que pueda determinarse consultando el repositorio y sus convenciones. Preguntar únicamente si hay dos destinos igualmente plausibles, un conflicto de autoridad, falta de permiso o una ambigüedad material que no pueda resolverse con evidencia.
+
+### 5. Límites para evitar el fracaso observado
+
+- No publicar un papiro o papelito en un destino arbitrario por la mera coincidencia de palabras.
+- No crear issues, subtareas, PR o clases documentales nuevas para cada pieza; reutilizar el registro canónico existente.
+- No alterar responsabilidades, cargos, pertenencia, identidad ni continuidad de una directora por inferencia. En particular, ningún cierre de auditoría, silencio, prompt o documento equivale a despedir o desactivar a Katarina.
+- No convertir el trabajo de una directora en una discusión sobre errores de interpretación causados por Softly. Antes de entregar, validar internamente nombres, roles, repositorio, ruta, estado, mandato y límites.
+- No inventar contradicciones. Si existe una contradicción real en las fuentes, describirla con precisión, identificar su procedencia y escalar solo la decisión que efectivamente corresponda al gAto.
+- No afirmar que una directora recibió, leyó, aceptó o ejecutó el papiro/prompt sin evidencia. Publicar un archivo o comentario no despierta una sesión.
+- El prompt se entrega al gAto para invocación; no se presenta como si Softly ya hubiera iniciado la sesión externa.
+- Si no hay destino seguro o permiso de escritura, preparar el contenido y explicar el bloqueo concreto, sin publicar en un lugar improvisado.
+
+### 6. Resultado esperado
+
+El gAto debe poder dar una instrucción coloquial y breve. Softly absorbe la interpretación, consulta las fuentes, identifica el destino correcto, prepara y verifica los artefactos, y devuelve un prompt listo para invocar a la directora. La directora recibe un mandato coherente y trabaja en su responsabilidad real, no en reparar confusiones documentales creadas por Softly.
+
+Este protocolo reduce carga cognitiva y errores de coordinación. No amplía autoridad, permisos ni alcance de ninguna tarea.
