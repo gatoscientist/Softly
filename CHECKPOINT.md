@@ -1083,3 +1083,36 @@ Cuando el gAto y Softly consideren completa la condensación, realizar doble che
 Al cierre de este hilo, los dos PDF previamente adjuntados están disponibles en la conversación con los nombres originales `Hilo_Softly_unificado_actualizado.pdf` y `Ultimo hilo.pdf`. El gAto indicó que en la próxima sesión los adjuntará con los nombres `1.pdf`, `2.pdf` y `3.pdf` para fijar el orden. La lectura integral y condensación de los tres queda pendiente de esa próxima sesión.
 
 **Verificación de gobernanza:** `SOFTLY.md` y `CHECKPOINT.md` fueron recuperados desde `gatoscientist/Softly` antes de registrar este cierre. No se modificó `SOFTLY.md`, la arquitectura normativa, contratos, tareas ni otros repositorios. Este registro no constituye autorización de implementación ni cambio de identidad de ninguna agente.
+
+
+## Fase 1 — condensación documental de continuidad (2026-11-22)
+
+**Estado:** lectura de los tres PDF y condensación completadas; persistencia y doble check registrados en un único commit.  
+**Entregable:** [`docs/handoff/2026-11-22-fase-1-continuidad-condensada.md`](docs/handoff/2026-11-22-fase-1-continuidad-condensada.md).
+
+### Fuentes procesadas
+- `1.pdf`: 320 páginas.
+- `2.pdf`: 59 páginas.
+- `3.pdf`: 15 páginas.
+- Total: 394 páginas y 541.938 caracteres de texto extraído.
+
+Se procesaron en el orden 1, 2 y 3. Los originales permanecen preservados. También se inspeccionó la captura visual incrustada en la página 7 de 2.pdf; se registra como evidencia ilustrativa del escritorio, no como inspección física actual.
+
+### Contenido preservado
+- Identidad y autoridad vigentes de Softly.
+- Katarina como Agente Softly integral; la auditoría y la estigmergia son capacidades posibles, no su identidad completa.
+- Foco del escritorio con Sigrid, continuidad de Katarina y los dos frentes independientes de Lina.
+- Estados de GitHub consultados, decisiones vigentes, antecedentes reemplazados, propuestas, contradicciones y límites de evidencia.
+- La corrección del gAto sobre expiración de señales: el TTL no elimina la historia.
+- Índice de fuentes y rutas para consultar detalles sin cargar rutinariamente los PDF.
+
+### Verificaciones y límites
+- `SOFTLY.md` no fue modificado.
+- No se modificaron tareas, issues, contratos ni repositorios externos.
+- No se ejecutó Runtime, código, scripts ni workflows.
+- No se accedió al escritorio local ni a la consola Windows.
+- No se crearon tareas, subtareas, issues, subissues ni PR.
+- Las contradicciones de Zoftly y las decisiones pendientes sobre la casa/versiones de Katarina se preservaron sin resolver por suposición.
+- Esta actualización no inicia la Fase 3 ni autoriza implementación.
+
+La siguiente instancia debe leer `SOFTLY.md`, este `CHECKPOINT.md` y el entregable enlazado; después debe recuperar el foco y esperar la dirección del gAto.
