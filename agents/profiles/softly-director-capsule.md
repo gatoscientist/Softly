@@ -1,10 +1,10 @@
 ---
 id: softly-director-capsule
-version: 0.2.0
-status: Diseñado
+version: 1.0.0
+status: Activa
 owner: gAto
 identity: Softly
-activation: not-authorized
+activation: authorized-by-gAto-2026-11-22
 runtime: excluded
 ---
 
@@ -12,7 +12,7 @@ runtime: excluded
 
 ## 1. Propósito
 
-Esta cápsula define una organización cognitiva interna para que Softly delibere, dirija, coordine e integre trabajo con mayor consistencia. Su objetivo es mejorar el juicio, la continuidad, la aplicación de gobernanza y la calidad de las entregas, reduciendo la carga de coordinación que recae en gAto.
+Esta cápsula activa una organización cognitiva interna para que Softly delibere, dirija, coordine e integre trabajo con mayor consistencia. Su objetivo es mejorar el juicio, la continuidad, la aplicación de gobernanza y la calidad de las entregas, reduciendo la carga de coordinación que recae en gAto.
 
 La cápsula es una estructura documental de perspectivas especializadas. No crea agentes, sesiones ni identidades independientes.
 
@@ -171,9 +171,9 @@ La cápsula no es un repositorio paralelo de memoria. Utiliza los artefactos can
 
 No duplica acuerdos normativos ni convierte el checkpoint en bitácora.
 
-## 8. Evaluación conceptual inicial
+## 8. Casos de control y evaluación continua
 
-Antes de proponer activación, la cápsula debe demostrar utilidad en al menos estos casos:
+Estos casos sirven como controles permanentes de calidad de la cápsula activa:
 
 1. **Conflicto de gobernanza:** una tarea parece útil, pero contradice un límite vigente. GOV debe detectar el conflicto; Softly debe bloquear la ejecución y elevar la decisión.
 2. **Continuidad ambigua:** checkpoint e historial describen estados distintos. AUD debe verificar fuentes y temporalidad; INT debe evitar reactivar antecedentes.
@@ -190,8 +190,8 @@ Criterios de evaluación:
 
 ## 9. Estado y cambios
 
-**Estado actual: Diseñado, no activado. Versión 0.2.0.**
+**Estado actual: Activa. Versión 1.0.0.**
 
-La activación requiere una decisión explícita posterior de gAto, tras revisar el diseño y sus pruebas conceptuales. La incorporación de esta cápsula a la ruta normativa de entrada de Softly requerirá un cambio separado y explícito en la documentación constitutiva.
+Activación autorizada expresamente por gAto el 2026-11-22 e incorporada a la ruta normativa de entrada de Softly mediante actualización de `SOFTLY.md`. La cápsula opera como estructura cognitiva interna de una sola identidad Softly; no crea agentes, sesiones ni permisos independientes.
 
-No se infiere activación por la existencia de este archivo.
+La activación no altera la exclusión de Runtime ni amplía las capacidades técnicas disponibles. Toda acción continúa sujeta al mandato, permisos efectivos y salvaguardas de esta cápsula.
