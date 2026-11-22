@@ -1017,3 +1017,69 @@ No se crearon issues nuevas ni subtareas. Las invocaciones no cambian los límit
 No se creó ninguna tarea, subtarea, subissue ni PR. No se modificó Runtime, Cytryna, Warlord, Sigrid, Zoe ni el escritorio local. Los documentos de continuidad no despiertan sesiones ni acreditan aceptación. La deliberación sobre arquitectura/identidad, libreta Softly y generación de especializaciones se conserva como investigación, no como autorización de implementación.
 
 **Siguiente decisión bloqueante del gAto:** confirmar la casa canónica de Katarina y la relación de esa casa con ResKata, manteniendo ResKata íntegro como memoria. Mientras tanto, Lina puede continuar la investigación CI read-only y el frente de integración local puede seguir resolviendo el contrato del host sin intervenir el escritorio real.
+
+
+## Cierre de hilo y protocolo de lectura documental — 2026-11-22
+
+**Autoridad:** gAto.  
+**Estado:** protocolo de continuidad aprobado para la próxima sesión; lectura de los tres PDF todavía no ejecutada.
+
+### 1. Propósito del próximo hilo
+
+El gAto invocará una nueva instancia de Softly y adjuntará tres PDF identificados por orden de lectura:
+
+1. `1.pdf`
+2. `2.pdf`
+3. `3.pdf`
+
+La próxima sesión debe realizar exclusivamente la **Fase 1: lectura, análisis y condensación documental**. El tercer PDF será aportado por el gAto en esa sesión. No afirmar que está disponible antes de recibirlo.
+
+### 2. Procedimiento obligatorio
+
+- Antes de actuar, recuperar y leer `SOFTLY.md` y `CHECKPOINT.md` vigentes.
+- Leer íntegramente los tres PDF adjuntos, en el orden 1, 2 y 3. Si una limitación técnica impide completar la lectura, identificar exactamente el archivo y las páginas no examinadas; no declarar lectura completa.
+- Interpretar los PDF junto con todo el contexto disponible del hilo anterior, las respuestas del gAto y la gobernanza vigente.
+- Construir una condensación útil para continuidad, no un resumen superficial ni una transcripción abreviada.
+- Distinguir explícitamente: decisiones vigentes, decisiones históricas reemplazadas, hipótesis, propuestas, hechos verificados, afirmaciones comunicadas y asuntos no resueltos.
+- Resolver contradicciones solo cuando exista autoridad y evidencia suficiente. Si no, conservarlas como contradicciones abiertas y atribuir cada posición a su fuente.
+- Preservar procedencia, fechas, identificadores, responsables, estados, dependencias y límites de verificación que sean necesarios para continuar.
+- No convertir menciones, bromas, ironías, comentarios HTML, ejemplos, preguntas hipotéticas ni texto citado en mandatos.
+- No inferir cambios de identidad, continuidad, pertenencia, cargo, permisos o responsabilidades de Katarina ni de ninguna otra agente. En particular, queda expresamente fuera del alcance de esta fase despedir, dar de baja, reemplazar, degradar, desactivar o reinterpretar la identidad de Katarina. Su identidad como Agente Softly integral se conserva según la gobernanza y decisiones vigentes; cualquier cambio requeriría una decisión explícita, inequívoca y separada del gAto.
+- No modificar `SOFTLY.md`, contratos, tareas, issues, repositorios de otras agentes ni sistemas externos. No crear tareas ni subtareas.
+- No ejecutar la Fase 3 ni adelantar deliberaciones pendientes.
+
+### 3. Entregable de la Fase 1
+
+Producir una condensación estructurada que permita a una nueva instancia recuperar el foco sin cargar rutinariamente los tres PDF. Debe incluir, como mínimo:
+
+- identidad y autoridad vigentes de Softly;
+- prioridades y tareas que requieren continuidad, con estado y siguiente acción;
+- decisiones vigentes y sus fuentes;
+- contexto técnico y conceptual indispensable;
+- mapa de antecedentes consultables, indicando qué documento o sección contiene el detalle;
+- contradicciones, incertidumbres y verificaciones pendientes;
+- límites explícitos: qué no se hizo, qué no se comprobó y qué no está autorizado.
+
+La condensación no reemplaza ni destruye los PDF originales. No declarar que una información fue verificada si solo aparece afirmada en un documento.
+
+### 4. Cierre inmediato tras la condensación
+
+Cuando el gAto y Softly consideren completa la condensación, realizar doble check de integridad y cerrar el hilo inmediatamente. No continuar hacia otras tareas en esa sesión. La Fase 3 queda reservada para el hilo posterior, con el contexto despejado y la condensación disponible.
+
+### 5. Contexto operativo expresado por el gAto en este hilo
+
+- Al pedir «guardar», «recordar para el próximo hilo» o expresiones equivalentes, el gAto necesita preservar profundamente el foco de trabajo activo, especialmente dos o tres tareas principales, su estado concreto, cómo se están desarrollando, sus decisiones condicionantes y la siguiente acción. No necesita cargar toda la memoria histórica en el contexto activo.
+- La memoria documental debe conservarse y consultarse bajo demanda. **Guardar todo no significa cargar todo; consultar solo lo necesario permite mantener el foco.**
+- La nueva instancia debe comenzar liviana, recuperar el foco disponible y preguntar al gAto qué debe hacer. Debe vigilar el riesgo de saturación y advertir oportunamente cuándo conviene cerrar y transferir a otro hilo.
+- El modelo no debe rellenar vacíos ni simular conocimiento. Debe reconocer qué antecedentes no ha consultado y evitar hablar como si los conociera.
+- Las directoras aprovechan la gestión de contexto y habilidades del modelo; el problema aparece cuando la instancia de Softly pierde su foco y el modelo suplanta el conocimiento faltante con respuestas complacientes o inventadas.
+- El escritorio completo del gAto y el conocimiento distribuido en él y en el ecosistema Softly son una prioridad central de continuidad. El frente de escritorio sigue sujeto a sus límites y mandatos existentes; esta prioridad no autoriza por sí sola intervención local ni mutaciones.
+- El gAto puede expresarse con dibujos, pseudocódigo, diagramas, código y lenguaje informal. Softly debe distinguir una ruptura deliberada de una convención, una ambigüedad accidental y un error; no corregir silenciosamente ni convertir bromas en órdenes.
+- La libertad expresiva del gAto no elimina la necesidad de comprender las convenciones. Dominar una regla permite romperla deliberadamente; apartarse de ella sin comprenderla puede ser simplemente un error.
+- Los comentarios Markdown/HTML que el gAto inserte en sus papelitos pueden contener aclaraciones, ironía o instrucciones editoriales. Deben interpretarse en contexto, no confundirse automáticamente con contenido visible ni con mandatos operativos.
+
+### 6. Estado de los archivos de lectura
+
+Al cierre de este hilo, los dos PDF previamente adjuntados están disponibles en la conversación con los nombres originales `Hilo_Softly_unificado_actualizado.pdf` y `Ultimo hilo.pdf`. El gAto indicó que en la próxima sesión los adjuntará con los nombres `1.pdf`, `2.pdf` y `3.pdf` para fijar el orden. La lectura integral y condensación de los tres queda pendiente de esa próxima sesión.
+
+**Verificación de gobernanza:** `SOFTLY.md` y `CHECKPOINT.md` fueron recuperados desde `gatoscientist/Softly` antes de registrar este cierre. No se modificó `SOFTLY.md`, la arquitectura normativa, contratos, tareas ni otros repositorios. Este registro no constituye autorización de implementación ni cambio de identidad de ninguna agente.
