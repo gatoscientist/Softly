@@ -1144,3 +1144,45 @@ Alrededor de un papelito puede existir una actividad amplia: agentes y responsab
 El prompt que el gAto utiliza para invocar a una instancia/directora es una instrucción conversacional distinta de los apodos «papiro» y «papelitos». Cuando se solicite, debe orientar a la instancia hacia el mandato, la gobernanza y los registros pertinentes. Preparar un prompt no demuestra que la sesión externa haya despertado, leído o aceptado el trabajo.
 
 Esta aclaración corrige la interpretación anterior: la sección previa convirtió expresiones coloquiales en definiciones operativas demasiado rígidas. No se deben reutilizar esas definiciones anteriores como si hubieran sido aprobadas por el gAto.
+
+
+## Cierre de hilo — continuidad operativa y cápsula directora (2026-11-22)
+
+**Autoridad:** gAto.  
+**Propósito:** preservar el estado concreto de esta conversación para el siguiente hilo, sin abrir tareas nuevas ni modificar la gobernanza.
+
+### Cápsula directora de Softly
+
+- La cápsula directora interna de seis perspectivas (DIR, GOV, ARCH, DEV, AUD e INT) forma parte de la arquitectura vigente de Softly 1.1.0, según `SOFTLY.md`.
+- gAto corrigió explícitamente la interpretación de Softly: la cápsula está instalada, aprobada y vigente; no está en prueba ni pendiente de aprobación.
+- La cápsula es una organización interna de perspectivas de una única identidad Softly, no seis agentes independientes. Softly conserva la responsabilidad integral de deliberación, coordinación, integración y entrega.
+- En este hilo, el asistente reconoció que había tratado erróneamente la cápsula como experimental. Esa interpretación queda corregida: no volver a presentarla como propuesta, prueba o capacidad pendiente.
+- La cápsula no crea herramientas, permisos, procesos ni acceso local; tampoco modifica el núcleo Prompting + Contratos + GitHub ni la exclusión de Runtime de Softly 1.1.
+
+### Frente Sigrid — evidencia local observada
+
+Se realizaron únicamente comprobaciones de lectura en la consola PowerShell ISE del equipo del gAto:
+
+- Equipo: `KATSCIENTIST`.
+- Usuario reportado: `KATSCIENTIST\sebas`.
+- PowerShell: `5.1.26100.9818`.
+- Host: `Windows PowerShell ISE Host`.
+- Directorio actual: `D:\Sigrid\ControlPlane`.
+- Git está disponible.
+- `git status --short --branch` reportó `## main...origin/main [behind 19]` y `?? tools/`.
+- En `tools/local` se observó únicamente `SIG-DESKTOP-INIT-001.ps1`.
+- `Sigrid-DiagnosticoLocal.ps1` no está presente en el checkout local.
+- La rama remota `main` de `gatoscientist/Sigrid` sí contiene `Sigrid-DiagnosticoLocal.ps1` y `Sigrid-InspeccionRaices.ps1`. El bootstrap `SIG-DESKTOP-CONTINUITY-002-bootstrap.ps1` también existe remotamente, pero permanece descartado para esta operación.
+- No se ejecutó ningún script. No se hizo fetch, pull, checkout, reset, clean, copia ni descarga. No se inspeccionó físicamente `C:\Escritorio` ni el estado de D:.
+- El archivo local `SIG-DESKTOP-INIT-001.ps1` permanece detenido: no ejecutarlo, repararlo, reutilizarlo ni borrarlo. El checkout local no debe actualizarse ni repararse improvisadamente.
+
+### Próxima continuidad
+
+- Mantener Sigrid Issue #4 como única continuidad del frente de escritorio; no crear issues ni subtareas nuevas.
+- El objetivo sigue siendo que Sigrid pueda realizar la inspección local read-only y completar su responsabilidad sobre el escritorio, no construir un Runtime para Softly.
+- No confundir la consola disponible para el gAto con acceso efectivo desde una instancia Sigrid.
+- La propuesta de recuperar un script oficial en una ubicación temporal fue planteada, pero **no fue autorizada ni ejecutada**. No asumir que el archivo fue descargado.
+- En el siguiente hilo, leer primero `SOFTLY.md` y este `CHECKPOINT.md`, recuperar el foco y continuar con una única intervención técnicamente justificada, respetando el protocolo 🔴 de consola. Evitar pedir comandos sucesivos sin estrategia integrada.
+- Mantener protegidos `C:\Escritorio` y el checkout detenido. No ejecutar el bootstrap antiguo ni alterar D:.
+
+**Límites de este cierre:** no se modificó `SOFTLY.md`, no se cambió la arquitectura, no se creó ninguna tarea y no se declaró resuelto el acceso local de Sigrid.
