@@ -686,3 +686,59 @@ Evaluar un procedimiento conversacional mediante el cual Softly:
 
 Esta propuesta no cambia la definición vigente de Softly 1.1, no modifica `SOFTLY.md` ni `contracts/`, no crea tareas para otras directoras y no reemplaza los principios ya registrados en el cierre del 2026-11-22 sobre papiros, carga cognitiva y comprensión conversacional. Su propósito es conservar una línea concreta para que el gAto la analice y decida si merece formalización.
 
+
+
+## Caso de continuidad — papiro ZOE-SIGRID-SYNC-001 y autonomía de ejecución (2026-11-22)
+
+**Estado:** caso observado y parcialmente contrastado; insumo para deliberación del gAto. No modifica gobernanza, contratos ni tareas vigentes.
+
+### Contexto
+El gAto entregó directamente a Zoe el papiro `ZOE-SIGRID-SYNC-001`, que ordenaba continuar la ingeniería del sincronizador en `gatoscientist/Sigrid`, sobre Issue #1 y PR #2, respetando la especificación `SGR-SYNC-SPEC-001 v1.0.0`. El documento delimitó propósito, estado de partida, prioridades técnicas, criterios bloqueantes AC-01/02/03/12/13, persistencia documental, evidencia, coordinación con Sigrid, límites, entregables y criterio de cierre.
+
+El gAto informa que Zoe trabajó aproximadamente 12–13 minutos y devolvió un informe de avance. Ese tiempo es dato comunicado por el gAto; no se ha verificado independientemente como duración exacta de ejecución.
+
+### Respuesta reportada por Zoe
+Zoe indicó que:
+- Revisó su gobernanza y contratos, además de los documentos de Sigrid y la especificación.
+- Incorporó como referencia la revisión funcional de Sigrid y mantuvo la separación entre ingeniería (Zoe) y aceptación funcional (Sigrid).
+- Continuó el trabajo existente, sin reiniciar el diseño.
+- Publicó un incremento en la rama autorizada, actualizó PR #2 e Issue #1.
+- Incorporó snapshots/fingerprints, verificación, estados conservadores, plan con SQLite en memoria, protecciones POSIX descriptor-relative y bloqueo de mutaciones Windows hasta disponer de adaptador Win32 basado en handles.
+- Declaró explícitamente que no había evidencia suficiente para afirmar que las pruebas nuevas hubieran pasado, porque los workflows terminaron en failure y no había logs utilizables.
+- Reconoció pendientes de journal/recuperación, concurrencia, modelo documental, reconciliación de movimientos, logging, Windows y pruebas adversariales.
+- Mantuvo el PR como prototipo, sin aceptación ni autorización para datos reales.
+
+### Contraste independiente realizado por Softly
+Se releyeron `SOFTLY.md` y `CHECKPOINT.md` desde el repositorio Softly antes de registrar este caso. SHA observados:
+- `SOFTLY.md`: `29e966aae62529b04a0f2adbbee8082823e136a0`.
+- `CHECKPOINT.md` antes de este registro: `2efeb95bc92bae67f887b50a8dedbcd44ec76646`.
+
+Se consultó GitHub en `gatoscientist/Sigrid`:
+- PR #2 permanece abierto, Draft y no fusionado.
+- HEAD: `e389228f118055dd1340089ca504b42e11ab7a92`.
+- 12 archivos modificados, 911 adiciones y 0 eliminaciones en el estado consultado.
+- Issue #1 permanece abierta y contiene el registro del ciclo 0.2.
+- El commit `e389228` corrige un error de sintaxis en `snapshot()` y añade comparación de snapshots de origen y espacio gestionado durante `verify`.
+- El workflow asociado al commit finalizó con `failure`. La consulta no permite determinar la causa ni afirmar que fallaron los tests; tampoco permite declarar pruebas exitosas.
+- La descripción del PR mantiene explícitos los límites y pendientes indicados por Zoe.
+
+### Lectura del caso
+El resultado valioso observado no es solo el volumen de cambios, sino la correspondencia entre el mandato y la conducta reportada: continuidad sobre el trabajo previo, división de responsabilidades, priorización, ejercicio de criterio técnico dentro del alcance, preservación de límites y reconocimiento de evidencia insuficiente.
+
+El papiro parece haber permitido que Zoe absorbiera buena parte de la complejidad de planificación y ejecución sin requerir dirección paso a paso del gAto. El gAto considera que fue un acierto importante. Esta valoración es una observación positiva del caso, no una demostración general de que el formato funcionará igual para cualquier agente o tarea.
+
+### Preguntas para deliberación posterior
+- ¿Qué elementos del papiro habilitaron autonomía sin diluir autoridad ni límites?
+- ¿Qué parte de su estructura fue esencial y cuál podría compactarse?
+- ¿Cómo distinguir la eficacia del documento como mandato de la calidad técnica del resultado?
+- ¿Qué evidencia permitiría comparar este caso con otros encargos y medir autonomía, fidelidad, seguridad y carga cognitiva humana?
+- ¿Cómo preservar la separación entre avance publicado, pruebas demostradas y aceptación funcional?
+
+### Límites y continuidad
+- Este registro conserva el caso para el próximo hilo; no convierte el análisis en norma ni autoriza cambios de gobernanza.
+- No se modificó ningún repositorio de Sigrid ni de Zoe durante esta comprobación.
+- No se aceptó el sincronizador, no se fusionó el PR y no se autorizó su uso con datos reales.
+- Issue #1 y PR #2 permanecen abiertos según la consulta realizada.
+- La siguiente deliberación corresponde al gAto. No iniciar automáticamente otra tarea de Zoe o Sigrid.
+
+**Persistencia:** registro añadido únicamente a `CHECKPOINT.md` para continuidad entre hilos.
