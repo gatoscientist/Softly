@@ -19,7 +19,7 @@ Se acepta KAT-SOFTLY-RUNTIME-001-CONTINUITY-002. La aceptación y el inicio de e
 | Informe de auditoría anterior | audit/kat-softly-runtime-001 | 88916a16e98c93f6d3239e679e114e8df2b27f7c | Conservado como versión anterior; sus conteos de cobertura quedan supersedidos por este informe. |
 
 **Issue #14:** abierta; sin assignees ni labels visibles en la consulta.  
-**PR #16:** abierto, Draft, no fusionado; 13 commits, 8 archivos cambiados; base main SHA 46a6c8fada0f01e9a1c67ea37da72b7a19561179; head audit/kat-softly-runtime-001 SHA aa94c6dbc8caad065ae5f4a9e2c12e1bde05a4e2 al corte pre-publicación de esta actualización. La bandera mergeable fue devuelta como false. No se intentó fusionar.
+**PR #16:** abierto, Draft, no fusionado; 14 commits, 8 archivos cambiados; base main SHA 46a6c8fada0f01e9a1c67ea37da72b7a19561179; head audit/kat-softly-runtime-001 SHA 018ceea1446e1e017dc576df47d8692d93d17376 al corte pre-publicación de esta actualización. GitHub devuelve mergeable=true. No se intentó fusionar.
 
 El PR contiene seis archivos iniciales de auditoría, más el informe versionado de continuidad y el papiro CONTINUITY-002: ocho archivos en total. Los ocho fueron leídos y sus parches inspeccionados. Los enlaces relativos comprobables en los índices modificados resuelven correctamente.
 
@@ -40,7 +40,7 @@ Se consultaron las referencias de ramas, pull requests y tags. Todos los árbole
 | maintenance/softly-housekeeping-2026-11-20 | e8c03c0e2476ecdc7021b5c8b50a91064303aae2 | 209 / 173 / 36 | 1 / 17 |
 | migration/registry-v2-reset-core-002 | 9ed9fabcd44aa33d3e5f25b54c88751ef42c3ed2 | 280 / 230 / 50 | 13 / 104 |
 | recovery/AUD-20261116-001 | 8ea5952b657d26ff7fd8b5dd7cdcb5fa6eb5651d | 248 / 201 / 47 | 3 / 267 |
-| audit/kat-softly-runtime-001 | aa94c6dbc8caad065ae5f4a9e2c12e1bde05a4e2 | 215 / 178 / 37 | rama de entrega al corte pre-publicación |
+| audit/kat-softly-runtime-001 | 018ceea1446e1e017dc576df47d8692d93d17376 | 215 / 178 / 37 | rama de entrega al corte pre-publicación |
 
 Ahead/behind corresponde a la comparación Git de cada head contra main; no equivale a cantidad de archivos exclusivos ni a estado de aceptación.
 
@@ -52,9 +52,9 @@ La enumeración de refs devolvió diez heads de rama, nueve refs pull y cero tag
 - refs/pull/8/head y refs/pull/8/merge → 9ed9fabcd44aa33d3e5f25b54c88751ef42c3ed2 y a7c635d19760f90ffd2f5a1f7afdd627bb24f716.
 - refs/pull/9/head y refs/pull/9/merge → 4739ec3562b3229a32163b167630a39386dfa1e5 y 18127c68dd6e33152888b30a220a29ea17031522.
 - refs/pull/10/head y refs/pull/10/merge → 1e7ab79364e5efe34554adaae47243226d266e07 y 29e3892bf6e627a73dbd24fd64b9d3a68e17c3ef.
-- refs/pull/16/head y refs/pull/16/merge → aa94c6dbc8caad065ae5f4a9e2c12e1bde05a4e2 y a5616db3281c4a236e6bda6afa7dda5d19aa8a62.
+- refs/pull/16/head y refs/pull/16/merge → 018ceea1446e1e017dc576df47d8692d93d17376 y c5465fcb36cefe02e890376ec8b520d8655b0896.
 
-Los cuatro árboles merge consultados respondieron truncated=false. Los árboles de PR #9, #10 y #16 no aportaron blobs nuevos respecto de los heads ya inventariados. El árbol sintético refs/pull/8/merge sí contiene un blob adicional: CHECKPOINT.md SHA deb196e844db8291c0a6f4a74708602f83862e04. Se leyó; confirma Prompting + Contratos + GitHub y Runtime excluido. No introduce código Runtime. Este blob se cuenta una sola vez en la deduplicación total.
+Los cuatro árboles merge consultados respondieron truncated=false. Los árboles de PR #9, #10 y #16 no aportan blobs nuevos respecto de los heads ya inventariados. El árbol sintético refs/pull/8/merge aporta un CHECKPOINT adicional; refs/pull/16/merge coincide con el blob actual del informe y no añade contenido único.
 
 No se encontró refs/tags/* en la consulta de tags.
 
@@ -65,12 +65,12 @@ Corrección metodológica del informe anterior:
 - Ocho ramas preexistentes no principales: 1.668 apariciones de blobs en sus árboles.
 - Esas apariciones se reducen a 160 contenidos únicos fuera de main al deduplicar por SHA.
 - La rama de auditoría aporta ocho blobs únicos de los ocho archivos que aparecen en el diff de PR #16.
-- refs/pull/8/merge aporta un blob adicional, CHECKPOINT.md SHA deb196e844db8291c0a6f4a74708602f83862e04. refs/pull/16/merge aporta otro blob adicional y obsoleto: el informe de continuidad con SHA 66ba3867f57232d601e116539978f3f0b62f028f, anterior al blob actual 21e4ec8283a282b39bf43b4438dec44268286ebe.
-- Total: 345 contenidos únicos en los heads y merge refs examinados, incluidos 175 blobs de main.
-- 336/345 contenidos únicos fueron leídos: 175 de main y 161 fuera de main.
+- refs/pull/8/merge aporta un blob adicional, CHECKPOINT.md SHA deb196e844db8291c0a6f4a74708602f83862e04. La ref pull/16/merge se refrescó después de la inspección intermedia y ahora contiene el mismo blob de informe que el head de la rama.
+- Total: 344 contenidos únicos en los heads y merge refs examinados, incluidos 175 blobs de main.
+- 335/344 contenidos únicos fueron leídos: 175 de main y 160 fuera de main.
 - Los nueve contenidos restantes son PDF binarios. Por tanto, no quedan 1.651 documentos distintos pendientes: esa cifra anterior contaba apariciones repetidas entre árboles.
 
-Distribución de los 170 contenidos únicos fuera de main: 144 Markdown, 9 PDF, 1 TXT, 4 JSONL, 7 JSON, 1 archivo .head y 4 Python. Los cuatro Python son las dos versiones de runtime.py y test_runtime.py en las ramas F-03 y recovery.
+Distribución de los 169 contenidos únicos fuera de main: 143 Markdown, 9 PDF, 1 TXT, 4 JSONL, 7 JSON, 1 archivo .head y 4 Python. Los cuatro Python son las dos versiones de runtime.py y test_runtime.py en las ramas F-03 y recovery.
 
 ## 3. Clasificación de hallazgos nuevos y reconciliados
 
@@ -92,7 +92,7 @@ Distribución de los 170 contenidos únicos fuera de main: 144 Markdown, 9 PDF, 
 | B-21 | cleanup/stigmergic-softly-2026-11-16/docs/governance/INFORME-EJECUCION-LIMPIEZA-ESTIGMERGICA-2026-11-16.md — c39fcf65a919c36d3f8eaa576eeb8cc53be3054b | El informe declara que no intervino Runtime ni KAT-006 y que no había base probatoria para borrar ramas. | Registro de mantenimiento histórico, no mandato actual adicional. | Preservar. |
 | B-22 | maintenance/softly-housekeeping-2026-11-20/SOFTLY.md — 25a6ee8eb277983440d11f285573fca674e8b4f5; CHECKPOINT.md — 8272fc0ed46ad92cd1ab97826eb1ed8a03b8786e | Snapshot de Softly 1.1 que excluye Runtime y mantiene KAT-006 cerrado administrativamente. | Rama de mantenimiento divergida, sin PR asociado; no cambia main. | Preservar como snapshot de rama; no tratar como autoridad adicional. |
 
-| B-23 | refs/pull/16/merge/tasks/KAT-SOFTLY-RUNTIME-001-AUDIT-CONTINUITY-002.md — 66ba3867f57232d601e116539978f3f0b62f028f | El merge ref sintético conserva una versión anterior del informe, mientras el head actual contiene SHA 21e4ec8283a282b39bf43b4438dec44268286ebe al corte de inspección. | Snapshot de PR no fusionado y desfasado; no es la versión actual del entregable ni altera main. | Preservar como evidencia de la ref pull; no tratarlo como estado actual ni intentar fusionar. |
+| B-23 | Commit/merge snapshot anterior refs/pull/16/merge (a5616db3281c4a236e6bda6afa7dda5d19aa8a62): informe SHA 66ba3867f57232d601e116539978f3f0b62f028f; snapshot posterior intermedio: informe SHA 21e4ec8283a282b39bf43b4438dec44268286ebe. | GitHub regeneró la ref pull y el árbol actual c5465fcb36cefe02e890376ec8b520d8655b0896 contiene el informe SHA db8449fce64135e8c1ea9866ee0223248f82c4e6, igual al head al corte. | Los blobs anteriores son snapshots históricos de commits/merge refs ya reemplazados, no el estado actual. | Preservar la historia; no confundir snapshots anteriores con la ref actual. |
 
 ### C — Investigación o propuestas no normativas
 
@@ -111,7 +111,7 @@ Distribución de los 170 contenidos únicos fuera de main: 144 Markdown, 9 PDF, 
 | D-03 (continúa abierto) | fix/f03-recover-ledger/softly-runtime/runtime.py — 07e0accab4398d984d7df8c4dda8bd44ebf0b4aa; test_runtime.py — a5eb42d1ca29151728f270a2480005033cd4ecf4; manifest.json — 5ccf4e2969c0c548c8b755ed31a8822987e00880; events.head — 5e3f8f7bb1d656dedade88879ddf86a95550fea9; events.jsonl — e69de29bb2d1d6434b8b29ae775ad8c2e48c5391; README.md — e69fbb8096abcbc17aef3cd9f9d7a87991c6cfd8; SOFTLY.md — 506e5238ec07e0060bccdfc8bf03a0a11326e951; F-03 review — 6360e22271b62691f84e3e5bb2915daa5b2d736d; hilo F-03 — 562bf3e82ab25bc818ec333ae3f21b4ed4b7305c; ADR-0002 — 0209612a63d0f10cddd499f8aaa5f8b5073dac95; EXP-002 — ef6f84644b555775a97b01e6bf2de5154c2b7bc7; RES-002 — dc1eaf2fbe73c754718d5ca395318c553c15f59d | README línea 3 y 58 y SOFTLY líneas 4, 11 y 94 presentan Mini 0.2 como prototipo incluido en el alcance de esa rama, con 6/6 pruebas reportadas, pero expresamente no Validado ni Operativo para producción. F-03 review dice que no ejecutó unittest ni py_compile sobre los blobs exactos y que F-03 no estaba listo para retest/cierre. La rama tiene HEAD dc10693..., 5 commits ahead / 519 behind main, y no aparece asociada a PR. | Hay una afirmación positiva de alcance Runtime en una rama divergida y código presente, pero no evidencia de despliegue ni autorización vigente. La limpieza de otra rama la llama histórica, pero esa rama no está integrada y no resuelve el estado formal de fix/f03. | Mantener D-03 sin resolver. gAto debe confirmar si la rama es legado cerrado a preservar o si conserva algún mandato activo. No modificar, ejecutar ni borrar. |
 | D-04 | Nueve blobs PDF bajo eL arenero del gAto (ver lista abajo). | El conector GitHub no pudo entregar el contenido binario: fetch_blob falla al decodificarlo; fetch_file con encoding base64 devuelve contenido vacío. Las consultas raw tampoco pudieron recuperar el archivo. | Las rutas y documentos que los citan sugieren material de investigación de Softly/TITAN/Cytryna, pero no he leído su contenido. No es correcto asignarles C definitivo solo por el nombre. | Requiere acceso binario o que gAto adjunte los nueve PDF para lectura. Hasta entonces, D-04 bloquea la cobertura documental completa. |
 
-| D-05 | refs/pull/16/head — aa94c6dbc8caad065ae5f4a9e2c12e1bde05a4e2; refs/pull/16/merge — a5616db3281c4a236e6bda6afa7dda5d19aa8a62; árbol merge, tasks/KAT-SOFTLY-RUNTIME-001-AUDIT-CONTINUITY-002.md — 66ba3867f57232d601e116539978f3f0b62f028f | El head actual y el merge ref no coinciden en el blob del informe; el PR devuelve mergeable=false. | La ref sintética no se ha actualizado al último contenido del head. No se puede asumir que el merge snapshot represente el diff actual. | No fusionar ni rebasar. Mantener Draft y revisar la sincronización de refs antes de cualquier decisión futura de integración. |
+| D-05 (resuelto por actualización de ref) | refs/pull/16/head — 018ceea1446e1e017dc576df47d8692d93d17376; refs/pull/16/merge — c5465fcb36cefe02e890376ec8b520d8655b0896; blob del informe en ambos árboles — db8449fce64135e8c1ea9866ee0223248f82c4e6 | Durante la inspección intermedia, el merge ref quedó una revisión detrás. Tras la actualización de metadatos del PR, GitHub regeneró refs/pull/16/merge; el blob del informe coincide con el head y el PR devuelve mergeable=true. | Desfase transitorio de la ref sintética, resuelto en el corte actual. | No requiere decisión de Dirección. Mantener PR Draft y no fusionar sin mandato. |
 
 #### D-04 — Inventario exacto de PDF pendientes
 
@@ -141,17 +141,17 @@ D-01 y D-02 permanecen exactamente como en el informe anterior. La revisión de 
 | #8 | Abierto, no Draft, sin merge | migration/registry-v2-reset-core-002 | Migración de registro; Runtime permanece cerrado. |
 | #9 | Abierto Draft, sin merge | governance/continuity-preservation-reset-002 | Principio de preservación; no reabre Runtime. |
 | #10 | Abierto Draft, sin merge | fix/registry-v2-regv2-2026-11-16 | Correcciones de schema; política Runtime excluida. |
-| #16 | Abierto Draft, sin merge, no mergeable | audit/kat-softly-runtime-001 | 8 archivos, 13 commits; el merge ref está desfasado respecto del head. |
+| #16 | Abierto Draft, sin merge, mergeable=true | audit/kat-softly-runtime-001 | 8 archivos, 14 commits; refs/pull/16/merge coincide con el informe actual al corte. |
 
-No se encontró un PR asociado a fix/f03-recover-ledger. Los merge refs de PR #8/#9/#10/#16 son árboles sintéticos no fusionados. refs/pull/8/merge aporta el CHECKPOINT SHA deb196... y refs/pull/16/merge conserva el informe anterior SHA 66ba...; ambos contenidos se leyeron y no se confunden con los blobs actuales de las ramas.
+No se encontró un PR asociado a fix/f03-recover-ledger. Los merge refs de PR #8/#9/#10/#16 son árboles sintéticos no fusionados. refs/pull/8/merge aporta el CHECKPOINT SHA deb196...; refs/pull/16/merge contiene el mismo SHA de informe que el head al corte y no aporta contenido adicional.
 
 ## 5. Verificaciones estáticas
 
 1. Los diez árboles de ramas y los cuatro árboles de merge refs respondieron truncated=false.
 2. Se reconciliaron SHA de main, rama de auditoría, papiros, PR y refs pull.
-3. Deduplicación reproducible por Git Blob SHA: 345 contenidos únicos; 336 leídos; nueve PDF sin lectura binaria.
+3. Deduplicación reproducible por Git Blob SHA: 344 contenidos únicos; 335 leídos; nueve PDF sin lectura binaria.
 4. Los 175 blobs de main fueron leídos en la auditoría inicial.
-5. Los 161 blobs textuales únicos fuera de main fueron leídos en esta continuidad: 151 procedentes de ramas preexistentes, ocho archivos del diff de PR #16 y dos blobs de merge sintéticos, uno de ellos obsoleto.
+5. Los 160 blobs textuales únicos fuera de main fueron leídos en esta continuidad: 151 procedentes de ramas preexistentes, ocho archivos del diff de PR #16 y un blob de merge sintético.
 6. Los siete JSON únicos fuera de main son sintácticamente válidos: 7/7.
 7. Los tres JSONL de actividad de ramas contienen 37/37 registros válidos; events.jsonl es un blob vacío, con cero registros. En main ya constaban 10/10 JSON y 29/29 registros JSONL válidos.
 8. Los enlaces locales de los índices modificados en PR #16 fueron verificados: 15/15 destinos enlazados existentes; el índice de protocolos no contiene enlaces Markdown.
@@ -176,7 +176,7 @@ Esta adenda no reescribe el informe anterior: aporta un corte versionado y repro
 - D-03: estado formal de fix/f03-recover-ledger.
 
 **Bloqueo técnico real:**
-- D-04: no hay acceso binario utilizable a los nueve PDF desde las acciones GitHub disponibles en esta sesión. Se necesita acceso a sus bytes o copias adjuntas para completar la clasificación de contenido.
+- D-04: no hay acceso binario utilizable a los nueve PDF desde las acciones GitHub disponibles en esta sesión. Se necesita acceso a sus bytes o copias adjuntas para completar la clasificación de contenido. D-05 quedó resuelto al regenerarse refs/pull/16/merge.
 
 ## 8. Dictamen de continuidad
 
