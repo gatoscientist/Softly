@@ -899,3 +899,59 @@ Ambos documentos se recuperaron nuevamente desde GitHub y se comprobaron sus blo
 Esperar las respuestas de Sigrid y Zoe a los dos mandatos publicados. Contrastar sus decisiones y entregables con sus papiros, gobernanzas y evidencia GitHub. No crear mandatos adicionales ni iniciar implementación por inferencia.
 
 **Declaración de integridad:** este cierre conserva informes comunicados, archivos recuperados y revisión estática realizada. No afirma ejecución local, pruebas Windows exitosas, puente disponible ni aceptación funcional.
+
+
+## Cierre de hilo — coordinación Katarina / Zoe / Sigrid (2026-11-22)
+
+**Autoridad:** gAto.  
+**Estado:** coordinación documental persistida y verificada; no se declara terminada ninguna de las tareas activas.
+
+### 1. Gobernanza releída
+Antes de este cierre se recuperaron desde GitHub:
+- `SOFTLY.md`, blob SHA `29e966aae62529b04a0f2adbbee8082823e136a0`.
+- `CHECKPOINT.md`, blob SHA previo `d2cc90076ec3c08d206cdacb7e3a675e94fe3e28`.
+
+Se mantienen sin cambio la arquitectura normativa Softly 1.1.0, el núcleo Prompting + Contratos + GitHub, la exclusión de Runtime y la autoridad última del gAto. No se modificó SOFTLY.md ni ningún contrato canónico.
+
+### 2. Katarina — KAT-SOFTLY-RUNTIME-001
+- Papiro: `tasks/KAT-SOFTLY-RUNTIME-001.md`, blob SHA `ca71c0e84cf6f04cfc469206ecff32c520ee5ec0`.
+- Softly Issue #14: abierta; responsable Katarina; estado del mandato ready/aceptado por Katarina.
+- Aceptación de Katarina: comentario #7077311019.
+- Continuidad publicada por Softly: comentario #7077421622.
+- La tarea sigue en auditoría. No se afirma que el inventario integral esté terminado.
+- Alcance: clasificar referencias Runtime como superficie activa, legado histórico, investigación no normativa o ambiguo. Preservar KAT-006, archive/v1.0-legacy y toda evidencia; no tocar Cytryna/gAtoSD ni Runtime.
+
+### 3. Zoe — ZOE-SIGRID-SYNC-001
+- La ingeniería autorizada y vigente sigue siendo Sigrid Issue #1 / PR #2. No se creó una segunda línea de ingeniería.
+- Zoe publicó incremento P0 0.4 en comentario #7077458095, reportando HEAD `5215213dbb3fc6481fd70c342a08385e3af65f31`.
+- PR #2 se verificó abierto, Draft y sin merge; HEAD consultado posteriormente: `fb6b323fee817a0863059af1a06672b360ee21e7`. Esta diferencia entre el SHA comunicado en el comentario y el HEAD del PR debe resolverse por Zoe antes de atribuir evidencia a un commit concreto.
+- Incremento 0.4: captura `os.walk(onerror)`, detección de junctions cuando está disponible, clasificación conservadora de directorios fuente vacíos como unresolved y pruebas escritas asociadas.
+- No hay ejecución local de las pruebas sobre el HEAD comunicado; CI consultada carece de steps/logs y no es diagnosticable. No hay artefactos de ejecución ni validación Windows real.
+- Pendientes explícitos: persistencia efectiva del catálogo documental; verificación integral del espacio managed; validación adversarial de alias/junctions/mount points/ACL/carreras; ejecución reproducible de AC-15; journal/recovery/idempotencia; logging seguro; concurrencia y semántica completa de identidades/tombstones.
+- No se inspeccionó ni ejecutó contra C: o D:, no se configuraron rutas reales y no se fusionó PR #2.
+
+### 4. Sigrid — SIG-SYNC-REVIEW-002
+- Papiro: `gatoscientist/Sigrid/tasks/SIG-SYNC-REVIEW-002.md`, blob SHA `39cd1055aa8f648b705513ca67b829054c79a99b`.
+- Issue Sigrid #6: abierta; estado blocked.
+- La revisión anterior SIG-SYNC-REVIEW-001 permanece completada; informe `reviews/SIG-SYNC-REVIEW-001.md`, blob SHA `c28ff761c568b74680e63c138b473c6e8857d1e7`.
+- La nueva revisión espera un incremento de Zoe con SHA inequívoco y evidencia reproducible. El incremento 0.4 existe como cambio documental/código publicado, pero no satisface aún la condición de evidencia ejecutada; mantener bloqueada la revisión hasta que Zoe entregue ese material y solicite re-revisión.
+- Sigrid no implementa en lugar de Zoe ni autoriza uso con datos reales.
+
+### 5. Propuesta duplicada de Zoe devuelta
+- `tasks/ZOE-SGR-SYNC-ENG-001.md` en Softly quedó con estado `returned`, blob SHA `e81e58ca14a4b4f27b7d1b3eab2a4f7e3cf99428`.
+- Softly Issue #15 fue cerrada como `duplicate`; comentario #7077422058 explica que la ingeniería ya está autorizada en Sigrid Issue #1 / PR #2.
+- Esta devolución no cancela ni altera la tarea vigente ZOE-SIGRID-SYNC-001.
+
+### 6. Comentarios de continuidad y prompts
+Softly publicó:
+- Zoe: comentario #7077421044 en Sigrid Issue #1.
+- Katarina: comentario #7077421622 en Softly Issue #14.
+- Devolución de propuesta duplicada: comentario #7077422058 en Softly Issue #15.
+- Creación de la nueva revisión: Sigrid Issue #6.
+
+Se prepararon tres prompts completos para entrega directa a Zoe, Sigrid y Katarina en la conversación. **Los prompts no se enviaron por canales externos ni se afirma que las sesiones hayan sido despertadas.** GitHub conserva las tareas y comentarios; cada directora debe leer y aceptar/continuar según su mandato.
+
+### 7. Próxima acción
+Esperar el siguiente estado verificable de Zoe: SHA exacto reconciliado, ejecución reproducible y artefactos para P0/AC-15. Entonces Sigrid podrá activar SIG-SYNC-REVIEW-002. En paralelo, Katarina continúa su auditoría bajo Issue #14. No crear otra tarea de ingeniería para el sincronizador ni alterar el cierre administrativo de Softly 1.1.
+
+**Declaración de integridad:** este cierre registra documentos, SHAs, Issues, comentarios y estados consultados. No afirma ejecución local, pruebas aprobadas, aceptación del sincronizador, auditoría terminada, acceso a escritorio local ni sesiones activas.
