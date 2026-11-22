@@ -955,3 +955,31 @@ Se prepararon tres prompts completos para entrega directa a Zoe, Sigrid y Katari
 Esperar el siguiente estado verificable de Zoe: SHA exacto reconciliado, ejecución reproducible y artefactos para P0/AC-15. Entonces Sigrid podrá activar SIG-SYNC-REVIEW-002. En paralelo, Katarina continúa su auditoría bajo Issue #14. No crear otra tarea de ingeniería para el sincronizador ni alterar el cierre administrativo de Softly 1.1.
 
 **Declaración de integridad:** este cierre registra documentos, SHAs, Issues, comentarios y estados consultados. No afirma ejecución local, pruebas aprobadas, aceptación del sincronizador, auditoría terminada, acceso a escritorio local ni sesiones activas.
+
+
+## Reorientación de frentes Sigrid / Zoe — 2026-11-22
+
+**Autoridad:** gAto.  
+**Decisión:** separar los dominios de Sigrid y Zoe para reducir dependencia cruzada y evitar nuevas tareas fractales. Se reutilizan tareas existentes; no se crean nuevas issues.
+
+### Sigrid — integración local con DEV-INT
+- Se amplió el paquete de Sigrid a versión 1.1.0 incorporando DEV-INT como especialidad interna de integración de sistemas, contratos, adaptadores, IPC y pruebas de interoperabilidad.
+- `Sigrid.md`: commit `31223c89d2390b450f62c30673207a866fbc2c1e`, blob SHA `45cbab1d89c6b78803f06fbcf29ad68e9d0b2dcc`.
+- Nuevo contrato: `specialists/DEV-INT/DEV-INT.md`, blob SHA `100544c186dfb4bba345faf73e46eeadf92f05b6`, commit `a6587ba2a6909b3ccd71d018a559cf89ecfce96e`.
+- Sigrid Issue #4 queda como punto único de continuidad y fue ampliada para dirigir la integración local read-only, reutilizando el contrato existente `Zoe/docs/integrations/SOFTLY-SIGRID-LOCAL-BRIDGE.md`. No crear canal paralelo.
+- No se autoriza escribir en C:\\Escritorio, crear/reparar D:, clonar ni sincronizar. La disponibilidad del puente aún no está demostrada.
+
+### Zoe — foco Zoftly
+- Zoe se libera temporalmente de la ingeniería del sincronizador del escritorio espejo y concentra su trabajo en Zoe Issue #10 / Cytryna Issue #15: exponer el diagnóstico tipado de solo lectura e integrarlo con la GUI, coordinando con Camila y bajo integración transversal de Katarina.
+- Se añadieron comentarios de reorientación a ambas issues: Zoe #10 (comentario `7077948967`) y Cytryna #15 (comentario `7077949379`).
+- Sigrid Issue #1 queda marcada PARKED. Su código, rama y PR #2 se preservan sin merge, borrado ni reescritura. PR #2 continúa abierto Draft; HEAD verificado `fb6b323fee817a0863059af1a06672b360ee21e7`.
+- Sigrid Issue #6 (SIG-SYNC-REVIEW-002) se cerró como `not_planned` por reorientación de prioridad. Esto no acepta el sincronizador ni altera la revisión SIG-SYNC-REVIEW-001 ya completada.
+
+### Verificación y límites
+- Sigrid.md y el nuevo contrato DEV-INT se recuperaron nuevamente desde GitHub y sus blobs fueron verificados.
+- Sigrid Issue #4 y #1 permanecen abiertas; Issue #6 está cerrada como `not_planned`.
+- Los comentarios de Zoe y Cytryna quedaron publicados. Los comentarios no despiertan sesiones ni prueban aceptación o ejecución.
+- No se modificó SOFTLY.md ni la arquitectura normativa de Softly 1.1.
+- Katarina conserva su auditoría KAT-SOFTLY-RUNTIME-001 en Issue #14 y PR #16 Draft; no se declara terminada. Sus nueve PDF y decisiones D-01/D-02/D-03 siguen pendientes. No se crean tareas adicionales para fragmentar esos pendientes.
+
+**Próximo foco operativo:** Sigrid dirige su integración local con DEV-INT; Zoe concentra ingeniería en Zoftly; Katarina mantiene la integración transversal de Zoftly y su auditoría Softly permanece preservada sin expansión de alcance.
