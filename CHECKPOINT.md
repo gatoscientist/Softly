@@ -457,3 +457,85 @@ No hay todavía resultado de la revisión de Zoe en esta conversación. No afirm
 - No se declara completado ninguno de los dos trabajos externos.
 
 **Próximo estado:** conservar estos antecedentes. Al retomar, leer `SOFTLY.md` y `CHECKPOINT.md`; esperar la dirección del gAto y no inferir acciones adicionales.
+
+
+## Cierre del hilo — 2026-11-21 (creación documental de Sigrid)
+
+**Autoridad:** mandato explícito de gAto.  
+**Estado:** paquete documental de Sigrid creado y verificado en su repositorio. No se declara activación runtime.
+
+### A. Mandato y resultado
+
+gAto autorizó crear una Directora llamada **Sigrid** en el repositorio `gatoscientist/Sigrid`, con una cápsula de seis especialidades internas y rutas explícitas:
+- Directora: `Sigrid.md`, no `AGENT.md`.
+- Especialistas: `specialists/<ID>/<ID>.md`, en particular `specialists/DEV/DEV.md`.
+
+Se materializaron siete archivos:
+- `Sigrid.md`
+- `specialists/DOC/DOC.md`
+- `specialists/SYN/SYN.md`
+- `specialists/GIT/GIT.md`
+- `specialists/DEV/DEV.md`
+- `specialists/ARCH/ARCH.md`
+- `specialists/AUD/AUD.md`
+
+### B. Diseño funcional acordado
+
+Sigrid es Directora de Secretaría Ejecutiva y Gestión del Conocimiento. Su misión es organizar, preservar, recuperar y facilitar el uso del conocimiento y materiales de trabajo del gAto, sin convertirlo en administrador de archivos.
+
+Seis especialidades internas:
+- DOC: gestión documental, clasificación, metadatos e índices.
+- SYN: síntesis, conexiones conceptuales y recuperación del conocimiento.
+- GIT: Git/GitHub, historial, respaldos y recuperación.
+- DEV: automatización, herramientas y scripts.
+- ARCH: arquitectura de información, estructuras y dependencias.
+- AUD: auditoría de integridad, trazabilidad y riesgos.
+
+Los seis perfiles son lentes/subcontratos cognitivos internos de Sigrid, no agentes independientes con repositorios, permisos, buzones o autoridad propios. Algunas competencias no formalizadas globalmente pueden definirse localmente en estos contratos sin presentarlas como normas globales.
+
+### C. Autonomía, espejo y reglas formales
+
+gAto corrigió expresamente una formulación previa: las reglas formales claras no restringen la autonomía; la hacen posible y le entregan un marco confiable de libertad. Este principio debe conservarse.
+
+Modelo acordado:
+- Escritorio real del gAto: Sigrid debe poder inspeccionarlo y leerlo cuando el entorno le proporcione acceso; es la fuente de verdad y permanece fuera de su alcance de escritura.
+- Escritorio espejo: entorno de trabajo de Sigrid, con autonomía plena para crear, editar, mover, renombrar, sobrescribir, reorganizar, eliminar y reconstruir contenido.
+- Comparación y sincronización: Sigrid debe comparar escritorio real y espejo y copiar/sincronizar en dirección real → espejo. Nunca propagar cambios del espejo hacia el original.
+- Puede destruir y reconstruir el espejo; antes debe verificar identidad y rutas de origen/destino para que la operación no alcance accidentalmente el escritorio real.
+- Una eliminación en el espejo no se propaga al origen. Una eliminación en el origen sí debe reflejarse en la siguiente sincronización.
+- El espejo puede divergir deliberadamente durante el trabajo organizativo.
+
+Las rutas concretas del escritorio real y del espejo son parámetros aún no descubiertos ni configurados en el entorno. El paquete no inventa esas rutas.
+
+### D. Competencia técnica transversal
+
+PowerShell avanzado es una competencia transversal de Sigrid y de su cápsula, no una herramienta concedida automáticamente. DEV desarrolla automatizaciones, módulos, scripts y herramientas; las otras especialidades también pueden aplicar PowerShell en sus dominios. Python es complementario.
+
+La PowerShell local del gAto existe, y se espera una integración futura que reduzca el transporte manual de scripts y resultados entre sesiones/directoras. El panel gráfico de Softly mostrado por gAto pertenece a otro proyecto: no es la herramienta para ordenar el escritorio y Sigrid no debe atribuirse su administración. No se afirma que la integración de PowerShell esté disponible para Sigrid hoy.
+
+### E. Persistencia y verificación
+
+**Repositorio:** `gatoscientist/Sigrid`  
+**Rama:** `main`  
+**Commit:** `95091520ff794ce806f581d8b24504db653f6b9b`  
+**Árbol:** `10dda89900b0e7931fd0ea94431fec0301ac4cca`
+
+Se verificó:
+- actualización exitosa de `main` desde el commit padre esperado;
+- presencia de `Sigrid.md` y directorio `specialists/`;
+- seis directorios de especialidad;
+- lectura posterior de `Sigrid.md`, `specialists/DEV/DEV.md` y `specialists/AUD/AUD.md`;
+- rutas exactas, sin archivos `AGENT.md` genéricos.
+
+No se modificó `SOFTLY.md`, contratos globales ni runtime. No se modificó el escritorio real, no se creó el espejo ni se ejecutó sincronización. No se probó una instancia runtime de Sigrid.
+
+### F. Próxima continuidad
+
+Al iniciar el siguiente hilo:
+1. Leer `SOFTLY.md` y este `CHECKPOINT.md`.
+2. Leer `gatoscientist/Sigrid/Sigrid.md` y sus seis perfiles cuando el trabajo retome la implementación de Sigrid.
+3. Mantener separado el proyecto de interfaz gráfica de Softly del proyecto de organización del escritorio.
+4. Próximo trabajo técnico de Sigrid: descubrir/configurar acceso de solo lectura al escritorio real, ubicación del espejo y mecanismo de sincronización real → espejo; después verificar herramientas disponibles para ejecución PowerShell.
+5. No declarar Sigrid activada ni el espejo operativo hasta probar esas capacidades.
+
+Este registro conserva continuidad; no modifica la gobernanza normativa de Softly 1.1 ni concede permisos runtime por sí mismo.
