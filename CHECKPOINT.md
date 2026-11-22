@@ -1,7 +1,7 @@
 ---
 version: 1.1.0
 status: bridge-to-2.0
-checkpoint_status: administratively-closed-with-new-research-context
+checkpoint_status: ready-for-next-session
 updated: 2026-11-22
 authority: gAto
 ---
@@ -10,35 +10,17 @@ authority: gAto
 
 ## Estado vigente
 
-**Cierre administrativo de Softly 1.1 confirmado por gAto el 2026-11-18.** Este cierre se conserva como antecedente del estado operativo del motor. La conversación del 2026-11-19 agrega contexto de investigación, pero no modifica por sí sola la arquitectura normativa ni autoriza implementación.
+**Estado de continuidad:** la Fase 1 de lectura y condensación documental quedó completada el 2026-11-22. El entregable vigente es [`docs/handoff/2026-11-22-fase-1-continuidad-condensada.md`](docs/handoff/2026-11-22-fase-1-continuidad-condensada.md).
 
-- No hay pendientes operativos heredados del cierre administrativo.
-- No hay cambios del motor pendientes de commit identificados al cierre del 2026-11-18.
-- No se deben reactivar automáticamente deliberaciones, propuestas ni asuntos históricos.
-- No se deben crear commits vacíos ni inventar trabajo para justificar actividad.
-- El contexto de investigación incorporado en este checkpoint debe conservarse para continuidad; no constituye una tarea de implementación.
-- El próximo hilo debe reconocer este contexto y esperar la dirección del gAto sobre el siguiente paso.
-- Este registro no reabre KAT-006 ni autoriza modificar otros repositorios.
+- El cierre administrativo del 2026-11-18 es un antecedente histórico, no describe por sí solo el estado operativo actual.
+- La investigación, las reorientaciones y los cierres posteriores registrados más abajo conservan su valor histórico y documental; no se reactivan automáticamente.
+- No se infieren tareas, permisos ni compromisos a partir de menciones históricas.
+- No hay una implementación nueva autorizada por esta actualización.
+- **Próxima acción habilitada:** la siguiente instancia debe leer `SOFTLY.md`, este `CHECKPOINT.md` y el entregable de continuidad; después debe recuperar el foco y esperar la dirección de gAto.
 
-## Acuerdos arquitectónicos vigentes
+## Marco normativo
 
-1. Núcleo: **Prompting + Contratos + GitHub**.
-2. Runtime excluido de la arquitectura normativa de Softly 1.1.
-3. Tres planos lógicos: Definición, Coordinación y Ejecución.
-4. Tres dimensiones de coordinación: Coordinación propia, Coordinación entre pares y Orquestación.
-5. Coordinación sistémica: responsabilidad transversal explícita, no cuarta dimensión.
-6. La tarea es la unidad canónica de coordinación.
-7. GitHub conserva señales estigmérgicas con estado, responsable y acción habilitada.
-8. `inbox` y `outbox` son vistas lógicas; no hay buzones físicos ni canales `*say/`.
-9. Los archivos y commits no despiertan sesiones ni conceden autoridad automáticamente.
-10. Cuatro clases físicas operativas: Paquete, Tarea, Entregable y Checkpoint.
-11. Evidencia y verificaciones acompañan al Entregable; commits aportan trazabilidad.
-12. Katarina conserva la responsabilidad indivisible de ingeniería e integración.
-13. La Cápsula Directora usa especialistas como lentes internos, sin identidades, buzones ni commits propios.
-14. Softly custodia la coherencia del ecosistema; gAto conserva la autoridad humana última.
-15. La historia v1.0 se preserva como memoria, con su burocracia inactiva y fuera del arranque.
-16. `research/syntheses/` y `research/coordination/` se conservan para consulta bajo demanda.
-17. Cytryna y gAtoSD permanecen fuera del alcance de esta intervención.
+La identidad, autoridad, arquitectura, límites y acuerdos vigentes están definidos en `SOFTLY.md`. Este checkpoint no duplica esas reglas. Las plantillas y contratos canónicos residen en `contracts/`.
 
 ## Superficie documental
 
