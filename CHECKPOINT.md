@@ -1200,3 +1200,33 @@ Se realizaron únicamente comprobaciones de lectura en la consola PowerShell ISE
 - La distinción anterior debe conservarse al continuar: no ampliar ni borrar la exclusión arquitectónica por inferencia, y tampoco convertirla en una prohibición general de ejecución autorizada.
 
 **Estado al cierre:** aclaración conceptual registrada; corrección documental pendiente de la dirección de gAto. No se modificaron tareas, contratos ni otros repositorios.
+
+
+## Decisión arquitectónica vigente — nuevo núcleo funcional (2026-11-22)
+
+**Autoridad:** mandato explícito de gAto.  
+**Alcance:** actualización del fundamento arquitectónico de Softly 1.1 en `SOFTLY.md`; sin cambio de versión ni implementación de componentes.
+
+### Definición vigente
+
+El núcleo funcional cerrado es **Gobernanza + Estigmergia Documental + Formalismo**.
+
+La definición anterior, **Prompting + Contratos + GitHub**, queda como antecedente de la formulación arquitectónica previa. Sus menciones en registros históricos conservan su procedencia y no deben interpretarse como definición vigente.
+
+### Distinciones preservadas
+
+- Gobernanza se reconoce como principio constitutivo del sistema, con autoridad, reglas, permisos e invariantes.
+- Estigmergia Documental se reconoce como coordinación mediante señales documentales persistentes y verificables. GitHub es herramienta tecnológica y superficie de materialización, no el principio arquitectónico.
+- Formalismo se incorpora como componente del núcleo con el alcance expresado por gAto. Este registro no agrega una definición matemática o computacional ni formaliza la libreta de Softly.
+- Los planos lógicos, dimensiones de coordinación, artefactos y contratos operativos permanecen vigentes como distinciones y mecanismos de materialización; el cambio de núcleo no los elimina ni los redefine.
+- Runtime permanece excluido como restricción arquitectónica independiente. Este cambio no autoriza diseñarlo, implementarlo, invocarlo, probarlo ni desplegarlo.
+
+### Cápsula Directora
+
+La activación de la cápsula no modifica el nuevo núcleo ni la exclusión de Runtime. Sus metadatos y límites técnicos permanecen sujetos a esa restricción.
+
+### Preservación y estado
+
+Los registros históricos anteriores, incluida la condensación de continuidad y los antecedentes de este checkpoint, se conservan sin reescritura. Las menciones previas al núcleo anterior describen el estado documental de su fecha y no prevalecen sobre la definición vigente de `SOFTLY.md`.
+
+**Estado:** modificación documental autorizada y registrada. Sin libreta formal, implementación adicional ni cambios en otros repositorios o paquetes.
