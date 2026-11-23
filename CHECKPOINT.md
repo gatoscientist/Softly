@@ -883,4 +883,4 @@ El paquete candidato explicita:
 - La tarea todavía no ha sido aceptada por Katarina. La publicación de la issue no inicia una sesión ni prueba que Katarina la haya leído.
 - Siguiente acción: presentar la tarea a Katarina; ella debe leer las fuentes normativas y su procedimiento, y responder si acepta o identifica bloqueos.
 
-**Evidencia:** issue creada en gatoscientistas/Softly #17. No se modificó `SOFTLY.md` ni ningún archivo del repositorio Katarina.
+**Evidencia:** issue creada en gatoscientist/Softly #17. No se modificó `SOFTLY.md` ni ningún archivo del repositorio Katarina.
