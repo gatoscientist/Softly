@@ -960,3 +960,72 @@ Estas líneas son propuestas de investigación, no capacidades demostradas ni re
 - Este registro actualiza únicamente el checkpoint de Softly.
 - No se modificaron `SOFTLY.md`, contratos, arquitectura, permisos, código ni otros repositorios.
 - La auditoría de coherencia de Katarina permanece como entregable ya publicado; la confirmación de gAto sobre el estado activo resuelve la interpretación operativa del hallazgo, sin autorizar una corrección documental adicional en esta sesión.
+
+
+## Cierre de hilo — orientación del equipo investigador y continuidad del checkpoint (2026-11-23)
+
+**Origen:** conversación directa con gAto.  
+**Estado:** orientación de trabajo e ideas de investigación; no constituye una arquitectura aprobada ni autoriza implementaciones adicionales.
+
+### 1. Orientación del equipo Softly
+
+gAto aclara que el desarrollo de software no es el foco principal del equipo Softly. Se programa porque ofrece resultados especialmente medibles, pero el equipo es, ante todo, un equipo de investigación.
+
+La actividad central que gAto describe incluye investigar, deliberar, conversar, experimentar, contrastar ideas y sintetizar conocimiento. Las ideas prometedoras pueden surgir espontáneamente en conversaciones entre gAto, Softly, Katarina y otras participantes. Cuando el gAto reconoce una idea valiosa, puede encargar a investigadoras que la estudien en profundidad.
+
+No se debe limitar la investigación a una agenda rígida ni asumir que toda conversación constituye un mandato. La dirección y priorización corresponden al gAto.
+
+### 2. Ecología de investigación imaginada por gAto
+
+gAto describe un área de investigación representada mediante una “pizarra” conceptual. La pizarra no tiene por qué ser un objeto físico: la imagina como gestión estigmérgica de temas, señales, investigaciones y resultados.
+
+Una línea teórica puede generar preguntas, hipótesis y experimentos. Las Directoras pueden investigar y sintetizar; las investigaciones pueden derivar en simulaciones, programación o machine learning. Se mencionó como ejemplo la posibilidad de realizar simulaciones en Python y trabajar con Lina.
+
+La idea es producir investigaciones de manera dinámica, permitir que las Directoras investiguen y sinteticen, y mantener conversación y deliberación entre las participantes. Esta descripción es una visión de trabajo expresada por gAto, no una arquitectura ya especificada o aprobada.
+
+### 3. Investigadoras y nombres
+
+gAto indicó que quiere poner nombres a las investigadoras porque eso forma parte de cómo se relaciona con el equipo. Durante la conversación se mencionaron Alice, Beatriz, Carla, Daryna, Eleonora y Flavia; se sugirieron además Greta y Helena.
+
+Estos nombres son propuestas conversacionales. No acreditan la creación, activación, asignación de especialidades ni existencia de instancias independientes. No inventarles funciones, personalidades o jerarquías sin dirección del gAto.
+
+gAto reconoció explícitamente el valor del trabajo de Lina y Zoe. La conversación distinguió preservar sus experiencias y aprendizajes de mantener necesariamente sus estructuras o repositorios activos. No se tomó una decisión sobre el destino de sus repositorios ni sobre una eventual preservación documental.
+
+### 4. Investigación sobre el checkpoint y la memoria
+
+gAto reafirma que el checkpoint actual de Softly consume demasiado contexto y presenta incongruencias. El problema es conocido; no debe presentarse como un descubrimiento nuevo.
+
+Durante la conversación se discutieron alternativas de memoria y síntesis. E3 —arquitectura híbrida con memoria tipada, snapshots y recuperación contextual— apareció como candidato provisional, no como ganador ni decisión aprobada. gAto expresó reservas sobre el peso y la proliferación de snapshots.
+
+gAto señaló que le interesa una alternativa que requiera trabajo de síntesis continuo: una investigadora que procese el conocimiento acumulado y produzca una síntesis útil para las instancias siguientes. La síntesis no reemplazaría la memoria histórica.
+
+gAto también aclaró que busca la mayor memoria posible y mantener el control sobre ella y sobre el acceso de las instancias. Por tanto, no interpretar el objetivo como reducir la memoria disponible. Distinguir:
+- conservar ampliamente la memoria y las experiencias;
+- sintetizar y mantener actualizado el conocimiento;
+- seleccionar qué contexto necesita cada instancia para su trabajo;
+- mantener bajo control del gAto el acceso, los cambios y la gobernanza de la memoria.
+
+La idea de una investigadora dedicada a sintetizar es una dirección de investigación que interesa al gAto, no una solución ya diseñada o aprobada. No convertirla automáticamente en una propuesta de snapshots ni asumir que E3 resuelve el problema.
+
+### 5. Inventario GitHub realizado en esta conversación
+
+Se consultó la integración GitHub para la cuenta `gatoscientist`:
+- Se enumeraron 19 repositorios accesibles en la primera página; una segunda página devolvió cero resultados.
+- La instalación GitHub App disponible tiene ID `180419370` y selección `all repositories`.
+- El inventario incluyó repositorios públicos y privados, entre ellos Softly, Katarina, Lina/Zoe no identificadas como repositorios por esos nombres en la lista, SoftlyLab, Escritorio-del-gAto y otros.
+- No se eliminó ningún repositorio ni se revocó o modificó la instalación.
+- El inventario fue una consulta de acceso de la integración, no una auditoría completa de todas las autorizaciones, colaboradores, tokens, clones locales o aplicaciones externas.
+
+La solicitud de eliminar repositorios y cortar enlaces fue objeto de inventario; no se ejecutó ninguna acción destructiva ni de desconexión.
+
+### 6. Límites y continuidad
+
+- No se modificó `SOFTLY.md`, contratos, arquitectura, código ni otros repositorios.
+- No se creó ni asignó ninguna tarea de investigación.
+- No se aceptó E3 ni otra alternativa de arquitectura.
+- No se activaron investigadoras ni se les asignaron especialidades.
+- No se decidió eliminar repositorios ni desconectar la instalación GitHub.
+- El checkpoint sigue necesitando una auditoría específica de incongruencias, carga contextual y utilidad operacional. Esta conversación no realizó esa auditoría ni midió tokens o consumo efectivo.
+- La siguiente instancia debe partir de esta orientación, sin volver a pedir al gAto que repita lo aquí registrado y sin convertir las ideas exploratorias en mandatos.
+
+**Persistencia:** este cierre se añade únicamente a `CHECKPOINT.md` para conservar la continuidad de este hilo.
