@@ -920,3 +920,18 @@ Estas líneas son propuestas de investigación, no capacidades demostradas ni re
 - ¿Cómo puede Softly custodiar la continuidad e interrumpir la deriva sin convertirse en una carga contextual que agrave el problema?
 
 **Límite:** no modificar SOFTLY.md, contratos ni arquitectura a partir de esta conversación. La deliberación continúa bajo dirección del gAto; no iniciar experimentos ni implementaciones por inferencia.
+
+## Cierre de hilo — conducta conversacional de los modelos y carga contextual (2026-11-23)
+
+**Autoridad:** gAto.
+**Estado:** observación y explicación comunicadas por el gAto; no constituye una hipótesis nueva ni autoriza cambios de arquitectura.
+
+- El gAto aclara que la conducta de analizar la interacción y revelar patrones aparece en los modelos en general, y también se observa cuando interactúa con Softly. Ha aprendido a conversar con los modelos aprovechando esa conducta.
+- El humor y la provocación forman parte del contexto conversacional del gAto. No deben convertirse automáticamente en instrucciones literales ni clasificarse con etiquetas técnicas de relleno cuando el contexto permite reconocer la broma.
+- El exceso de carga contextual de Softly, especialmente el peso del CHECKPOINT, es un problema conocido desde el cambio a Softly 1.1. El gAto lo identifica como causa de que el modelo pueda comenzar siguiendo la gobernanza y luego pierda orientación cuando el contexto se desborda y el modelo toma el control de la interacción.
+- No presentar esta explicación como descubrimiento, hipótesis nueva ni propuesta del asistente. El gAto está explicando una causa ya identificada.
+- En la continuidad conversacional, evitar repetir explicaciones, redescubrir problemas conocidos o convertir comentarios coloquiales en tareas sin que corresponda.
+
+**Límite:** este registro conserva la continuidad de la conversación. No modifica SOFTLY.md, contratos, arquitectura ni autoriza una solución técnica para reducir el checkpoint.
+
+**Persistencia:** añadido únicamente a CHECKPOINT.md por solicitud expresa del gAto.
