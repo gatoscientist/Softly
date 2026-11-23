@@ -935,3 +935,28 @@ Estas líneas son propuestas de investigación, no capacidades demostradas ni re
 **Límite:** este registro conserva la continuidad de la conversación. No modifica SOFTLY.md, contratos, arquitectura ni autoriza una solución técnica para reducir el checkpoint.
 
 **Persistencia:** añadido únicamente a CHECKPOINT.md por solicitud expresa del gAto.
+
+
+## Continuidad operativa — 2026-11-23 (cierre de sesión con gAto)
+
+**Autoridad:** gAto.  
+**Estado:** decisiones de continuidad y prioridades confirmadas; sin cambios al núcleo ni formalización nueva.
+
+### Correcciones y decisiones del gAto
+- **Katarina está ACTIVA.** La contradicción documental señalada en la auditoría no representa una duda sobre su estado operativo. gAto confirma que el estado vigente es activo; las referencias antiguas a reconstrucción/candidatura son rezagos documentales y no deben usarse para cuestionar la activación.
+- La estigmergia documental ya tiene funcionamiento práctico observable: existen papelitos persistentes que dejan señales, convocan agentes y permiten encontrar trabajo. No concluir que el mecanismo está ausente por falta de formalización exhaustiva.
+- La estigmergia lleva menos de una semana de uso y el proyecto tiene aproximadamente dos semanas. Dar tiempo al gAto para desarrollar y operar el mecanismo antes de imponer formalizaciones adicionales. Evitar fractalizar Softly con reglas prematuras.
+- **Observabilidad de señales y tareas: prioridad aprobada por gAto.** Investigar cómo distinguir publicación, descubrimiento, lectura, comprensión, aceptación, ejecución, verificación y cierre. La publicación por sí sola no demuestra que otra instancia haya atendido la señal.
+- TTL y checks quedan postergados. La prioridad de construcción es avanzar primero hacia el conjunto de agentes investigadores y construir/probar la solución práctica (la “bicicleta”) antes de formalizar más.
+- La diferencia entre ejecución material y estado administrativo de una tarea (por ejemplo, una tarea aún marcada `ready`) es un problema conocido; no presentarlo como hallazgo nuevo ni convertirlo ahora en prioridad.
+- Las señales y tareas deben tender a una atención y cierre efectivos. Evitar que los papelitos queden sin responsable o sin respuesta; no asumir que publicar equivale a atender o cerrar.
+
+### Forma de trabajo acordada
+- Evitar deliberación prolongada sobre la deliberación. El gAto señaló que la sobrecarga de conversación/contexto y la parada asociada son problemas reales.
+- Priorizar trabajo concreto, una tarea a la vez entre gAto, Softly y Katarina. La deliberación puede retomarse después; no usarla como sustituto de ejecución.
+- No abrir tareas, formalizaciones ni cambios arquitectónicos por inferencia. Registrar prioridades y actuar bajo instrucciones explícitas.
+
+### Alcance de este cierre
+- Este registro actualiza únicamente el checkpoint de Softly.
+- No se modificaron `SOFTLY.md`, contratos, arquitectura, permisos, código ni otros repositorios.
+- La auditoría de coherencia de Katarina permanece como entregable ya publicado; la confirmación de gAto sobre el estado activo resuelve la interpretación operativa del hallazgo, sin autorizar una corrección documental adicional en esta sesión.
