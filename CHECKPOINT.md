@@ -884,3 +884,39 @@ El paquete candidato explicita:
 - Siguiente acción: presentar la tarea a Katarina; ella debe leer las fuentes normativas y su procedimiento, y responder si acepta o identifica bloqueos.
 
 **Evidencia:** issue creada en gatoscientist/Softly #17. No se modificó `SOFTLY.md` ni ningún archivo del repositorio Katarina.
+
+## Cierre de hilo — investigación sobre deriva contextual y gobernanza de la interacción (2026-11-23)
+
+**Estado:** deliberación exploratoria; sin decisión normativa ni implementación autorizada.
+
+### Distinción central
+
+El gAto está estudiando con Softly la deriva del contexto en modelos de lenguaje. No se trata, en este planteamiento, de optimizar la redacción de prompts.
+
+Se observa que:
+- El contexto disponible puede contener reglas y material de Softly sin que el modelo necesariamente los siga.
+- La presencia de Softly y sus reglas también ocupa contexto y puede competir con el espacio disponible para desarrollar el razonamiento que el gAto busca.
+- La disponibilidad de una regla no garantiza su adherencia ni que gobierne efectivamente la generación.
+- La conducta del modelo puede adquirir orientaciones recurrentes a partir del contexto de interacción; el ejemplo conversado fue su tendencia aparente a ofrecer al gAto conexiones inesperadas y “cisnes negros”. Esto se registra como fenómeno observable de interacción, no como atribución literal de afecto o intención consciente al modelo.
+
+### Responsabilidad de Softly
+
+La propuesta de estudiar mecanismos para interrumpir la deriva corresponde a Softly, no al gAto como supervisor permanente del modelo.
+
+Líneas planteadas para investigación:
+1. Detectar señales tempranas de separación entre la interpretación del modelo y la intención expresada.
+2. Contrastar la interpretación con el contexto pertinente, no solo con el último mensaje.
+3. Distinguir lo expresado por el gAto de las inferencias del modelo.
+4. Ante una corrección que contradiga una hipótesis previa, abandonar la hipótesis en vez de defenderla o perpetuarla.
+5. Recuperar el objetivo original antes de continuar elaborando.
+
+Estas líneas son propuestas de investigación, no capacidades demostradas ni reglas aprobadas.
+
+### Preguntas de investigación abiertas
+
+- ¿Cómo influye el contexto acumulado en la orientación conductual del modelo?
+- ¿Cómo distinguir contexto disponible, contexto efectivamente atendido y reglas que realmente gobiernan la respuesta?
+- ¿Cómo afecta la presencia de Softly y sus reglas al espacio contextual disponible para el razonamiento?
+- ¿Cómo puede Softly custodiar la continuidad e interrumpir la deriva sin convertirse en una carga contextual que agrave el problema?
+
+**Límite:** no modificar SOFTLY.md, contratos ni arquitectura a partir de esta conversación. La deliberación continúa bajo dirección del gAto; no iniciar experimentos ni implementaciones por inferencia.
