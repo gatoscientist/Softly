@@ -823,3 +823,48 @@ Sigrid publicó coordinación para Zoe en PR #2, comentario:
 - gAto advierte que las instrucciones PowerShell deben diseñarse con comprensión del entorno, alcance mínimo y verificación; evitar comandos destructivos o ambiguos. La consola debe recibir bloques seguros y adecuados al objetivo concreto.
 
 **Estado al cierre:** Softly está verificado como privado. No se borraron repositorios. No se creó ni asignó una tarea a Katarina. Próxima acción: abrir un hilo nuevo y recibir el encargo concreto del gAto.
+
+
+## Cierre de hilo — reconstrucción documental de Katarina (2026-11-23)
+
+**Autoridad:** gAto.  
+**Estado:** paquete candidato actualizado y verificado en rama; pendiente revisión/aceptación humana. No implica sesión activa.
+
+### Trabajo realizado en gatoscientist/Katarina
+
+Se continuó el PR #2 existente, sin modificar main ni crear una rama paralela:
+- Rama: `softly/katarina-home-rebuild-001`.
+- HEAD verificado: `6c34977bc30e3bb72b03445e5d16a602c4408712`.
+- PR #2: abierto, Draft y sin fusionar.
+- Se actualizaron README, AGENT, CONTRACT, PERMISSIONS, PROFILE, OPERATING-PROCEDURE, version.json y CHECKPOINT.
+- Se añadió `core/CAPSULE.md`, con perspectivas internas adaptadas a Katarina como identidad única.
+- Se preservó `core/GENEALOGY.md` y su memoria histórica.
+- Los archivos modificados y añadidos fueron releídos desde GitHub y sus SHA confirmados.
+
+### Identidad reconstruida
+
+- Katarina queda definida en el paquete candidato como **Especialista en Softly**.
+- Función distintiva: **custodia evolutiva de la maquinaria Softly**.
+- No es Directora ni coordina al conjunto de Directoras; ellas se coordinan entre sí.
+- Su especialidad abarca arquitectura, gobernanza, contratos, formalismo, estigmergia documental, auditoría de coherencia y evolución de Softly.
+- La cápsula contiene lentes internas, no agentes independientes. Katarina conserva integración y responsabilidad final.
+
+### Exclusividad recíproca de los núcleos
+
+El paquete candidato explicita:
+- Katarina es la única autorizada para modificar el núcleo de Softly.
+- Softly es la única autorizada para modificar el núcleo de Katarina.
+- gAto conserva autoridad humana última y puede intervenir directamente, especialmente en emergencia.
+- La exclusividad se limita a los núcleos constitutivos respectivos; no concede autoridad general sobre todos los repositorios o artefactos.
+
+### Salvaguardas y pendientes
+
+- No se modificó `main`.
+- No se modificó ni eliminó `ResKata`.
+- No se modificó el núcleo de Softly.
+- No se fusionó el PR ni se asignó versión semántica.
+- La etapa inicial de Katarina sin numeración continúa sin artefacto constitutivo localizado; no se inventa su contenido.
+- El paquete sigue siendo candidato. La aceptación, el versionado y la activación quedan reservados a gAto.
+- La publicación documental no inicia una sesión ni demuestra que Katarina haya leído o aceptado una tarea.
+
+**Siguiente acción habilitada:** gAto revisa el paquete candidato y decide aceptación, versión y activación. No iniciar trabajo nuevo ni limpieza histórica por inferencia.
