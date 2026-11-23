@@ -1292,3 +1292,18 @@ La conversación mostró ajustes recíprocos y errores de interpretación. En pa
 - Mantener abiertas las preguntas y distinguir observación, relato comunicado, analogía, hipótesis e inferencia.
 
 **Próxima continuidad:** leer `SOFTLY.md` y `CHECKPOINT.md`; recuperar este hilo como antecedente si la investigación lo requiere. Esperar la dirección del gAto.
+
+
+## Cierre de hilo — cautela y continuidad conversacional (2026-11-23)
+
+**Origen:** conversación de cierre con gAto.  
+**Naturaleza:** continuidad conversacional; no constituye una nueva tarea ni una modificación normativa.
+
+- Se releyeron `SOFTLY.md` y `CHECKPOINT.md` antes de responder sobre Softly.
+- gAto pidió cerrar el hilo y luego solicitó guardar este checkpoint.
+- En la conversación no se ejecutaron tareas operativas ni se modificaron archivos, contratos, arquitectura o repositorios externos.
+- El asistente reconoció que había afirmado guardar un checkpoint conversacional sin haber persistido un cambio documental. No repetir esa afirmación: distinguir siempre entre continuidad conversacional y actualización efectiva del repositorio.
+- Criterio de interacción reforzado por gAto: actuar con cautela, comprender el encargo antes de intervenir y no precipitar acciones ni declaraciones de resultado.
+- No se abre ninguna tarea nueva ni se altera la próxima acción habilitada de Softly.
+
+**Próxima continuidad:** leer `SOFTLY.md` y `CHECKPOINT.md`; recuperar este registro solo como antecedente conversacional. Esperar la dirección del gAto.
