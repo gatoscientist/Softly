@@ -868,3 +868,19 @@ El paquete candidato explicita:
 - La publicación documental no inicia una sesión ni demuestra que Katarina haya leído o aceptado una tarea.
 
 **Siguiente acción habilitada:** gAto revisa el paquete candidato y decide aceptación, versión y activación. No iniciar trabajo nuevo ni limpieza histórica por inferencia.
+
+
+## Tarea asignada a Katarina — TASK-2026-002 (2026-11-23)
+
+**Estado:** creada y publicada; lista para presentación y aceptación explícita de Katarina.
+
+- Por autorización expresa de gAto, Softly creó la tarea [TASK-2026-002 — Auditoría de coherencia de la casa de Katarina con Softly 1.1](https://github.com/gatoscientist/Softly/issues/17).
+- Responsable único: Katarina. Prioridad: normal. Estado: ready.
+- Objetivo: auditar su casa canónica y contrastarla con Softly 1.1; entregar diagnóstico, hallazgos con evidencia, problemas de continuidad y recomendaciones priorizadas.
+- Alcance autorizado: lectura, investigación, detección y propuestas. Se autoriza crear únicamente el informe `reports/KAT-SOFTLY-COHERENCE-AUDIT-001.md` en el repositorio propio de Katarina.
+- No se autoriza modificar documentos auditados, núcleo o gobernanza de Softly, permisos, memoria histórica, ramas ni otros archivos; tampoco implementar recomendaciones.
+- gAto conserva la aceptación final del entregable.
+- La tarea todavía no ha sido aceptada por Katarina. La publicación de la issue no inicia una sesión ni prueba que Katarina la haya leído.
+- Siguiente acción: presentar la tarea a Katarina; ella debe leer las fuentes normativas y su procedimiento, y responder si acepta o identifica bloqueos.
+
+**Evidencia:** issue creada en gatoscientistas/Softly #17. No se modificó `SOFTLY.md` ni ningún archivo del repositorio Katarina.
