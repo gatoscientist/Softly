@@ -1186,3 +1186,17 @@ Se realizaron únicamente comprobaciones de lectura en la consola PowerShell ISE
 - Mantener protegidos `C:\Escritorio` y el checkout detenido. No ejecutar el bootstrap antiguo ni alterar D:.
 
 **Límites de este cierre:** no se modificó `SOFTLY.md`, no se cambió la arquitectura, no se creó ninguna tarea y no se declaró resuelto el acceso local de Sigrid.
+
+
+## Continuidad conversacional — aclaración sobre Runtime y Katarina (2026-11-22)
+
+**Origen:** conversación con gAto posterior a la lectura directa de `SOFTLY.md` y `CHECKPOINT.md`.
+
+- Se volvió a comprobar la regla vigente: Softly 1.1 excluye diseñar, implementar, invocar, probar o desplegar Runtime como parte de su arquitectura.
+- La exclusión de Runtime no equivale a prohibir que una instancia autorizada ejecute trabajo dentro de su mandato. Deben distinguirse el Runtime como componente arquitectónico y el plano lógico de ejecución descrito en `SOFTLY.md`.
+- El checkpoint registra que Katarina completó `KAT-SOFTLY-RUNTIME-001` dentro de su alcance. La conversación no determinó que Katarina haya interpretado mal su encargo.
+- gAto considera que la redacción actual puede no expresar con suficiente precisión lo que quiso comunicar o autorizar a Katarina, y señaló que revisará/arreglará ese punto.
+- **No se ha cambiado todavía la gobernanza ni se ha autorizado aquí una modificación de `SOFTLY.md`.** No anticipar el resultado de la corrección ni atribuir responsabilidad a Katarina sin revisar el mandato y su comunicación original.
+- La distinción anterior debe conservarse al continuar: no ampliar ni borrar la exclusión arquitectónica por inferencia, y tampoco convertirla en una prohibición general de ejecución autorizada.
+
+**Estado al cierre:** aclaración conceptual registrada; corrección documental pendiente de la dirección de gAto. No se modificaron tareas, contratos ni otros repositorios.
