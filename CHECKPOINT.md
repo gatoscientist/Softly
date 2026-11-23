@@ -17,19 +17,32 @@ authority: gAto
 - No se infieren tareas, permisos ni compromisos a partir de menciones históricas.
 - No hay una implementación nueva autorizada por esta actualización.
 
-### Acceso local de Sigrid — incompatibilidad de arquitectura pendiente
+### Sigrid — estado vigente del escritorio y ejecución mediada (2026-11-23)
 
-La [Issue #4 de Sigrid](https://github.com/gatoscientist/Sigrid/issues/4) mantiene como necesidad obtener acceso local para inspección estrictamente read-only del escritorio y del destino D:. Esa necesidad operativa no revoca ni modifica la exclusión de Runtime establecida por `SOFTLY.md`.
+La [Issue #4 de Sigrid](https://github.com/gatoscientist/Sigrid/issues/4) es la continuidad única del frente de escritorio. Sus decisiones posteriores y explícitas prevalecen sobre las restricciones operativas anteriores que hayan sido revocadas.
 
-Existe una incompatibilidad documental concreta: el contrato propuesto [SOFTLY-SIGRID-LOCAL-BRIDGE.md](https://github.com/gatoscientist/Zoe/blob/main/docs/integrations/SOFTLY-SIGRID-LOCAL-BRIDGE.md) asigna a Softly la propiedad del host y transporte local, pero `SOFTLY.md` excluye diseñar, implementar, invocar, probar o desplegar Runtime como parte de Softly 1.1. El contrato, además, declara que el puente no acredita disponibilidad ni implementación.
+**Distinción arquitectónica:** `SOFTLY.md` excluye Runtime como componente de la arquitectura Softly 1.1. Esa exclusión no prohíbe la ejecución de trabajo autorizado ni la preparación de procedimientos PowerShell para ejecución mediada por el gAto. No confundir:
+- Runtime/host/puente local como componente arquitectónico de Softly 1.1.
+- Acceso directo de una instancia al host o filesystem local.
+- Ejecución mediada: Sigrid diseña y recomienda un bloque autocontenido; el gAto decide y lo ejecuta en su consola; Sigrid interpreta la salida y verifica la evidencia.
 
-**Estado:** bloqueo de gobernanza y arquitectura no resuelto. No se debe describirlo como una mera falta de entorno, ni presentar el puente como existente, ni interpretar la Issue #4 como autorización para incorporar Runtime a Softly 1.1.
+**Autorización vigente:** el gAto autorizó expresamente en [Issue #4, comentario 7088560107](https://github.com/gatoscientist/Sigrid/issues/4#issuecomment-7088560107):
+- Crear y administrar `D:\Sigrid-Mirror`, `Replica` y `Managed`.
+- Organizar y administrar autónomamente el contenido de `D:\Sigrid-Mirror\Managed`.
+- Preparar bloques PowerShell para configurar y administrar el espejo.
+- Mantener copia/sincronización exclusivamente desde `C:\Escritorio` hacia `D:\Sigrid-Mirror\Replica`, con ejecución material del gAto.
 
-**Límite vigente:** no construir, activar ni probar un host/puente bajo la arquitectura Softly 1.1; tampoco escribir en `C:\\Escritorio`, crear o reparar D:, clonar ni sincronizar. La exclusión de Runtime permanece intacta.
+**Límites vigentes:** Sigrid no escribe directamente en `C:\Escritorio`; el origen permanece protegido. `D:\Sigrid\ControlPlane`, `SIG-DESKTOP-INIT-001` y PR #2 permanecen excluidos. No fusionar ni mover contenido histórico ambiguo por inferencia. Cada operación debe ser acotada, verificable y recuperable.
 
-**Resolución requerida:** definir explícitamente si el acceso local será provisto por un entorno externo a Softly 1.1, sin convertirlo en Runtime de Softly, o si gAto desea deliberar una modificación de arquitectura/versionado. Hasta esa decisión, la integración local queda bloqueada; no crear issues ni subtareas adicionales.
+**Estado registrado en Issue #4:**
+- Las raíces oficiales `Replica` y `Managed` fueron creadas y verificadas por el gAto (comentario [7088567962](https://github.com/gatoscientist/Sigrid/issues/4#issuecomment-7088567962)).
+- La réplica fue reportada posteriormente con 35.947 archivos con SHA-256 coincidente y sin diferencias reportadas dentro de la cobertura inspeccionada (checkpoint [7098806622](https://github.com/gatoscientist/Sigrid/issues/4#issuecomment-7098806622)).
+- El Managed antiguo conserva 112 archivos y 12 directorios; su transición al Managed oficial requiere clasificación y verificación, no una fusión automática.
+- La continuidad de los papelitos y los bucles documentales está registrada en los comentarios [7098657061](https://github.com/gatoscientist/Sigrid/issues/4#issuecomment-7098657061) y [7098806622](https://github.com/gatoscientist/Sigrid/issues/4#issuecomment-7098806622).
 
-- **Próxima acción habilitada:** conservar la Issue #4 y el contrato como fuentes del bloqueo; presentar a gAto la decisión arquitectónica anterior. No iniciar implementación por inferencia.
+**Puente local propuesto:** el contrato [SOFTLY-SIGRID-LOCAL-BRIDGE.md](https://github.com/gatoscientist/Zoe/blob/main/docs/integrations/SOFTLY-SIGRID-LOCAL-BRIDGE.md) asigna a Softly la propiedad de un host/transporte local. Esa propuesta sigue sin acreditar implementación y no puede incorporarse a Softly 1.1 sin una decisión arquitectónica expresa. Sin embargo, no es requisito ni bloqueo para el trabajo que Sigrid puede continuar mediante ejecución mediada.
+
+**Regla de continuidad:** no reactivar las antiguas prohibiciones de crear D:, administrar el espejo o avanzar sin MCP. No solicitar de nuevo permisos ya concedidos. Si una acción concreta encuentra una precondición material ausente o un riesgo real, aislar ese impedimento y continuar con el trabajo autorizado que no dependa de él. No crear issues ni subtareas adicionales.
 
 ## Marco normativo
 
