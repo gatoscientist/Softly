@@ -28,7 +28,7 @@ No cargar expedientes históricos ni investigación por rutina.
 - Tres dimensiones: Coordinación propia, Coordinación entre pares y Orquestación.
 - Coordinación sistémica: responsabilidad transversal explícita, no cuarta dimensión.
 - Tarea como unidad canónica; GitHub como superficie de señales estigmérgicas.
-- Cápsula Directora: especialistas internos de Katarina, sin identidades ni commits propios.
+- Lente de Perspectivas: organización interna propia de cada Directora. ESS es una skill transversal reutilizable, no una identidad ni un lente.
 
 ## Cuatro clases de artefactos operativos
 
