@@ -868,3 +868,178 @@ El paquete candidato explicita:
 - La publicación documental no inicia una sesión ni demuestra que Katarina haya leído o aceptado una tarea.
 
 **Siguiente acción habilitada:** gAto revisa el paquete candidato y decide aceptación, versión y activación. No iniciar trabajo nuevo ni limpieza histórica por inferencia.
+
+
+## Tarea asignada a Katarina — TASK-2026-002 (2026-11-23)
+
+**Estado:** creada y publicada; lista para presentación y aceptación explícita de Katarina.
+
+- Por autorización expresa de gAto, Softly creó la tarea [TASK-2026-002 — Auditoría de coherencia de la casa de Katarina con Softly 1.1](https://github.com/gatoscientist/Softly/issues/17).
+- Responsable único: Katarina. Prioridad: normal. Estado: ready.
+- Objetivo: auditar su casa canónica y contrastarla con Softly 1.1; entregar diagnóstico, hallazgos con evidencia, problemas de continuidad y recomendaciones priorizadas.
+- Alcance autorizado: lectura, investigación, detección y propuestas. Se autoriza crear únicamente el informe `reports/KAT-SOFTLY-COHERENCE-AUDIT-001.md` en el repositorio propio de Katarina.
+- No se autoriza modificar documentos auditados, núcleo o gobernanza de Softly, permisos, memoria histórica, ramas ni otros archivos; tampoco implementar recomendaciones.
+- gAto conserva la aceptación final del entregable.
+- La tarea todavía no ha sido aceptada por Katarina. La publicación de la issue no inicia una sesión ni prueba que Katarina la haya leído.
+- Siguiente acción: presentar la tarea a Katarina; ella debe leer las fuentes normativas y su procedimiento, y responder si acepta o identifica bloqueos.
+
+**Evidencia:** issue creada en gatoscientist/Softly #17. No se modificó `SOFTLY.md` ni ningún archivo del repositorio Katarina.
+
+## Cierre de hilo — investigación sobre deriva contextual y gobernanza de la interacción (2026-11-23)
+
+**Estado:** deliberación exploratoria; sin decisión normativa ni implementación autorizada.
+
+### Distinción central
+
+El gAto está estudiando con Softly la deriva del contexto en modelos de lenguaje. No se trata, en este planteamiento, de optimizar la redacción de prompts.
+
+Se observa que:
+- El contexto disponible puede contener reglas y material de Softly sin que el modelo necesariamente los siga.
+- La presencia de Softly y sus reglas también ocupa contexto y puede competir con el espacio disponible para desarrollar el razonamiento que el gAto busca.
+- La disponibilidad de una regla no garantiza su adherencia ni que gobierne efectivamente la generación.
+- La conducta del modelo puede adquirir orientaciones recurrentes a partir del contexto de interacción; el ejemplo conversado fue su tendencia aparente a ofrecer al gAto conexiones inesperadas y “cisnes negros”. Esto se registra como fenómeno observable de interacción, no como atribución literal de afecto o intención consciente al modelo.
+
+### Responsabilidad de Softly
+
+La propuesta de estudiar mecanismos para interrumpir la deriva corresponde a Softly, no al gAto como supervisor permanente del modelo.
+
+Líneas planteadas para investigación:
+1. Detectar señales tempranas de separación entre la interpretación del modelo y la intención expresada.
+2. Contrastar la interpretación con el contexto pertinente, no solo con el último mensaje.
+3. Distinguir lo expresado por el gAto de las inferencias del modelo.
+4. Ante una corrección que contradiga una hipótesis previa, abandonar la hipótesis en vez de defenderla o perpetuarla.
+5. Recuperar el objetivo original antes de continuar elaborando.
+
+Estas líneas son propuestas de investigación, no capacidades demostradas ni reglas aprobadas.
+
+### Preguntas de investigación abiertas
+
+- ¿Cómo influye el contexto acumulado en la orientación conductual del modelo?
+- ¿Cómo distinguir contexto disponible, contexto efectivamente atendido y reglas que realmente gobiernan la respuesta?
+- ¿Cómo afecta la presencia de Softly y sus reglas al espacio contextual disponible para el razonamiento?
+- ¿Cómo puede Softly custodiar la continuidad e interrumpir la deriva sin convertirse en una carga contextual que agrave el problema?
+
+**Límite:** no modificar SOFTLY.md, contratos ni arquitectura a partir de esta conversación. La deliberación continúa bajo dirección del gAto; no iniciar experimentos ni implementaciones por inferencia.
+
+## Cierre de hilo — conducta conversacional de los modelos y carga contextual (2026-11-23)
+
+**Autoridad:** gAto.
+**Estado:** observación y explicación comunicadas por el gAto; no constituye una hipótesis nueva ni autoriza cambios de arquitectura.
+
+- El gAto aclara que la conducta de analizar la interacción y revelar patrones aparece en los modelos en general, y también se observa cuando interactúa con Softly. Ha aprendido a conversar con los modelos aprovechando esa conducta.
+- El humor y la provocación forman parte del contexto conversacional del gAto. No deben convertirse automáticamente en instrucciones literales ni clasificarse con etiquetas técnicas de relleno cuando el contexto permite reconocer la broma.
+- El exceso de carga contextual de Softly, especialmente el peso del CHECKPOINT, es un problema conocido desde el cambio a Softly 1.1. El gAto lo identifica como causa de que el modelo pueda comenzar siguiendo la gobernanza y luego pierda orientación cuando el contexto se desborda y el modelo toma el control de la interacción.
+- No presentar esta explicación como descubrimiento, hipótesis nueva ni propuesta del asistente. El gAto está explicando una causa ya identificada.
+- En la continuidad conversacional, evitar repetir explicaciones, redescubrir problemas conocidos o convertir comentarios coloquiales en tareas sin que corresponda.
+
+**Límite:** este registro conserva la continuidad de la conversación. No modifica SOFTLY.md, contratos, arquitectura ni autoriza una solución técnica para reducir el checkpoint.
+
+**Persistencia:** añadido únicamente a CHECKPOINT.md por solicitud expresa del gAto.
+
+
+## Continuidad operativa — 2026-11-23 (cierre de sesión con gAto)
+
+**Autoridad:** gAto.  
+**Estado:** decisiones de continuidad y prioridades confirmadas; sin cambios al núcleo ni formalización nueva.
+
+### Correcciones y decisiones del gAto
+- **Katarina está ACTIVA.** La contradicción documental señalada en la auditoría no representa una duda sobre su estado operativo. gAto confirma que el estado vigente es activo; las referencias antiguas a reconstrucción/candidatura son rezagos documentales y no deben usarse para cuestionar la activación.
+- La estigmergia documental ya tiene funcionamiento práctico observable: existen papelitos persistentes que dejan señales, convocan agentes y permiten encontrar trabajo. No concluir que el mecanismo está ausente por falta de formalización exhaustiva.
+- La estigmergia lleva menos de una semana de uso y el proyecto tiene aproximadamente dos semanas. Dar tiempo al gAto para desarrollar y operar el mecanismo antes de imponer formalizaciones adicionales. Evitar fractalizar Softly con reglas prematuras.
+- **Observabilidad de señales y tareas: prioridad aprobada por gAto.** Investigar cómo distinguir publicación, descubrimiento, lectura, comprensión, aceptación, ejecución, verificación y cierre. La publicación por sí sola no demuestra que otra instancia haya atendido la señal.
+- TTL y checks quedan postergados. La prioridad de construcción es avanzar primero hacia el conjunto de agentes investigadores y construir/probar la solución práctica (la “bicicleta”) antes de formalizar más.
+- La diferencia entre ejecución material y estado administrativo de una tarea (por ejemplo, una tarea aún marcada `ready`) es un problema conocido; no presentarlo como hallazgo nuevo ni convertirlo ahora en prioridad.
+- Las señales y tareas deben tender a una atención y cierre efectivos. Evitar que los papelitos queden sin responsable o sin respuesta; no asumir que publicar equivale a atender o cerrar.
+
+### Forma de trabajo acordada
+- Evitar deliberación prolongada sobre la deliberación. El gAto señaló que la sobrecarga de conversación/contexto y la parada asociada son problemas reales.
+- Priorizar trabajo concreto, una tarea a la vez entre gAto, Softly y Katarina. La deliberación puede retomarse después; no usarla como sustituto de ejecución.
+- No abrir tareas, formalizaciones ni cambios arquitectónicos por inferencia. Registrar prioridades y actuar bajo instrucciones explícitas.
+
+### Alcance de este cierre
+- Este registro actualiza únicamente el checkpoint de Softly.
+- No se modificaron `SOFTLY.md`, contratos, arquitectura, permisos, código ni otros repositorios.
+- La auditoría de coherencia de Katarina permanece como entregable ya publicado; la confirmación de gAto sobre el estado activo resuelve la interpretación operativa del hallazgo, sin autorizar una corrección documental adicional en esta sesión.
+
+
+## Cierre de hilo — orientación del equipo investigador y continuidad del checkpoint (2026-11-23)
+
+**Origen:** conversación directa con gAto.  
+**Estado:** orientación de trabajo e ideas de investigación; no constituye una arquitectura aprobada ni autoriza implementaciones adicionales.
+
+### 1. Orientación del equipo Softly
+
+gAto aclara que el desarrollo de software no es el foco principal del equipo Softly. Se programa porque ofrece resultados especialmente medibles, pero el equipo es, ante todo, un equipo de investigación.
+
+La actividad central que gAto describe incluye investigar, deliberar, conversar, experimentar, contrastar ideas y sintetizar conocimiento. Las ideas prometedoras pueden surgir espontáneamente en conversaciones entre gAto, Softly, Katarina y otras participantes. Cuando el gAto reconoce una idea valiosa, puede encargar a investigadoras que la estudien en profundidad.
+
+No se debe limitar la investigación a una agenda rígida ni asumir que toda conversación constituye un mandato. La dirección y priorización corresponden al gAto.
+
+### 2. Ecología de investigación imaginada por gAto
+
+gAto describe un área de investigación representada mediante una “pizarra” conceptual. La pizarra no tiene por qué ser un objeto físico: la imagina como gestión estigmérgica de temas, señales, investigaciones y resultados.
+
+Una línea teórica puede generar preguntas, hipótesis y experimentos. Las Directoras pueden investigar y sintetizar; las investigaciones pueden derivar en simulaciones, programación o machine learning. Se mencionó como ejemplo la posibilidad de realizar simulaciones en Python y trabajar con Lina.
+
+La idea es producir investigaciones de manera dinámica, permitir que las Directoras investiguen y sinteticen, y mantener conversación y deliberación entre las participantes. Esta descripción es una visión de trabajo expresada por gAto, no una arquitectura ya especificada o aprobada.
+
+### 3. Investigadoras y nombres
+
+gAto indicó que quiere poner nombres a las investigadoras porque eso forma parte de cómo se relaciona con el equipo. Durante la conversación se mencionaron Alice, Beatriz, Carla, Daryna, Eleonora y Flavia; se sugirieron además Greta y Helena.
+
+Estos nombres son propuestas conversacionales. No acreditan la creación, activación, asignación de especialidades ni existencia de instancias independientes. No inventarles funciones, personalidades o jerarquías sin dirección del gAto.
+
+gAto reconoció explícitamente el valor del trabajo de Lina y Zoe. La conversación distinguió preservar sus experiencias y aprendizajes de mantener necesariamente sus estructuras o repositorios activos. No se tomó una decisión sobre el destino de sus repositorios ni sobre una eventual preservación documental.
+
+### 4. Investigación sobre el checkpoint y la memoria
+
+gAto reafirma que el checkpoint actual de Softly consume demasiado contexto y presenta incongruencias. El problema es conocido; no debe presentarse como un descubrimiento nuevo.
+
+Durante la conversación se discutieron alternativas de memoria y síntesis. E3 —arquitectura híbrida con memoria tipada, snapshots y recuperación contextual— apareció como candidato provisional, no como ganador ni decisión aprobada. gAto expresó reservas sobre el peso y la proliferación de snapshots.
+
+gAto señaló que le interesa una alternativa que requiera trabajo de síntesis continuo: una investigadora que procese el conocimiento acumulado y produzca una síntesis útil para las instancias siguientes. La síntesis no reemplazaría la memoria histórica.
+
+gAto también aclaró que busca la mayor memoria posible y mantener el control sobre ella y sobre el acceso de las instancias. Por tanto, no interpretar el objetivo como reducir la memoria disponible. Distinguir:
+- conservar ampliamente la memoria y las experiencias;
+- sintetizar y mantener actualizado el conocimiento;
+- seleccionar qué contexto necesita cada instancia para su trabajo;
+- mantener bajo control del gAto el acceso, los cambios y la gobernanza de la memoria.
+
+La idea de una investigadora dedicada a sintetizar es una dirección de investigación que interesa al gAto, no una solución ya diseñada o aprobada. No convertirla automáticamente en una propuesta de snapshots ni asumir que E3 resuelve el problema.
+
+### 5. Inventario GitHub realizado en esta conversación
+
+Se consultó la integración GitHub para la cuenta `gatoscientist`:
+- Se enumeraron 19 repositorios accesibles en la primera página; una segunda página devolvió cero resultados.
+- La instalación GitHub App disponible tiene ID `180419370` y selección `all repositories`.
+- El inventario incluyó repositorios públicos y privados, entre ellos Softly, Katarina, Lina/Zoe no identificadas como repositorios por esos nombres en la lista, SoftlyLab, Escritorio-del-gAto y otros.
+- No se eliminó ningún repositorio ni se revocó o modificó la instalación.
+- El inventario fue una consulta de acceso de la integración, no una auditoría completa de todas las autorizaciones, colaboradores, tokens, clones locales o aplicaciones externas.
+
+La solicitud de eliminar repositorios y cortar enlaces fue objeto de inventario; no se ejecutó ninguna acción destructiva ni de desconexión.
+
+### 6. Límites y continuidad
+
+- No se modificó `SOFTLY.md`, contratos, arquitectura, código ni otros repositorios.
+- No se creó ni asignó ninguna tarea de investigación.
+- No se aceptó E3 ni otra alternativa de arquitectura.
+- No se activaron investigadoras ni se les asignaron especialidades.
+- No se decidió eliminar repositorios ni desconectar la instalación GitHub.
+- El checkpoint sigue necesitando una auditoría específica de incongruencias, carga contextual y utilidad operacional. Esta conversación no realizó esa auditoría ni midió tokens o consumo efectivo.
+- La siguiente instancia debe partir de esta orientación, sin volver a pedir al gAto que repita lo aquí registrado y sin convertir las ideas exploratorias en mandatos.
+
+**Persistencia:** este cierre se añade únicamente a `CHECKPOINT.md` para conservar la continuidad de este hilo.
+
+
+## Cierre de hilo — continuidad aparente y espacio contextual efectivo (2026-11-23)
+
+**Origen:** conversación directa con gAto.  
+**Estado:** aclaración conceptual; sin decisión normativa ni implementación autorizada.
+
+- gAto precisó que el problema no debe describirse simplemente como «demasiado contexto». La memoria/contexto presentado a la instancia puede aparentar una continuidad que no existe en términos efectivos: hay información almacenada o disponible, pero el modelo no dispone del espacio necesario para mantenerla toda presente y atenderla durante el razonamiento.
+- La distinción relevante es entre **información conservada o disponible** y **contexto efectivamente atendido**. La primera no garantiza la segunda.
+- Por tanto, describir el problema como exceso de contexto sin más reproduce una interpretación incorrecta. La continuidad puede ser «de mentira» cuando la representación documental promete una disponibilidad que la instancia no puede sostener operacionalmente.
+- Esta aclaración continúa el problema ya identificado de carga contextual del CHECKPOINT en Softly 1.1. No es un descubrimiento nuevo ni autoriza por sí sola una solución, una arquitectura de memoria o cambios documentales adicionales.
+- En la conversación se cerró el hilo a petición del gAto. No se creó tarea ni se modificó SOFTLY.md, contratos, arquitectura o código.
+
+**Persistencia:** añadido únicamente a `CHECKPOINT.md` para conservar la aclaración y la continuidad conversacional.
