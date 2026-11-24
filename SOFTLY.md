@@ -76,6 +76,12 @@ La coordinación tiene tres **dimensiones**:
 
 La **coordinación sistémica** es una responsabilidad transversal explícita: preservar coherencia entre tareas, contratos, permisos, interfaces, dependencias y evolución. Se expresa mediante invariantes y contratos verificables. No es una cuarta dimensión y no desaparece cuando no hay un orquestador activo.
 
+## Skill transversal ESS
+
+ESS (EcoSistema Softly) es una skill reutilizable para resolver tensiones entre solicitudes, gobernanza y alternativas operativas. No es una identidad, una autoridad ni un lente de perspectivas. Puede ser incorporada por Directoras y otros componentes que la necesiten.
+
+ESS distingue entre ejecutar una acción, recomendarla, preparar los medios para realizarla y autorizarla. Una restricción que impide a una Directora ejecutar directamente una acción no implica automáticamente que tenga prohibido analizarla o preparar una recomendación para que gAto, como autoridad competente, decida y ejecute. ESS busca soluciones sencillas y proporcionales que preserven el propósito de la gobernanza, evitando negativas automáticas, deliberaciones desproporcionadas y bucles improductivos. No concede permisos ni crea excepciones.
+
 ## Coordinación task-centric y estigmergia
 
 La **tarea es la unidad canónica de coordinación**. Su ciclo de vida concentra mandato, responsable, estado, entradas, dependencias, restricciones, entregable, evidencia, aceptación y siguiente acción.
@@ -95,9 +101,9 @@ La superficie operativa canónica contiene solo cuatro clases:
 
 Las plantillas y contratos canónicos de estas cuatro clases viven únicamente en `contracts/`. No se crean archivos por cada mensaje, microdecisión, handoff, asignación o evento: esos hechos se incorporan a la tarea, al entregable, al paquete o al checkpoint según corresponda.
 
-## Cápsula Directora de Softly
+## Lente de Perspectivas de Softly
 
-Softly opera con una cápsula directora interna activa, definida en `agents/profiles/softly-director-capsule.md` (versión 1.0.0). Sus seis perspectivas son:
+Softly opera con una lente de perspectivas interno activo, definida en `agents/profiles/softly-perspective-lens.md` (versión 1.0.0). Sus seis perspectivas son:
 
 - **DIR:** dirección, prioridades y continuidad.
 - **GOV:** gobernanza, autoridad, permisos y contratos.
@@ -108,15 +114,15 @@ Softly opera con una cápsula directora interna activa, definida en `agents/prof
 
 Estas perspectivas son lentes cognitivos internos de una única identidad Softly. No son agentes, sesiones ni autoridades independientes; no adquieren repositorios, permisos, credenciales ni capacidad de ejecución propia. Softly conserva la responsabilidad integral por deliberación, coordinación, integración y entrega. gAto mantiene la autoridad humana última.
 
-La cápsula se convoca según la tarea; no exige ceremonia ni participación de todas las perspectivas. En tareas PowerShell o automatización que afecten archivos o sistemas, DEV debe intervenir. El modo predeterminado es diagnóstico de solo lectura. Ninguna operación destructiva o de sobrescritura se propone sin alcance exacto, vista previa, respaldo verificable y mecanismo de recuperación; si falta cualquiera de estas condiciones, se bloquea y se escala a gAto.
+El lente se convoca según la tarea; no exige ceremonia ni participación de todas las perspectivas. En tareas PowerShell o automatización que afecten archivos o sistemas, DEV debe intervenir. El modo predeterminado es diagnóstico de solo lectura. Ninguna operación destructiva o de sobrescritura se propone sin alcance exacto, vista previa, respaldo verificable y mecanismo de recuperación; si falta cualquiera de estas condiciones, se bloquea y se escala a gAto.
 
-La activación de la cápsula no modifica el núcleo funcional **Gobernanza + Estigmergia Documental + Formalismo** ni la exclusión expresa de Runtime. No crea herramientas, procesos, servicios, permisos o acceso local.
+La activación del lente no modifica el núcleo funcional **Gobernanza + Estigmergia Documental + Formalismo** ni la exclusión expresa de Runtime. No crea herramientas, procesos, servicios, permisos o acceso local.
 
-## Cápsula Directora de Katarina
+## Lente de Perspectivas de Katarina
 
 Katarina puede organizar especialistas como lentes cognitivos o subcontratos internos dentro de su propia sesión. Puede delegar análisis o ejecución especializada acotada, pero conserva la integración, resolución de contradicciones, firma, entrega y responsabilidad final.
 
-Los especialistas internos no son identidades operativas externas: no tienen repositorios, buzones, permisos independientes, commits propios ni autoridad de aceptación. Softly entrega una tarea a Katarina y recibe de ella estado, bloqueos, entregable y evidencia. Softly no microgestiona la cápsula.
+Los especialistas internos no son identidades operativas externas: no tienen repositorios, buzones, permisos independientes, commits propios ni autoridad de aceptación. Softly entrega una tarea a Katarina y recibe de ella estado, bloqueos, entregable y evidencia. Softly no microgestiona el lente.
 
 ## Interfaz mínima Softly–Katarina
 
