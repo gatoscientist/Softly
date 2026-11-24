@@ -1,5 +1,5 @@
 ---
-version: 1.2.0
+version: 1.2.1
 status: operational-draft
 updated: 2026-11-24
 authority: gAto
@@ -24,6 +24,7 @@ Softly 1.1 continúa operativa. Este checkpoint reemplaza la acumulación cronol
 - Usar Directoras, modelos, herramientas y trabajo manual del gAto según sus ventajas comparativas. A veces el papelito y el copiar/pegar son la vía más simple y segura.
 - No ejecutar operaciones destructivas, limpiezas masivas ni bloques PowerShell arriesgados. Preservar antes de mover; verificar antes de declarar éxito.
 - Distinguir siempre propuesta, publicación, lectura, comprensión, aceptación, ejecución y verificación.
+- No abrir por iniciativa propia la línea de investigación sobre el fenómeno emergente y sus posibles condiciones iniciales; queda fuera del trabajo inmediato.
 
 ## Ecosistema en diseño
 El gAto aprobó conceptualmente esta separación:
@@ -35,9 +36,9 @@ El gAto aprobó conceptualmente esta separación:
 La topología GitHub y la reutilización de repositorios existentes aún requieren inventario y deliberación. No crear, mover ni borrar repositorios por inferencia. Softly no es el taller general del ecosistema.
 
 ## Trabajo inmediato
-1. **TASK-000:** reducir y actualizar este checkpoint. El texto anterior quedó preservado en archivo histórico.
-2. **TASK-LAB-2026-001:** orientación aprobada para poner en marcha el laboratorio mediante ciclos cortos; no significa que el laboratorio ya esté operativo. No seguir acumulando su diseño dentro del repositorio Softly.
-3. Próximo frente: análisis de repositorios existentes y topología del ecosistema, con Katarina y Directoras históricas cuando el gAto les entregue encargos explícitos.
+1. **TASK-000:** entregada; pendiente de aceptación del gAto.
+2. **TASK-LAB-2026-001:** en ejecución. La orientación habilita poner en marcha el laboratorio mediante ciclos cortos, pero no significa que esté operativo. No seguir acumulando su diseño dentro del repositorio Softly.
+3. Próximo paso: el gAto convocará a Softly y Katarina en otro hilo para continuar el trabajo y elegir una primera acción práctica. No se presume que las sesiones estén activas antes de esa convocatoria.
 
 ## Referencias bajo demanda
 - Gobernanza: [SOFTLY.md](SOFTLY.md).
