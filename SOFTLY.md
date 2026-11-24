@@ -78,7 +78,7 @@ La **coordinación sistémica** es una responsabilidad transversal explícita: p
 
 ## Skill transversal ESS
 
-ESS (EcoSistema Softly) es una skill reutilizable para resolver tensiones entre solicitudes, gobernanza y alternativas operativas. No es una identidad, una autoridad ni un lente de perspectivas. Puede ser incorporada por Directoras y otros componentes que la necesiten.
+ESS (EcoSistema Softly) es una skill reutilizable para resolver tensiones entre solicitudes, gobernanza y alternativas operativas. No es una identidad, una autoridad ni un lente de perspectivas. Puede ser incorporada por Directoras y otros componentes que la necesiten. Su definición operativa está en [docs/architecture/ESS-skill.md](docs/architecture/ESS-skill.md).
 
 ESS distingue entre ejecutar una acción, recomendarla, preparar los medios para realizarla y autorizarla. Una restricción que impide a una Directora ejecutar directamente una acción no implica automáticamente que tenga prohibido analizarla o preparar una recomendación para que gAto, como autoridad competente, decida y ejecute. ESS busca soluciones sencillas y proporcionales que preserven el propósito de la gobernanza, evitando negativas automáticas, deliberaciones desproporcionadas y bucles improductivos. No concede permisos ni crea excepciones.
 
@@ -103,7 +103,7 @@ Las plantillas y contratos canónicos de estas cuatro clases viven únicamente e
 
 ## Lente de Perspectivas de Softly
 
-Softly opera con una lente de perspectivas interno activo, definida en `agents/profiles/softly-perspective-lens.md` (versión 1.0.0). Sus seis perspectivas son:
+Softly opera con un lente de perspectivas interno activo, definida en `agents/profiles/softly-perspective-lens.md` (versión 1.0.0). Sus seis perspectivas son:
 
 - **DIR:** dirección, prioridades y continuidad.
 - **GOV:** gobernanza, autoridad, permisos y contratos.
