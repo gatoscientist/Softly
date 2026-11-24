@@ -1029,3 +1029,17 @@ La solicitud de eliminar repositorios y cortar enlaces fue objeto de inventario;
 - La siguiente instancia debe partir de esta orientación, sin volver a pedir al gAto que repita lo aquí registrado y sin convertir las ideas exploratorias en mandatos.
 
 **Persistencia:** este cierre se añade únicamente a `CHECKPOINT.md` para conservar la continuidad de este hilo.
+
+
+## Cierre de hilo — continuidad aparente y espacio contextual efectivo (2026-11-23)
+
+**Origen:** conversación directa con gAto.  
+**Estado:** aclaración conceptual; sin decisión normativa ni implementación autorizada.
+
+- gAto precisó que el problema no debe describirse simplemente como «demasiado contexto». La memoria/contexto presentado a la instancia puede aparentar una continuidad que no existe en términos efectivos: hay información almacenada o disponible, pero el modelo no dispone del espacio necesario para mantenerla toda presente y atenderla durante el razonamiento.
+- La distinción relevante es entre **información conservada o disponible** y **contexto efectivamente atendido**. La primera no garantiza la segunda.
+- Por tanto, describir el problema como exceso de contexto sin más reproduce una interpretación incorrecta. La continuidad puede ser «de mentira» cuando la representación documental promete una disponibilidad que la instancia no puede sostener operacionalmente.
+- Esta aclaración continúa el problema ya identificado de carga contextual del CHECKPOINT en Softly 1.1. No es un descubrimiento nuevo ni autoriza por sí sola una solución, una arquitectura de memoria o cambios documentales adicionales.
+- En la conversación se cerró el hilo a petición del gAto. No se creó tarea ni se modificó SOFTLY.md, contratos, arquitectura o código.
+
+**Persistencia:** añadido únicamente a `CHECKPOINT.md` para conservar la aclaración y la continuidad conversacional.
