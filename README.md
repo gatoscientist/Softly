@@ -22,13 +22,13 @@ No cargar expedientes históricos ni investigación por rutina.
 
 ## Núcleo
 
-**Prompting + Contratos + GitHub.** Runtime está excluido y fuera de norma.
+**Fundamentos:** Gobernanza + Estigmergia Documental + Formalismo. **Medios operativos:** Prompting, contratos, GitHub, código y cualquier otro medio adecuado al trabajo. Esta enumeración no es exhaustiva ni limita el universo de herramientas. Runtime continúa excluido de la arquitectura Softly 1.1 y fuera de norma.
 
 - Tres planos lógicos: Definición, Coordinación y Ejecución.
 - Tres dimensiones: Coordinación propia, Coordinación entre pares y Orquestación.
 - Coordinación sistémica: responsabilidad transversal explícita, no cuarta dimensión.
 - Tarea como unidad canónica; GitHub como superficie de señales estigmérgicas.
-- Lente de Perspectivas: organización interna propia de cada Directora. ESS es una skill transversal reutilizable, no una identidad ni un lente.
+- Lente de Perspectivas: organización interna propia de cada Directora. ESS es una skill transversal reutilizable para resolver tensiones de gobernanza, no una identidad ni un lente.
 
 ## Cuatro clases de artefactos operativos
 
