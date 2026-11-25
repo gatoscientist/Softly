@@ -1,7 +1,7 @@
 ---
-version: 1.2.1
+version: 1.2.2
 status: operational-draft
-updated: 2026-11-24
+updated: 2026-11-25
 authority: gAto
 ---
 
@@ -22,6 +22,8 @@ Softly 1.1 continúa operativa. Este checkpoint reemplaza la acumulación cronol
 - Investigación y construcción pueden avanzar en paralelo. No limitar el laboratorio a software ni exigir que todo resultado sea un producto comercial.
 - No fijar límites de ambición según las capacidades actuales; formalizar compromisos concretos y mantener abierta la expansión.
 - Usar Directoras, modelos, herramientas y trabajo manual del gAto según sus ventajas comparativas. A veces el papelito y el copiar/pegar son la vía más simple y segura.
+- ESS se entiende como un EcosistemaSoftly y una interfaz humano-máquina. La comunicación debe conservar significado, gobernanza, contexto y continuidad más allá del modelo que actúe como sustrato.
+- El gAto afirma que la estructura de comunicación actualmente disponible ya trasciende la dependencia de un modelo particular. Queda pendiente conocer la demostración y los artefactos que presentará.
 - No ejecutar operaciones destructivas, limpiezas masivas ni bloques PowerShell arriesgados. Preservar antes de mover; verificar antes de declarar éxito.
 - Distinguir siempre propuesta, publicación, lectura, comprensión, aceptación, ejecución y verificación.
 - No abrir por iniciativa propia la línea de investigación sobre el fenómeno emergente y sus posibles condiciones iniciales; queda fuera del trabajo inmediato.
