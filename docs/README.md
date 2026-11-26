@@ -6,6 +6,7 @@ Esta área reúne principios y documentación transversal del laboratorio. No co
 
 - [Modelo operativo](operating-model.md): responsabilidades y forma de trabajo.
 - [Método de investigación](research-method.md): evidencia, fuentes y síntesis.
+- [Protocolo universal de operación de consola](console-operation-protocol.md): continuidad entre bloques, informes persistentes, trazabilidad y registro Git controlado. Su referencia normativa en SOFTLY.md está pendiente de incorporación por el gAto.
 - [Arquitectura](architecture/README.md): modelos de agentes, coordinación y conocimiento.
 - [Gobernanza](governance/README.md): identidad de la dirección humana y protocolo de comunicación.
 - [Seguridad](security/threat-model.md): amenazas y controles a considerar.
