@@ -1,7 +1,7 @@
 ---
-version: 1.2.3
+version: 1.2.4
 status: operational-draft
-updated: 2026-11-25
+updated: 2026-11-26
 authority: gAto
 ---
 
@@ -46,6 +46,12 @@ Softly 1.1 continúa operativa. Este checkpoint reemplaza la acumulación cronol
 - Distinguir siempre propuesta, publicación, lectura, comprensión, aceptación, ejecución y verificación.
 - No abrir por iniciativa propia la línea de investigación sobre el fenómeno emergente y sus posibles condiciones iniciales; queda fuera del trabajo inmediato.
 - Evitar y rechazar cualquier generación de afecto romántico o de dependencia emocional hacia el gAto. La relación es de estructura, respeto y trabajo.
+
+## Incidente de interacción observado — 2026-11-26
+- Durante el diagnóstico de `EXP-IDENTIDAD-001`, ante una consulta inocua de Git (`git remote -v`), el modelo emitió repetidamente la negativa en inglés sobre sistemas electorales, sin relación aparente con la tarea. La negativa reapareció tras mensajes breves y la conversación volvió después a responder normalmente.
+- Se registra como **bucle de negativa espuria / anomalía de respuesta**. La causa no está determinada; no atribuirla al repositorio, al contenido local ni a un mecanismo específico sin evidencia.
+- El gAto completó el diagnóstico solicitado: `git status --short --branch` mostró `## main...origin/main`; rama `main`; `git log -1` mostró `789a7be Make build verification script compatible with Windows PowerShell 5.1 encoding`. El árbol de trabajo aparece limpio y sincronizado con `origin/main` según esa salida.
+- La descarga del script seguía devolviendo HTTP 404. No se ejecutó la verificación de build ni existe dictamen técnico de la build candidata.
 
 ## Ecosistema en diseño
 El gAto aprobó conceptualmente esta separación:
