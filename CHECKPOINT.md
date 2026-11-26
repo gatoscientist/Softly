@@ -67,10 +67,19 @@ La topología GitHub y la reutilización de repositorios existentes aún requier
 2. **TASK-LAB-2026-001:** en ejecución. La orientación habilita poner en marcha el laboratorio mediante ciclos cortos, pero no significa que esté operativo. No seguir acumulando su diseño dentro del repositorio Softly.
 3. Próximo paso: el gAto convocará a Softly y Katarina en otro hilo para continuar el trabajo y elegir una primera acción práctica. No se presume que las sesiones estén activas antes de esa convocatoria.
 
+## Protocolo de operación de consola — 2026-11-26
+- Se creó [Protocolo universal de operación de consola](docs/console-operation-protocol.md), versión 1.0.0, como documento independiente.
+- Se incorporó al índice de documentación ([docs/README.md](docs/README.md)) y al catálogo de agentes ([agents/README.md)) para facilitar su descubrimiento por Softly y agentes.
+- El protocolo establece preflight documental, prevención de tareas repetidas, informes Markdown por ejecución, filtrado de información sensible, salida breve de consola, commit local limitado al informe y ausencia de publicación remota automática.
+- Commits de publicación documental: protocolo `665ac445af3750266c5bf7fc2c3b5fa184994e88`; índice `a9ae9739c0a3e6b6a55d5f4659284f9057484151`; catálogo de agentes `e5a8fec960674f75e983a4e55a43b294bd1bcd82`.
+- **Pendiente:** el gAto debe decidir e incorporar la referencia de consulta en `SOFTLY.md`. Hasta entonces, el protocolo está publicado y es descubrible desde documentación y catálogo de agentes, pero su activación normativa universal no debe darse por formalizada.
+- No se modificó `SOFTLY.md`.
+
 ## Referencias bajo demanda
 - Gobernanza: [SOFTLY.md](SOFTLY.md).
 - Contratos canónicos: [contracts/](contracts/).
 - Método de investigación: [docs/research-method.md](docs/research-method.md).
+- Protocolo universal de consola: [docs/console-operation-protocol.md](docs/console-operation-protocol.md).
 - Mecanismo de trabajo propuesto: [MECHANISM-OF-WORK-001](research/laboratory/MECHANISM-OF-WORK-001.md).
 - Inventario y decisiones históricas: [checkpoint completo anterior](../archive/CHECKPOINT-1.1-2026-11-24.full.md).
 
