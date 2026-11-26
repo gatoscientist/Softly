@@ -18,6 +18,11 @@ Propuesto → Diseñado → Prototipado → Probado → Validado → Operativo.
 
 El estado requiere evidencia. Un prompt escrito no equivale a un agente funcional.
 
+## Protocolo de operación de consola
+
+Todo agente que prepare, solicite, ejecute o interprete operaciones de consola debe consultar el [Protocolo universal de operación de consola](../docs/console-operation-protocol.md) antes de preparar o ejecutar el primer bloque de una tarea, y volver a consultarlo si cambian el repositorio, el entorno o el nivel de riesgo.
+
+El protocolo define la consulta previa de checkpoints, hallazgos e informes anteriores; la generación de evidencia Markdown; los límites del registro Git; y la continuidad entre ejecuciones. Esta referencia en el catálogo facilita su descubrimiento por agentes, pero la activación normativa universal sigue pendiente de la referencia correspondiente en SOFTLY.md, que solo el gAto puede modificar.
 
 ## Modelo reutilizable e incorporación a proyectos
 
@@ -32,12 +37,6 @@ No mezclar la definición maestra con el contexto de un proyecto. La memoria y l
 - [agent-generation-mold.v0.1.old.md](templates/agent-generation-mold.v0.1.old.md): copia íntegra de la versión anterior del molde, conservada deliberadamente como respaldo histórico.
 
 El archivo `.old` es un snapshot histórico, no una plantilla operativa. La fuente canónica vigente sigue siendo [agent-generation-mold.md](templates/agent-generation-mold.md). Se aplica el criterio L-01 de Laboratorio de Agentes para distinguir preservación histórica y fuente canónica.
-
-
-## Taxonomías y coordinación
-
-El registro profesional inicial está en [schemas/agent-taxonomy-registry.json](../schemas/agent-taxonomy-registry.json) y su contrato en [agent-taxonomy.schema.json](../schemas/agent-taxonomy.schema.json). La no-herencia por defecto y la derivación entre pares forman parte del molde vigente. Las definiciones disponibles en Active Standby no representan procesos ejecutándose.
-
 
 ## Taxonomías y coordinación
 
