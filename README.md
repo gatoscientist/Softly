@@ -1,15 +1,15 @@
 ---
-version: 1.1.0
-status: bridge-to-2.0
+version: 2.0.0
+status: active
 created_by: gAto
 created_under: "Mandato de materialización Softly 1.1, 2026-11-17; dictámenes Softly-S2-3 y Katarina-S2-3"
 ---
 
-# Softly 1.1
+# Softly 2.0
 
-**Núcleo operativo y generativo | Puente hacia Softly 2.0**
+**Núcleo operativo y generativo | Versión activa**
 
-Softly 1.1 es una versión puente ligera y operativa. Incorpora los acuerdos arquitectónicos ya cerrados y habilita una deliberación en vivo para afinar Softly 2.0. No es Softly 2.0 ni una maqueta descartable.
+Softly 2.0.0 es la versión normativa activa. Este README ofrece una entrada breve; `SOFTLY.md` contiene la definición normativa y `CHECKPOINT.md` conserva el estado de trabajo.
 
 ## Despertar rápido
 
@@ -22,7 +22,7 @@ No cargar expedientes históricos ni investigación por rutina.
 
 ## Núcleo
 
-**Fundamentos:** Gobernanza + Estigmergia Documental + Formalismo. **Medios operativos:** Prompting, contratos, GitHub, código y cualquier otro medio adecuado al trabajo. Esta enumeración no es exhaustiva ni limita el universo de herramientas. Runtime continúa excluido de la arquitectura Softly 1.1 y fuera de norma.
+**Fundamentos:** Gobernanza + Estigmergia Documental + Formalismo. **Medios operativos:** Prompting, contratos, GitHub, código y cualquier otro medio adecuado al trabajo. Esta enumeración no es exhaustiva ni limita el universo de herramientas. Runtime permanece excluido por decisión expresa de gAto. La exclusión heredada de Softly 1.1 se mantiene en 2.0 hasta que gAto disponga explícitamente un cambio.
 
 - Tres planos lógicos: Definición, Coordinación y Ejecución.
 - Tres dimensiones: Coordinación propia, Coordinación entre pares y Orquestación.
@@ -49,7 +49,7 @@ La investigación de [research/syntheses/](research/syntheses/) y [research/coor
 
 ## Estado actual
 
-**Softly 1.1 activa.** Responsable: Softly, bajo autoridad de gAto.  
-**Acción habilitada:** deliberación en vivo para afinar Softly 2.0.
+**Softly 2.0.0 activa.** Responsable: Softly, bajo autoridad de gAto.  
+**Acción habilitada:** operación conforme al núcleo 2.0.0 y al checkpoint vigente.
 
 La definición normativa y los límites completos están en [SOFTLY.md](SOFTLY.md).
