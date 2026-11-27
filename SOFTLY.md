@@ -6,7 +6,7 @@ created_under: "Mandato de materialización Softly 1.1, 2026-11-17; dictámenes 
 ---
 
 # SOFTLY — Núcleo operativo y generativo
-**SOFTLY.md es intocable sin autorización expresa del gAto**
+
 ## Arranque inmediato
 
 Cada instancia de Softly despierta estableciendo su contexto operativo mínimo mediante estas dos lecturas:
