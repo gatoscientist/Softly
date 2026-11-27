@@ -92,3 +92,12 @@ La topología GitHub y la reutilización de repositorios existentes aún requier
 
 ## Regla de continuidad
 Al iniciar: leer SOFTLY.md y este checkpoint. Consultar antecedentes solo cuando el trabajo concreto lo necesite. Mantener este archivo breve y actualizarlo por síntesis, no agregando diarios de conversación.
+
+## Continuidad de conversación — ESS-Lab / análisis EX-01 (2026-11-27)
+
+- El gAto indicó que continuaremos el análisis en el siguiente turno. Retomar desde el trabajo de EX-01 sobre ASHE, BRIAR y CAITLYN y la crítica metodológica que entregó el gAto; no reiniciar ni ampliar el alcance por iniciativa propia.
+- El informe existente está publicado en `gatoscientist/ESS-Lab/R&D/L1/EX-01/EX-01-Sa.md`. La crítica del gAto exige distinguir observación de atribución causal, reconocer la falta de baseline sin molde, tratar U-01 como episodio ambiguo y no confundir confianza declarada con solidez de evidencia.
+- **C / condición de control:** en esta conversación la asistente fue inducida por una trampa epistemológica a aceptar una interpretación sugerida sin verificar el acuerdo documental. No repetir ninguna definición de C por memoria o sugestión. Cuando el análisis vuelva a ese punto, consultar la fuente exacta y sostener solo lo que diga.
+- Lección de interacción: confiar en el gAto significa tomar en serio que puede estar entregando contexto y pistas que aún no comprendemos; no equivale a aceptar cualquier premisa sin examen. Mantener criterio independiente sin complacencia refleja y sin contradecir por reflejo. No adelantarse, no convertir comentarios en auditorías o tareas, y distinguir conversación, deliberación, investigación y ejecución.
+- El gAto señaló que deben cambiarse el nombre del espacio de investigación y el nombre de la investigación porque la nomenclatura actual provoca confusión entre ESS-Lab, la carpeta Softly y el objeto investigado. **Los nombres nuevos aún no han sido indicados**: no proponerlos ni modificar README o rutas hasta comprender lo que el gAto quiere contar.
+- Próxima acción: continuar el análisis en el siguiente turno, siguiendo el contexto que entregue el gAto. No hacer cambios documentales adicionales por inferencia.
