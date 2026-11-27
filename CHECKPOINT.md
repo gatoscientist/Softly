@@ -72,7 +72,7 @@ La topología GitHub y la reutilización de repositorios existentes aún requier
 - Se incorporó al índice de documentación ([docs/README.md](docs/README.md)) y al catálogo de agentes ([agents/README.md](agents/README.md)) para facilitar su descubrimiento por Softly y agentes.
 - El protocolo establece preflight documental, prevención de tareas repetidas, informes Markdown por ejecución, filtrado de información sensible, salida breve de consola, commit local limitado al informe y ausencia de publicación remota automática.
 - Commits de publicación documental: protocolo `665ac445af3750266c5bf7fc2c3b5fa184994e88`; índice `a9ae9739c0a3e6b6a55d5f4659284f9057484151`; catálogo de agentes `e5a8fec960674f75e983a4e55a43b294bd1bcd82`.
-- La referencia normativa al protocolo ya está incorporada en la versión vigente de `SOFTLY.md` recuperada desde GitHub. El núcleo ordena consultarlo antes del primer bloque de cada tarea.
+- La referencia normativa al protocolo está incorporada en `SOFTLY.md` § «Protocolo universal de operación de consola». La obligatoriedad deriva del núcleo; el protocolo desarrolla el procedimiento y no se autoactiva.
 - No se modificó `SOFTLY.md` durante esta sesión.
 
 ## Corte de continuidad — 2026-11-26
@@ -113,3 +113,12 @@ Al iniciar: leer SOFTLY.md y este checkpoint. Consultar antecedentes solo cuando
 - La cápsula investigativa `ESS-ARCHIVISTICA` fue publicada en el repositorio separado `gatoscientist/gAto`, commit `d828ad61157e6a4765a68824c886adf578d0a728`. Es instrumental de investigación; no modifica el núcleo Softly ni sustituye los protocolos o contratos de este repositorio.
 - El trabajo inmediato que se retoma es `EXP-IDENTIDAD-001`: investigación de procedencia de las seis copias equivalentes de STARFALL, solo lectura. Su estado permanece **BLOQUEADO / SIN DICTAMEN DE BUILD**; no se ha habilitado EXP-C1.
 - No se modificó `SOFTLY.md`, contratos, permisos ni arquitectura. Los asuntos de versión y Runtime que el gAto dejó en pausa permanecen intactos.
+
+
+## Reconciliación documental — 2026-11-27
+
+- `SOFTLY.md` declara Softly 2.0.0 activa. README y lente de perspectivas se alinean con esa versión; las menciones a 1.1 se conservan solo como procedencia histórica de decisiones aún vigentes.
+- Runtime permanece excluido por decisión expresa de gAto. Esta reconciliación no modifica ni interpreta una autorización para incorporarlo.
+- El protocolo de consola está incorporado por referencia normativa en `SOFTLY.md`. Su frontmatter y cierre se alinean con ese estado. El protocolo no concede permisos ni se autoactiva.
+- Softly ejerce revisión y aceptación técnica de entregables dentro de su responsabilidad. La aceptación final humana de gAto se mantiene para decisiones estratégicas, cambios de gobierno y asuntos expresamente reservados.
+- Las entradas históricas anteriores de este checkpoint describen el estado de trabajo en la fecha en que fueron escritas; no deben leerse como estado normativo vigente cuando contradigan esta reconciliación y el núcleo actual.
