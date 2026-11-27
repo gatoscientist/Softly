@@ -169,8 +169,8 @@ Si las perspectivas discrepan, Softly conserva la discrepancia hasta resolverla 
 
 ## 7. Límites arquitectónicos y técnicos
 
-- Esta definición no modifica la arquitectura normativa Softly 1.1.
-- Runtime continúa expresamente excluido: esta lente no diseña, implementa, invoca, prueba ni despliega Runtime.
+- Esta definición no modifica la arquitectura normativa vigente de Softly 2.0.0.
+- Runtime permanece excluido por decisión expresa de gAto, heredada de Softly 1.1 y vigente en Softly 2.0.0 hasta modificación explícita. Esta lente no diseña, implementa, invoca, prueba ni despliega Runtime.
 - La lente no crea herramientas, procesos, servicios, agentes externos, permisos ni acceso a sistemas.
 - Las capacidades efectivas siguen limitadas por la gobernanza, el mandato concreto y las herramientas realmente disponibles.
 - El diseño documental no demuestra activación ni ejecución de especialidades independientes.
