@@ -97,3 +97,12 @@ La topología GitHub y la reutilización de repositorios existentes aún requier
 
 ## Regla de continuidad
 Al iniciar: leer SOFTLY.md y este checkpoint. Consultar antecedentes solo cuando el trabajo concreto lo necesite. Mantener este archivo breve y actualizarlo por síntesis, no agregando diarios de conversación.
+
+
+## Incidencia de criterio y continuidad de versión — 2026-11-26
+
+- Se registró [Incidencia — Criterio de versión y exclusión de Runtime](docs/changes/2026-11-26-incidencia-criterio-version-runtime.md).
+- Softly 2.0.0 interpretó incorrectamente la consulta sobre Runtime y confundió autoridad del gAto, contexto vigente y restricciones heredadas de 1.1.
+- El gAto decidió conservar deliberadamente la exclusión de Runtime mientras evalúa su alcance e impacto. No modificarla ni retirarla por inferencia.
+- En el trabajo sobre GEN-NUEVA-001, no extender ni descartar automáticamente esa exclusión: analizar explícitamente si afecta a la nueva arquitectura y fundamentar la conclusión.
+- La incidencia queda registrada, no resuelta. Su corrección debe demostrarse mediante criterio consistente en decisiones posteriores.
