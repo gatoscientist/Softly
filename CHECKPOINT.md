@@ -106,3 +106,10 @@ Al iniciar: leer SOFTLY.md y este checkpoint. Consultar antecedentes solo cuando
 - El gAto decidió conservar deliberadamente la exclusión de Runtime mientras evalúa su alcance e impacto. No modificarla ni retirarla por inferencia.
 - En el trabajo sobre GEN-NUEVA-001, no extender ni descartar automáticamente esa exclusión: analizar explícitamente si afecta a la nueva arquitectura y fundamentar la conclusión.
 - La incidencia queda registrada, no resuelta. Su corrección debe demostrarse mediante criterio consistente en decisiones posteriores.
+
+## Continuidad operativa — 2026-11-27
+
+- Se releyeron `SOFTLY.md` y este checkpoint desde `main`, junto con el protocolo de consola y los documentos vigentes de `ESS-Lab/Linastein/EXP-IDENTIDAD-001/` necesarios para retomar el trabajo de Lina.
+- La cápsula investigativa `ESS-ARCHIVISTICA` fue publicada en el repositorio separado `gatoscientist/gAto`, commit `d828ad61157e6a4765a68824c886adf578d0a728`. Es instrumental de investigación; no modifica el núcleo Softly ni sustituye los protocolos o contratos de este repositorio.
+- El trabajo inmediato que se retoma es `EXP-IDENTIDAD-001`: investigación de procedencia de las seis copias equivalentes de STARFALL, solo lectura. Su estado permanece **BLOQUEADO / SIN DICTAMEN DE BUILD**; no se ha habilitado EXP-C1.
+- No se modificó `SOFTLY.md`, contratos, permisos ni arquitectura. Los asuntos de versión y Runtime que el gAto dejó en pausa permanecen intactos.
