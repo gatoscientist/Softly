@@ -1,7 +1,7 @@
 ---
-version: 1.2.4
+version: 1.2.5
 status: operational-draft
-updated: 2026-11-26
+updated: 2026-11-27
 authority: gAto
 ---
 
@@ -66,6 +66,13 @@ La topología GitHub y la reutilización de repositorios existentes aún requier
 1. **TASK-000:** entregada; pendiente de aceptación del gAto.
 2. **TASK-LAB-2026-001:** en ejecución. La orientación habilita poner en marcha el laboratorio mediante ciclos cortos, pero no significa que esté operativo. No seguir acumulando su diseño dentro del repositorio Softly.
 3. Próximo paso: el gAto convocará a Softly y Katarina en otro hilo para continuar el trabajo y elegir una primera acción práctica. No se presume que las sesiones estén activas antes de esa convocatoria.
+
+## ESS-Lab — Linastein / Lina-M (2026-11-27)
+- Se completó y publicó la síntesis consensuada de Softly y Katarina: [Lina-M-ParaelgAto.md](https://github.com/gatoscientist/ESS-Lab/blob/main/Linastein/Lina-M-ParaelgAto.md). Es un resultado de deliberación y diseño, pendiente de decisión del gAto; no autoriza construcción ni ejecución experimental.
+- La respuesta de Katarina quedó publicada en [Lina-M1R-Katarina.md](https://github.com/gatoscientist/ESS-Lab/blob/main/Linastein/Lina-M1R-Katarina.md), commit informado por el gAto: `ccb0aa4`.
+- La síntesis conserva dos moldes experimentales candidatos: A, Dirección Integrada; B, Entidad Compositora de Capacidades. Considera las condiciones C0 y C como controles, además de A y B, con comparación simétrica y casos inéditos.
+- No hay ganador declarado ni autorización para construir, ejecutar experimentos o modificar Softly, Katarina, STARFALL o Lina histórica. La decisión corresponde al gAto.
+- Próximo paso: esperar las instrucciones que el gAto entregará en el siguiente hilo. No reabrir la deliberación ni iniciar trabajo por inferencia.
 
 ## Protocolo de operación de consola — 2026-11-26
 - Se creó [Protocolo universal de operación de consola](docs/console-operation-protocol.md), versión 1.0.0, como documento independiente.
