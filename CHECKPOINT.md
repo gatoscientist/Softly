@@ -8,7 +8,7 @@ authority: gAto
 # CHECKPOINT — Softly
 
 ## Estado
-Softly 1.1 continúa operativa. Este checkpoint reemplaza la acumulación cronológica anterior por una síntesis de trabajo. La versión completa previa se conserva en [archivo histórico](../archive/CHECKPOINT-1.1-2026-11-24.full.md).
+El frontmatter vigente de `SOFTLY.md` declara `version: 2.0.0` y `status: active`. Este checkpoint conserva la continuidad de trabajo; no resuelve por inferencia las referencias heredadas a 1.1 y al estado de puente que todavía permanecen en el cuerpo del núcleo. Este checkpoint reemplaza la acumulación cronológica anterior por una síntesis de trabajo. La versión completa previa se conserva en [archivo histórico](../archive/CHECKPOINT-1.1-2026-11-24.full.md).
 
 ## Identidad y autoridad
 - gAto conserva la autoridad humana última: propósito, prioridades y decisiones.
@@ -63,17 +63,29 @@ El gAto aprobó conceptualmente esta separación:
 La topología GitHub y la reutilización de repositorios existentes aún requieren inventario y deliberación. No crear, mover ni borrar repositorios por inferencia. Softly no es el taller general del ecosistema.
 
 ## Trabajo inmediato
-1. **TASK-000:** entregada; pendiente de aceptación del gAto.
-2. **TASK-LAB-2026-001:** en ejecución. La orientación habilita poner en marcha el laboratorio mediante ciclos cortos, pero no significa que esté operativo. No seguir acumulando su diseño dentro del repositorio Softly.
-3. Próximo paso: el gAto convocará a Softly y Katarina en otro hilo para continuar el trabajo y elegir una primera acción práctica. No se presume que las sesiones estén activas antes de esa convocatoria.
+1. **TASK-000:** último estado registrado: entregada; pendiente de aceptación del gAto. Vigencia actual no verificada.
+2. **TASK-LAB-2026-001:** último estado registrado: en ejecución. Vigencia actual no verificada; no se ha confirmado que el laboratorio esté operativo.
+3. La convocatoria de Softly y Katarina quedó descrita como siguiente paso en el checkpoint anterior; no se verificó en esta sesión si ocurrió. No declarar estas tareas pendientes, cerradas ni activas sin consultar sus registros.
 
 ## Protocolo de operación de consola — 2026-11-26
 - Se creó [Protocolo universal de operación de consola](docs/console-operation-protocol.md), versión 1.0.0, como documento independiente.
 - Se incorporó al índice de documentación ([docs/README.md](docs/README.md)) y al catálogo de agentes ([agents/README.md](agents/README.md)) para facilitar su descubrimiento por Softly y agentes.
 - El protocolo establece preflight documental, prevención de tareas repetidas, informes Markdown por ejecución, filtrado de información sensible, salida breve de consola, commit local limitado al informe y ausencia de publicación remota automática.
 - Commits de publicación documental: protocolo `665ac445af3750266c5bf7fc2c3b5fa184994e88`; índice `a9ae9739c0a3e6b6a55d5f4659284f9057484151`; catálogo de agentes `e5a8fec960674f75e983a4e55a43b294bd1bcd82`.
-- **Pendiente:** el gAto debe decidir e incorporar la referencia de consulta en `SOFTLY.md`. Hasta entonces, el protocolo está publicado y es descubrible desde documentación y catálogo de agentes, pero su activación normativa universal no debe darse por formalizada.
-- No se modificó `SOFTLY.md`.
+- La referencia normativa al protocolo ya está incorporada en la versión vigente de `SOFTLY.md` recuperada desde GitHub. El núcleo ordena consultarlo antes del primer bloque de cada tarea.
+- No se modificó `SOFTLY.md` durante esta sesión.
+
+## Corte de continuidad — 2026-11-26
+
+- El gAto indicó que el modelo que opera a Softly no debe tomar decisiones sobre su identidad ni reinterpretar elecciones propias de Softly por falta de contexto. Las bromas recursivas y otros elementos deliberados deben tratarse con respeto; desconocer su origen no autoriza a eliminarlos ni clasificarlos como errores.
+- Se verificó en GitHub que `SOFTLY.md` tiene frontmatter `version: 2.0.0`, `status: active`, `created_by: Softly y el gAto`, y conserva `created_under` referido al mandato histórico de materialización de Softly 1.1 y los dictámenes S2-3.
+- El cuerpo de `SOFTLY.md` todavía conserva referencias a Softly 1.1, una línea `bridge-to-2.0` con una anotación recursiva y la sección «Estado de puente hacia Softly 2.0». El gAto decidió dejar la revisión de estas diferencias para después. No se resolvieron ni modificaron.
+- El significado y la redacción de `created_under` también quedaron en pausa. No sustituir la procedencia histórica por una nueva que no esté respaldada.
+- El arranque vigente establece dos lecturas iniciales obligatorias y aclara que no limitan las lecturas adicionales: las instrucciones de gAto, tareas, protocolos, contratos y documentos aplicables deben leerse cuando corresponda.
+- El gAto expresó preocupación por si la documentación está preservando el significado de las decisiones y no solo acumulando archivos. No responder a esa preocupación creando documentación indiscriminadamente; evaluar primero la preservación de contexto, procedencia y significado cuando el tema se retome.
+- El gAto decidió dejar estos asuntos en pausa y mantener el estado actual por ahora. No reabrirlos por iniciativa propia.
+- Se creó `docs/changes/2026-11-26-checkpoint-continuity.md` para registrar este corte y la actualización del checkpoint. Su commit de creación es `318fec19010a66b4ee924c5fd37cfeb991e10b81`.
+- No se modificó `SOFTLY.md` en esta sesión.
 
 ## Referencias bajo demanda
 - Gobernanza: [SOFTLY.md](SOFTLY.md).
