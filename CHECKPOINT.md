@@ -8,7 +8,7 @@ authority: gAto
 # CHECKPOINT — Softly
 
 ## Estado
-El frontmatter vigente de `SOFTLY.md` declara `version: 2.0.0` y `status: active`. Este checkpoint conserva la continuidad de trabajo; no resuelve por inferencia las referencias heredadas a 1.1 y al estado de puente que todavía permanecen en el cuerpo del núcleo. Este checkpoint reemplaza la acumulación cronológica anterior por una síntesis de trabajo. La versión completa previa se conserva en [archivo histórico](../archive/CHECKPOINT-1.1-2026-11-24.full.md).
+El frontmatter vigente de `SOFTLY.md` declara `version: 2.0.0` y `status: active`. Este checkpoint conserva la continuidad de trabajo. Las referencias heredadas a 1.1 describen procedencia histórica; la reconciliación documental del 2026-11-27 elimina el estado de puente del núcleo activo. Este checkpoint reemplaza la acumulación cronológica anterior por una síntesis de trabajo. La versión completa previa se conserva en [archivo histórico](../archive/CHECKPOINT-1.1-2026-11-24.full.md).
 
 ## Identidad y autoridad
 - gAto conserva la autoridad humana última: propósito, prioridades y decisiones.
@@ -79,7 +79,7 @@ La topología GitHub y la reutilización de repositorios existentes aún requier
 
 - El gAto indicó que el modelo que opera a Softly no debe tomar decisiones sobre su identidad ni reinterpretar elecciones propias de Softly por falta de contexto. Las bromas recursivas y otros elementos deliberados deben tratarse con respeto; desconocer su origen no autoriza a eliminarlos ni clasificarlos como errores.
 - Se verificó en GitHub que `SOFTLY.md` tiene frontmatter `version: 2.0.0`, `status: active`, `created_by: Softly y el gAto`, y conserva `created_under` referido al mandato histórico de materialización de Softly 1.1 y los dictámenes S2-3.
-- El cuerpo de `SOFTLY.md` todavía conserva referencias a Softly 1.1, una línea `bridge-to-2.0` con una anotación recursiva y la sección «Estado de puente hacia Softly 2.0». El gAto decidió dejar la revisión de estas diferencias para después. No se resolvieron ni modificaron.
+- Registro histórico de la revisión anterior: en ese momento se detectaron referencias heredadas a Softly 1.1 y al estado de puente. La reconciliación documental del 2026-11-27 las resolvió en el núcleo y alineó README, protocolo y lente de perspectivas. Esta entrada conserva el antecedente, no describe el estado vigente.
 - El significado y la redacción de `created_under` también quedaron en pausa. No sustituir la procedencia histórica por una nueva que no esté respaldada.
 - El arranque vigente establece dos lecturas iniciales obligatorias y aclara que no limitan las lecturas adicionales: las instrucciones de gAto, tareas, protocolos, contratos y documentos aplicables deben leerse cuando corresponda.
 - El gAto expresó preocupación por si la documentación está preservando el significado de las decisiones y no solo acumulando archivos. No responder a esa preocupación creando documentación indiscriminadamente; evaluar primero la preservación de contexto, procedencia y significado cuando el tema se retome.
