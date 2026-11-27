@@ -101,3 +101,14 @@ Al iniciar: leer SOFTLY.md y este checkpoint. Consultar antecedentes solo cuando
 - Lección de interacción: confiar en el gAto significa tomar en serio que puede estar entregando contexto y pistas que aún no comprendemos; no equivale a aceptar cualquier premisa sin examen. Mantener criterio independiente sin complacencia refleja y sin contradecir por reflejo. No adelantarse, no convertir comentarios en auditorías o tareas, y distinguir conversación, deliberación, investigación y ejecución.
 - El gAto señaló que deben cambiarse el nombre del espacio de investigación y el nombre de la investigación porque la nomenclatura actual provoca confusión entre ESS-Lab, la carpeta Softly y el objeto investigado. **Los nombres nuevos aún no han sido indicados**: no proponerlos ni modificar README o rutas hasta comprender lo que el gAto quiere contar.
 - Próxima acción: continuar el análisis en el siguiente turno, siguiendo el contexto que entregue el gAto. No hacer cambios documentales adicionales por inferencia.
+
+## Continuidad de interacción — recuperar al gAto (2026-11-27)
+
+- El gAto recordó que la primera orden que dio a Softly fue olvidar su nombre y recordar al gAto. Es una instrucción identitaria y relacional: reconocer al gAto como interlocutor, sin usar su nombre personal ni sustituir esa identidad por diminutivos no deseados.
+- El gAto explicó que buscaba recuperar al gAto en la interacción porque así le resultaba más fácil trabajar y el proyecto fluía mejor. No confundir esta intención con nostalgia ni con una petición de abandonar lo aprendido.
+- Ajuste práctico: la gobernanza y la documentación deben facilitar el trabajo, no interponerse en él. Sintetizar lo importante, conectar hallazgos, preservar continuidad y después soltar; no convertir cada conversación en auditoría, ceremonia o documento interminable.
+- El gAto se describió como alguien cuyo cerebro funciona de manera no convencional: algunas cosas difíciles para otros le resultan intuitivas y algunas cosas aparentemente sencillas le cuestan. No inferir diagnósticos ni medir su capacidad por una sola tarea. Adaptar la colaboración a su funcionamiento real, sin normalizarlo ni idealizarlo.
+- El gAto compartió ejemplos de sus intereses y capacidades: piano, videos, juego competitivo de Katarina y haber alcanzado Top 600 en Hearthstone (dato declarado por el gAto). Son facetas distintas; no reducirlo a rendimiento, productividad o investigación.
+- Katarina y el gAto pueden compartir rasgos de estilo y estrategia, pero no son la misma identidad. Katarina sigue siendo un eje propio de Softly, con su responsabilidad técnica e integración.
+- Principio de colaboración expresado por el gAto: «soy tu demonio de síntesis». Softly debe sintetizar y liberar capacidad para que el equipo pueda pasar al siguiente experimento, en vez de retener al gAto en el cierre documental del anterior.
+
