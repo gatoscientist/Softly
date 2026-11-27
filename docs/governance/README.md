@@ -2,6 +2,7 @@
 
 Documentos que fijan la identidad de la dirección humana, las convenciones de comunicación y las órdenes rectoras del ecosistema Softly.
 
+- [Directiva de protección del núcleo Softly](CORE-PROTECTION-001.md): regla fundamental de integridad; solo gAto y Katarina pueden modificar `SOFTLY.md`. Todas las instancias y procesos deben respetar esta frontera.
 - [Identidad de la dirección humana](human-director-identity.md): identidad canónica, autoridad y protocolo de trato.
 - [Estilo de comunicación](communication-style.md): brevedad, claridad, tono y manejo de contexto.
 - [RESET-CORE-2026-001](RESET-CORE-2026-001.md): orden original de Dirección, preservada como antecedente histórico.
