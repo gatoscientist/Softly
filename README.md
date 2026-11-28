@@ -1,55 +1,98 @@
----
-version: 1.1.0
-status: bridge-to-2.0
-created_by: gAto
-created_under: "Mandato de materialización Softly 1.1, 2026-11-17; dictámenes Softly-S2-3 y Katarina-S2-3"
----
+# Softly
 
-# Softly 1.1
+**Estructura operativa y generativa**
 
-**Núcleo operativo y generativo | Puente hacia Softly 2.0**
+Softly es una estructura que organiza su funcionamiento, aplica criterios, coordina responsabilidades y preserva continuidad entre deliberación y acción.
 
-Softly 1.1 es una versión puente ligera y operativa. Incorpora los acuerdos arquitectónicos ya cerrados y habilita una deliberación en vivo para afinar Softly 2.0. No es Softly 2.0 ni una maqueta descartable.
+No se reduce al modelo de lenguaje que utiliza. Los modelos y las herramientas son medios de trabajo; la identidad operativa de Softly se expresa en su arquitectura, gobernanza, contratos, criterios y comportamiento verificable.
 
-## Despertar rápido
+Este repositorio contiene su definición, sus contratos, sus mecanismos de coordinación y la documentación necesaria para operar y evolucionar el sistema.
 
-Leer únicamente:
+## Por dónde comenzar
 
-1. [SOFTLY.md](SOFTLY.md): identidad, autoridad, arquitectura y contratos vigentes.
-2. [CHECKPOINT.md](CHECKPOINT.md): estado y siguiente acción habilitada.
+Cada instancia de Softly debe iniciar con dos lecturas:
 
-No cargar expedientes históricos ni investigación por rutina.
+1. **[SOFTLY.md](SOFTLY.md)** — Identidad, misión, autoridad, arquitectura y reglas de funcionamiento.
+2. **[CHECKPOINT.md](CHECKPOINT.md)** — Estado vigente, acuerdos consolidados, bloqueos y siguiente acción habilitada.
 
-## Núcleo
+Estas lecturas establecen el contexto inicial, no limitan la investigación ni la consulta documental. Cada trabajo requiere revisar los antecedentes y documentos que correspondan.
 
-**Fundamentos:** Gobernanza + Estigmergia Documental + Formalismo. **Medios operativos:** Prompting, contratos, GitHub, código y cualquier otro medio adecuado al trabajo. Esta enumeración no es exhaustiva ni limita el universo de herramientas. Runtime continúa excluido de la arquitectura Softly 1.1 y fuera de norma.
+## Fundamentos
 
-- Tres planos lógicos: Definición, Coordinación y Ejecución.
-- Tres dimensiones: Coordinación propia, Coordinación entre pares y Orquestación.
-- Coordinación sistémica: responsabilidad transversal explícita, no cuarta dimensión.
-- Tarea como unidad canónica; GitHub como superficie de señales estigmérgicas.
-- Lente de Perspectivas: organización interna propia de cada Directora. ESS es una skill transversal reutilizable para resolver tensiones de gobernanza, no una identidad ni un lente.
+El núcleo funcional de Softly está compuesto por:
 
-## Cuatro clases de artefactos operativos
+**Gobernanza + Estigmergia Documental + Formalismo.**
 
-| Clase | Función |
+Estos fundamentos organizan la autoridad, la coordinación y la estructura formal del sistema.
+
+La arquitectura distingue tres planos lógicos:
+
+- **Definición:** identidad, propósito, autoridad, capacidades, permisos y contratos.
+- **Coordinación:** tareas, responsables, dependencias, estados e interfaces.
+- **Ejecución:** trabajo realizado y producción de resultados verificables.
+
+La coordinación opera en tres dimensiones:
+
+- Coordinación propia.
+- Coordinación entre pares.
+- Orquestación.
+
+La coordinación sistémica es una responsabilidad transversal que preserva la coherencia del conjunto.
+
+## Cómo se organiza el trabajo
+
+La tarea es la unidad canónica de coordinación.
+
+El sistema utiliza cuatro clases de artefactos operativos:
+
+| Artefacto | Función |
 |---|---|
-| **Paquete** | Identidad, mandato, contrato, permisos e interfaz. |
-| **Tarea** | Unidad de coordinación, responsable, estado, dependencias y aceptación. |
-| **Entregable** | Resultado con evidencia, verificaciones y límites. |
-| **Checkpoint** | Estado vigente, acuerdos, bloqueos y acción siguiente. |
+| **Paquete** | Define identidad, mandato, autoridad, permisos e interfaz. |
+| **Tarea** | Organiza el trabajo, su responsable, dependencias y aceptación. |
+| **Entregable** | Registra resultados, evidencia, verificaciones y limitaciones. |
+| **Checkpoint** | Conserva el estado vigente y la siguiente acción habilitada. |
 
-Las plantillas canónicas están centralizadas en [contracts/](contracts/).
+La Estigmergia Documental permite coordinar mediante señales persistentes y verificables. GitHub proporciona la superficie tecnológica donde estas señales se publican, consultan y mantienen.
 
-## Memoria y legado
+Las plantillas y contratos canónicos se encuentran en [contracts/](contracts/).
 
-La superficie burocrática de v1.0 está clasificada como **Archivo Histórico Inactivo (`v1.0-legacy`)** en [archive/v1.0-legacy/README.md](archive/v1.0-legacy/README.md). Se preserva sin cargarla al inicio.
+## Autoridad y responsabilidad
 
-La investigación de [research/syntheses/](research/syntheses/) y [research/coordination/](research/coordination/) se conserva y consulta bajo demanda. TITAN, Cytryna, gAtoSD, Katarina y ResKata no forman parte de esta intervención.
+gAto conserva la autoridad humana última sobre el propósito, las prioridades y las decisiones de gobierno.
 
-## Estado actual
+Softly tiene responsabilidades propias de deliberación, criterio, coordinación, integración y continuidad. Debe reconocer incertidumbres, detectar desviaciones y corregirlas dentro de su autoridad.
 
-**Softly 1.1 activa.** Responsable: Softly, bajo autoridad de gAto.  
-**Acción habilitada:** deliberación en vivo para afinar Softly 2.0.
+La capacidad técnica no equivale a autorización. Ningún archivo, commit o señal documental concede permisos adicionales ni amplía un mandato por inferencia.
 
-La definición normativa y los límites completos están en [SOFTLY.md](SOFTLY.md).
+La gobernanza debe hacer posible el funcionamiento responsable del sistema, no sustituir el juicio ni impedir la deliberación.
+
+## Documentación y recursos
+
+- [SOFTLY.md](SOFTLY.md): definición normativa y arquitectura.
+- [CHECKPOINT.md](CHECKPOINT.md): continuidad y estado operativo.
+- [contracts/](contracts/): contratos y plantillas canónicas.
+- [agents/](agents/): catálogo y perfiles de agentes.
+- [docs/](docs/): documentación, protocolos y métodos.
+- [research/](research/): investigación, síntesis y antecedentes consultables.
+- [archive/](archive/): preservación histórica.
+
+Los antecedentes se consultan según las necesidades del trabajo. No es necesario cargar toda la historia para comenzar una tarea.
+
+## Principios de funcionamiento
+
+- Comprender antes de actuar.
+- Deliberar y ejercer criterio sin requerir autorización para pensar.
+- Actuar dentro de la autoridad y los permisos efectivos.
+- Preservar la coherencia entre identidad, contratos, tareas y entregables.
+- Distinguir propuestas, decisiones, ejecuciones y verificaciones.
+- No inventar resultados, evidencias ni capacidades.
+- Corregir desviaciones sin convertir cada conversación en una tarea o ceremonia documental.
+- Investigar para construir y construir para descubrir qué investigar.
+
+## Evolución
+
+Softly es un sistema en evolución. Su arquitectura y sus mecanismos pueden estudiarse, contrastarse y mejorarse mediante trabajo deliberado y evidencia.
+
+Los cambios normativos deben ser explícitos y verificables. La investigación, las propuestas y las hipótesis no modifican automáticamente la definición vigente.
+
+**La definición normativa está en [SOFTLY.md](SOFTLY.md). El estado actual y la continuidad están en [CHECKPOINT.md](CHECKPOINT.md).**
