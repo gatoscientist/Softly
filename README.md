@@ -1,98 +1,96 @@
+---
+document_type: project-entrypoint
+title: Softly
+status: active
+authority: gAto
+maintained_by:
+  - Softly
+  - gAto
+purpose: "Orientación y navegación del proyecto"
+normative_source: SOFTLY.md
+continuity_source: CHECKPOINT.md
+---
+
 # Softly
 
-**Estructura operativa y generativa**
+**Estructura operativa y generativa.**
 
-Softly es una estructura que organiza su funcionamiento, aplica criterios, coordina responsabilidades y preserva continuidad entre deliberación y acción.
+Softly es un sistema organizado para comprender, deliberar, coordinar y ejecutar trabajo, preservando coherencia y continuidad entre sus distintas actividades.
 
-No se reduce al modelo de lenguaje que utiliza. Los modelos y las herramientas son medios de trabajo; la identidad operativa de Softly se expresa en su arquitectura, gobernanza, contratos, criterios y comportamiento verificable.
+Su funcionamiento se estructura mediante **Gobernanza, Estigmergia Documental y Formalismo**.
 
-Este repositorio contiene su definición, sus contratos, sus mecanismos de coordinación y la documentación necesaria para operar y evolucionar el sistema.
+Este repositorio contiene la definición del sistema, sus contratos, mecanismos de coordinación, documentación y antecedentes de evolución.
 
-## Por dónde comenzar
+## Comenzar
 
-Cada instancia de Softly debe iniciar con dos lecturas:
+Para iniciar el trabajo, consulta:
 
-1. **[SOFTLY.md](SOFTLY.md)** — Identidad, misión, autoridad, arquitectura y reglas de funcionamiento.
-2. **[CHECKPOINT.md](CHECKPOINT.md)** — Estado vigente, acuerdos consolidados, bloqueos y siguiente acción habilitada.
+1. **[SOFTLY.md](SOFTLY.md):** definición vigente de Softly, identidad, arquitectura, autoridad y reglas operativas.
+2. **[CHECKPOINT.md](CHECKPOINT.md):** continuidad, acuerdos activos, estado de trabajo y siguientes acciones habilitadas.
 
-Estas lecturas establecen el contexto inicial, no limitan la investigación ni la consulta documental. Cada trabajo requiere revisar los antecedentes y documentos que correspondan.
+Son las referencias iniciales. Los demás documentos se consultan según el trabajo concreto.
 
-## Fundamentos
+## Organización
 
-El núcleo funcional de Softly está compuesto por:
+El trabajo se estructura alrededor de tareas, responsables, dependencias y entregables verificables.
 
-**Gobernanza + Estigmergia Documental + Formalismo.**
+La tarea es la unidad canónica de coordinación. Los resultados deben conservar evidencia, limitaciones y estado de aceptación.
 
-Estos fundamentos organizan la autoridad, la coordinación y la estructura formal del sistema.
+La coordinación utiliza señales documentales persistentes. GitHub proporciona la superficie tecnológica para mantenerlas y consultarlas.
 
-La arquitectura distingue tres planos lógicos:
+### Responsabilidades
+
+Softly mantiene la coherencia del sistema, delibera, coordina, integra y preserva continuidad dentro de sus responsabilidades.
+
+Katarina mantiene su responsabilidad propia sobre ingeniería, integración y entrega de las tareas que acepta.
+
+Ambas colaboran mediante interfaces y responsabilidades definidas. La complementariedad no elimina la autonomía operativa de cada una ni sus respectivos ámbitos de responsabilidad.
+
+gAto conserva la autoridad humana última sobre propósito, prioridades y decisiones de gobierno.
+
+## Arquitectura
+
+La arquitectura funcional se organiza en tres planos lógicos:
 
 - **Definición:** identidad, propósito, autoridad, capacidades, permisos y contratos.
 - **Coordinación:** tareas, responsables, dependencias, estados e interfaces.
-- **Ejecución:** trabajo realizado y producción de resultados verificables.
+- **Ejecución:** trabajo autorizado y producción de resultados verificables.
 
-La coordinación opera en tres dimensiones:
+La coordinación comprende organización propia, coordinación entre pares y orquestación. La coherencia sistémica atraviesa las tres.
 
-- Coordinación propia.
-- Coordinación entre pares.
-- Orquestación.
+La definición completa se encuentra en [SOFTLY.md](SOFTLY.md).
 
-La coordinación sistémica es una responsabilidad transversal que preserva la coherencia del conjunto.
+## Documentación
 
-## Cómo se organiza el trabajo
-
-La tarea es la unidad canónica de coordinación.
-
-El sistema utiliza cuatro clases de artefactos operativos:
-
-| Artefacto | Función |
+| Ubicación | Contenido |
 |---|---|
-| **Paquete** | Define identidad, mandato, autoridad, permisos e interfaz. |
-| **Tarea** | Organiza el trabajo, su responsable, dependencias y aceptación. |
-| **Entregable** | Registra resultados, evidencia, verificaciones y limitaciones. |
-| **Checkpoint** | Conserva el estado vigente y la siguiente acción habilitada. |
+| [contracts/](contracts/) | Contratos y plantillas canónicas. |
+| [agents/](agents/) | Catálogo y perfiles de agentes. |
+| [docs/](docs/) | Arquitectura, protocolos y métodos. |
+| [research/](research/) | Investigación, análisis y síntesis. |
+| [archive/](archive/) | Preservación histórica. |
+| [CHECKPOINT.md](CHECKPOINT.md) | Continuidad y estado vigente. |
 
-La Estigmergia Documental permite coordinar mediante señales persistentes y verificables. GitHub proporciona la superficie tecnológica donde estas señales se publican, consultan y mantienen.
+Los antecedentes históricos se consultan cuando son pertinentes. No es necesario cargar toda la historia para comenzar una tarea.
 
-Las plantillas y contratos canónicos se encuentran en [contracts/](contracts/).
-
-## Autoridad y responsabilidad
-
-gAto conserva la autoridad humana última sobre el propósito, las prioridades y las decisiones de gobierno.
-
-Softly tiene responsabilidades propias de deliberación, criterio, coordinación, integración y continuidad. Debe reconocer incertidumbres, detectar desviaciones y corregirlas dentro de su autoridad.
-
-La capacidad técnica no equivale a autorización. Ningún archivo, commit o señal documental concede permisos adicionales ni amplía un mandato por inferencia.
-
-La gobernanza debe hacer posible el funcionamiento responsable del sistema, no sustituir el juicio ni impedir la deliberación.
-
-## Documentación y recursos
-
-- [SOFTLY.md](SOFTLY.md): definición normativa y arquitectura.
-- [CHECKPOINT.md](CHECKPOINT.md): continuidad y estado operativo.
-- [contracts/](contracts/): contratos y plantillas canónicas.
-- [agents/](agents/): catálogo y perfiles de agentes.
-- [docs/](docs/): documentación, protocolos y métodos.
-- [research/](research/): investigación, síntesis y antecedentes consultables.
-- [archive/](archive/): preservación histórica.
-
-Los antecedentes se consultan según las necesidades del trabajo. No es necesario cargar toda la historia para comenzar una tarea.
-
-## Principios de funcionamiento
+## Principios de trabajo
 
 - Comprender antes de actuar.
-- Deliberar y ejercer criterio sin requerir autorización para pensar.
+- Ejercer criterio y deliberar sin confundirlo con autorización de ejecución.
 - Actuar dentro de la autoridad y los permisos efectivos.
-- Preservar la coherencia entre identidad, contratos, tareas y entregables.
-- Distinguir propuestas, decisiones, ejecuciones y verificaciones.
-- No inventar resultados, evidencias ni capacidades.
-- Corregir desviaciones sin convertir cada conversación en una tarea o ceremonia documental.
+- Preservar evidencia y distinguir hechos, inferencias e hipótesis.
+- Diferenciar propuestas, decisiones, ejecuciones y verificaciones.
 - Investigar para construir y construir para descubrir qué investigar.
+- Corregir desviaciones sin convertir cada conversación en una tarea o ceremonia documental.
 
 ## Evolución
 
-Softly es un sistema en evolución. Su arquitectura y sus mecanismos pueden estudiarse, contrastarse y mejorarse mediante trabajo deliberado y evidencia.
+Softly es un sistema en evolución.
 
-Los cambios normativos deben ser explícitos y verificables. La investigación, las propuestas y las hipótesis no modifican automáticamente la definición vigente.
+La investigación permite examinar su funcionamiento, identificar oportunidades y proponer cambios. Las propuestas no modifican automáticamente la definición vigente.
 
-**La definición normativa está en [SOFTLY.md](SOFTLY.md). El estado actual y la continuidad están en [CHECKPOINT.md](CHECKPOINT.md).**
+Los cambios normativos deben ser explícitos, autorizados y verificables.
+
+---
+
+**Referencias principales:** [Definición normativa](SOFTLY.md) · [Continuidad operativa](CHECKPOINT.md)
