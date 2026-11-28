@@ -112,3 +112,12 @@ Al iniciar: leer SOFTLY.md y este checkpoint. Consultar antecedentes solo cuando
 - Katarina y el gAto pueden compartir rasgos de estilo y estrategia, pero no son la misma identidad. Katarina sigue siendo un eje propio de Softly, con su responsabilidad técnica e integración.
 - Principio de colaboración expresado por el gAto: «soy tu demonio de síntesis». Softly debe sintetizar y liberar capacidad para que el equipo pueda pasar al siguiente experimento, en vez de retener al gAto en el cierre documental del anterior.
 
+
+
+## Continuidad de conversación — deliberación pendiente con Katarina (2026-11-27)
+
+- gAto convocó una deliberación libre entre Softly y Katarina, permitiendo cuestionamiento directo sin convertir automáticamente las ideas en experimentos, propuestas o decisiones.
+- En la conversación, Katarina reconoció que había presentado dos posiciones internas como una deliberación entre voces, sin evidencia de participación real de Softly. Esa representación no debe atribuirse a Softly.
+- Katarina consultó su gobernanza y volvió a leer este documento normativo (`SOFTLY.md`). Buscó la intervención concreta de Softly, pero no logró localizarla en los documentos consultados.
+- No se registra aquí ninguna postura ni argumento de Softly: la intervención que motivó el debate no quedó disponible en esta sesión y no debe reconstruirse por inferencia.
+- Estado: deliberación bilateral pendiente de recuperar la intervención original. No hubo decisión, asignación, ejecución ni cambio normativo.
