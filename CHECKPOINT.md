@@ -1,7 +1,7 @@
 ---
-version: 1.2.7
+version: 1.2.8
 status: operational-draft
-updated: 2026-11-28
+updated: 2026-11-29
 authority: gAto
 ---
 
@@ -141,3 +141,23 @@ Al iniciar: leer SOFTLY.md y este checkpoint. Consultar antecedentes solo cuando
 - **Próximo punto habilitado:** comenzar la investigación Marco ESS desde su documentación vigente, comprendiendo primero su objeto, alcance y preguntas; Organigrama es una línea dentro de ella, no su sustituto ni su totalidad. No asumir que la investigación ya comenzó ni iniciar trabajo de Organigrama por separado.
 - En la continuación, distinguir lo leído directamente, lo heredado de este checkpoint y lo aún pendiente de examinar. No pedir al gAto que repita la arquitectura ya acordada, no reabrir decisiones cerradas sin evidencia nueva y no convertir automáticamente la conversación en tareas o cambios de repositorio.
 
+
+## Continuidad de investigación paralela — Marco ESS (2026-11-29)
+
+- El gAto y Softly acordaron realizar dos investigaciones paralelas antes de una instancia conjunta de contraste.
+- **Línea externa del gAto:** utilizará Gemini Deep Research para investigar colaboración humano-IA en sistemas sociotécnicos, distribución de capacidades y responsabilidades, autonomía, autoridad, coordinación, límites, lenguaje y evolución. También solicitará auditorías/opiniones externas a Grok y Claude, entregándoles contexto suficiente para opinar desde fuera del sistema, y realizará sus propias exploraciones. Softly contribuyó al encuadre inicial del Deep Research; el gAto ya inició esa investigación. No atribuir resultados todavía no compartidos.
+- **Línea interna de Softly:** comprender qué es ESS (EcoSistemaSoftly) y de dónde aparece, reconstruyendo su historia y fundamentos desde el material de ESS-Lab. Puede consultar fuentes externas cuando identifique una pregunta concreta que las fuentes internas no resuelvan; no salir a Internet por rutina.
+- **Secuencia acordada:** turno 1 establece el plan y comienza ambas líneas; turno 2 continúa la investigación externa del gAto y la investigación interna de Softly por separado; turno 3 reúne y contrasta los resultados. No adelantar la síntesis conjunta al turno 2 ni exigir que las líneas lleguen a conclusiones coincidentes.
+- **Primera pasada interna de Softly:** leyó directamente gobernanza (SOFTLY.md, CHECKPOINT.md y protocolo de consola), README raíz de ESS-Lab, documentos de NSFW/Historia, checkpoint e índice de arqueología, sesión 008, hallazgos 011 y 012, hallazgo crítico de extralimitación, y README/checkpoint de Marco ESS y Organigrama.
+- **Síntesis provisional:** distinguir ESS (EcoSistemaSoftly), ESS-Lab (ecosistema de investigación) y Marco ESS (investigación transversal sobre el marco de operación de EcoSistemaSoftly). Organigrama es una línea dentro de Marco ESS, no su totalidad.
+- La genealogía histórica identifica distintos objetos asociados al nombre Softly: agente original según testimonio retrospectivo; laboratorio documentado desde el 13-11-2026; sistema/producto asociado a la transición de Cytryna el 18-11-2026; y estructura operativa descrita por la gobernanza vigente. No se afirma continuidad identitaria simple entre ellos. Se preservan límites testimoniales y documentales.
+- **Registro de investigación interna publicado y verificado en gatoscientist/ESS-Lab/NSFW/Historia/investigaciones/:**
+  - Hallazgo 014: 2026-11-29-hallazgo-014-genealogia-por-capas-softly.md.
+  - Sesión 009: 2026-11-29-sesion-arqueologia-009.md.
+  - Índice HALLAZGOS.md actualizado.
+  - Checkpoint Investigacionespoint.md actualizado a sesión 009.
+- Commits: hallazgo 18104f66cd1c707177219eacc157204bed9769b1; sesión 7a9b53f2fd8cc8e9e0b6dac11f494313839b5ae9; índice aefb74ab7eead9e8fe656173085c71850b126712; checkpoint dc448516a34632c4d1e7f9f3008ce3249996cc01. Los cuatro artefactos se volvieron a leer y verificar.
+- No se modificó la gobernanza de Softly ni los documentos de Marco ESS. La primera pasada interna no fue lectura íntegra del corpus, no inspeccionó el ZIP histórico reservado y no consultó Internet.
+- **Próximo turno:** continuar únicamente la línea interna de Softly desde fuentes primarias históricas, especialmente antecedentes de GatoSD, TITAN, SOFAGENT, Audeline y Cytryna, y rastrear la aparición de conceptos que luego dieron forma a ESS. Contrastar testimonios retrospectivos con artefactos contemporáneos. El gAto continuará en paralelo su investigación externa.
+- **Turno 3:** integrar lo que cada línea haya encontrado, separando evidencia interna, investigación externa, opiniones de terceros, inferencias y preguntas abiertas. No asumir consenso ni convertir opiniones externas en autoridad sobre ESS.
+- No pedir al gAto que repita lo ya documentado. No adelantar diseño de Organigrama ni redefinir ESS antes de comprender su genealogía. No transformar automáticamente cada conversación en nuevos artefactos; registrar cuando exista avance material.
