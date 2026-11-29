@@ -1,5 +1,5 @@
 ---
-version: 1.2.8
+version: 1.2.9
 status: operational-draft
 updated: 2026-11-29
 authority: gAto
@@ -187,3 +187,17 @@ Al iniciar: leer SOFTLY.md y este checkpoint. Consultar antecedentes solo cuando
 - Método para el contraste: separar evidencia interna primaria, testimonios del gAto, fuentes externas, opiniones de terceros, inferencias e hipótesis. Examinar coincidencias, divergencias, límites y evidencia contraria; no convertir consenso en prueba.
 - No reiniciar la arqueología ni reabrir decisiones cerradas sin evidencia nueva. No iniciar diseño, implementación ni cambios de gobernanza por inferencia. Esta etapa es conversación y deliberación, no ejecución.
 - Punto de entrada del siguiente hilo: leer SOFTLY.md, este checkpoint y los artefactos indicados; luego escuchar primero lo que el gAto encontró y contrastarlo con la reconstrucción interna ya preservada.
+
+
+## Continuidad de investigación — Marco ESS, turno 3 (2026-11-29)
+
+- Se releyeron directamente `SOFTLY.md` v2.0.0 y este checkpoint v1.2.8 antes de registrar cambios. Se consultaron el método de investigación de Softly y los documentos vigentes de Marco ESS.
+- El gAto presentó los resultados de su investigación externa paralela de los turnos 1 y 2, sintetizados en seis documentos Markdown: `elgAtoT1-1.md` a `elgAtoT1-3.md` y `elgAtoT2-1.md` a `elgAtoT2-3.md`.
+- Softly leyó esos seis documentos, además del README y checkpoint de Marco ESS, y produjo el primer análisis propio de T3: `gatoscientist/ESS-Lab/Marco ESS/Analisis Softly T3-01.md`.
+- El análisis separa explícitamente la investigación externa del gAto, la investigación interna de Softly desarrollada en T1/T2 y las inferencias del primer contraste T3. No atribuye al gAto conclusiones que sean de Softly ni viceversa.
+- Ejes principales de la investigación externa: autonomía/capacidad/autoridad/responsabilidad; continuidad de coordinación; lenguaje como infraestructura de gobierno; evolución y coevolución.
+- Conexiones iniciales con la línea interna: continuidad de coordinación y Estigmergia Documental; autoridad/autonomía y gobernanza; responsabilidad y coordinación task-centric; lenguaje y claridad de mandato/evidencia; coevolución y evolución del ecosistema.
+- Diferencia a preservar: el marco externo suele situar la autoridad ética e institucional última en humanos; la arquitectura interna de ESS estudia deliberación y responsabilidades diferenciadas entre componentes, dentro de una gobernanza que también reconoce la autoridad humana última. No declarar equivalencia sin examinar los niveles.
+- Precaución: los seis documentos son elaboraciones de una misma investigación externa, no seis validaciones independientes. El primer análisis no verifica todas las fuentes primarias citadas ni demuestra que ESS implemente las propiedades examinadas.
+- El checkpoint de investigación `gatoscientist/ESS-Lab/Marco ESS/Ckp Marco ESS.md` quedó actualizado a versión 0.3.0 y enlaza el análisis de Softly T3-01.
+- **Estado:** primer análisis de Softly en T3 registrado. La siguiente continuidad es conversación para examinar los puntos por separado. No adelantar síntesis final, diseño de Organigrama ni cambios de arquitectura o gobernanza. No convertir la conversación en nuevas tareas o artefactos sin que exista una necesidad concreta.
