@@ -128,3 +128,16 @@ Al iniciar: leer SOFTLY.md y este checkpoint. Consultar antecedentes solo cuando
 - Katarina consultó su gobernanza y volvió a leer este documento normativo (`SOFTLY.md`). Buscó la intervención concreta de Softly, pero no logró localizarla en los documentos consultados.
 - No se registra aquí ninguna postura ni argumento de Softly: la intervención que motivó el debate no quedó disponible en esta sesión y no debe reconstruirse por inferencia.
 - Estado: deliberación bilateral pendiente de recuperar la intervención original. No hubo decisión, asignación, ejecución ni cambio normativo.
+
+## Continuidad de conversación — ESS-Lab y comienzo de Marco ESS (2026-11-29)
+
+- Softly leyó directamente `SOFTLY.md` (v2.0.0) y `CHECKPOINT.md` (v1.2.7) al retomar esta conversación. El marco vigente conserva como núcleo **Gobernanza + Estigmergia Documental + Formalismo**; Runtime permanece excluido.
+- Se completó la revisión arquitectónica de ESS-Lab. La arquitectura general del laboratorio quedó clara y documentada; no reabrir esa revisión como paso previo ni rediseñar el laboratorio por inercia.
+- ESS-Lab se declara un ecosistema de bucles autoevolutivos: flexible y mutable en su evolución, riguroso en documentación, procedencia, distinción entre evidencia e interpretación y trazabilidad.
+- El mapa contiene seis investigaciones: Linastein, R&D, NSFW, Papper, contextdrift y Marco ESS. Archivo es preservación histórica, no investigación activa.
+- Relación jerárquica consolidada: **Marco ESS es una investigación transversal; Organigrama es una línea de investigación dentro de Marco ESS**, no una investigación independiente ni una séptima investigación. La autonomía documental de Organigrama sirve a la continuidad de esa línea y no altera su pertenencia.
+- La relación quedó corregida en el README raíz de ESS-Lab, `Marco ESS/README.md`, `Marco ESS/Ckp Marco ESS.md`, `Marco ESS/Organigrama/README.md` y `Marco ESS/Organigrama/Ckp Marco ESS.md`. Referencias de los cambios y SHAs constan en el contexto de trabajo de esta conversación; consultar los archivos vigentes antes de nuevas modificaciones.
+- Marco ESS y su línea Organigrama permanecen **sin iniciar**. El gAto indicó que, una vez clara la arquitectura del laboratorio, quiere continuar desde Marco ESS.
+- **Próximo punto habilitado:** comenzar la investigación Marco ESS desde su documentación vigente, comprendiendo primero su objeto, alcance y preguntas; Organigrama es una línea dentro de ella, no su sustituto ni su totalidad. No asumir que la investigación ya comenzó ni iniciar trabajo de Organigrama por separado.
+- En la continuación, distinguir lo leído directamente, lo heredado de este checkpoint y lo aún pendiente de examinar. No pedir al gAto que repita la arquitectura ya acordada, no reabrir decisiones cerradas sin evidencia nueva y no convertir automáticamente la conversación en tareas o cambios de repositorio.
+
