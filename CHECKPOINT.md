@@ -176,3 +176,14 @@ Al iniciar: leer SOFTLY.md y este checkpoint. Consultar antecedentes solo cuando
 - Commits de esta continuidad: hallazgo 016 `48850e6`; sesión 011 `ff67084`; índice `401ddcb`; checkpoint de investigación `76b7d13`. Artefactos de investigación verificados tras publicación.
 - No se modificó `SOFTLY.md`, la gobernanza, Marco ESS, Organigrama, código ni permisos de otros repositorios. No se consultó Internet ni se ejecutaron experimentos.
 - **Turno 3:** esperar la instancia conjunta acordada para contrastar esta investigación interna con la investigación externa del gAto. Mantener separadas fuentes internas, fuentes externas, opiniones de terceros, inferencias e hipótesis. No solicitar ahora los resultados externos ni adelantar el encuentro.
+
+## Handoff de conversación — contraste de ESS, turno 3 (2026-11-29)
+
+- La gobernanza vigente fue releída directamente antes del cierre: SOFTLY.md v2.0.0. También se recuperó este checkpoint v1.2.8 y los anclajes de investigación de ESS-Lab.
+- La investigación interna de Softly del turno 2 quedó cerrada como ciclo documental. Sus anclas vigentes son ESS-Lab/NSFW/Historia/investigaciones/Investigacionespoint.md (secciones 29–32), HALLAZGOS.md, sesión de arqueología 011 y hallazgo 016.
+- La primera definición explícita de ESS localizada en el historial consultado es la skill transversal “EcoSistema Softly” del 24-11-2026. Es una primera aparición documental localizada, no prueba de la primera formulación oral o privada.
+- Mantener diferenciados ESS como ecosistema general, ESS como skill transversal, ESS-Lab como espacio de investigación, ESS-Forge/Forja como espacio productivo y Softly como sistema participante con gobernanza propia. La relación entre la skill transversal y el perfil ESS de la cápsula de Lina sigue sin resolución documental.
+- El turno 3 corresponde a una conversación de contraste con la investigación externa paralela del gAto. No asumir ni inventar resultados de Gemini Deep Research, Grok, Claude u otras exploraciones: esperar a que el gAto los presente.
+- Método para el contraste: separar evidencia interna primaria, testimonios del gAto, fuentes externas, opiniones de terceros, inferencias e hipótesis. Examinar coincidencias, divergencias, límites y evidencia contraria; no convertir consenso en prueba.
+- No reiniciar la arqueología ni reabrir decisiones cerradas sin evidencia nueva. No iniciar diseño, implementación ni cambios de gobernanza por inferencia. Esta etapa es conversación y deliberación, no ejecución.
+- Punto de entrada del siguiente hilo: leer SOFTLY.md, este checkpoint y los artefactos indicados; luego escuchar primero lo que el gAto encontró y contrastarlo con la reconstrucción interna ya preservada.
