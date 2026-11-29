@@ -1,5 +1,5 @@
 ---
-version: 1.2.9
+version: 1.3.0
 status: operational-draft
 updated: 2026-11-29
 authority: gAto
@@ -201,3 +201,15 @@ Al iniciar: leer SOFTLY.md y este checkpoint. Consultar antecedentes solo cuando
 - Precaución: los seis documentos son elaboraciones de una misma investigación externa, no seis validaciones independientes. El primer análisis no verifica todas las fuentes primarias citadas ni demuestra que ESS implemente las propiedades examinadas.
 - El checkpoint de investigación `gatoscientist/ESS-Lab/Marco ESS/Ckp Marco ESS.md` quedó actualizado a versión 0.3.0 y enlaza el análisis de Softly T3-01.
 - **Estado:** primer análisis de Softly en T3 registrado. La siguiente continuidad es conversación para examinar los puntos por separado. No adelantar síntesis final, diseño de Organigrama ni cambios de arquitectura o gobernanza. No convertir la conversación en nuevas tareas o artefactos sin que exista una necesidad concreta.
+
+
+## Continuidad de investigación — Marco ESS, segundo análisis T3 (2026-11-29)
+
+- Se releyeron directamente la gobernanza vigente `SOFTLY.md` v2.0.0 y este checkpoint v1.2.9, además del README y checkpoint de Marco ESS, el primer análisis T3-01 y el método de investigación.
+- Se publicó `gatoscientist/ESS-Lab/Marco ESS/Analisis Softly T3-02.md` (commit `68bbdc308d8686f8e6341c36def31ec4b076416b`). El checkpoint de Marco ESS quedó actualizado a v0.4.0.
+- Corrección metodológica: la investigación real es el proceso de análisis, interpretación, contraste y síntesis desarrollado por el gAto y Softly. Gemini, Grok y Claude fueron instrumentos. T1 contiene tres exploraciones paralelas bajo un encargo equivalente; T2 contiene tres síntesis transversales en hilos nuevos que recibieron los tres T1. El gAto analizó activamente durante ambos ciclos.
+- El nuevo análisis examina dónde ESS tiene direcciones o mecanismos para problemas identificados por la investigación externa, y cuándo características consideradas desventajas pueden convertirse en ventajas condicionadas por la arquitectura.
+- Distingue dirección explícita, mecanismo implementado, evidencia de funcionamiento, efectividad comparada e hipótesis. No infiere implementación ni superioridad desde la mera presencia de principios documentados.
+- Replantea la unidad de análisis: tarea, interacción, coordinación, ecosistema y capacidades humanas. ESS no debe evaluarse solo como una pareja humano-modelo ni compararse directamente con resultados de tareas acotadas.
+- El primer análisis T3-01 permanece como registro de la primera lectura; T3-02 corrige su encuadre metodológico y amplía el análisis sin borrar el artefacto anterior.
+- **Siguiente punto:** conversar y examinar por separado los problemas, soluciones/direcciones y posibles conversiones de desventajas en ventajas. No adelantar síntesis final ni modificar gobernanza, arquitectura, permisos o Organigrama sin mandato.
