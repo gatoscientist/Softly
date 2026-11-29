@@ -1,5 +1,5 @@
 ---
-version: 1.3.0
+version: 1.4.0
 status: operational-draft
 updated: 2026-11-29
 authority: gAto
@@ -213,3 +213,13 @@ Al iniciar: leer SOFTLY.md y este checkpoint. Consultar antecedentes solo cuando
 - Replantea la unidad de análisis: tarea, interacción, coordinación, ecosistema y capacidades humanas. ESS no debe evaluarse solo como una pareja humano-modelo ni compararse directamente con resultados de tareas acotadas.
 - El primer análisis T3-01 permanece como registro de la primera lectura; T3-02 corrige su encuadre metodológico y amplía el análisis sin borrar el artefacto anterior.
 - **Siguiente punto:** conversar y examinar por separado los problemas, soluciones/direcciones y posibles conversiones de desventajas en ventajas. No adelantar síntesis final ni modificar gobernanza, arquitectura, permisos o Organigrama sin mandato.
+
+
+## Continuidad Marco ESS — papelito para respuestas del gAto (2026-11-29)
+
+- Se releyó `SOFTLY.md` v2.0.0 y el checkpoint vigente v1.3.0 antes de preparar el siguiente instrumento de investigación.
+- Se publicó `gatoscientist/ESS-Lab/Marco ESS/Papelito gAto - Respuestas T3.md`, commit `f79c84917d7b27f9e456d80804a936243842741a`.
+- El papelito reúne preguntas abiertas sobre problemas que ESS ya resuelve o encamina; conversión condicionada de desventajas en ventajas; capacidades emergentes; método y descubrimientos del gAto durante T1/T2; casos y evidencia; costos, límites y riesgos; evaluación; límites de categorías externas y prioridades.
+- Se actualizó el checkpoint de Marco ESS a v0.5.0 para registrar el papelito y el estado de espera.
+- **Punto de continuidad:** el gAto regresará con el papelito respondido y resultados adicionales. Leerlo íntegramente antes de analizar; preservar procedencia; no asumir que todas las respuestas son conclusiones demostradas; contrastar con artefactos internos y fuentes cuando corresponda. No pedir al gAto que repita lo documentado.
+- No se modifica gobernanza, arquitectura, contratos, permisos ni Organigrama. La siguiente etapa es análisis y conversación sobre los resultados que presente el gAto.
