@@ -1,11 +1,11 @@
 # Plantilla — Entregable
 
 ```yaml
-id: "<DEL-AAAA-NNN>"
+id: "<uuid-v4>"
 type: "deliverable"
 status: "draft | delivered | accepted | returned"
 owner: "<responsable de la entrega>"
-task_id: "<tarea de origen>"
+task_id: "<uuid-v4-de-la-tarea-de-origen>"
 created_under: "<mandato y contrato aplicables>"
 ```
 
