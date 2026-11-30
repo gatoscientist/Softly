@@ -1,5 +1,5 @@
 ---
-version: 1.4.0
+version: 1.5.0
 status: operational-draft
 updated: 2026-11-29
 authority: gAto
@@ -223,3 +223,21 @@ Al iniciar: leer SOFTLY.md y este checkpoint. Consultar antecedentes solo cuando
 - Se actualizó el checkpoint de Marco ESS a v0.5.0 para registrar el papelito y el estado de espera.
 - **Punto de continuidad:** el gAto regresará con el papelito respondido y resultados adicionales. Leerlo íntegramente antes de analizar; preservar procedencia; no asumir que todas las respuestas son conclusiones demostradas; contrastar con artefactos internos y fuentes cuando corresponda. No pedir al gAto que repita lo documentado.
 - No se modifica gobernanza, arquitectura, contratos, permisos ni Organigrama. La siguiente etapa es análisis y conversación sobre los resultados que presente el gAto.
+
+
+## Continuidad — Marco ESS, recepción y análisis inicial de respuestas T3 (2026-11-29)
+
+- Se releyó directamente `SOFTLY.md` v2.0.0 y este checkpoint antes de continuar. La gobernanza mantiene la autoridad humana última del gAto, el deber de Softly de comprender y deliberar con criterio propio, y la prohibición de inferir permisos, autoridad o cambios desde artefactos o commits.
+- Se leyeron directamente en GitHub los siete documentos de entrada de la continuidad T3: `SOFTLY.md`, `CHECKPOINT.md`, README y checkpoint de Marco ESS, `Analisis Softly T3-01.md`, `Analisis Softly T3-02.md` y `Papelito gAto - Respuestas T3.md`. También se releyeron los seis documentos originales T1/T2 del gAto para recuperar su procedencia y contenido, no tratarlos como seis validaciones independientes.
+- El papelito respondido se recibió como punto de entrada. No se pidió al gAto repetir la investigación ni explicar de nuevo lo documentado.
+- Corrección de comprensión: T3-02 había encuadrado demasiado la deriva como pérdida que debe contenerse mediante continuidad documental. El relato del gAto introduce la posibilidad de una deriva generativa: el contexto puede transformarse y producir hallazgos que, mediante deliberación y formalización, se conviertan en capacidad reutilizable. Esto no vuelve beneficiosa toda deriva ni justifica retroactivamente extralimitaciones.
+- Hipótesis de trabajo emergente: experiencia distribuida → interacción/deriva → descubrimiento → deliberación → formalización → capacidad reutilizable del ecosistema. Aún no es una definición validada de ESS ni un mecanismo demostrado en todos sus pasos.
+- Se distinguen provisionalmente deriva generativa, improductiva, de alcance y contaminante. Son categorías analíticas propuestas para examinar casos, no taxonomía aprobada.
+- La formalización se entiende ahora también como transformación de experiencia en distinciones y reglas reutilizables, no solo como almacenamiento documental. Riesgo asociado: cristalizar errores o producir burocracia que consuma la capacidad que debía liberar.
+- La continuidad cross-model debe evaluarse como preservación de gobernanza, arquitectura, criterios, contratos y trabajo verificable, no como equivalencia de capacidades entre modelos ni independencia absoluta del sustrato.
+- La capacidad emergente debe analizarse relacionalmente: no atribuir automáticamente a un agente individual los resultados producidos por la combinación de dirección humana, contexto, herramientas, paquetes, coordinación y otros participantes. El caso de Lina y el videojuego en catorce minutos queda como experiencia relatada que requiere reconstrucción de artefactos y condiciones antes de inferir causalidad o rendimiento comparado.
+- La hipótesis más amplia que emerge es que ESS podría convertir experiencia sociotécnica distribuida en inteligencia organizacional acumulada. Sigue abierta la pregunta de si la ventaja principal reside en distribuir capacidades, en acumular aprendizaje reutilizable o en el acoplamiento de ambas.
+- Se identificaron tensiones para la conversación: formalismo habilitante frente a formalismo paralizante; deriva generativa frente a control de alcance; capacidad emergente frente a dependencia del gAto/Softly; autonomía distribuida frente a autonomía efectiva del ecosistema.
+- Estado epistemológico: hay gobernanza y mecanismos documentados; relatos de experiencia del gAto; interpretaciones e hipótesis de Softly; y afirmaciones que requieren evidencia adicional. No se ha demostrado superioridad comparada, autonomía sistémica, equivalencia temporal con investigación humana ni causalidad de los casos narrados.
+- **Estado de trabajo:** recepción y primer análisis conversacional realizados; diálogo abierto. El gAto indicó que escuchará el análisis y responderá después. Esperar su respuesta y examinar los puntos por separado, sin apresurar síntesis final.
+- No se modificaron gobernanza, arquitectura, permisos, contratos ni Organigrama. No crear nuevos artefactos hasta que exista una síntesis comprendida y una necesidad documental concreta.
