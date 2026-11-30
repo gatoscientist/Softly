@@ -283,3 +283,9 @@ El gAto corrige la lectura de la comparación anterior. Esta corrección prevale
 - Se recibieron AUD.md, CONTEXT.md, DEV.md, GOVERNANCE.md, README(4).md, SCI.md y ASHE.md. El README enumera ocho archivos e incluye `Softly.md`, que no venía entre los siete adjuntos; su contenido no se presume.
 - Se abrió un checkpoint de investigación separado para Experimento 314 en `research/experiments/EXP-20261129-314-CHECKPOINT.md`. Mantener esta línea separada de Marco ESS/Organigrama y de otros experimentos, salvo conexión explícita que se demuestre.
 - No se modificó la cápsula de Ashe, el paquete de Lina, la gobernanza Softly, los permisos ni otros repositorios. La continuidad inmediata es escuchar el relato del gAto sobre los experimentos y descubrimientos realizados, recuperar artefactos disponibles y distinguir testimonio, observación documentada, inferencia e hipótesis.
+
+
+## Incidencia documentada — cambios del 29-11-2026
+- Se registró fuera del núcleo la incidencia por modificación no autorizada de `SOFTLY.md`, junto con la cronología y el inventario de cambios identificados en el repositorio Softly durante el 29 de noviembre.
+- Artefacto: [docs/incidents/INC-2026-11-29-SOFTLY.md](docs/incidents/INC-2026-11-29-SOFTLY.md).
+- La restauración de `SOFTLY.md` al estado del commit `53de77f9f03bd615cc6d973fe5da8df8fb834e1d` quedó integrada en `main` mediante PR #19 y verificada por comparación exacta. El núcleo no se modificó para registrar esta incidencia.
