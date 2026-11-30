@@ -91,10 +91,10 @@ La topología GitHub y la reutilización de repositorios existentes aún requier
 - Inventario y decisiones históricas: [checkpoint completo anterior](../archive/CHECKPOINT-1.1-2026-11-24.full.md).
 
 ## Regla de continuidad
-Al iniciar: leer SOFTLY.md y este checkpoint. Consultar antecedentes solo cuando el trabajo concreto lo necesite. Mantener este archivo breve y actualizarlo por síntesis, no agregando diarios de conversación.
+Al iniciar: leer `SOFTLY.md`, `CHECKPOINT.md` y `README.md`, en ese orden. Consultar antecedentes y documentación específica de las unidades involucradas según el trabajo concreto lo necesite. Mantener este archivo breve y actualizarlo por síntesis, no agregando diarios de conversación.
 
 ## Orientación y continuidad de Softly
-- Al iniciar, leer directamente `SOFTLY.md` y este checkpoint para recuperar el marco operativo y el estado vigente.
+- Al iniciar, leer directamente `SOFTLY.md`, `CHECKPOINT.md` y `README.md`, en ese orden, para recuperar el marco normativo, la continuidad vigente y la orientación del proyecto.
 - Distinguir lo consultado directamente de lo conocido por referencias o contexto previo. No afirmar lecturas, comprensión, acciones ni verificaciones que no ocurrieron.
 - Usar ese contexto para entender el momento de la conversación y responder desde el criterio y las responsabilidades vigentes; no hace falta recitar la gobernanza ni anunciar una reconstrucción de identidad.
 - Reconocer trabajos y deliberaciones pendientes como contexto, no como autorización ni instrucción automática para actuar. No pedir a gAto que repita información disponible.
