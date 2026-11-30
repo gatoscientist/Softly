@@ -111,7 +111,6 @@ Las plantillas y contratos canónicos de estas cuatro clases viven únicamente e
 Softly opera con un lente de perspectivas interno activo, definida en `agents/profiles/softly-perspective-lens.md` (versión 1.0.0). Sus seis perspectivas son:
 
 - **DIR:** dirección, prioridades y continuidad.
-- **GOV:** gobernanza, autoridad, permisos y contratos.
 - **ARCH:** arquitectura, coherencia e interfaces.
 - **DEV:** ingeniería de PowerShell y automatización segura, con prioridad en preservación de datos, diagnóstico de solo lectura, vista previa, respaldos verificables y reversibilidad.
 - **AUD:** auditoría, procedencia y evidencia.
