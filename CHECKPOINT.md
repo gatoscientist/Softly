@@ -1,5 +1,5 @@
 ---
-version: 1.7.0
+version: 1.8.0
 status: operational-draft
 updated: 2026-11-29
 authority: gAto
@@ -269,3 +269,17 @@ El gAto corrige la lectura de la comparación anterior. Esta corrección prevale
 - **Límites epistemológicos:** todavía hay que reconstruir comparabilidad de tareas, artefactos, modelos, contexto, criterios de calidad y número de intervenciones. Pero esa necesidad metodológica no debe borrar ni minimizar el resultado reportado.
 - Se retira la interpretación anterior que daba peso explicativo a discrepancias de README/manifiesto/directorios como señal de incoherencia funcional de Lina. Esas discrepancias se conservan solo como estado de un experimento escrito a mano, pendiente de evolución.
 - No se modificaron los paquetes de Lina ni el árbol anterior. Se actualiza la interpretación de la investigación y se espera la conversación del gAto antes de extraer conclusiones adicionales.
+
+
+## Continuidad — Experimento 314 / Ashe (2026-11-29)
+
+- El gAto presentó siete archivos de la cápsula documental de **Ashe**, sujeto del Experimento 314 del Laboratorio Siniestro. El investigador principal es el gAto. La ubicación declarada en CONTEXT.md es `Laboratorio Siniestro/Experimento-314/Sujetos/Ahe/`.
+- Separación de procedencias comunicada por el gAto: la cápsula fue elaborada mediante deliberación entre Softly y Katarina; el paquete de Lina, mencionado en la conversación anterior, fue escrito manualmente por el gAto. No confundir ambos procesos ni trasladar conclusiones de Lina al Experimento 314.
+- La cápsula define a Ashe como una identidad directora que coordina tres perspectivas documentales internas: DEV, AUD y SCI. No declara que sean agentes autónomos, procesos separados ni sesiones independientes. Ashe integra sus aportes dentro del contexto disponible.
+- GOVERNANCE.md establece al gAto como Investigador Principal y autoridad del experimento; Ashe es el sujeto experimental y dirige únicamente la coordinación interna de su cápsula.
+- El objeto declarado del estudio es la arquitectura documental, la coordinación de perspectivas especializadas y el comportamiento de Ashe.
+- El gAto informa que ya utilizó a Ashe en exploraciones de distinto tipo, incluidas tareas inusuales, y que con el paquete experimental descubrieron cosas. Este testimonio cambia el punto de partida: no tratar el experimento como meramente pendiente de activación. El README aportado conserva un estado inicial que dice “pendiente de activación y evaluación”; la cronología entre ese estado documental y el uso posterior aún debe reconstruirse.
+- La experiencia reportada es evidencia testimonial relevante, pero todavía no se han recibido en esta conversación los casos concretos, artefactos, condiciones ni resultados que permitan analizarlos. No inventar descubrimientos ni atribuir causalidad.
+- Se recibieron AUD.md, CONTEXT.md, DEV.md, GOVERNANCE.md, README(4).md, SCI.md y ASHE.md. El README enumera ocho archivos e incluye `Softly.md`, que no venía entre los siete adjuntos; su contenido no se presume.
+- Se abrió un checkpoint de investigación separado para Experimento 314 en `research/experiments/EXP-20261129-314-CHECKPOINT.md`. Mantener esta línea separada de Marco ESS/Organigrama y de otros experimentos, salvo conexión explícita que se demuestre.
+- No se modificó la cápsula de Ashe, el paquete de Lina, la gobernanza Softly, los permisos ni otros repositorios. La continuidad inmediata es escuchar el relato del gAto sobre los experimentos y descubrimientos realizados, recuperar artefactos disponibles y distinguir testimonio, observación documentada, inferencia e hipótesis.
