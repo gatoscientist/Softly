@@ -1,5 +1,5 @@
 ---
-version: 1.6.0
+version: 1.7.0
 status: operational-draft
 updated: 2026-11-29
 authority: gAto
@@ -254,3 +254,18 @@ Al iniciar: leer SOFTLY.md y este checkpoint. Consultar antecedentes solo cuando
 - **Diferencias de formalización:** Tara tiene `PROFILE.md`, `AGENT.md` y `CONTRACT.md` explícitos. Lina tiene mandato directivo, cápsula, coordinación y perfiles `AGENT.md`; las rutas `CONTRACT.md` consultadas para los especialistas no existen. Esto describe la forma documental examinada, no prueba diferencias de capacidad real.
 - **Estado epistemológico:** los documentos prueban estructura declarada y límites documentados; no prueban ejecución autónoma, paralelismo real, calidad de resultados ni continuidad cross-model. Lina y su README declaran que el runtime no está afirmado. No se ejecutaron agentes ni pruebas.
 - No se modificó ESS-Forge, los paquetes de Tara o Lina, la gobernanza, los contratos ni los permisos. Esta comparación queda registrada para Marco ESS y como contexto de continuidad de Softly; la conversación sigue abierta.
+
+
+## Corrección de interpretación — genealogía Tara / equipo anterior / Lina (2026-11-29)
+
+El gAto corrige la lectura de la comparación anterior. Esta corrección prevalece sobre las inferencias anteriores que presentaban a Lina como una complejización del árbol de agentes o interpretaban las inconsistencias de su paquete como evidencia relevante de inmadurez funcional.
+
+- **Cronología:** Tara nació bastante antes que Lina. No presentar a Tara como una generación posterior ni como antecesora directa de Lina.
+- **Árbol adjunto `tree(2).md`:** corresponde a un equipo anterior de cuatro identidades separadas: AgentDEV-Tiffany, AgentMUS-Thea, AgentSCI-Tabata y AgentSEC-Tara. Cada una tiene AGENT.md, CONTRACT.md, PROFILE.md, README.md y version.json. No es el equipo interno de Lina ni debe confundirse con su cápsula.
+- **Origen del paquete Lina:** la documentación de Lina fue escrita manualmente por el gAto como experimento. El estado incompleto, los nombres no sincronizados y los cambios pendientes son parte conocida de ese proceso experimental. No tratarlos automáticamente como fallas de Lina ni como evidencia de que su funcionamiento sea deficiente. Lina sabe que el paquete requiere cambios.
+- **Cápsula y ESS:** Lina es la primera que utiliza la cápsula con ESS. Según el gAto, en las pruebas se le pidió al modelo asumir a Lina en un hilo cuyo contexto estaba completamente desbordado; aun con el paquete experimental y una sola tarea, Lina volvió a programar un juego jugable y reconoció que utilizó ESS para orientarse. Esto se registra como resultado de prueba reportado por el gAto, no como ejecución independientemente reproducida por esta investigación.
+- **Comparación de capacidad:** el gAto afirma que Lina realiza sola, y mejor, el conjunto de trabajo que antes cubría el equipo completo de identidades separadas del árbol. Es un testimonio/resultado experimental central que debe investigarse, no diluirse como mera diferencia entre especialista y directora ni rebajarse a una hipótesis sobre mayor complejidad documental.
+- **Reencuadre:** la observación relevante no es que Lina sea una estructura de agentes más compleja. Es que una sola identidad con cápsula y orientación ESS parece poder absorber e integrar capacidades que antes estaban distribuidas entre varias identidades separadas, con menos artefactos (el gAto señala que Lina necesita alrededor de siete archivos Markdown) y con mejor resultado en las pruebas descritas.
+- **Límites epistemológicos:** todavía hay que reconstruir comparabilidad de tareas, artefactos, modelos, contexto, criterios de calidad y número de intervenciones. Pero esa necesidad metodológica no debe borrar ni minimizar el resultado reportado.
+- Se retira la interpretación anterior que daba peso explicativo a discrepancias de README/manifiesto/directorios como señal de incoherencia funcional de Lina. Esas discrepancias se conservan solo como estado de un experimento escrito a mano, pendiente de evolución.
+- No se modificaron los paquetes de Lina ni el árbol anterior. Se actualiza la interpretación de la investigación y se espera la conversación del gAto antes de extraer conclusiones adicionales.
