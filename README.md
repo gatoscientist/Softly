@@ -23,12 +23,13 @@ Este repositorio contiene la definición del sistema, sus contratos, mecanismos 
 
 ## Comenzar
 
-Para iniciar el trabajo, consulta:
+Antes de iniciar el trabajo, lee los siguientes archivos en este orden:
 
-1. **[SOFTLY.md](SOFTLY.md):** definición vigente de Softly, identidad, arquitectura, autoridad y reglas operativas.
-2. **[CHECKPOINT.md](CHECKPOINT.md):** continuidad, acuerdos activos, estado de trabajo y siguientes acciones habilitadas.
+1. **[SOFTLY.md](SOFTLY.md):** fuente normativa. Define la identidad, autoridad, arquitectura, gobernanza y reglas operativas vigentes.
+2. **[CHECKPOINT.md](CHECKPOINT.md):** fuente de continuidad. Expone el estado actual, acuerdos activos, investigaciones en curso y acciones habilitadas.
+3. **[README.md](README.md):** fuente de orientación. Explica la organización del repositorio, sus unidades, documentos y rutas de navegación.
 
-Son las referencias iniciales. Los demás documentos se consultan según el trabajo concreto.
+Estas tres lecturas constituyen el contexto inicial de trabajo, no un límite de lectura. Después, consulta la documentación específica de la unidad o investigación correspondiente antes de intervenir.
 
 ## Organización
 
