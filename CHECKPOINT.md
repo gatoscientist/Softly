@@ -1,5 +1,5 @@
 ---
-version: 1.5.0
+version: 1.6.0
 status: operational-draft
 updated: 2026-11-29
 authority: gAto
@@ -241,3 +241,16 @@ Al iniciar: leer SOFTLY.md y este checkpoint. Consultar antecedentes solo cuando
 - Estado epistemológico: hay gobernanza y mecanismos documentados; relatos de experiencia del gAto; interpretaciones e hipótesis de Softly; y afirmaciones que requieren evidencia adicional. No se ha demostrado superioridad comparada, autonomía sistémica, equivalencia temporal con investigación humana ni causalidad de los casos narrados.
 - **Estado de trabajo:** recepción y primer análisis conversacional realizados; diálogo abierto. El gAto indicó que escuchará el análisis y responderá después. Esperar su respuesta y examinar los puntos por separado, sin apresurar síntesis final.
 - No se modificaron gobernanza, arquitectura, permisos, contratos ni Organigrama. No crear nuevos artefactos hasta que exista una síntesis comprendida y una necesidad documental concreta.
+
+
+## Continuidad — comparación Tara / Lina en ESS-Forge (2026-11-29)
+
+- Se releyó directamente esta gobernanza/checkpoint y se consultaron el README y checkpoint de Marco ESS, el método de investigación y la skill ESS. Se examinó el paquete de Lina en `gatoscientist/ESS-Forge` y los cinco archivos adjuntos del agente Tara (AgentSEC).
+- **Tara:** agente individual de seguridad informática para TITAN, versión 0.1.0 experimental. Tiene perfil profesional, instrucciones operativas y contrato separados. El perfil deja las subespecialidades pendientes; el contrato delimita responsabilidades, entradas, entregables, autoridad y exclusiones. El diseño distingue competencia, autorización y ejecución; no presume certificaciones ni habilita pruebas intrusivas.
+- **Lina:** Directora de Forja, con responsabilidad integral sobre producción de videojuegos 2D, coordinación selectiva de especialistas, integración, verificación y entrega. Su paquete separa identidad/mandato (`Lina.md`), cápsula (`CAPSULE.md`), coordinación (`COORDINATION.md`), manifiesto de equipo y perfiles especialistas. El README niega expresamente que esos documentos prueben procesos independientes o runtime activo.
+- **Diferencia de tipo:** Tara es una especialista individual acotada; Lina es una directora de unidad productiva con una estructura interna de especialidades. No son unidades equivalentes ni deben compararse con una sola escala de sofisticación.
+- **Hallazgo documental importante en Lina:** la composición de especialistas no está sincronizada entre artefactos. `Lina/README.md` enumera DEV, GUI, MUS, SCI y AUD; `CAPSULE.md` y `team/team.json` enumeran DEV, GUI, ESS, SCI y AUD; además existe carpeta `specialists/MUS` y carpeta `specialists/ESS`. La tabla de selección en `COORDINATION.md` no resuelve explícitamente ESS/MUS. El JSON del manifiesto contiene un error sintáctico (falta una coma después de `"role": "Director"`) y no puede tratarse como manifiesto JSON parseable en su estado leído.
+- **ESS local en la cápsula de Lina:** existe un perfil especialista `ESS` orientado a gobernanza, identidad, confianza y contexto. Esto aporta evidencia de un uso local adicional de ESS, pero no resuelve su relación conceptual o contractual con la skill transversal ESS definida en Softly. La relación sigue abierta; no fusionar ambos objetos por semejanza de nombre o vocabulario.
+- **Diferencias de formalización:** Tara tiene `PROFILE.md`, `AGENT.md` y `CONTRACT.md` explícitos. Lina tiene mandato directivo, cápsula, coordinación y perfiles `AGENT.md`; las rutas `CONTRACT.md` consultadas para los especialistas no existen. Esto describe la forma documental examinada, no prueba diferencias de capacidad real.
+- **Estado epistemológico:** los documentos prueban estructura declarada y límites documentados; no prueban ejecución autónoma, paralelismo real, calidad de resultados ni continuidad cross-model. Lina y su README declaran que el runtime no está afirmado. No se ejecutaron agentes ni pruebas.
+- No se modificó ESS-Forge, los paquetes de Tara o Lina, la gobernanza, los contratos ni los permisos. Esta comparación queda registrada para Marco ESS y como contexto de continuidad de Softly; la conversación sigue abierta.
