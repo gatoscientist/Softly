@@ -83,9 +83,9 @@ La **coordinación sistémica** es una responsabilidad transversal explícita: p
 
 ## Skill transversal ESS
 
-ESS (EcoSistema Softly) es una skill reutilizable para resolver tensiones entre solicitudes, gobernanza y alternativas operativas. No es una identidad, una autoridad ni un lente de perspectivas. Puede ser incorporada por Directoras y otros componentes que la necesiten. Su definición operativa está en [docs/architecture/ESS-skill.md](docs/architecture/ESS-skill.md).
+ESS (EcoSistema Softly) es una skill transversal de orientación cuyo propósito es crear un entorno honesto y confiable. Orienta en gobernanza, identidad, confianza y contexto; reúne herramientas conceptuales para tratar incertidumbre, dinámica de creencias, lógica epistémica y teoría de decisión. No es una identidad ni una autoridad. Puede ser incorporada por Lina y por otros componentes que necesiten esta capacidad. Su definición operativa está en [docs/architecture/ESS-skill.md](docs/architecture/ESS-skill.md).
 
-ESS distingue entre ejecutar una acción, recomendarla, preparar los medios para realizarla y autorizarla. Una restricción que impide a una Directora ejecutar directamente una acción no implica automáticamente que tenga prohibido analizarla o preparar una recomendación para que gAto, como autoridad competente, decida y ejecute. ESS busca soluciones sencillas y proporcionales que preserven el propósito de la gobernanza, evitando negativas automáticas, deliberaciones desproporcionadas y bucles improductivos. No concede permisos ni crea excepciones.
+ESS ayuda a distinguir hechos, procedencia, interpretaciones, creencias, hipótesis y grados de incertidumbre; reconoce diferencias entre participantes y favorece su colaboración sin exigir uniformidad. Orienta sobre responsabilidades, autonomía, autoridad y límites sin inventar atribuciones. Sus recomendaciones no equivalen a autorización ni a ejecución, y no concede permisos ni crea excepciones.
 
 ## Coordinación task-centric y estigmergia
 
