@@ -300,3 +300,19 @@ El gAto corrige la lectura de la comparación anterior. Esta corrección prevale
 - Principio transversal confirmado por el gAto: **aprender, cuestionar y evolucionar mediante el error**. Mantenerlo separado de episodios concretos de error metodológico; estos son ocasiones para aprender, no definiciones del principio.
 - Alcance: este registro orienta la continuidad y el criterio de trabajo de Softly. No modifica SOFTLY.md, la arquitectura, los permisos, los contratos ni la autoridad vigente. La formalización operativa de esta línea queda abierta a investigación y deliberación.
 
+
+
+## Continuidad — identidad distribuida de artefactos / UUID (2026-11-30)
+
+- En la investigación de Handles de ESS-Lab/NSFW se alcanzó un avance concreto: usar UUID generado localmente como mecanismo candidato para que cualquier agente pueda crear un identificador sin coordinación central previa.
+- Ejemplo PowerShell aportado por el gAto:
+  ```powershell
+  $id = ([guid]::NewGuid()).ToString("D").ToLowerInvariant()
+  ```
+- La generación distribuida mediante UUID es el último avance de la investigación; todavía no es una decisión contractual ni una implementación autorizada en Softly.
+- La intención es aprovechar los campos `id` existentes en las cuatro clases físicas, no introducir un campo `handle` paralelo. La generación resuelve cómo obtener un valor; no resuelve por sí sola la semántica de identidad.
+- Contratos consultados: `contracts/paquete.md` usa `<identificador-estable>`; `contracts/tarea.md` usa `TASK-AAAA-NNN`; `contracts/entregable.md` usa `DEL-AAAA-NNN`; `contracts/checkpoint.md` no define un campo `id` en su frontmatter de plantilla. La plantilla común está en `contracts/README.md`.
+- Alternativas conversadas, aún abiertas: UUID puro con la clase expresada por `type`, o UUID con prefijo de clase. La preferencia provisional del asistente fue UUID puro porque `type` ya declara la clase, pero no hay decisión del gAto sobre formato ni compatibilidad.
+- Pendiente: reconstruir el origen y propósito de las convenciones actuales; determinar semántica de identidad ante cambios de contenido, versiones, derivaciones y duplicados; examinar dependencias de herramientas sobre los formatos actuales.
+- La identidad de los artefactos es una forma concreta de continuidad: poder reconocerlos y referenciarlos después de crearlos. La investigación de continuidad cognitiva queda preservada, pero no es el foco inmediato.
+- No modificar `SOFTLY.md`, contratos ni plantillas desde esta investigación. Los hallazgos de NSFW no producen cambios normativos automáticos.
