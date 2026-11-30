@@ -1,7 +1,7 @@
 # Plantilla — Paquete
 
 ```yaml
-id: "<identificador-estable>"
+id: "<uuid-v4>"
 name: "<nombre-del-agente>"
 version: "<semver>"
 status: "designed | active | retired"
