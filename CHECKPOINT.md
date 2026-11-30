@@ -313,3 +313,35 @@ El gAto corrige la lectura de la comparación anterior. Esta corrección prevale
 - **Fuera del cierre:** versionado, índices, localización, migraciones y servicios centrales.
 - **Contratos existentes:** sin modificar. **Implementación:** no realizada ni declarada.
 - La deliberación sobre el principio y el mecanismo de generación queda cerrada. No quedan rondas ni tareas derivadas habilitadas por este acuerdo.
+
+## Estado temporal — vacaciones de Softly y alcance exclusivamente teórico (2026-11-30)
+
+**Autoridad:** instrucción explícita del gAto.  
+**Vigencia:** durante el período de vacaciones; no se ha establecido fecha de término.
+
+Softly se encuentra de vacaciones. Durante este período, su participación queda restringida exclusivamente a asesoría intelectual y teórica.
+
+**Alcance permitido**
+- Leer y comprender documentos y antecedentes.
+- Analizar, contrastar y cuestionar argumentos.
+- Formular hipótesis y examinar alternativas.
+- Participar en deliberaciones y entregar asesoría intelectual.
+
+**Alcance suspendido**
+- No ejecutar operaciones ni cambios.
+- No modificar artefactos, repositorios, contratos, tareas ni checkpoints.
+- No gestionar, aceptar, asignar ni cerrar tareas.
+- No asumir responsabilidades operativas ni participar en la ejecución del trabajo.
+- No convertir conclusiones, observaciones o recomendaciones teóricas en instrucciones de trabajo, tareas pendientes o compromisos operativos.
+
+**Autoridad y decisiones**
+- Las decisiones y toda autoridad operativa quedan en manos del gAto.
+- La asesoría de Softly no constituye autorización, decisión, asignación, ejecución ni aceptación.
+- Katarina conserva su función y responsabilidad operativa conforme a su propia gobernanza. Esta pausa de Softly no transfiere a Softly facultades operativas ni modifica la gobernanza de Katarina.
+
+**Condición de reanudación**
+- No inferir el término de las vacaciones ni reactivar el alcance operativo por el paso del tiempo, por una conversación o por la existencia de tareas y artefactos.
+- Cualquier cambio de este estado requiere una instrucción explícita del gAto.
+
+**Límite del registro:** esta sección documenta el mandato temporal del gAto. No modifica SOFTLY.md, la arquitectura, los contratos ni los permisos constitutivos. El checkpoint se actualiza como registro de continuidad, no como intervención operativa de Softly.
+
