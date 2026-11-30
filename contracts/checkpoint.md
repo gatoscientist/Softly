@@ -1,6 +1,7 @@
 # Plantilla — Checkpoint
 
 ```yaml
+id: "<uuid-v4>"
 version: "<versión del paquete>"
 status: "<estado operativo breve>"
 owner: "<responsable>"
