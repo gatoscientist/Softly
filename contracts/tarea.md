@@ -1,7 +1,7 @@
 # Plantilla — Tarea
 
 ```yaml
-id: "<TASK-AAAA-NNN>"
+id: "<uuid-v4>"
 type: "task"
 status: "proposed | ready | accepted | in_progress | blocked | delivered | accepted_by_requester | returned | cancelled"
 owner: "<responsable único>"
