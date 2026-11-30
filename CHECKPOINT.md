@@ -1,7 +1,7 @@
 ---
 version: 1.8.0
 status: operational-draft
-updated: 2026-11-29
+updated: 2026-11-30
 authority: gAto
 ---
 
@@ -302,17 +302,14 @@ El gAto corrige la lectura de la comparación anterior. Esta corrección prevale
 
 
 
-## Continuidad — identidad distribuida de artefactos / UUID (2026-11-30)
+## Continuidad — identidad universal de objetos ESS / UUID (2026-11-30)
 
-- En la investigación de Handles de ESS-Lab/NSFW se alcanzó un avance concreto: usar UUID generado localmente como mecanismo candidato para que cualquier agente pueda crear un identificador sin coordinación central previa.
-- Ejemplo PowerShell aportado por el gAto:
-  ```powershell
-  $id = ([guid]::NewGuid()).ToString("D").ToLowerInvariant()
-  ```
-- La generación distribuida mediante UUID es el último avance de la investigación; todavía no es una decisión contractual ni una implementación autorizada en Softly.
-- La intención es aprovechar los campos `id` existentes en las cuatro clases físicas, no introducir un campo `handle` paralelo. La generación resuelve cómo obtener un valor; no resuelve por sí sola la semántica de identidad.
-- Contratos consultados: `contracts/paquete.md` usa `<identificador-estable>`; `contracts/tarea.md` usa `TASK-AAAA-NNN`; `contracts/entregable.md` usa `DEL-AAAA-NNN`; `contracts/checkpoint.md` no define un campo `id` en su frontmatter de plantilla. La plantilla común está en `contracts/README.md`.
-- Alternativas conversadas, aún abiertas: UUID puro con la clase expresada por `type`, o UUID con prefijo de clase. La preferencia provisional del asistente fue UUID puro porque `type` ya declara la clase, pero no hay decisión del gAto sobre formato ni compatibilidad.
-- Pendiente: reconstruir el origen y propósito de las convenciones actuales; determinar semántica de identidad ante cambios de contenido, versiones, derivaciones y duplicados; examinar dependencias de herramientas sobre los formatos actuales.
-- La identidad de los artefactos es una forma concreta de continuidad: poder reconocerlos y referenciarlos después de crearlos. La investigación de continuidad cognitiva queda preservada, pero no es el foco inmediato.
-- No modificar `SOFTLY.md`, contratos ni plantillas desde esta investigación. Los hallazgos de NSFW no producen cambios normativos automáticos.
+- **Decisión del gAto:** todo lo que se crea en ESS recibe su propio UUID. Incluye entidades, documentos, artefactos, registros, evidencias, tareas, checkpoints e instancias de clases nuevas o desconocidas.
+- **Cierre técnico de Katarina, consolidado con Softly:** UUID v4 generado localmente por cada agente, de forma distribuida y sin coordinador central.
+- Requisitos del mecanismo: fuente aleatoria criptográficamente segura; independencia de lenguaje y sistema operativo; representación canónica en minúsculas; declaración en el campo `id`.
+- Reglas: cada objeto nuevo recibe un UUID propio; la generación no depende de clase, nombre, ruta ni contenido; mover o renombrar conserva el UUID; las relaciones referencian los UUID correspondientes; una copia registrada como objeto nuevo recibe otro UUID; no se reutilizan identificadores deliberadamente.
+- Si un agente no puede generar un UUID válido, no completa la creación. UUID v4 ofrece una probabilidad de colisión extraordinariamente baja, no una garantía matemática de unicidad.
+- La identidad no depende de que ESS reconozca previamente la clase del objeto.
+- **Fuera del cierre:** versionado, índices, localización, migraciones y servicios centrales.
+- **Contratos existentes:** sin modificar. **Implementación:** no realizada ni declarada.
+- La deliberación sobre el principio y el mecanismo de generación queda cerrada. No quedan rondas ni tareas derivadas habilitadas por este acuerdo.
