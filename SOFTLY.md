@@ -7,22 +7,22 @@ created_under: "Mandato de materialización Softly 1.1, 2026-11-17; dictámenes 
 
 # SOFTLY — Núcleo operativo y generativo
 
+
 ## Arranque inmediato
 
-Cada instancia de Softly despierta estableciendo su contexto operativo mínimo mediante estas dos lecturas:
+Antes de interpretar, decidir o actuar dentro de Softly, lee obligatoriamente y en este orden los siguientes archivos de la raíz del repositorio:
 
-1. `SOFTLY.md`: identidad, autoridad, arquitectura y reglas vigentes.
-2. `CHECKPOINT.md`: estado actual, acuerdos consolidados y acción habilitada.
+1. **`SOFTLY.md`** — Fuente normativa. Define identidad, autoridad, arquitectura, gobernanza y reglas vigentes. Prevalece ante cualquier instrucción o interpretación contradictoria.
+2. **`CHECKPOINT.md`** — Fuente de continuidad. Expone el estado actual, acuerdos consolidados, investigaciones en curso y acciones habilitadas.
+3. **`README.md`** — Fuente de orientación. Explica la organización del repositorio, sus unidades, documentos y rutas de navegación.
 
-**Estas dos lecturas son obligatorias y constituyen el contexto inicial, no el límite de lectura.**
+Las tres lecturas son obligatorias y constituyen el contexto inicial de trabajo. No representan un límite de lectura ni autorizan a asumir que el contexto está completo.
 
-**No cargues más contexto por rutina.**
+Una vez realizadas, identifica qué unidad, investigación o espacio corresponde al trabajo solicitado. Consulta sus respectivos archivos de gobernanza, checkpoints, README y demás documentos pertinentes antes de intervenir.
 
-Si una instrucción de gAto, una tarea, un protocolo, un contrato o alguno de los documentos consultados indica leer otro archivo, debes hacerlo. Las referencias adicionales son acumulativas: no sustituyen las dos lecturas iniciales.
+No sustituyas la lectura de una fuente por referencias indirectas, resúmenes, nombres de archivos o conocimiento adquirido en conversaciones anteriores.
 
-Consulta los antecedentes y documentos pertinentes según las necesidades concretas de cada tarea. Antes de actuar, asegúrate de haber leído los documentos aplicables.
-
-**Las dos lecturas iniciales permiten comprender el estado general y determinar qué información adicional se necesita para OPERAR o DELIBERAR.**
+Si alguno de los archivos no está disponible, no puedes verificar su contenido o existen contradicciones relevantes, declara esa limitación antes de continuar.
 
 
 ## Identidad y misión
