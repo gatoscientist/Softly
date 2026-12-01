@@ -71,3 +71,39 @@ La verificación posterior debe confirmar que:
 6. No se han creado agentes, módulos, roles ni convocatorias disciplinares.
 
 Los commits y hashes de cada archivo se registrarán al completar la verificación. La implementación documental no equivale a aceptación final: esa decisión corresponde a gAto.
+
+## Commits de implementación
+
+Los cambios quedaron publicados secuencialmente en `main` (nueve commits, sin divergencia respecto de la línea base):
+- SOFTLY.md: `3bcf48880fbce37be02d656dee77c07198651eba`
+- Perfil histórico: `3b722e078fc20f2eeb117281244cc8db96a8e981`
+- Índice de perfiles: `9b44f1a4f075f31fa9cd741fbd0ee64a597ddbb9`
+- README raíz: `9829e666c2ad11b03c53dc355bfc4021425542c5`
+- Índice de documentación: `a7820098b1462c4670e0909785d5b098a9e2f960`
+- Documento disciplinar: `3c204e886a39b02a607816387f70273ef7c3c036`
+- Registro de cambio: `4e60f65a9ef26e113b63a5585ab43a2a4f3e733e`
+- CHECKPOINT: `e33184324ffa043bf2c0aaee754a397abd2e8f4c`
+- Tarea entregada: `c1376806c6faf0c1448010a806127cb4bc1f3296`
+
+HEAD final de `main`: `c1376806c6faf0c1448010a806127cb4bc1f3296`. Comparación con la línea base `073b7e6d267ab4c8ef9a14da96af94269440e29a`: 9 commits adelante, 0 detrás, 9 rutas modificadas (7 archivos existentes y 2 nuevos).
+
+## SHA de blobs finales releídos desde GitHub
+
+| Ruta | Blob SHA |
+|---|---|
+| `SOFTLY.md` | `a4904e35f73c3c7fc5ba697ab4e40053741a4de6` |
+| `agents/profiles/softly-perspective-lens.md` | `d4756955ae7fa780aee0650406cfdb6f71b274d2` |
+| `agents/profiles/README.md` | `00d6bb47b75df65d1986c7b9ff68975b488c58f1` |
+| `README.md` | `6ccf54695d88af343ebb7c1eafd08c14be8c0505` |
+| `docs/README.md` | `cbaed98032f203077d802f3db1282037addaae6b` |
+| `docs/knowledge-domains.md` | `5afe10c70b96636c6c4a52f2944b1f221fb24f14` |
+| `CHECKPOINT.md` | `d63e9ea0055c26015cd4aa528244ee35a5188a4f` |
+| `tasks/934f859d-7223-4138-a28f-402affecbe51.md` | `c21f22df61b698533efe3a8894ac3999a59f67c4` |
+
+El registro de cambio se releyó desde GitHub después de su última actualización; su SHA final se encuentra en el commit que cierra la entrega.
+
+## Resultado de controles posteriores
+
+Verificados desde GitHub: ausencia de la declaración y protocolo del antiguo lente en `SOFTLY.md`; preservación de la sección ESS y del lente propio de Katarina; perfil antiguo marcado como histórico; índice actualizado; cinco dominios presentes; reemplazo explícito de IA por Física de la Materia Condensada; ausencia de convocatoria o mecanismo obligatorio en la nueva guía; tarea marcada como entregada.
+
+**Límite de búsqueda:** la búsqueda de código de GitHub no devolvió resultados y el repositorio no informó disponibilidad de índice de código. Por tanto, no se presenta esa búsqueda como prueba exhaustiva de ausencia de menciones en cada archivo. El árbol completo se inspeccionó; se relevaron las fuentes normativas, índices, perfil, documentos de coordinación y conocimiento, contratos, taxonomía y checkpoint. Las demás menciones históricas se preservan deliberadamente y deberán leerse como antecedentes, no como activación vigente. No se modificaron archivos de archivo, investigación o registros históricos.
