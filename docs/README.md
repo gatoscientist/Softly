@@ -4,6 +4,8 @@ Esta área reúne principios y documentación transversal del laboratorio. No co
 
 ## Entradas principales
 
+- [Conocimiento disciplinar integrado](knowledge-domains.md): dominios de conocimiento definidos por gAto y conexiones posibles, sin mecanismo de convocatoria.
+
 - [Modelo operativo](operating-model.md): responsabilidades y forma de trabajo.
 - [Método de investigación](research-method.md): evidencia, fuentes y síntesis.
 - [Protocolo universal de operación de consola](console-operation-protocol.md): continuidad entre bloques, informes persistentes, trazabilidad y registro Git controlado. Su referencia normativa en SOFTLY.md está pendiente de incorporación por el gAto.
