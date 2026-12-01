@@ -74,7 +74,7 @@ Los commits y hashes de cada archivo se registrarán al completar la verificaci�
 
 ## Commits de implementación
 
-Los cambios quedaron publicados secuencialmente en `main` (nueve commits, sin divergencia respecto de la línea base):
+Los cambios quedaron publicados secuencialmente en `main` (once commits en total, sin divergencia respecto de la línea base):
 - SOFTLY.md: `3bcf48880fbce37be02d656dee77c07198651eba`
 - Perfil histórico: `3b722e078fc20f2eeb117281244cc8db96a8e981`
 - Índice de perfiles: `9b44f1a4f075f31fa9cd741fbd0ee64a597ddbb9`
@@ -85,7 +85,7 @@ Los cambios quedaron publicados secuencialmente en `main` (nueve commits, sin di
 - CHECKPOINT: `e33184324ffa043bf2c0aaee754a397abd2e8f4c`
 - Tarea entregada: `c1376806c6faf0c1448010a806127cb4bc1f3296`
 
-HEAD final de `main`: `c1376806c6faf0c1448010a806127cb4bc1f3296`. Comparación con la línea base `073b7e6d267ab4c8ef9a14da96af94269440e29a`: 9 commits adelante, 0 detrás, 9 rutas modificadas (7 archivos existentes y 2 nuevos).
+HEAD final de `main`: `95abd7c88f75ba82ce8d2011a10e068ecdf8b783`. Comparación con la línea base `073b7e6d267ab4c8ef9a14da96af94269440e29a`: 10 commits de contenido y documentación más este commit de cierre de evidencia (11 commits adelante en total), 0 detrás, 9 rutas de contenido modificadas (7 archivos existentes y 2 nuevos; el registro se actualizó durante el cierre).
 
 ## SHA de blobs finales releídos desde GitHub
 
@@ -100,7 +100,7 @@ HEAD final de `main`: `c1376806c6faf0c1448010a806127cb4bc1f3296`. Comparación c
 | `CHECKPOINT.md` | `d63e9ea0055c26015cd4aa528244ee35a5188a4f` |
 | `tasks/934f859d-7223-4138-a28f-402affecbe51.md` | `c21f22df61b698533efe3a8894ac3999a59f67c4` |
 
-El registro de cambio se releyó desde GitHub después de su última actualización; su SHA final se encuentra en el commit que cierra la entrega.
+El registro de cambio se releyó desde GitHub después de su última actualización. Blob SHA final: `8c236c2de1250b49ffbefa72187d90aac2de7607`. Commit de cierre: `95abd7c88f75ba82ce8d2011a10e068ecdf8b783`.
 
 ## Resultado de controles posteriores
 
