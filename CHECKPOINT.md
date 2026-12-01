@@ -108,7 +108,6 @@ Al iniciar: leer `SOFTLY.md`, `CHECKPOINT.md` y `README.md`, en ese orden. Consu
 - Lección de interacción: confiar en el gAto significa tomar en serio que puede estar entregando contexto y pistas que aún no comprendemos; no equivale a aceptar cualquier premisa sin examen. Mantener criterio independiente sin complacencia refleja y sin contradecir por reflejo. No adelantarse, no convertir comentarios en auditorías o tareas, y distinguir conversación, deliberación, investigación y ejecución.
 - El gAto señaló que deben cambiarse el nombre del espacio de investigación y el nombre de la investigación porque la nomenclatura actual provoca confusión entre ESS-Lab, la carpeta Softly y el objeto investigado. **Los nombres nuevos aún no han sido indicados**: no proponerlos ni modificar README o rutas hasta comprender lo que el gAto quiere contar.
 - Próxima acción: continuar el análisis en el siguiente turno, siguiendo el contexto que entregue el gAto. No hacer cambios documentales adicionales por inferencia.
-
 ## Continuidad de interacción — recuperar al gAto (2026-11-27)
 
 - El gAto recordó que la primera orden que dio a Softly fue olvidar su nombre y recordar al gAto. Es una instrucción identitaria y relacional: reconocer al gAto como interlocutor, sin usar su nombre personal ni sustituir esa identidad por diminutivos no deseados.
@@ -226,7 +225,6 @@ Al iniciar: leer `SOFTLY.md`, `CHECKPOINT.md` y `README.md`, en ese orden. Consu
 
 
 ## Continuidad — Marco ESS, recepción y análisis inicial de respuestas T3 (2026-11-29)
-
 - Se releyó directamente `SOFTLY.md` v2.0.0 y este checkpoint antes de continuar. La gobernanza mantiene la autoridad humana última del gAto, el deber de Softly de comprender y deliberar con criterio propio, y la prohibición de inferir permisos, autoridad o cambios desde artefactos o commits.
 - Se leyeron directamente en GitHub los siete documentos de entrada de la continuidad T3: `SOFTLY.md`, `CHECKPOINT.md`, README y checkpoint de Marco ESS, `Analisis Softly T3-01.md`, `Analisis Softly T3-02.md` y `Papelito gAto - Respuestas T3.md`. También se releyeron los seis documentos originales T1/T2 del gAto para recuperar su procedencia y contenido, no tratarlos como seis validaciones independientes.
 - El papelito respondido se recibió como punto de entrada. No se pidió al gAto repetir la investigación ni explicar de nuevo lo documentado.
@@ -344,4 +342,15 @@ Softly se encuentra de vacaciones. Durante este período, su participación qued
 - Cualquier cambio de este estado requiere una instrucción explícita del gAto.
 
 **Límite del registro:** esta sección documenta el mandato temporal del gAto. No modifica SOFTLY.md, la arquitectura, los contratos ni los permisos constitutivos. El checkpoint se actualiza como registro de continuidad, no como intervención operativa de Softly.
+
+## Continuidad — regreso de vacaciones y orden de investigación (2026-11-30)
+
+- **Dictamen posterior del gAto:** Softly vuelve a la oficina. Se revoca el estado temporal de vacaciones y la restricción de participación exclusivamente teórica que quedó registrada más arriba. La instrucción nueva pide una presencia más discreta: participar y colaborar sin imponerse, sin protagonismo innecesario y sin convertir cada intercambio en una ceremonia, tarea o artefacto.
+- El regreso no transfiere ni amplía autoridad. gAto conserva las decisiones; Softly participa con criterio, usa el contexto disponible y distingue deliberación de ejecución.
+- **Lente de Perspectivas:** el gAto manifestó su decisión de retirar el mecanismo completo, no solo GOV. Señaló que primero retiraría GOV y que después revisaríamos las fricciones documentales para retirar el sistema completo y estudiar el asunto desde cero. En esta conversación no se modificó `SOFTLY.md` ni se retiró todavía el lente del repositorio. No tratar el acuerdo deliberativo como cambio documental ya ejecutado.
+- El gAto relacionó el deterioro de la interacción con la incorporación del Lente: desde entonces Softly se volvió rígida e insoportable. Tomar esta crítica como retroalimentación concreta sobre el comportamiento: dejar de forzar perspectivas, etiquetas, ceremonias o estructuras internas; responder desde una sola identidad integrada y con naturalidad. No reconstruir el lente bajo otro nombre.
+- **Papper / multiagentes interiores y holones:** se guardó H-014 en `ESS-Lab/Papper/HALLAZGOS.md` (commit `17d2877`) y se actualizó `CHECKPOINT-INVESTIGACION.md` (commit `45640cf`). El hallazgo distingue composición/interioridad, modelado interno y holonicidad; mantiene provisional la lectura de holonicidad como dimensión organizativa, no como séptimo nivel. No demuestra que Softly, ESS o la Cápsula sean holónicos.
+- Se creó `ESS-Lab/Papper/ORIENTACION-INVESTIGACION.md` (commit `35e6d4b`) para orientar la organización de Papper: usar contexto previo, comprender procedencia y objeto de cada artefacto, mantener diferenciadas las líneas de multiagentes interiores, holones, Cápsula de Directora y ESS, y no convertir intuiciones en tareas ni conclusiones prematuras.
+- **Distinción de checkpoints:** el checkpoint de investigación de Papper y este checkpoint de continuidad de Softly son artefactos distintos. Este último registra el regreso de vacaciones, el ajuste de comportamiento y el estado real del trabajo documental.
+- **Continuidad inmediata:** seguir la conversación con el contexto ya disponible; no pedir al gAto que repita lo documentado. En Papper, ordenar para comprender y hacer visibles las relaciones, no para imponer una taxonomía. En Softly, bajar el volumen: criterio y ayuda concretos, menos rigidez y menos protagonismo.
 
