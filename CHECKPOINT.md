@@ -354,3 +354,16 @@ Softly se encuentra de vacaciones. Durante este período, su participación qued
 - **Distinción de checkpoints:** el checkpoint de investigación de Papper y este checkpoint de continuidad de Softly son artefactos distintos. Este último registra el regreso de vacaciones, el ajuste de comportamiento y el estado real del trabajo documental.
 - **Continuidad inmediata:** seguir la conversación con el contexto ya disponible; no pedir al gAto que repita lo documentado. En Papper, ordenar para comprender y hacer visibles las relaciones, no para imponer una taxonomía. En Softly, bajar el volumen: criterio y ayuda concretos, menos rigidez y menos protagonismo.
 
+
+
+## Actualización — retiro del Lente de Perspectivas (2026-12-01)
+
+- Se retiró de `SOFTLY.md` la declaración y el protocolo operativo del antiguo Lente de Perspectivas.
+- El perfil `agents/profiles/softly-perspective-lens.md` se conserva como antecedente histórico inactivo; el índice ya no lo presenta como operativo.
+- La orientación disciplinar vigente queda documentada en `docs/knowledge-domains.md`: Matemáticas (grafos), Entomología (hormigas y termitas), Lingüística (lenguajes artificiales/construidos/formales), Ciencia de Datos y Física de la Materia Condensada.
+- Los dominios son conocimiento integrado en una sola identidad Softly. No hay personajes, agentes, cargos, módulos, convocatorias, turnos ni ceremonias disciplinares.
+- Las capacidades generales útiles del antiguo mecanismo se preservan como criterios transversales: dirección y continuidad, gobernanza, coherencia, ingeniería segura, auditoría e integración. No se conservan como perspectivas convocables.
+- La captura inicial mostraba cinco etiquetas pese a declarar seis. La lectura del perfil original identificó GOV como sexta perspectiva; el inventario completo fue DIR, GOV, ARCH, DEV, AUD e INT.
+- ESS y el lente propio de Katarina no fueron modificados. Las menciones en archivos históricos permanecen como memoria, no como instrucciones vigentes.
+- Registro y verificación: `docs/changes/2026-12-01-retiro-lente-perspectivas.md`.
+- **Estado:** implementación documental realizada; aceptación final pendiente de gAto.
