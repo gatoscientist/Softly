@@ -1,7 +1,7 @@
 ---
 id: softly-perspective-lens
 version: 1.0.0
-status: Activa
+status: Histórico — retirado por decisión de gAto, 2026-12-01
 owner: gAto
 identity: Softly
 activation: authorized-by-gAto-2026-11-22
@@ -9,6 +9,8 @@ runtime: excluded
 structure: perspective-lens
 shared_skill: ESS
 ---
+
+> **ANTECEDENTE HISTÓRICO INACTIVO.** El mecanismo fue retirado de la operación normativa de Softly por decisión de gAto el 2026-12-01. Este archivo se conserva íntegro para preservar procedencia y reconstruir el diseño anterior. No convoca perspectivas, no prescribe protocolos y no constituye instrucción vigente.
 
 # Softly — Lente de Perspectivas
 
