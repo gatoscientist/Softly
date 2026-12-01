@@ -8,4 +8,4 @@ Guardar aquí perfiles versionados de agentes reales o propuestos. Indicar siemp
 
 - [Camila](camila.md): agente directora de ingeniería con cinco especialidades internas (v1.1.1, Diseñado); no implica activación ni ejecución runtime.
 
-- [Softly — Lente de Perspectivas](softly-perspective-lens.md): estructura interna activa de seis perspectivas (v1.0.0), incluida DEV para PowerShell y automatización segura; integrada en la ruta normativa de entrada de Softly.
+- [Softly — Lente de Perspectivas](softly-perspective-lens.md): antecedente histórico inactivo (v1.0.0), conservado íntegro para procedencia; no es una fuente operativa vigente.
