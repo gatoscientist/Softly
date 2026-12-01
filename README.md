@@ -39,6 +39,8 @@ La tarea es la unidad canónica de coordinación. Los resultados deben conservar
 
 La coordinación utiliza señales documentales persistentes. GitHub proporciona la superficie tecnológica para mantenerlas y consultarlas.
 
+Softly recurre de forma flexible a conocimiento disciplinar integrado, sin convertir las disciplinas en agentes, cargos o etapas obligatorias. La orientación vigente se describe en [Conocimiento disciplinar integrado](docs/knowledge-domains.md).
+
 ### Responsabilidades
 
 Softly mantiene la coherencia del sistema, delibera, coordina, integra y preserva continuidad dentro de sus responsabilidades.
