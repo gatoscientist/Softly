@@ -16,9 +16,9 @@ El árbol del snapshot se obtuvo de Git Trees API, se verificó como recursivo c
 
 ## Artefactos
 
-- [Inventario completo de rutas](INVENTARIO-RUTAS.md) — commit de última actualización: `4250be0cfbca92bd2b88dce583fb9d8c60d96800`.
-- [Matriz de procedencia y coherencia](MATRIZ-PROCEDENCIA-COHERENCIA.md) — última actualización: `2b4220a6452a4a97a41ed35dbb8c1e7be725b29b`.
-- [Divergencias materiales](DIVERGENCIAS-MATERIALES.md) — última actualización: `0e9db79808b96050c62845ba447291a7964c3a0a`.
+- [Inventario completo de rutas](INVENTARIO-RUTAS.md) — commit de última actualización: `22359503903861c8db0a8599dd0c87d148b88890`.
+- [Matriz de procedencia y coherencia](MATRIZ-PROCEDENCIA-COHERENCIA.md) — última actualización: `583730fcd9571b9bb32f17f4972406ec9b3d911f`.
+- [Divergencias materiales](DIVERGENCIAS-MATERIALES.md) — última actualización: `cba941d823ee6f61b54f77a185b5ac9574d8e22a`.
 - [Mapa de estados documentales](MAPA-ESTADOS-DOCUMENTALES.md) — commit: `ea047cfe78a13641803172a4b8a74ffca5c9396b`.
 - [Síntesis trazable](SINTESIS-TRAZABLE.md) — commit: `2078f5353de112b96b875db3e052c3d0397a06eb`.
 
@@ -32,6 +32,7 @@ El árbol del snapshot se obtuvo de Git Trees API, se verificó como recursivo c
 6. Schema de handoff no requiere task_id, pese a la tarea como unidad canónica.
 7. RESET-CORE-002 aparece incluido en archive/v1.0-legacy como material inactivo.
 8. SOFTLY.md v2.0.0 todavía contiene un bloque que describe Softly 1.1 como versión puente.
+9. KAT-SOFTLY-RUNTIME-001 permanece ready pese al cierre administrativo de tareas Runtime en RESET-CORE-002.
 
 ## Límites y continuación
 
