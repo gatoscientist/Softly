@@ -159,3 +159,5 @@ CoreRes queda preservada, sin mezclar sus checkpoints con esta sesión. La inves
 Verificación directa de `SOFTLY.md` (blob `853bba1ce63d2d2c3947091457f53606e774dc14`): no existe la sección/mecanismo nombrado «Lente de Perspectivas de Katarina». El término genérico «perspectivas» aparece en dos contextos normativos distintos, sin reinstalar el Lente. Esta precisión reemplaza cualquier lectura absoluta de «no hay ninguna mención».
 
 El export JSON corresponde a Qwen3.7-Plus. La captura de espacio de trabajo aportada después muestra Qwen4-Max High en modo agente; son evidencias de contextos/modelos distintos y no deben fusionarse como si fueran una misma ejecución.
+
+Registro de exploración del sustrato Qwen3.7-Plus: [ESS-Lab/CoreRes/REGISTRO-EXPLORACION-SUSTRATO-QWEN3-7-2026-12-02.md](https://github.com/gatoscientist/ESS-Lab/blob/main/CoreRes/REGISTRO-EXPLORACION-SUSTRATO-QWEN3-7-2026-12-02.md).
