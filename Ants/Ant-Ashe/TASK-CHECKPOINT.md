@@ -53,3 +53,36 @@ Lectura posterior desde GitHub confirmada. Últimos commits de los artefactos de
 - `SINTESIS-ESTRUCTURAL.md`: `7dc3c17edcd3e8d5bacb4eb1844c424062c3ccd7`.
 
 **Estado final de este corte:** avance real persistido; la tarea integral sigue `in_progress`. No se declara recorrido completo ni aceptación.
+
+
+## Continuidad y consolidación TASK2 — 2026-12-02
+
+TASK2 fue leída en `0f1034dce09d637e205ff4f61055656356d80a42` y contrastada con su versión actual en main. Se mantiene como continuidad del mandato original; no se abrió una tarea paralela.
+
+### Verificaciones
+- Snapshot original mantenido: `315e06712d28e74455e5d366e11086a90866248e`.
+- Git Trees API recursiva verificada: 261 entradas, 216 archivos, 45 directorios, `truncated=false`.
+- Inventario armonizado: los 45 directorios figuran como contenedores examinados; los 216 archivos tienen estado de lectura/análisis, lectura parcial, clasificación histórica o exclusión bajo demanda. No quedan filas de archivos con estado genérico «pendiente».
+- Distribución: 170 «leído y analizado (alcance registrado)», 1 «leído y analizado (cuerpo consultado directamente)», 4 «leído y analizado (alcance anotado en fichas)», 6 «leído y clasificado como histórico», 2 «leído por segmentos; material histórico», 33 «archivo histórico; lectura individual bajo demanda según logs/README.md». Los JSONL: 29/29 líneas válidas.
+- Se confirmaron cuatro referencias de `experiments/protocols/` y `experiments/results/` sin destinos en el snapshot ni en main (404).
+- Las cinco salidas se actualizaron o armonizaron. La síntesis incorpora la pista retrospectiva de interrupción con hechos, inferencia limitada e hipótesis no verificable.
+
+### Rectificaciones materiales durante el contraste
+- El registro v2 de identidades está ratificado por dictamen de Dirección y RESET-CORE-2026-002; la nota provisional/NO-GO del README de schemas está desactualizada.
+- El perfil del Lente contiene una contradicción interna: su encabezado dice retirado/inactivo y su sección 10 aún dice «Activa». El registro de cambio 2026-12-01 y el checkpoint corroboran el retiro.
+- El molde de agentes se autodeclara obsoleto y sin autoridad; varios índices y documentos aún lo llaman canónico.
+- El protocolo de consola está incorporado según núcleo/checkpoint, aunque el documento e índices mantienen estado de activación pendiente.
+- Los dos ciclos de estado de tarea (contrato Markdown y schema de coordinación) no tienen una tabla de correspondencia. Se clasifican como interfaz semántica no especificada, no como incompatibilidad demostrada.
+
+### Artefactos actualizados
+- `INVENTARIO-ESTRUCTURAL.md`: commit `24df16a2821970ae263685bd4d5999f997ba954d`.
+- `MAPA-ESTRUCTURAL.md`: commit `c963be68451fc486b4deabb58f876fda094a49e1`.
+- `RELACIONES-DEPENDENCIAS.md`: commit `5c566d28ce335924b1b6d9db29a41744afc8001c`.
+- `FICHAS-DE-AREAS.md`: commit `c7352530d7198d4af86f483e88f47264b527c187`.
+- `SINTESIS-ESTRUCTURAL.md`: commit `71b96697875e0b15bdd01321acdc5ea79d0305a5`.
+
+### Límite de cobertura declarado
+La exclusión individual de hilos históricos se ajusta a la regla expresa de `logs/threads/README.md`: los hilos se conservan y se consultan bajo demanda, no es necesario cargarlos todos al iniciar una tarea nueva. Los snapshots largos de `archive/` fueron consultados selectivamente; dos checkpoints de gran tamaño se leyeron por segmentos, no completos. Esto se declara como exclusión metodológica justificada, no como lectura completa. Los documentos externos a Softly y los repositorios enlazados no se incorporan al conteo.
+
+### Estado
+La cartografía queda consolidada y los criterios documentales principales tienen artefactos persistidos. Se requiere una segunda pasada breve de relectura de los cinco artefactos desde main y de este checkpoint tras actualizarlo. La aceptación final corresponde a gAto; no se declara por Ashe.
