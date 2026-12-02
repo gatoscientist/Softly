@@ -33,6 +33,7 @@ El árbol del snapshot se obtuvo de Git Trees API, se verificó como recursivo c
 7. RESET-CORE-002 aparece incluido en archive/v1.0-legacy como material inactivo.
 8. SOFTLY.md v2.0.0 todavía contiene un bloque que describe Softly 1.1 como versión puente.
 9. KAT-SOFTLY-RUNTIME-001 permanece ready pese al cierre administrativo de tareas Runtime en RESET-CORE-002.
+10. logs/threads/README.md conserva obligaciones universales de cierre/incidencia que el molde actualizado declara obsoletas.
 
 ## Límites y continuación
 
