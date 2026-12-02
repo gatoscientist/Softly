@@ -64,3 +64,11 @@
 
 ## 12. Áreas aún sin ficha suficiente
 Quedan pendientes lectura directa de documentos individuales y de mayor extensión, perfiles y definiciones de agentes, moldes completos, cambios e incidentes, reset governance, registros JSONL, respuestas, corpus de investigación y archivo histórico completo. La lectura de índices y muestras no se declara cobertura de cada documento.
+
+## 13. Definición portable, perfiles y taxonomías
+**Fuentes leídas:** `agents/profiles/audelin.md`, `agents/profiles/camila.md`, `agents/profiles/camila.json`, `agents/templates/agent-generation-mold.md`, `agents/templates/agent-brief.md`, `agents/templates/agent-profile.md`, `docs/architecture/agent-model-v0.1.md`, `docs/architecture/agent-anatomy.md`, `schemas/agent-definition.schema.json`, `schemas/agent-taxonomy.schema.json`, `schemas/agent-taxonomy-registry.json`, `schemas/identity-capability-registry-v2.schema.json`, `schemas/registry-v1-to-v2-migration.md`.
+**Función observada:** el modelo portable separa definición del agente, brief, asignación contextual y sesión; la taxonomía registra dominio, competencias, disponibilidad y evidencia. Los schemas delimitan estructura, pero no conceden permisos ni despliegan agentes.
+**Perfiles:** Audelin figura como propuesto/experimental; Camila como Diseñado, con runtime no desplegado/demostrado. El JSON de Camila declara competencias y memoria documental, y deja paralelo/independencia sin demostrar.
+**Divergencia documental material:** `CHECKPOINT.md` declara obsoleto el molde universal y fuera de ruta operativa; el archivo `agents/templates/agent-generation-mold.md` también se rotula OBSOLETO. Sin embargo, `agents/templates/README.md` aún lo describe como molde canónico vigente y proceso de creación. La evidencia apunta a un índice desactualizado que contradice dos fuentes explícitas; se registra, no se corrige por esta tarea.
+**Taxonomía y migración:** el registro v1 preserva agentes/competencias declaradas; la migración v2 diferencia tres identidades operativas y paquetes históricos/candidatos sin autoridad. El schema v2 codifica esa cardinalidad y roles; esto es formalismo declarativo, no validación ejecutada.
+
