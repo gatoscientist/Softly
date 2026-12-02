@@ -47,3 +47,15 @@ La cobertura detallada y verificable está en el inventario. En este corte, solo
 ## Fichas y divergencias documentales en progreso
 
 Fichas iniciales por unidad: [FICHAS-DE-AREAS.md](FICHAS-DE-AREAS.md). Se registraron contrastes observados entre plantilla y schema de tarea, duplicación de enlaces en índice de moldes y una nota editorial incoherente con versión declarada en SOFTLY. Son hallazgos localizados, no dictámenes de corrección ni cambios de fuentes.
+
+
+## Investigación, observaciones, bitácora y evaluación (índices leídos)
+
+- `research/` organiza fuentes, notas, síntesis y coordinación; sus índices separan material exploratorio de decisiones y documentan límites de investigaciones no aprobadas.
+- `observations/` prescribe separar conducta observable de hipótesis causales, con repetibilidad y evidencia. Una observación no es automáticamente incidencia.
+- `logs/` preserva eventos, decisiones, incidencias, observaciones, hilos y mantenimiento. Su README diferencia historia documental de checkpoint operativo y exige no inventar transcripciones ni declarar persistencia sin verificación.
+- `evaluations/` define dimensiones de evaluación más amplias que “respuesta que suena bien”; en su índice actual, datasets/planes/runs están en preparación, sin artefactos registrados.
+- `experiments/` exige hipótesis falsable, configuración, baseline, variables, métricas y reproducción; índices señalan que no hay aún casos/protocolos/resultados más allá de README.
+- Lectura de tres tareas concretas muestra heterogeneidad de estados/mandatos y límites: TASK-000 entregada pendiente de aceptación; TASK-2026-003 ready, depende de deliberación del gAto y no autoriza modificar norma; SOF-AUTH-001 espera relato de gAto. El checkpoint EXP-314 distingue documentación, testimonio reportado y reconstrucción pendiente.
+
+Fichas de estas áreas se incorporarán a `FICHAS-DE-AREAS.md` tras contraste de fuentes adicionales.
