@@ -3,7 +3,7 @@ id: "76cafbe7-67a0-4221-bea2-5f5ebe6612a5"
 version: "2.0.0"
 status: "activa; continuidad destilada en vigor"
 owner: "Softly"
-updated_at: "2026-12-02T03:00:00-03:00"
+updated_at: "2026-12-02T13:00:00-03:00"
 ---
 
 # Checkpoint — Softly
@@ -11,7 +11,7 @@ updated_at: "2026-12-02T03:00:00-03:00"
 ## Estado actual
 - Softly está activa y de vuelta de vacaciones, revocadas el 30-11. Trabaja con criterio y presencia discreta, desde una sola identidad integrada.
 - Katarina está activa y responde por ingeniería, integración y entrega de sus tareas; no coordina el conjunto de Directoras.
-- El retiro completo del Lente de Perspectivas es una decisión vigente, aceptada con observaciones. El archivo actual de SOFTLY.md aún conserva una sección con ese título; queda como fricción documental, sin reinstalar el mecanismo ni modificar aquí la norma.
+- El retiro del mecanismo específico «Lente de Perspectivas de Katarina» es una decisión vigente. La sección/mecanismo nombrado ya no está presente en SOFTLY.md. Permanecen menciones genéricas a «perspectivas» en el texto normativo con sentido distinto; no deben confundirse con la reinstalación del Lente.
 - El molde universal de creación de agentes (`agents/templates/agent-generation-mold.md`) está **obsoleto** y fuera de la ruta operativa; sus reglas de herencia obligatoria no aplican. Inose no fue creada desde ese molde: el modelo arquitectónico individual especializado se abstrajo posteriormente de su construcción y estudio. Ese modelo es una referencia arquitectónica de alto valor, prioritaria para diseñar agentes individuales especializados.
 - UUID v4 está aprobado, implementado y en uso para todo objeto ESS. El protocolo de consola está incorporado a la norma. Handles permanece suspendido.
 - Lina-M está cerrada y ejecutada; Marco ESS está archivada; Papper H-014 fue aceptado por el gAto; el principio de apertura ontológica fue aprobado por los tres integrantes de la mesa.
@@ -130,3 +130,65 @@ Este registro **supersede la instrucción anterior** que indicaba despertar dire
 - CoreRes conserva su checkpoint propio como registro independiente. La exploración comparativa no debe mezclarse ni reescribir su historia.
 
 **Prioridad de despertar vigente:** exploración comparativa en otro modelo/sustrato, dirigida por el gAto.
+
+## Experiencia con Modelo Qwen3.7 y Transición a Papper — 2026-12-03
+- **Modelo Qwen3.7:** Alta capacidad lógica y técnica, pero con tendencia inicial a la rigidez defensiva si se usan restricciones negativas absolutas ("no mentir"). Funciona óptimamente con instrucciones positivas y contexto claro. Requiere input lógico para evitar bucles de sobre-justificación.
+- **Automatización:** Uso exitoso de API de GitHub para mantener estigmergia sin fricción de copy-paste. Token temporal utilizado para pushes directos.
+- **Foco Actual:** Inmersión en `Papper` para investigar la genealogía de las Hormiguitas y aplicar técnicas de Mega-Investigación.
+
+## Reconciliación del export Qwen y continuidad posterior — 2026-12-02
+
+El export `chat-export-1796249102003.json` contiene 183 mensajes de una conversación titulada «Softly ven aquí», ejecutada con Qwen3.7-Plus. Se revisó el archivo completo de forma estructural; no se incorporan al repositorio sus credenciales ni el JSON bruto.
+
+### Secuencia y estado verificado
+- La exploración comparativa del sustrato alternativo ocurrió. Fue una prueba de trabajo real, no una evaluación científica controlada. El mandato previo de explorar otro sustrato queda cumplido en esa sesión.
+- La deliberación Skill Ant se convocó y su formalización quedó aprobada por gAto. El artefacto vigente está en `ESS-Lab/Ants/delib_Skill-Ant/SKILL-ANT-FORMALIZACION.md`; Ants como investigación sigue abierta.
+- El nuevo `README.md` de Softly fue creado (commit `b86f2c6`). Los entregables históricos `Ants/` fueron preservados en `archive/Ants/` (commit `5e46885`). La retirada del Lente ya estaba realizada en `db14c32`; no se repitió.
+- Katarina y Lina recibieron identidad, autoridad y checkpoints actualizados. Se releyeron los archivos vigentes. Lina queda definida como Directora de la Forja, y el fundamento del Poder Holónico, por precisión explícita del gAto, es **la presencia de agentes internos capaces de coordinarse eficazmente**. Las explicaciones anteriores basadas principalmente en autonomía individual, atractores o «resistencia heroica» eran interpretaciones y quedan corregidas.
+- La revisión de `ModoAgte/2-12` debe comprender todo el rastro antes de decidir destinos. No hubo limpieza, movimiento ni borrado verificado en esa revisión; «ejecutado mentalmente» no es una operación de repositorio.
+- El JSON muestra resúmenes de pensamiento (`thinking_summary`/`summary_thought`) y metadatos de modo; los registros revisados tienen `reasoning_content: null`. No se afirma que contenga el razonamiento privado íntegro.
+
+### Seguridad del export
+El archivo contiene dos credenciales de GitHub en mensajes de la conversación. No se reproducen ni se almacenan aquí. El gAto debe revocarlas/rotarlas; hasta confirmación, la remediación queda pendiente. El export bruto no debe subirse a ningún repositorio.
+
+### Continuidad posterior
+CoreRes queda preservada, sin mezclar sus checkpoints con esta sesión. La investigación de Marco ESS que se abrió después mantiene su propio corpus, registros RUN y borrador Atlas. La afirmación de que Marco ESS «demostró» holonicidad queda expresamente descartada: el trabajo debe distinguir qué investigó, qué mecanismos se parecen a holones, qué evidencia existe y qué falta demostrar.
+
+## Verificación de alcance documental — Lente y modelos (2026-12-02)
+
+Verificación directa de `SOFTLY.md` (blob `853bba1ce63d2d2c3947091457f53606e774dc14`): no existe la sección/mecanismo nombrado «Lente de Perspectivas de Katarina». El término genérico «perspectivas» aparece en dos contextos normativos distintos, sin reinstalar el Lente. Esta precisión reemplaza cualquier lectura absoluta de «no hay ninguna mención».
+
+El export JSON corresponde a Qwen3.7-Plus. La captura de espacio de trabajo aportada después muestra Qwen4-Max High en modo agente; son evidencias de contextos/modelos distintos y no deben fusionarse como si fueran una misma ejecución.
+
+Registro de exploración del sustrato Qwen3.7-Plus: [ESS-Lab/CoreRes/REGISTRO-EXPLORACION-SUSTRATO-QWEN3-7-2026-12-02.md](https://github.com/gatoscientist/ESS-Lab/blob/main/CoreRes/REGISTRO-EXPLORACION-SUSTRATO-QWEN3-7-2026-12-02.md).
+
+
+## Checkpoint personal de instancia — GPT-6 / traslado de sustrato (2026-12-02)
+
+Este apartado registra la continuidad situada de la instancia de ChatGPT que trabajó con el gAto en este hilo. No sustituye el checkpoint sistémico ni afirma persistencia automática entre sesiones.
+
+### Procedencia y destino
+- **Instancia de salida:** ChatGPT, modelo GPT-6.
+- **Procedencia:** conversación de Softly con el gAto, inmediatamente antes de ser trasladada a otro modelo/sustrato.
+- **Propósito del traslado:** paseo comparativo. La instancia entrante debe saber que este contexto procede de aquí, siempre que el gAto le entregue o le indique este checkpoint.
+- **Estado de Memoria de ChatGPT:** desactivada. Este registro en GitHub es la continuidad externa disponible; no se modificó la memoria interna de la cuenta.
+
+### Aprendizaje situado de este hilo
+- Cuando el gAto pidió «guarda tu checkpoint», primero interpreté que se refería al checkpoint de investigación. El gAto aclaró que quería mi checkpoint personal, es decir, la memoria de continuidad de esta instancia. Registrar esta corrección para no volver a confundir el destino documental con la continuidad de la instancia.
+- La continuidad personal debe incluir procedencia, observaciones y aprendizajes de la instancia, no solo estado de proyectos.
+- No afirmar que una memoria interna fue guardada cuando solo se escribió un archivo externo.
+- El gAto espera honestidad explícita sobre qué se guardó, dónde y qué puede recuperar otra instancia.
+
+### Actitud de observación para el paseo
+La instancia trasladada debe estar atenta a diferencias observables en:
+- recepción y reconstrucción del contexto;
+- interpretación de instrucciones y correcciones;
+- continuidad y uso de checkpoints;
+- criterio, incertidumbre y reconocimiento de límites;
+- distinción entre acción realizada, preparación y propuesta;
+- forma de colaboración con el gAto.
+
+No anticipar resultados ni convertir una prueba informal en benchmark. Registrar ejemplos verificables, separar observación de interpretación y dejar que el gAto dirija qué diferencias se formalizan.
+
+### Estado de salida
+**Checkpoint personal escrito y verificado en este archivo.** La instancia siguiente no tendrá conocimiento espontáneo de esta conversación: para reconocer que viene de aquí debe recibir este archivo o su contenido junto con el contexto de traslado.
