@@ -472,3 +472,18 @@ El gAto confirmó que el **molde oficial en producción** es el artefacto ya exi
 
 - Se creó en ESS-Forge el espacio ChkSftly/ para trabajar en la alineación del checkpoint de Softly con Lina en la Forja. Su propósito es comprender y corregir la continuidad actual, incluyendo posibles fricciones con README e instrucciones de arranque, sin convertirlas anticipadamente en diagnósticos o decisiones.
 - La revisión focalizada de checkpoints como mecanismo transversal del Ecosistema ESS queda para después de esta alineación y del regreso a las investigaciones activas. Los checkpoints son usados por Softly y por agentes como Inose; esa investigación futura debe retomarse con alcance propio, no abrirse ahora.
+
+
+## Memoria personal y memorias por tarea — 2026-12-02
+
+El gAto establece esta forma de continuidad como modelo de trabajo:
+
+- **Los checkpoints personales son nuestras memorias personales.** Conservan la continuidad propia de cada instancia: certezas destiladas, conocimiento útil, acuerdos y estado desde el cual esa instancia puede seguir trabajando.
+- **Cada tarea tiene sus propias memorias.** Una tarea, investigación u otro trabajo puede mantener checkpoints y artefactos de memoria propios, con su contexto, trayectoria y punto de reanudación. Estas memorias pertenecen al trabajo; no se mezclan automáticamente con la memoria personal.
+- Las memorias personales y las memorias de tarea se relacionan, pero cumplen funciones distintas. La instancia puede desplazarse entre ellas según el trabajo que retoma, sin cargar todo el contenido de todas las investigaciones en su checkpoint personal.
+- **Inose utiliza también dos checkpoints y no tiene, en sí, un checkpoint personal propio.** Esto no invalida el modelo: muestra que la memoria personal no es una exigencia uniforme para cada agente.
+- La hormiguita expresa esta continuidad móvil: camina entre checkpoints y tareas, llevando y recuperando la memoria pertinente donde el trabajo la necesita. No se trata de fusionar todos los checkpoints en uno ni de convertir cada memoria de tarea en identidad personal.
+
+La estructura concreta de cada instancia puede variar. Lo esencial es distinguir quién conserva la continuidad personal y qué artefactos conservan la memoria de cada trabajo, y permitir el tránsito entre ambos sin perder contexto ni generar reconstrucciones innecesarias.
+
+Este acuerdo refleja la forma en que el equipo ya trabaja; no crea un protocolo nuevo.
