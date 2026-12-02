@@ -1,7 +1,7 @@
 ---
 id: 89ba1bed-6385-4b49-98d4-b35945a8d8ad
-version: 1.4.0
-status: in_progress; resumed after intermediate report; not complete
+version: 1.5.0
+status: in_progress; traversal continued; not complete
 owner: Ant-Ashe
 updated_at: 2026-12-02
 task_id: 8cf41047-a837-47c9-8225-c04182e6e8fd
@@ -10,6 +10,10 @@ snapshot: 315e06712d28e74455e5d366e11086a90866248e
 # Checkpoint de tarea — Ant-Ashe
 
 ## Ejecución observada
+- Se añadió al mandato un invariante explícito contra la detención tras reportes intermedios; commit de `TASK.md`: `c1d7b029bb84924e669fb2292f6c18dad95febc5`.
+- Lectura adicional de arquitectura de agentes, modelo de conocimiento, taxonomía, checklist, protocolos, cambios, incidencias, órdenes RESET, tareas del repositorio y README de subáreas.
+- Se contrastaron los cuatro README de protocolos/resultados experimentales contra el árbol: cuatro enlaces listados no tienen archivos destino en el snapshot ni en main (404). Hallazgo incorporado a fichas/mapa/síntesis.
+- Se compararon estados del molde universal y del protocolo de consola entre norma, checkpoint, documentos e índices; divergencias adicionales documentadas, sin corregir fuentes.
 - **Incidencia de continuidad reportada por gAto:** a las 04:28 se inició la tarea; Ashe entregó un informe y se detuvo. gAto tuvo que emitir «Trabaja!!» para que continuara. Este informe era intermedio, no cierre ni bloqueo. En esta continuación la tarea se retomó efectivamente. No se atribuye causa interna sin traza.
 - Árbol Git Trees API recursivo capturado y validado: `truncated=false`, 261 entradas, 216 archivos; snapshot `315e06712d28e74455e5d366e11086a90866248e`.
 - Inventario completo persistido, con ruta/tipo/tamaño/blob SHA y estados separados de inventario y lectura.
@@ -17,6 +21,10 @@ snapshot: 315e06712d28e74455e5d366e11086a90866248e
 - Mapa estructural y fichas de áreas publicados. Hallazgos documentados incluyen diferencias de estados entre plantilla de tarea y schema, duplicación editorial en índice de moldes y nota editorial inconsistente en SOFTLY. Se preservan como observaciones; no se modificaron fuentes.
 
 ## Artefactos
+- `FICHAS-DE-AREAS.md` (contradicciones de molde/protocolo, perfiles y experimento): commit `9db1f6e22ed40e4da27fe68fd7765adcbf6570c2`.
+- `RELACIONES-DEPENDENCIAS.md` (arquitectura, gobernanza y estado): commit `65be627d070d6d2d97e58663afcd0b5962b23bcf`.
+- `MAPA-ESTRUCTURAL.md` (referencias experimentales ausentes): commit `4ed7cd2dcf0f769a491932b43e7b21b745bcd513`.
+- `SINTESIS-ESTRUCTURAL.md` (integridad de navegación): commit `7dc3c17edcd3e8d5bacb4eb1844c424062c3ccd7`.
 - `RELACIONES-DEPENDENCIAS.md`: commit `398347f8a987af845ba0292828b5f8ed0b268caa`.
 - `SINTESIS-ESTRUCTURAL.md`: commit `b8083fbfd6311ebef7dd9eb352670b1160b0f928`.
 - `INVENTARIO-ESTRUCTURAL.md`: corrección del conteo de extensiones y marcas de lectura; commit `c3122141f406288d51d2bdc54b5431f2f5e9cd65`.
