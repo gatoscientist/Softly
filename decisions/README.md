@@ -7,8 +7,8 @@ Cada decisión importante se registra para evitar que preferencias o supuestos s
 
 ## Plantilla
 
-- [ADR-0001 — Laboratorio documental antes de runtime](ADR-0001-laboratorio-documental-antes-de-runtime.md): decisión inicial, conservada como antecedente histórico.
-- [ADR-0002 — Incorporar Softly Runtime Mini 0.1](ADR-0002-incorporacion-runtime-mini-0.1.md): decisión aceptada que actualiza el alcance e incorpora el prototipo.
+- **ADR-0001 — Laboratorio documental antes de runtime:** referencia histórica; el archivo no está presente en este repositorio.
+- **ADR-0002 — Incorporar Softly Runtime Mini 0.1:** referencia histórica; el archivo no está presente en este repositorio. Runtime permanece retirado y cerrado administrativamente.
 - [Plantilla ADR](template-adr.md): estructura mínima para registrar decisiones de arquitectura.
 
 ## Estados

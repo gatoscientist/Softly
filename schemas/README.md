@@ -10,4 +10,4 @@ Contratos estructurales para validar registros del laboratorio. La presencia de 
 - [Registro inicial de taxonomías](agent-taxonomy-registry.json): catálogo de agentes y disponibilidad declarada.
 - [Estado de modo operativo](operating-mode-state.example.json): ejemplo declarativo del conmutador Laboratorio/Fábrica; no es un ejecutor.
 - [Definición portable de agente](agent-definition.schema.json): contrato JSON para generar y validar paquetes profesionales; incluye estado documental Diseñado para entregas nuevas.
-- [Resumen provisional de identidades y capacidades v2](identity-capability-registry-v2.json): referencia de trabajo no canónica. La migración canónica está en PR #8 y permanece NO-GO hasta corregir los hallazgos del informe 26 de Audeline.
+- [Registro v2 de identidades y capacidades](identity-capability-registry-v2.json): el modelo v2 fue ratificado como canónico de diseño por el dictamen de Dirección del 2026-11-16, sujeto a verificación independiente. Este archivo JSON es una implementación documental provisional; la migración de PR #8 permanece NO-GO hasta resolver los hallazgos de Audeline. Modelo aprobado no equivale a implementación aceptada.
