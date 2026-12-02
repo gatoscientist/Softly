@@ -280,4 +280,4 @@ verified_at: 2026-12-02
 - Endpoint: `https://api.github.com/repos/gatoscientist/Softly/git/trees/315e06712d28e74455e5d366e11086a90866248e?recursive=1`
 - `sha`: 315e06712d28e74455e5d366e11086a90866248e
 - `truncated`: false
-- Contenido no textual: `.gitattributes` existe, 66 bytes; no se atribuye contenido semántico fuera de su clasificación.
+- `.gitattributes` fue leído directamente (66 bytes); contiene una regla de normalización LF y se clasifica como configuración de texto, no como documento semántico.
