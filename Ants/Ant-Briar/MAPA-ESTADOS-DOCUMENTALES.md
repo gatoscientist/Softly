@@ -52,3 +52,10 @@ El estado de un documento no se infiere por su presencia, commit, nombre o refer
 - Blobs: 216; 201 Markdown; 14 JSON/JSONL; 1 .gitattributes.
 - Lectura de contenido: selectiva, con foco en fuentes normativas, contratos, reset, checkpoints, schemas, índices y artefactos de investigación seleccionados.
 - Lectura exhaustiva de todos los 201 Markdown y 14 JSON/JSONL: no completada. Las rutas restantes están individualizadas como metadata-only en inventario. Por tanto, este mapa es trazable pero no acredita aceptación de cobertura semántica completa.
+
+
+## Estado adicional de tarea
+
+| Artefacto | Estado documental | Interpretación |
+|---|---|---|
+| tasks/KAT-SOFTLY-RUNTIME-001.md | ready | Contradice el cierre administrativo inmediato de RESET-CORE-002 adendas 12.1–12.2; no reactivar ni ejecutar por inferencia. |
