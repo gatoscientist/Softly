@@ -62,38 +62,38 @@
 | `decisions/template-adr.md` | md | 341 | 60ee3fd5bcd11cba5cf37fd0729fac613a4302e4 | inventariado; lectura/análisis pendiente |
 | `docs` | directorio | — | 0cf95c14eaee7e848fe9579c9a0fce6ab32ac942 | inventariado; lectura/análisis pendiente |
 | `docs/README.md` | md | 2225 | cbaed98032f203077d802f3db1282037addaae6b | leído y analizado (alcance anotado en fichas) |
-| `docs/agent-delivery-checklist.md` | md | 4316 | 3ebe8b0087ab35102e3dae500796ba364a6f949f | inventariado; lectura/análisis pendiente |
+| `docs/agent-delivery-checklist.md` | md | 4316 | 3ebe8b0087ab35102e3dae500796ba364a6f949f | leído y analizado (alcance anotado en fichas) |
 | `docs/architecture` | directorio | — | dc0d79d56a13d7611a4d3889cd67c26293b74c3f | inventariado; lectura/análisis pendiente |
 | `docs/architecture/ESS-skill.md` | md | 6051 | 5959cd38fbfe9dd383578099039b783936b2ab34 | leído y analizado (alcance anotado en fichas) |
-| `docs/architecture/ESS.old.md` | md | 4536 | 99c8900903f2b2f7258901d41b3097694c50bbb7 | inventariado; lectura/análisis pendiente |
+| `docs/architecture/ESS.old.md` | md | 4536 | 99c8900903f2b2f7258901d41b3097694c50bbb7 | leído y analizado (alcance anotado en fichas) |
 | `docs/architecture/README.md` | md | 1839 | 5cc28e261b0a1401d24aafb53e6dc94e6a584455 | leído y analizado (alcance anotado en fichas) |
 | `docs/architecture/agent-anatomy.md` | md | 2155 | 2da4e7d9688d86a8ded9204d131a066824d0d96a | leído y analizado (alcance anotado en fichas) |
 | `docs/architecture/agent-individual-specialization-model.md` | md | 13045 | 8e26306f4ae5eb81e27f3d776c4ee29407280271 | leído y analizado (profundidad inicial) |
-| `docs/architecture/agent-model-handoff-2026-11-13.md` | md | 8107 | c246816f756ec7b759572307b084c1d9b2fa6e0b | inventariado; lectura/análisis pendiente |
+| `docs/architecture/agent-model-handoff-2026-11-13.md` | md | 8107 | c246816f756ec7b759572307b084c1d9b2fa6e0b | leído y analizado (alcance anotado en fichas) |
 | `docs/architecture/agent-model-v0.1.md` | md | 10986 | 57d71101e50bd000b72bcfc0c78c7fb2a1ae3483 | leído y analizado (alcance anotado en fichas) |
-| `docs/architecture/coordination-patterns.md` | md | 1604 | 5eb30f7c18cad2972a44a5411bcd5cd96681210d | inventariado; lectura/análisis pendiente |
-| `docs/architecture/general-agent-model-principles-v0.1.md` | md | 8522 | 894bfb2c9747c462ca699afb25784042984a8b1a | inventariado; lectura/análisis pendiente |
+| `docs/architecture/coordination-patterns.md` | md | 1604 | 5eb30f7c18cad2972a44a5411bcd5cd96681210d | leído y analizado (alcance anotado en fichas) |
+| `docs/architecture/general-agent-model-principles-v0.1.md` | md | 8522 | 894bfb2c9747c462ca699afb25784042984a8b1a | leído y analizado (alcance anotado en fichas) |
 | `docs/architecture/knowledge-architecture.md` | md | 6638 | 05b5ef622b731f078e075098c7f1ff25dfd651c3 | leído y analizado (alcance anotado en fichas) |
-| `docs/architecture/knowledge-data-model-v0.1.md` | md | 16892 | 553fa0674abdc89b71d2d595ab51a3c7175b0ac9 | inventariado; lectura/análisis pendiente |
-| `docs/architecture/knowledge-domain-model.md` | md | 9875 | 85d368789f920ddea29882d001942f2499f4633c | inventariado; lectura/análisis pendiente |
-| `docs/architecture/operational-modes-and-autocoordination.md` | md | 3939 | fc7d8250fe638ef8a13cbb69faa0677af9a92d07 | inventariado; lectura/análisis pendiente |
+| `docs/architecture/knowledge-data-model-v0.1.md` | md | 16892 | 553fa0674abdc89b71d2d595ab51a3c7175b0ac9 | leído y analizado (alcance anotado en fichas) |
+| `docs/architecture/knowledge-domain-model.md` | md | 9875 | 85d368789f920ddea29882d001942f2499f4633c | leído y analizado (alcance anotado en fichas) |
+| `docs/architecture/operational-modes-and-autocoordination.md` | md | 3939 | fc7d8250fe638ef8a13cbb69faa0677af9a92d07 | leído y analizado (alcance anotado en fichas) |
 | `docs/architecture/task-centric-coordination.md` | md | 7042 | c485aed4c48d743bf1fb449fe3583cdb50b44353 | leído y analizado (profundidad inicial) |
-| `docs/architecture/taxonomy-and-mold-validation.md` | md | 3969 | 85f2f93923964486d49cfd77093456df9db0db9b | inventariado; lectura/análisis pendiente |
+| `docs/architecture/taxonomy-and-mold-validation.md` | md | 3969 | 85f2f93923964486d49cfd77093456df9db0db9b | leído y analizado (alcance anotado en fichas) |
 | `docs/changes` | directorio | — | 299645511a2374a1a3a163d0408cae4b7ef09ad2 | inventariado; lectura/análisis pendiente |
-| `docs/changes/2026-11-26-checkpoint-continuity.md` | md | 2834 | aeb75c64ef8afc06e11d9e717743f7e480a4448b | inventariado; lectura/análisis pendiente |
-| `docs/changes/2026-11-26-incidencia-criterio-version-runtime.md` | md | 2947 | 5619e3cc00aa28841d66783a283ad156983f9b7e | inventariado; lectura/análisis pendiente |
-| `docs/changes/2026-12-01-retiro-lente-perspectivas.md` | md | 9040 | 125686684881bda1c1f7497c207b77aa5db74659 | inventariado; lectura/análisis pendiente |
-| `docs/console-operation-protocol.md` | md | 12289 | e99c7b469b1b5f5b9f0444d6b55384b1bba6c051 | inventariado; lectura/análisis pendiente |
+| `docs/changes/2026-11-26-checkpoint-continuity.md` | md | 2834 | aeb75c64ef8afc06e11d9e717743f7e480a4448b | leído y analizado (alcance anotado en fichas) |
+| `docs/changes/2026-11-26-incidencia-criterio-version-runtime.md` | md | 2947 | 5619e3cc00aa28841d66783a283ad156983f9b7e | leído y analizado (alcance anotado en fichas) |
+| `docs/changes/2026-12-01-retiro-lente-perspectivas.md` | md | 9040 | 125686684881bda1c1f7497c207b77aa5db74659 | leído y analizado (alcance anotado en fichas) |
+| `docs/console-operation-protocol.md` | md | 12289 | e99c7b469b1b5f5b9f0444d6b55384b1bba6c051 | leído y analizado (alcance anotado en fichas) |
 | `docs/glosario-propuesto.md` | md | 43755 | f7f0c5a3730669df5a12f1e8c5e13130e3e2c212 | inventariado; lectura/análisis pendiente |
 | `docs/governance` | directorio | — | 0596aaad27c1416d312bd516f9b500dc11842cc3 | inventariado; lectura/análisis pendiente |
-| `docs/governance/CONSOLIDACION-RAMAS-RESET-CORE-002.md` | md | 4955 | e9064e43c19896f4ecb4d563e978a363ab5553c4 | inventariado; lectura/análisis pendiente |
+| `docs/governance/CONSOLIDACION-RAMAS-RESET-CORE-002.md` | md | 4955 | e9064e43c19896f4ecb4d563e978a363ab5553c4 | leído y analizado (alcance anotado en fichas) |
 | `docs/governance/CORE-PROTECTION-001.md` | md | 5626 | a0c4be185ab2025fc4b39722585d327fd269786c | leído y analizado (unidad/contrato) |
 | `docs/governance/DICTAMEN-DIRECCION-DESTRABE-RESET-CORE-2026-002-2026-11-16.md` | md | 2180 | a2feea7005b592c228b396edffd88fe1315b9df1 | inventariado; lectura/análisis pendiente |
 | `docs/governance/PROPUESTA-REGISTRO-IDENTIDADES-CAPACIDADES-RESET-CORE-002.md` | md | 7336 | 0c1c31a2d6a682f8075a2076531faacf770b09ff | inventariado; lectura/análisis pendiente |
 | `docs/governance/README.md` | md | 1091 | 28f18962be462552f2f330106a10087ef9db5756 | leído y analizado (unidad/contrato) |
-| `docs/governance/RECTIFICACION-HANDOFF-LIMPIEZA-ESTIGMERGICA-2026-11-16.md` | md | 8584 | 76fcabed4e4a820adfc24369e71bbc0ab78fab80 | inventariado; lectura/análisis pendiente |
+| `docs/governance/RECTIFICACION-HANDOFF-LIMPIEZA-ESTIGMERGICA-2026-11-16.md` | md | 8584 | 76fcabed4e4a820adfc24369e71bbc0ab78fab80 | leído y analizado (alcance anotado en fichas) |
 | `docs/governance/RESET-CORE-2026-001.md` | md | 11136 | 24de57b81c62fe9c4ffb215494ae40304749e0e9 | inventariado; lectura/análisis pendiente |
-| `docs/governance/RESET-CORE-2026-002.md` | md | 31850 | 3a095f948233768c2e2b86d6f8de12fb539a04ac | inventariado; lectura/análisis pendiente |
+| `docs/governance/RESET-CORE-2026-002.md` | md | 31850 | 3a095f948233768c2e2b86d6f8de12fb539a04ac | leído y analizado (alcance anotado en fichas) |
 | `docs/governance/communication-style.md` | md | 2725 | 6a1042a5c06150143ebf280a0bd7031135711439 | inventariado; lectura/análisis pendiente |
 | `docs/governance/human-director-identity.md` | md | 2799 | 0ac634ec4d9a96cce6e333a6790206de2ca55fa6 | inventariado; lectura/análisis pendiente |
 | `docs/handoff` | directorio | — | 3417115958acaf2b188a7c8cc938e116fe632a8d | inventariado; lectura/análisis pendiente |
@@ -103,8 +103,8 @@
 | `docs/handoff/2026-11-22-informe-continuidad-integral.md` | md | 18429 | c03a2e30aeab53c187b6b1821c27581528a4240a | inventariado; lectura/análisis pendiente |
 | `docs/handoff/2026-11-22-plan-continuidad-ejecucion.md` | md | 10512 | 0404ffcc616e9ef6977713480e6b70dcae65fc01 | inventariado; lectura/análisis pendiente |
 | `docs/incidents` | directorio | — | 967b87b63445777b63c3de275fa98f77a1474581 | inventariado; lectura/análisis pendiente |
-| `docs/incidents/INC-2026-11-29-SOFTLY.md` | md | 9448 | 7e14e4704516b2544d952c6b47953f61c715b52f | inventariado; lectura/análisis pendiente |
-| `docs/incidents/INC-2026-12-02-CORE-PROTECTION.md` | md | 6510 | b3414eb4cb18bcbc9ee4d114f2ba338c4a3a478e | inventariado; lectura/análisis pendiente |
+| `docs/incidents/INC-2026-11-29-SOFTLY.md` | md | 9448 | 7e14e4704516b2544d952c6b47953f61c715b52f | leído y analizado (alcance anotado en fichas) |
+| `docs/incidents/INC-2026-12-02-CORE-PROTECTION.md` | md | 6510 | b3414eb4cb18bcbc9ee4d114f2ba338c4a3a478e | leído y analizado (alcance anotado en fichas) |
 | `docs/knowledge-domains.md` | md | 3342 | 5afe10c70b96636c6c4a52f2944b1f221fb24f14 | leído y analizado (alcance anotado en fichas) |
 | `docs/operating-model.md` | md | 3708 | 893f3fe89d29c9ba630686bf63af4f0c30b2b26e | leído y analizado (alcance anotado en fichas) |
 | `docs/research-method.md` | md | 2741 | 3196cff8a46f904eecd51ad6ed6175a36ac6f059 | leído y analizado (alcance anotado en fichas) |
@@ -113,23 +113,23 @@
 | `docs/security` | directorio | — | d2fcc25780ebb4218a435bb7aca3f7acd9eb2dd0 | inventariado; lectura/análisis pendiente |
 | `docs/security/git-governance-proposal.md` | md | 3418 | f28cf4e3b59580a7c555172f7ba61b8418539ef0 | inventariado; lectura/análisis pendiente |
 | `docs/security/threat-model.md` | md | 2093 | 1164357111a574b1e99cb9b29e66499f72e78cd4 | leído y analizado (unidad/contrato) |
-| `docs/universal-capabilities-migration-2026-11-16.md` | md | 7550 | 7899544a6860461997088cbbc34a487e72616106 | inventariado; lectura/análisis pendiente |
+| `docs/universal-capabilities-migration-2026-11-16.md` | md | 7550 | 7899544a6860461997088cbbc34a487e72616106 | leído y analizado (alcance anotado en fichas) |
 | `evaluations` | directorio | — | 6989418b4f94077f95242da10e50d3d35a3b0874 | inventariado; lectura/análisis pendiente |
 | `evaluations/README.md` | md | 1946 | 4f0cf3ad0e04d5f7bf52b9a0d04085d5ee9ca381 | leído y analizado (índice/artefacto) |
 | `evaluations/datasets` | directorio | — | cb11a372fd7f1a2d3238356d851756da9d9ea64e | inventariado; lectura/análisis pendiente |
-| `evaluations/datasets/README.md` | md | 226 | 2f1d93ca8b745865701fe4da34b6b4876f18c81b | inventariado; lectura/análisis pendiente |
+| `evaluations/datasets/README.md` | md | 226 | 2f1d93ca8b745865701fe4da34b6b4876f18c81b | leído y analizado (alcance anotado en fichas) |
 | `evaluations/plans` | directorio | — | 5d9489381adc0ddb757c8490bacb03e97a82c376 | inventariado; lectura/análisis pendiente |
-| `evaluations/plans/README.md` | md | 158 | cc2e4a75d050d7a15d5c54617a0d56df0e54891f | inventariado; lectura/análisis pendiente |
+| `evaluations/plans/README.md` | md | 158 | cc2e4a75d050d7a15d5c54617a0d56df0e54891f | leído y analizado (alcance anotado en fichas) |
 | `evaluations/runs` | directorio | — | fd8613ae4822de1f92cff37120f88dc4b0ed281d | inventariado; lectura/análisis pendiente |
-| `evaluations/runs/README.md` | md | 181 | e11cd3fd8893b96997a5db5f3fe9ab705fe601c2 | inventariado; lectura/análisis pendiente |
+| `evaluations/runs/README.md` | md | 181 | e11cd3fd8893b96997a5db5f3fe9ab705fe601c2 | leído y analizado (alcance anotado en fichas) |
 | `experiments` | directorio | — | 1d2223f63b08c9d081116e66e910f9b06c6c8cf2 | inventariado; lectura/análisis pendiente |
 | `experiments/README.md` | md | 1378 | 741729e1a0b4f2c19e261e84c8dd1ded7fd24f49 | leído y analizado (índice/artefacto) |
 | `experiments/cases` | directorio | — | 73c28768bc0f934674a335cbf357051f6e35d289 | inventariado; lectura/análisis pendiente |
-| `experiments/cases/README.md` | md | 156 | a5a707dba265d164d03bf21c1c0ad53a8e6e38fe | inventariado; lectura/análisis pendiente |
+| `experiments/cases/README.md` | md | 156 | a5a707dba265d164d03bf21c1c0ad53a8e6e38fe | leído y analizado (alcance anotado en fichas) |
 | `experiments/protocols` | directorio | — | ebe65b3915cb2642423cc2c664cfc60314527181 | inventariado; lectura/análisis pendiente |
-| `experiments/protocols/README.md` | md | 631 | 58754276addf80979a58ab7f4f31f28791495297 | inventariado; lectura/análisis pendiente |
+| `experiments/protocols/README.md` | md | 631 | 58754276addf80979a58ab7f4f31f28791495297 | leído y analizado (alcance anotado en fichas) |
 | `experiments/results` | directorio | — | 4a46f394501f0d47e9bf8f4287492fe59f1d397d | inventariado; lectura/análisis pendiente |
-| `experiments/results/README.md` | md | 636 | 8177994850d2b71d8e243e6801c3417468b36cf8 | inventariado; lectura/análisis pendiente |
+| `experiments/results/README.md` | md | 636 | 8177994850d2b71d8e243e6801c3417468b36cf8 | leído y analizado (alcance anotado en fichas) |
 | `logs` | directorio | — | 07d1929e381265c4f9613de3e4d349e9ce93369a | inventariado; lectura/análisis pendiente |
 | `logs/2026-11-13-identity-directive-and-thread-closure.md` | md | 5422 | 99d7e6d641e5f22d553ccef0def176eecd1ccf2a | inventariado; lectura/análisis pendiente |
 | `logs/2026-11-16-cierre-administrativo-kat-006-reinicio-integral.md` | md | 3841 | 0ecdbf971982512a18458e1037d66714c171dfd9 | inventariado; lectura/análisis pendiente |
@@ -140,13 +140,13 @@
 | `logs/decisions.jsonl` | jsonl | 3264 | 7d48caa6d1ce5277abccdf9bbf29591b5672e344 | leído y analizado (alcance anotado en fichas) |
 | `logs/derived` | directorio | — | 55f23659a0edee1ca61bb3bab1206a54817465a1 | inventariado; lectura/análisis pendiente |
 | `logs/derived/Hiloderivado.md` | md | 11129 | a6baff364c530702177c4c68fd6175c8c94e8059 | inventariado; lectura/análisis pendiente |
-| `logs/derived/README.md` | md | 771 | 7dbb6ab3e5acc60a858f1d59980071e1f8ad468c | inventariado; lectura/análisis pendiente |
+| `logs/derived/README.md` | md | 771 | 7dbb6ab3e5acc60a858f1d59980071e1f8ad468c | leído y analizado (alcance anotado en fichas) |
 | `logs/incidents.jsonl` | jsonl | 4017 | a65af6dbe8df4a822961a45af6e8a757b7c87d41 | leído y analizado (alcance anotado en fichas) |
 | `logs/maintenance` | directorio | — | ea2dadb8c34b0ba06de426a5199e05ed26f46166 | inventariado; lectura/análisis pendiente |
 | `logs/maintenance/2026-11-14-audit-follow-up.md` | md | 27273 | 4303f5becf4bb9be9bf54cbccff32f2f26d0ab5b | inventariado; lectura/análisis pendiente |
 | `logs/maintenance/2026-11-14-integrity-audit-stages-1-5.md` | md | 5153 | 012abc91fa4625769ed87d01ce20297c88b947e6 | inventariado; lectura/análisis pendiente |
 | `logs/maintenance/2026-11-14-third-audit-cycle.md` | md | 5641 | 7ce8cf90c4b8548de83648710c67ac774a069489 | inventariado; lectura/análisis pendiente |
-| `logs/maintenance/README.md` | md | 2754 | 048d9af193057a42bd5380ba52c33faa97bbfc1c | inventariado; lectura/análisis pendiente |
+| `logs/maintenance/README.md` | md | 2754 | 048d9af193057a42bd5380ba52c33faa97bbfc1c | leído y analizado (alcance anotado en fichas) |
 | `logs/maintenance/housekeeping-log.md` | md | 15503 | 13198f1bc6eb9f0cdf9d772116ff473ad090d030 | inventariado; lectura/análisis pendiente |
 | `logs/maintenance/matriz-procedencia-respaldo-2026-11-14.md` | md | 27792 | 46a3397285e02f66719cb9ab98c0d776575a10c3 | inventariado; lectura/análisis pendiente |
 | `logs/observations.jsonl` | jsonl | 1077 | 7a792e1eb4e55142efceedf8e90ea4c3cc1e30b2 | leído y analizado (alcance anotado en fichas) |
@@ -155,7 +155,7 @@
 | `logs/reset/2026-11-16-reconocimiento-inicial.md` | md | 6664 | 73144e1753167fc7279c8fe469725a8507c1d181 | inventariado; lectura/análisis pendiente |
 | `logs/reset/README.md` | md | 822 | b9b5c864f9ead5af085cb1290675fc811756558e | inventariado; lectura/análisis pendiente |
 | `logs/threads` | directorio | — | 80791f7b9184b3b3c0b3fa2c95a1f0ef829db748 | inventariado; lectura/análisis pendiente |
-| `logs/threads/README.md` | md | 7808 | fa09fb9084ef99401f4537d360e120238f210c22 | inventariado; lectura/análisis pendiente |
+| `logs/threads/README.md` | md | 7808 | fa09fb9084ef99401f4537d360e120238f210c22 | leído y analizado (alcance anotado en fichas) |
 | `logs/threads/hilo I 2026-11-13 17-49 F 2026-11-13 19-31.md` | md | 14945 | 52d5b5be270ec2b1c9b13ff90099fb77f690de49 | inventariado; lectura/análisis pendiente |
 | `logs/threads/hilo I 2026-11-13 hora-no-registrada F 2026-11-13 23-23.md` | md | 11069 | 98deb5b1efa4b31d7c14bd9f93475403e8871f05 | inventariado; lectura/análisis pendiente |
 | `logs/threads/hilo I 2026-11-14 02-36 F 2026-11-14 04-38.md` | md | 12882 | d30e6bab165ea688b75a05bcbb1e1eb987247e1e | inventariado; lectura/análisis pendiente |
@@ -196,7 +196,7 @@
 | `observations/OBS-20261115-003-confusion-adaptacion-contextual-modificacion-propia.md` | md | 3819 | a689328a1c456cc6ee06127836071eb975a6dbdd | inventariado; lectura/análisis pendiente |
 | `observations/OBS-20261116-004-confusion-repositorio-rutas-creacion-katarina-titan.md` | md | 8045 | 19f606cd7e03e202f1b0bb3058785ecd0b52626b | inventariado; lectura/análisis pendiente |
 | `observations/README.md` | md | 1314 | 8d80bd94bee68b602b82143af3256d3bf2c90e1a | leído y analizado (índice/artefacto) |
-| `observations/template-observation.md` | md | 434 | bfa29f6da24ff651e2d0d81d687257fb3ba6bf19 | inventariado; lectura/análisis pendiente |
+| `observations/template-observation.md` | md | 434 | bfa29f6da24ff651e2d0d81d687257fb3ba6bf19 | leído y analizado (alcance anotado en fichas) |
 | `research` | directorio | — | 297446daf4e585e450703b935a21f531bfabf338 | inventariado; lectura/análisis pendiente |
 | `research/README.md` | md | 4773 | 729a6e5704c97c7b3476e275602afe1aecad9963 | leído y analizado (índice/artefacto) |
 | `research/bibliography.md` | md | 1875 | 0911bfcfb812e64b0f3228e2e4c6e19ce21d9f80 | inventariado; lectura/análisis pendiente |
@@ -226,7 +226,7 @@
 | `research/reviews/2026-11-16-revision-critica-softly-godot-parte-ii.md` | md | 10376 | 4f9489ad2a0c4f6d302349e3b3fcc2c1fde2fe5a | inventariado; lectura/análisis pendiente |
 | `research/sources` | directorio | — | 53318292482b04f9d3759668333e95b06a78bf40 | inventariado; lectura/análisis pendiente |
 | `research/sources/2026-11-agent-design-landscape.md` | md | 8462 | b7b3510e90a19cc6494209d21ab9b82bd17c00bb | inventariado; lectura/análisis pendiente |
-| `research/sources/README.md` | md | 516 | 23ede26a9c493bb7b055f4dc892fbce5b190debc | inventariado; lectura/análisis pendiente |
+| `research/sources/README.md` | md | 516 | 23ede26a9c493bb7b055f4dc892fbce5b190debc | leído y analizado (alcance anotado en fichas) |
 | `research/syntheses` | directorio | — | 746742182459ab8a02fd95c4f6e4efaf51e9d215 | inventariado; lectura/análisis pendiente |
 | `research/syntheses/2026-11-13-de-agentes-que-construyen-agentes.md` | md | 98847 | d43d3fe2dc2eea122602f32c49183464dc0976c4 | inventariado; lectura/análisis pendiente |
 | `research/syntheses/2026-11-13-linea-base-contaminacion-multirrama-titan.md` | md | 21122 | 8acbc404414c23e6c82ef27b943c13125505d5f7 | inventariado; lectura/análisis pendiente |
@@ -258,17 +258,17 @@
 | `schemas/task.schema.json` | json | 2296 | eed6f874b858e9126cac08a85a5f74d020786938 | leído y analizado (unidad/contrato) |
 | `tasks` | directorio | — | e2892f4e1a0f59e40d7579014fe1fa8139692297 | inventariado; lectura/análisis pendiente |
 | `tasks/934f859d-7223-4138-a28f-402affecbe51.md` | md | 8848 | c21f22df61b698533efe3a8894ac3999a59f67c4 | leído y analizado (alcance anotado en fichas) |
-| `tasks/KAT-SOFTLY-RUNTIME-001.md` | md | 6142 | ca71c0e84cf6f04cfc469206ecff32c520ee5ec0 | inventariado; lectura/análisis pendiente |
-| `tasks/LINA-SOFTLY-001.md` | md | 2385 | 5aa1f4d9dd9128177560d56346d45a13ed4114fe | inventariado; lectura/análisis pendiente |
+| `tasks/KAT-SOFTLY-RUNTIME-001.md` | md | 6142 | ca71c0e84cf6f04cfc469206ecff32c520ee5ec0 | leído y analizado (alcance anotado en fichas) |
+| `tasks/LINA-SOFTLY-001.md` | md | 2385 | 5aa1f4d9dd9128177560d56346d45a13ed4114fe | leído y analizado (alcance anotado en fichas) |
 | `tasks/SOF-AUTH-001.md` | md | 5298 | ae04f2fd7b40511fadbeb5b9260873a95af574ea | leído y analizado (índice/artefacto) |
 | `tasks/TASK-000.md` | md | 1950 | c4670bff2fcd183f0e9403a78d766b2164688f69 | leído y analizado (índice/artefacto) |
 | `tasks/TASK-2026-003.md` | md | 6131 | ba6bc29775f2bab7de0323ce71434853163b2992 | leído y analizado (índice/artefacto) |
-| `tasks/TASK-LAB-2026-001.md` | md | 4352 | 71a2a348fec0320e35b22ccd3259ce9b5a979d40 | inventariado; lectura/análisis pendiente |
-| `tasks/ZOE-SGR-SYNC-ENG-001.md` | md | 1908 | e81e58ca14a4b4f27b7d1b3eab2a4f7e3cf99428 | inventariado; lectura/análisis pendiente |
+| `tasks/TASK-LAB-2026-001.md` | md | 4352 | 71a2a348fec0320e35b22ccd3259ce9b5a979d40 | leído y analizado (alcance anotado en fichas) |
+| `tasks/ZOE-SGR-SYNC-ENG-001.md` | md | 1908 | e81e58ca14a4b4f27b7d1b3eab2a4f7e3cf99428 | leído y analizado (alcance anotado en fichas) |
 | `templates` | directorio | — | a0e35625f6de88c06a201eeefdeb2cab71bced18 | inventariado; lectura/análisis pendiente |
-| `templates/README.md` | md | 437 | fff667544ba7d7c52067a4151c16a8bdee0d715c | inventariado; lectura/análisis pendiente |
-| `templates/experiment-report.md` | md | 626 | cec748ce371f71b4bda68f678ad48be40b3e5d2d | inventariado; lectura/análisis pendiente |
-| `templates/source-review.md` | md | 586 | fb34cbd66ad96bc53b420793c2a888e530bb9dbf | inventariado; lectura/análisis pendiente |
+| `templates/README.md` | md | 437 | fff667544ba7d7c52067a4151c16a8bdee0d715c | leído y analizado (alcance anotado en fichas) |
+| `templates/experiment-report.md` | md | 626 | cec748ce371f71b4bda68f678ad48be40b3e5d2d | leído y analizado (alcance anotado en fichas) |
+| `templates/source-review.md` | md | 586 | fb34cbd66ad96bc53b420793c2a888e530bb9dbf | leído y analizado (alcance anotado en fichas) |
 
 
 ## Corrección de conteo y avance de lectura (2026-12-02)
@@ -277,3 +277,7 @@ El conteo de extensiones fue recalculado desde el árbol API del snapshot fijado
 
 ## Lectura adicional verificada
 Se leyeron directamente perfiles y moldes de agentes, schemas de definición/taxonomía/migración, anatomía y modelo portable; cuatro JSONL fueron parseados línea a línea (29/29 JSON válidos). Se incorporaron los estados de lectura correspondientes. La lectura de los archivos de área no sustituye la lectura pendiente de los documentos individuales restantes.
+
+
+## Referencias internas ausentes verificadas
+En el snapshot y en main se intentó recuperar, con 404, cada uno de estos destinos enlazados desde los índices experimentales: `experiments/protocols/EXP-20261114-001-runtime-mini-enforcement.md`, `experiments/protocols/EXP-20261114-002-runtime-mini-0.2-isolation-ledger.md`, `experiments/results/RES-20261114-001-runtime-mini-katarina.md`, `experiments/results/RES-20261114-002-runtime-mini-0.2-katarina.md`. No son archivos del árbol inventariado; se registran como referencias rotas/ausentes, no como rutas leídas.
