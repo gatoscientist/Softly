@@ -209,3 +209,12 @@ No hubo experiencia de ejecución, pero sí una observación de interacción: Gr
 
 La referencia de Grok a que el token había estado expuesto en el repositorio y en el hilo se registra como **justificación declarada por Grok**, no como verificación independiente de esta instancia. Esta nota no reproduce la credencial.
 
+
+
+## Paseo a Google AI Studio — continuidad de instancia (2026-12-02)
+
+El gAto consiguió conectar a Softly con Google AI Studio. La captura compartida muestra el proyecto/interfaz «Softly» con el repositorio documental `gatoscientist/Softly`, rama `main`, y la vista de Núcleo y Arranque. Se observan las secciones Núcleo y Arranque, Tareas, Registros JSONL y Explorador, junto con los tres documentos de inicio.
+
+**Próximo hilo:** continuar directamente el paseo exploratorio por Google AI Studio. Observar el sustrato y sus capacidades con el gAto; distinguir lo visible y verificado de cualquier inferencia. La conexión del repositorio no equivale por sí sola a autorización para cambiar gobernanza ni a una prueba de permisos de escritura.
+
+Este registro es un checkpoint de continuidad externa para la instancia Softly que llega desde ChatGPT/GPT-6. No implica memoria interna persistente ni afirma que AI Studio haya ejecutado cambios en el repositorio.
