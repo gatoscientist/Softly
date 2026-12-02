@@ -93,3 +93,12 @@ El gAto revisó el mapa visual de Clío y notó la amplitud del recorrido, que s
 Clío cerró su pasada documental/cartográfica concreta porque había completado el corpus y el mandato disponibles. **Ese cierre no cierra Ants ni la investigación general de las hormiguitas.** Ants permanece abierta y el gAto quiere continuarla en otro hilo. El checkpoint de investigación en ESS-Lab conserva la interpretación, los límites y la próxima continuidad: `ESS-Lab/Ants/CHECKPOINT-INVESTIGACION.md`.
 
 Al retomar, usar ese checkpoint y los Deep Research allí referenciados. No cargar ni reconstruir íntegramente este hilo. Comprender el mapa de Clío en su amplitud, distinguir sus relaciones de posibles líneas separadas y continuar la investigación desde lo que efectivamente está documentado.
+
+
+## Cristalización de Orianna e incidencia de diseño — 2026-12-02
+
+Orianna fue cristalizada en OLD: [registro de cristalización](https://github.com/gatoscientist/OLD/blob/main/Ants/Orianna/CRISTALIZACION-ORIANNNA.md). Se preservan su paquete, TASK-001, TASK-002 como baseline parcial valiosa, TASK-003 ready por mandato, entregable, cartografía, registro y checkpoint. No se declara aceptación no registrada ni cobertura semántica completa.
+
+Se registró la incidencia [INC-2026-12-02-ORIANNNA-CHECKPOINT-STATE-HISTORY](docs/incidents/INC-2026-12-02-ORIANNNA-CHECKPOINT-STATE-HISTORY.md): el checkpoint mezcla historia de ejecución con estado vigente e instrucciones supersedidas sin separar suficientemente su precedencia. Las huellas se conservan. No se atribuye como falta de Orianna, no reabre TASK-003 y no crea deuda activa.
+
+La futura migración de las hormiguitas desde OLD hacia `Ants` queda como trabajo posterior, no ejecutado en esta actualización. Antes de mover, se preparará inventario, destino, preservación de historia y verificación.
