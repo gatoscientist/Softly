@@ -6,8 +6,8 @@
 
 ## Directivas fuente leídas íntegramente
 
-- [Directiva de registro universal de incidencias](../Katarinasay/entregable/directiva-registro-universal-incidencias.md)
-- [Directiva de cierre universal de hilos](../Katarinasay/entregable/directiva-cierre-universal-de-hilos.md)
+- `Katarinasay/entregable/directiva-registro-universal-incidencias.md` (referencia a canal externo, fuera de este repositorio)
+- `Katarinasay/entregable/directiva-cierre-universal-de-hilos.md` (referencia a canal externo, fuera de este repositorio)
 
 ## Cambios documentales persistidos
 

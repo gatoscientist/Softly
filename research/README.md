@@ -16,7 +16,7 @@ Cada nota debe enlazar sus fuentes. Las citas textuales deben ser breves y clara
 
 ## Estado inicial
 
-La investigación conjunta Godot (14-11-2026) integra el análisis técnico de Auditoría y la lectura sistémica de Softly. Sus documentos de origen se preservan por separado; ver la [síntesis Parte II](syntheses/2026-11-14-investigacion-conjunta-godot-parte-ii.md) y la [entrega de Auditoría Parte I](../audsay/res/Investigacion_Auditoria_Godot_Parte_I.md).
+La investigación conjunta Godot (14-11-2026) integra el análisis técnico de Auditoría y la lectura sistémica de Softly. Sus documentos de origen se preservan por separado; ver la [síntesis Parte II](syntheses/2026-11-14-investigacion-conjunta-godot-parte-ii.md) y la `audsay/res/Investigacion_Auditoria_Godot_Parte_I.md` (referencia externa al árbol de este repositorio; destino no disponible aquí).
 
 La primera revisión del panorama está en `sources/2026-11-agent-design-landscape.md`. Es una síntesis exploratoria, no una revisión sistemática ni una conclusión final.
 

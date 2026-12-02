@@ -4,5 +4,5 @@ Resultados de experimentos ejecutados o inconclusos. Cada informe debe enlazar s
 
 ## Resultados registrados
 
-- [RES-20261114-001 — Softly Runtime Mini 0.1 / Katarina](RES-20261114-001-runtime-mini-katarina.md): 3/3 casos superados en Python 3.13; resultado preliminar, pendiente de auditoría independiente de Autumn.
-- [RES-20261114-002 — Softly Runtime Mini 0.2 / Katarina](RES-20261114-002-runtime-mini-0.2-katarina.md): 6/6 pruebas reportadas en Python 3.13.5; CODE AUD independiente de Autumn pendiente.
+- **RES-20261114-001 — Softly Runtime Mini 0.1 / Katarina:** el archivo de resultados no está presente en este repositorio; el resultado 3/3 y la auditoría pendiente son referencias del índice anterior, no verificadas aquí.
+- **RES-20261114-002 — Softly Runtime Mini 0.2 / Katarina:** el archivo de resultados no está presente en este repositorio; el reporte 6/6 y la auditoría pendiente no se verifican desde este índice.
