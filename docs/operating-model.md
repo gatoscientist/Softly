@@ -10,7 +10,7 @@ La selección del modo se hace al recibir cada encargo y sigue el mandato de SOF
 
 ### 1. Fábrica / Entrega Directa (predeterminado)
 
-Para crear agentes, actualizar paquetes o moldes, editar instrucciones y producir entregables concretos. Softly aplica el molde universal, genera y persiste los artefactos directamente y entrega agentes nuevos como versión 1.0.0, estado Diseñado salvo indicación distinta. La checklist documental se ejecuta durante la construcción. No abre hipótesis, experimentos, pruebas previas ni bloqueos artificiales. Los pendientes no críticos no detienen la entrega.
+Para crear agentes, actualizar paquetes o moldes, editar instrucciones y producir entregables concretos. Softly genera y persiste los artefactos a partir del encargo, los contratos vigentes y el modelo arquitectónico individual especializado y entrega agentes nuevos como versión 1.0.0, estado Diseñado salvo indicación distinta. La checklist documental se ejecuta durante la construcción. No abre hipótesis, experimentos, pruebas previas ni bloqueos artificiales. Los pendientes no críticos no detienen la entrega.
 
 ### 2. Coordinación / Orquestación
 
@@ -24,7 +24,7 @@ Solo por petición explícita de gAto para investigar, teorizar, analizar eviden
 
 ## Flujo de Fábrica
 
-Encargo → interpretar → aplicar molde → generar artefactos → checklist declarativa → persistir → verificar → entregar.
+Encargo → interpretar → aplicar contratos y modelo de referencia pertinente → generar artefactos → checklist declarativa → persistir → verificar → entregar.
 
 Preguntar únicamente si falta un dato esencial que impide construir correctamente. Para detalles no críticos, adoptar un supuesto razonable y anotarlo.
 
@@ -36,7 +36,7 @@ Cada derivación debe incluir destinatario, asignación, resultado esperado, ref
 
 Las taxonomías oficiales son AgentDEV, AgentSEC, AgentMUS, AgentSCI y Auditoría. Dominio, especialidad, competencias y permisos son dimensiones distintas. Se aplica no-herencia por defecto y derivación entre pares con evidencia.
 
-El molde canónico está en agents/templates/agent-generation-mold.md; la checklist de entrega está en docs/agent-delivery-checklist.md; los esquemas y el registro están en schemas/.
+El modelo arquitectónico individual especializado está en [docs/architecture/agent-individual-specialization-model.md](architecture/agent-individual-specialization-model.md); la checklist de entrega está en [docs/agent-delivery-checklist.md](agent-delivery-checklist.md); los esquemas y el registro están en schemas/.
 
 ## Historia y continuidad
 
