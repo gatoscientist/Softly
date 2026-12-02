@@ -120,16 +120,16 @@ No se ejecutaron códigos, workflows, Runtime, scripts ni pruebas funcionales. N
 ## 15. Reconciliación de referencias y vigencia
 
 ### Catálogo de identidades
-El registro \`identity-capability-registry-v2.json\` está ratificado como canónico por el dictamen de Dirección y RESET-CORE-2026-002. La nota NO-GO/provisional de \`schemas/README.md\` está desactualizada. El registro de taxonomías 1.0.0 se conserva como antecedente; no se utiliza para introducir identidades adicionales al límite de tres.
+El registro `identity-capability-registry-v2.json` está ratificado como canónico por el dictamen de Dirección y RESET-CORE-2026-002. La nota NO-GO/provisional de `schemas/README.md` está desactualizada. El registro de taxonomías 1.0.0 se conserva como antecedente; no se utiliza para introducir identidades adicionales al límite de tres.
 
 ### Perfil histórico del Lente
 El perfil del Lente abre como retirado/inactivo desde 2026-12-01 y prohíbe usarlo como instrucción. No obstante, la sección 10 mantiene un estado «Activa». Esta contradicción interna debe resolverse en una futura reconciliación autorizada. No se confunde con el estado efectivo: el retiro está corroborado por el registro de cambio y el checkpoint posterior.
 
 ### Molde de agentes
-\`agents/templates/agent-generation-mold.md\` se declara obsoleto y sin autoridad. La plantilla v0.1 vieja es snapshot histórico. Sin embargo, los índices y documentos \`agents/README.md\`, \`agents/templates/README.md\`, \`docs/operating-model.md\`, \`docs/architecture/operational-modes-and-autocoordination.md\` y \`docs/architecture/taxonomy-and-mold-validation.md\` lo siguen presentando como canónico. La incoherencia tiene impacto directo en la navegación y en la posibilidad de recuperar por error procedimientos que fueron retirados.
+`agents/templates/agent-generation-mold.md` se declara obsoleto y sin autoridad. La plantilla v0.1 vieja es snapshot histórico. Sin embargo, los índices y documentos `agents/README.md`, `agents/templates/README.md`, `docs/operating-model.md`, `docs/architecture/operational-modes-and-autocoordination.md` y `docs/architecture/taxonomy-and-mold-validation.md` lo siguen presentando como canónico. La incoherencia tiene impacto directo en la navegación y en la posibilidad de recuperar por error procedimientos que fueron retirados.
 
 ### Protocolo de consola
-El protocolo está incorporado al núcleo según \`SOFTLY.md\`, checkpoint y registro de cambio 2026-11-26. El propio documento y sus índices mantienen el estado pendiente. Es una deuda de consistencia referencial, no una autorización para cambiar el núcleo.
+El protocolo está incorporado al núcleo según `SOFTLY.md`, checkpoint y registro de cambio 2026-11-26. El propio documento y sus índices mantienen el estado pendiente. Es una deuda de consistencia referencial, no una autorización para cambiar el núcleo.
 
 ### Contratos de tarea
 La plantilla Markdown documenta aceptación y devolución; el schema compacta coordinación. Ambos tienen vocabularios diferentes y no ofrecen un mapeo. Debe mantenerse como interfaz por especificar, sin declararla error técnico mientras no se demuestre que pretendan validar el mismo ciclo.
