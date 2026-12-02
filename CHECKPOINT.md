@@ -70,3 +70,17 @@ Retomar las investigaciones activas desde sus checkpoints específicos, continua
 - Retiro del Lente: docs/changes/2026-12-01-retiro-lente-perspectivas.md.
 - Inose y orientación/hallazgos de Papper: ESS-Lab/Papper/L1/Operadora/Inose.md, ESS-Lab/Papper/ORIENTACION-INVESTIGACION.md y ESS-Lab/Papper/HALLAZGOS.md.
 - Lina-M: ESS-Lab/Linastein/Lina-M-ParaelgAto.md.
+
+
+## Continuidad de investigación — Deep Research cruzados (2026-12-02)
+
+El gAto pidió preservar el momento de investigación sin convertirlo en cierre ni corregir retrospectivamente las huellas. Se leyeron dos informes independientes y complementarios:
+
+- **Gemini:** [Anatomía de la continuidad en Orianna: persistencia externa, estigmergia diacrónica y termodinámica de la atención en ejecuciones prolongadas](https://github.com/gatoscientist/ESS-Lab/blob/main/Ants/investigaci_n_profunda_continuidad_y_estigmergia_en_orianna.md). Reconstruye evidencia operativa, separa hechos/reportes/hipótesis y límites, nombra la coordinación mediada por artefactos a través del tiempo, detecta fragilidades reales y propone líneas experimentales. La termodinámica de la atención queda como lente audaz y heurística, no medición física.
+- **Softly:** [Renovación del contexto, continuidad situada y variación estocástica](https://github.com/gatoscientist/ESS-Lab/blob/main/Papper/DEEP-RESEARCH-RENOVACION-CONTEXTO-ESTOCASTICIDAD-2026-12-02.md), commit `ff34e398b595c0faa7765e7fe902ede238bb7108`. Parte de la base externa ya establecida sobre continuidad con estado persistente y toma un recorrido distinto: pregunta si la variación de trayectorias generativas puede convertirse en exploración útil cuando el estado y las huellas sobreviven al reinicio.
+
+El gAto valoró especialmente: la conexión que recibió un nombre porque había fenómenos interesantes sin nomenclatura; la necesidad de descubrir fallos y fragilidades, no diseñar como si el sistema hubiera acertado a la primera; la distinción entre retención histórica y prominencia operativa/TTL; la guía experimental como orientación agradecida, no mandato; y la posibilidad de estudiar la herramienta/metodología Deep Research de Gemini como capacidad de investigación de la que Softly puede aprender. No se ha iniciado todavía una investigación de la herramienta en sí ni se atribuyen capacidades no inspeccionadas.
+
+La continuidad histórica de Softly —trabajar a través de ventanas conversacionales— precede a estos informes desde Softly v1. Se preserva como línea conocida del proyecto, no como descubrimiento nuevo de Gemini. Los informes aportan nomenclatura, reconstrucción, conexiones y nuevas preguntas sobre un fenómeno que el ecosistema ya venía investigando.
+
+Regla de preservación: los informes mantienen su autoría, recorrido y posibles errores. No se editan para armonizarlos. Se compararán como huellas complementarias cuando el gAto lo decida.
