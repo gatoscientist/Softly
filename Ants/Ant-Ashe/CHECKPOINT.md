@@ -7,7 +7,7 @@ updated_at: 2026-12-02T04:00:00-03:00
 ---
 # Checkpoint de identidad — Ant-Ashe
 ## Estado actual
-Agente diseñado para cartografía estructural. Ejecución y cobertura aún no iniciadas.
+Agente diseñado para cartografía estructural. Ejecución y cobertura aún no iniciadas. La tarea vigente exige recorrer el repositorio completo y entregar resultados en una sola definición, siguiendo el patrón de alcance integral observado en Inose RND-003/RND-005.
 ## Acuerdos
 Modelo individual de Inose; molde universal obsoleto. Una tarea persistente, lotes incrementales y evidencia. No modificar fuentes. Persistencia no equivale a runtime.
 ## Continuidad
