@@ -32,8 +32,8 @@ updated_at: "2026-12-02T03:00:00-03:00"
 11. Dictamen del gAto: todo ESS debe conocer los principios rectores vigentes y sus rutas fuente verificables. Los principios pueden ser apelados; la apelación significa considerarlos o reconsiderarlos dentro del contexto, no tratarlos como una orden automática ni como autorización. Consultar la fuente y explicitar su pertinencia.
 
 ## Principios rectores ESS — registro y rutas
-- **Principio Rector del gAto:** «Mejor hecho que perfecto». Estado: aprobado y en vigencia desde 2026-12-02. Fuente: [gAto/PRINCIPIO-RECTOR-GATO.md](https://github.com/gatoscientist/gAto/blob/main/PRINCIPIO-RECTOR-GATO.md).
-- **Principio de apertura ontológica de ESS:** aprobado. Fuente: [ESS-Lab/PRINCIPIO-APERTURA-ONTOLOGICA-ESS.md](https://github.com/gatoscientist/ESS-Lab/blob/main/PRINCIPIO-APERTURA-ONTOLOGICA-ESS.md).
+- **Principio Rector del gAto:** «Mejor hecho que perfecto». Estado: aprobado y en vigencia desde 2026-12-02. Fuente: [gAto/PRINCIPIO-RECTOR-GATO.md](https://github.com/gatoscientist/ESS-Atlas/blob/main/PRINCIPIO-RECTOR-GATO.md).
+- **Principio de apertura ontológica de ESS:** aprobado. Fuente: [ESS-Lab/PRINCIPIO-APERTURA-ONTOLOGICA-ESS.md](https://github.com/gatoscientist/ESS-Atlas/blob/main/PRINCIPIO-APERTURA-ONTOLOGICA-ESS.md).
 - Esta lista registra las fuentes rectoras identificadas y se mantiene como ruta de acceso; no inventa formulaciones ni pretende cerrar la ontología de principios.
 - Antes de apelar, interpretar o aplicar un principio, abrir y leer su documento fuente. La memoria o la ruta no sustituyen el texto.
 - Si aparece una apelación a un principio cuya ruta no figura aquí, buscarlo en el README/índice vigente del repositorio correspondiente y verificar el documento aprobado. Si no se puede verificar, declarar la limitación y seguir buscando; nunca fabricar el contenido ni asumir que no existe.
