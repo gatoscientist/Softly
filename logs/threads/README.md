@@ -10,17 +10,17 @@ Este directorio conserva la historia documental de hilos cerrados. Los archivos 
 - [Hilo del 15-11-2026, 05:04–hora no registrada — autonomía de Softly y corrección del cierre documental](hilo%20I%202026-11-15%2005-04%20F%20hora-no-registrada.md)
 - [Hilo del 15-11-2026, prueba externa — observación de dos modos de funcionamiento; sin decisiones ni cambios](hilo%20I%202026-11-15%20prueba%20externa%20F%20hora-no-registrada.md)
 - [Hilo del 15-11-2026, 04:01–05:01 — deliberación sobre la identidad, origen y emergencia de Softly](hilo%20I%202026-11-15%2004-01%20F%202026-11-15%2005-01.md)
-- [Hilo del 14-11-2026, hora inicial no registrada–17:17 — sincronización final DEVAGENTS TITAN y cierre documental](hilo%20I%20hora-no-registrada%20F%202026-11-14%2017-17.md)
-- [Hilo del 14-11-2026, hora inicial no registrada–13:06 — cierre de auditoría y continuidad de Softly](hilo%20I%20hora-no-registrada%20F%202026-11-14%2013-06.md)
-- [Hilo del 14-11-2026, horas no registradas — mantenimiento y continuidad de Softly](hilo%20I%20hora-no-registrada%20F%20hora-no-registrada.md)
+- [Hilo del 14-11-2026, hora inicial no registrada–17:17 — sincronización final DEVAGENTS TITAN y cierre documental](hilo%20I%202026-11-14%20hora-no-registrada%20F%202026-11-14%2017-17.md)
+- [Hilo del 14-11-2026, hora inicial no registrada–13:06 — cierre de auditoría y continuidad de Softly](hilo%20I%202026-11-14%20hora-no-registrada%20F%202026-11-14%2013-06.md)
+- [Hilo del 14-11-2026, horas no registradas — mantenimiento y continuidad de Softly](hilo%20I%202026-11-14%20hora-no-registrada%20F%20hora-no-registrada.md)
 - [Hilo del 13-11-2026, 17:49–19:31](hilo%20I%202026-11-13%2017-49%20F%202026-11-13%2019-31.md)
 - [Hilo del 13-11-2026, hora inicial no registrada–23:23](hilo%20I%202026-11-13%20hora-no-registrada%20F%202026-11-13%2023-23.md)
 - [Hilo del 14-11-2026, 02:36–04:38](hilo%20I%202026-11-14%2002-36%20F%202026-11-14%2004-38.md)
-- [Hilo del 14-11-2026, horas no registradas](hilo%20I%20hora-no-registrada%20F%20hora-no-registrada.md)
+- [Hilo del 14-11-2026, horas no registradas](hilo%20I%202026-11-14%20hora-no-registrada%20F%20hora-no-registrada.md)
 - [Hilo del 14-11-2026, hora inicial no registrada–11:25](hilo%20I%202026-11-14%20hora-no-registrada%20F%202026-11-14%2011-25.md)
 - [Hilo del 15-11-2026, hora no registrada — demonio de síntesis y continuidad](hilo%20I%202026-11-15%2018-23%20F%20hora-no-registrada.md)
-- [Hilo del 14-11-2026, hora inicial no registrada–14:54 — creación de Katarina AgentDEV y cierre](hilo%20I%20hora-no-registrada%20F%202026-11-14%2014-54.md)
-- [Hilo del 14-11-2026, 19:43–hora no registrada — creación e inicialización de Melina y cierre](hilo%20I%202026-11-14%2019-43%20F%202026-11-14%20hora-no-registrada.md)
+- [Hilo del 14-11-2026, hora inicial no registrada–14:54 — creación de Katarina AgentDEV y cierre](hilo%20I%202026-11-14%20hora-no-registrada%20F%202026-11-14%2014-54.md)
+- [Hilo del 14-11-2026, 19:43–hora no registrada — creación e inicialización de Melina y cierre](hilo%20I%202026-11-14%2019-43%20F%20hora-no-registrada.md)
 
 ## Uso
 
@@ -36,9 +36,9 @@ Consultar bajo demanda cuando un antecedente sea necesario. El checkpoint vigent
 - [Hilo VIII del 16-11-2026, hora inicial no registrada–06:44 — relectura de mandatos y realineación de Katarina 2.0.0](hilo%20VIII%202026-11-16%20hora-no-registrada%20F%202026-11-16%2006-44%20%E2%80%94%20relectura%20de%20mandatos%20y%20realineaci%C3%B3n%20Katarina%202.0.0.md)
 - [Hilo IX del 16-11-2026, hora inicial no registrada–06:46 — compromiso de honestidad y cierre](hilo%20IX%202026-11-16%20hora-no-registrada%20F%202026-11-16%2006-46%20%E2%80%94%20compromiso%20de honestidad y cierre.md)
 
-## Capacidades universales y criterio de cierre
+## Registro histórico de capacidades y criterio de cierre
 
-Agentes nuevos y migrados deben cumplir «Guarda esta incidencia» (excepto Softly misma) y «Cierra el Hilo» (incluida Softly). Un agente solo figura como migrado cuando su paquete persistente, contrato/instrucciones, bitácora, logs e índices se actualizan y comprueban. La persistencia requiere commit y relectura. El cierre exige dos revisiones; no se marca cerrado con pendientes.
+Este bloque conserva referencias a procedimientos de una etapa anterior. La herencia obligatoria de «Guarda esta incidencia» y «Cierra el Hilo» quedó obsoleta con el molde universal. No son requisitos universales para agentes nuevos o migrados. Su aplicación futura depende de un mandato o contrato vigente y explícito; esta nota histórica no crea tareas ni obligaciones.
 
 - [Hilo X del 16-11-2026, aproximadamente 06:59–07:01 — deliberación bilateral sobre arquitectura minimalista y cierre parcial](hilo%20X%202026-11-16%2006-59%20F%2007-01%20%E2%80%94%20deliberacion%20bilateral%20arquitectura%20minimalista%20y%20cierre%20parcial.md)
 - Revisión cruzada de Softly: `Softlysay/entregable/2026-11-16-revision-cruzada-softly-arquitectura-minimalista.md` (Fase III parcial; revisión recíproca de Katarina pendiente).

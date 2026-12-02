@@ -47,25 +47,9 @@
 La checklist verifica la calidad del artefacto documental. No certifica competencias reales, no concede permisos y no declara un agente probado, validado u operativo.
 
 
-## Capacidades universales obligatorias (no omitir)
+## Procedimientos adicionales (solo cuando estén expresamente incluidos)
 
-### Registro de incidencias — todos salvo Softly
-- [ ] Instrucción «Guarda esta incidencia» presente en el contrato operativo del agente.
-- [ ] `logs/incidents.jsonl`, `logs/activity.jsonl`, `logs/README.md` y `logs/threads/README.md` creados/actualizados.
-- [ ] `<AGENT>/shared/bitacora.md` e hilo en `logs/threads/` previstos.
-- [ ] Captura fiel del contexto observable, metadatos temporales, identidad, participantes y limitaciones.
-- [ ] Namespacing, JSONL válido, commit y relectura desde fuente persistente.
-- [ ] Orden administrativa separada de análisis/resolución; confirmar y retomar tarea anterior.
-- [ ] Excepción expresa de Softly: no aplica el registro universal a la propia Softly.
+«Guarda esta incidencia» y «Cierra el Hilo» se documentaron en una etapa anterior como capacidades universales heredables. Esa regla de herencia quedó obsoleta junto con el molde universal; no son requisitos automáticos para todo agente ni para toda entrega.
 
-### Cierre universal — todos, incluida Softly
-- [ ] Instrucción «Cierra el Hilo» presente en el contrato operativo.
-- [ ] Recuperar compromisos, pendientes, artefactos, pruebas, permisos y dependencias.
-- [ ] Completar y persistir archivos, registros, índices y commits.
-- [ ] Primera revisión integral documentada contra requisitos y artefactos.
-- [ ] Segunda revisión independiente desde fuentes persistentes; relectura de archivos y commits.
-- [ ] Corregir discrepancias y repetir verificaciones necesarias.
-- [ ] Declarar «Hilo cerrado» solo con evidencia; de lo contrario, mantenerlo abierto.
-- [ ] No cerrar recursos externos ni borrar historial por esta orden.
+Cuando el mandato, contrato o procedimiento vigente de una tarea incluya expresamente uno de estos procedimientos, revisar su integración documental y sus criterios de evidencia dentro del alcance asignado. No inferirlo por la identidad del agente, su categoría, la existencia de un archivo histórico ni por esta checklist.
 
-Estos checks comprueban integración documental y de procedimientos. No acreditan enforcement técnico en runtime.
