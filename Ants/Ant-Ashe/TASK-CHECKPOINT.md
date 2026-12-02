@@ -1,6 +1,6 @@
 ---
 id: 89ba1bed-6385-4b49-98d4-b35945a8d8ad
-version: 1.2.0
+version: 1.3.0
 status: in_progress; traversal underway; not complete
 owner: Ant-Ashe
 updated_at: 2026-12-02
