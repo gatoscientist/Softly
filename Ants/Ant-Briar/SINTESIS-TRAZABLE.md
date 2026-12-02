@@ -68,3 +68,7 @@ La revisión posterior del índice de archivo y de las tareas agregó tres punto
 - KAT-SOFTLY-RUNTIME-001 conserva status ready, mientras RESET-CORE-002 adendas 12.1–12.2 ordenan el cierre administrativo de tareas/procesos dependientes de Runtime y prohíben mantenerlos pendientes o bloqueados. Se documenta como conflicto de estado; Briar no la ejecuta ni la cambia.
 
 La síntesis y el índice de entrega se actualizaron con estos hallazgos. La cobertura semántica completa continúa pendiente; los entregables siguen siendo parciales.
+
+
+## Hallazgo de continuidad adicional
+La lectura de logs/threads/README.md confirmó que un índice operativo todavía exige de forma universal las capacidades «Guarda esta incidencia» y «Cierra el Hilo» para agentes nuevos/migrados, mientras el molde vigente declara obsoleta esa herencia. Esto muestra que la deriva no se limita a referencias de Runtime o identidades: también afecta procedimientos transversales que permanecen en índices no marcados como históricos. Se incorpora como D-16; no se modifica el índice desde Briar.
