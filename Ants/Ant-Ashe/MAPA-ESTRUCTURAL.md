@@ -42,3 +42,8 @@
 ## Cobertura de lectura
 
 La cobertura detallada y verificable está en el inventario. En este corte, solo se consideran analizados los documentos marcados como leídos. El resto está inventariado y pendiente; la tarea continúa abierta.
+
+
+## Fichas y divergencias documentales en progreso
+
+Fichas iniciales por unidad: [FICHAS-DE-AREAS.md](FICHAS-DE-AREAS.md). Se registraron contrastes observados entre plantilla y schema de tarea, duplicación de enlaces en índice de moldes y una nota editorial incoherente con versión declarada en SOFTLY. Son hallazgos localizados, no dictámenes de corrección ni cambios de fuentes.
