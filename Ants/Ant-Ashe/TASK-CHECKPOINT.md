@@ -1,24 +1,28 @@
 ---
 id: 89ba1bed-6385-4b49-98d4-b35945a8d8ad
-version: 1.0.0
-status: execution interrupted; traversal not verified
+version: 1.1.0
+status: in_progress; traversal underway; not complete
 owner: Ant-Ashe
-updated_at: 2026-12-02T04:00:00-03:00
+updated_at: 2026-12-02
 task_id: 8cf41047-a837-47c9-8225-c04182e6e8fd
+snapshot: 315e06712d28e74455e5d366e11086a90866248e
 ---
 # Checkpoint de tarea — Ant-Ashe
-## Estado de la tarea integral
-- Incidente reportado por gAto: invocada aproximadamente a las 04:25 y detenida antes de completar el recorrido.
-- Evidencia registrada en este checkpoint: no existe checkpoint de ejecución previo que demuestre árbol recorrido ni entregables. No afirmar que completó ni que investigó el bloqueo.
-- Verificación posterior: el endpoint Git Trees recursivo de GitHub sí respondió en el entorno de revisión (261 entradas, `truncated: false`). La tarea debe usar el protocolo de acceso incorporado y no repetir una limitación no comprobada.
-- Mandato: recorrer y analizar todo Softly en una única definición de tarea.
-- Estado: ejecución interrumpida; recorrido no acreditado.
-- Snapshot/commit: capturar al comenzar.
-- Cobertura: todavía no verificada.
-- Entregables: aún no producidos.
 
-## Continuidad estigmergica
-Este checkpoint conserva evidencia y contexto que la interacción requiera. No prescribe lotes, fases ni detenciones. Durante la tarea se actualiza conforme avanza el recorrido, y el objetivo sigue siendo completar el análisis integral y sus entregables en esta misma definición.
+## Ejecución observada
+- Releí la tarea vigente y el artefacto de identidad; confirmé que el protocolo actualizado exige Git Trees API recursivo y alternativas si falla.
+- Consulté el árbol recursivo de GitHub en el snapshot `315e06712d28e74455e5d366e11086a90866248e`; respuesta `truncated=false`, 261 entradas, 216 archivos. Esto corrige el bloqueo supuesto previamente.
+- Inicié lectura/análisis de fuentes normativas, orientación, continuidad y arquitectura task-centric, además de AGENT/TASK y checkpoints propios.
+- Creé inventario exhaustivo con ruta, tipo, tamaño, blob SHA y estado explícito de lectura; creé mapa estructural de trabajo con observaciones y relaciones iniciales.
 
-## Regla de honestidad
-Distinguir rutas inventariadas de documentos efectivamente analizados. No afirmar completitud sin evidencia. Si un límite externo real impide finalizar, anotar lo realizado y la continuación exacta; no convertirlo en comportamiento planificado.
+## Artefactos propios producidos
+- `Ants/Ant-Ashe/INVENTARIO-ESTRUCTURAL.md` (commit `f8832837b2c2266d1fd527b3aa650f896de79d7e`)
+- `Ants/Ant-Ashe/MAPA-ESTRUCTURAL.md` (commit `e1fa493d7d890b423a45fdcbe162302388a97321`)
+
+## Estado de cobertura
+- Árbol completo obtenido e inventariado.
+- Análisis integral todavía no completado. Rutas no marcadas como leídas permanecen pendientes; no declarar cierre.
+- Snapshot de referencia: `315e06712d28e74455e5d366e11086a90866248e`.
+
+## Próxima continuidad
+Continuar lectura por unidades y dependencias: contratos/schemas, agentes/perfiles, gobernanza/seguridad, investigación y registros; completar fichas, relaciones, cobertura de lectura y síntesis final. Checkpoint es continuidad, no cierre ni pausa mandatada.
