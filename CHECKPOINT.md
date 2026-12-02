@@ -50,8 +50,14 @@ updated_at: "2026-12-02T03:00:00-03:00"
 - **Revisión del protocolo de consola:** examinar el “stop” frente al principio de apertura ontológica aprobado; el gAto sospecha que puede ser una restricción artificial. Fuente: docs/console-operation-protocol.md.
 - Los experimentos, incluido 314 / Ashe, conservan estado y continuidad en sus checkpoints propios. Consultarlos al retomar; no duplicar aquí su contenido.
 
-## Acción habilitada inmediata
-Retomar las investigaciones activas desde sus checkpoints específicos, continuando el trabajo sin reabrir por defecto la revisión transversal del mecanismo de checkpoints. Responsable: Softly con el gAto.
+## Investigación vigente y continuidad del próximo hilo — CoreRes
+**CoreRes (`ESS-Lab/CoreRes`) es la investigación actual que compete a Softly y al gAto.** El próximo hilo debe entrar directamente en CoreRes, leyendo su [README](https://github.com/gatoscientist/ESS-Lab/blob/main/CoreRes/README.md) y [CHECKPOINT-CORES](https://github.com/gatoscientist/ESS-Lab/blob/main/CoreRes/CHECKPOINT-CORES.md), para deliberar con el Investigador Principal qué pregunta o línea conviene explorar primero.
+
+CoreRes es una etapa nueva de investigación sobre Softly. NSFW permanece como investigación precedente e historia íntegra; no se carga todo su corpus ni se continúa automáticamente desde su checkpoint. Consultar antecedentes de NSFW solo cuando una pregunta de CoreRes los haga pertinentes.
+
+No hay todavía pregunta experimental priorizada ni hallazgo nuevo registrado en CoreRes. El próximo hilo comienza desde esa apertura, no desde la cristalización de Orianna, la migración de Ants ni otros frentes. La migración de hormiguitas desde OLD hacia `Ants` queda postergada.
+
+Responsable: Softly con el gAto, Investigador Principal.
 
 ## Límites y fuentes
 **Límites**
