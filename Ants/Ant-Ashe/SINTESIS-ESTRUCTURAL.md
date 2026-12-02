@@ -57,3 +57,6 @@ Estas tensiones son observaciones de consistencia y navegación. No autorizan a 
 
 ## Límite de los artefactos declarativos
 Los schemas, perfiles, modelos de agente, órdenes de gobernanza y protocolos definen forma, autoridad o procedimiento. Su presencia no demuestra enforcement, runtime, sesión activa, ejecución de pruebas ni permiso efectivo. La arquitectura distingue explícitamente esas capas, y la cartografía debe conservar esa distinción.
+
+## Integridad de navegación experimental
+En el snapshot, `experiments/README.md` declara que los subdirectorios de protocols/results/cases no tienen artefactos sustantivos más allá de README. Los índices `experiments/protocols/README.md` y `experiments/results/README.md` enumeran cuatro rutas de documentos que no existen en el árbol ni se recuperan de main (404). Esta es una discrepancia verificable entre índice y destino. La síntesis no atribuye contenido a esos documentos ausentes.
