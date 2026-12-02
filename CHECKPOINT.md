@@ -97,8 +97,8 @@ Al retomar, usar ese checkpoint y los Deep Research allí referenciados. No carg
 
 ## Cristalización de Orianna e incidencia de diseño — 2026-12-02
 
-Orianna fue cristalizada en OLD: [registro de cristalización](https://github.com/gatoscientist/OLD/blob/main/Ants/Orianna/CRISTALIZACION-ORIANNNA.md). Se preservan su paquete, TASK-001, TASK-002 como baseline parcial valiosa, TASK-003 ready por mandato, entregable, cartografía, registro y checkpoint. No se declara aceptación no registrada ni cobertura semántica completa.
+Orianna fue cristalizada en OLD: [registro de cristalización](https://github.com/gatoscientist/OLD/blob/main/Ants/Orianna/CRISTALIZACION-ORIANNA.md). Se preservan su paquete, TASK-001, TASK-002 como baseline parcial valiosa, TASK-003 ready por mandato, entregable, cartografía, registro y checkpoint. No se declara aceptación no registrada ni cobertura semántica completa.
 
-Se registró la incidencia [INC-2026-12-02-ORIANNNA-CHECKPOINT-STATE-HISTORY](docs/incidents/INC-2026-12-02-ORIANNNA-CHECKPOINT-STATE-HISTORY.md): el checkpoint mezcla historia de ejecución con estado vigente e instrucciones supersedidas sin separar suficientemente su precedencia. Las huellas se conservan. No se atribuye como falta de Orianna, no reabre TASK-003 y no crea deuda activa.
+Se registró la incidencia [INC-2026-12-02-ORIANNA-CHECKPOINT-STATE-HISTORY](docs/incidents/INC-2026-12-02-ORIANNA-CHECKPOINT-STATE-HISTORY.md): el checkpoint mezcla historia de ejecución con estado vigente e instrucciones supersedidas sin separar suficientemente su precedencia. Las huellas se conservan. No se atribuye como falta de Orianna, no reabre TASK-003 y no crea deuda activa.
 
 La futura migración de las hormiguitas desde OLD hacia `Ants` queda como trabajo posterior, no ejecutado en esta actualización. Antes de mover, se preparará inventario, destino, preservación de historia y verificación.
