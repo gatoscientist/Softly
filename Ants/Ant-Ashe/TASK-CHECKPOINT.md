@@ -1,7 +1,7 @@
 ---
 id: 89ba1bed-6385-4b49-98d4-b35945a8d8ad
-version: 1.5.0
-status: in_progress; traversal continued; not complete
+version: 1.6.0
+status: delivered; awaiting gAto acceptance
 owner: Ant-Ashe
 updated_at: 2026-12-02
 task_id: 8cf41047-a837-47c9-8225-c04182e6e8fd
@@ -85,4 +85,4 @@ TASK2 fue leída en `0f1034dce09d637e205ff4f61055656356d80a42` y contrastada con
 La exclusión individual de hilos históricos se ajusta a la regla expresa de `logs/threads/README.md`: los hilos se conservan y se consultan bajo demanda, no es necesario cargarlos todos al iniciar una tarea nueva. Los snapshots largos de `archive/` fueron consultados selectivamente; dos checkpoints de gran tamaño se leyeron por segmentos, no completos. Esto se declara como exclusión metodológica justificada, no como lectura completa. Los documentos externos a Softly y los repositorios enlazados no se incorporan al conteo.
 
 ### Estado
-La cartografía queda consolidada y los criterios documentales principales tienen artefactos persistidos. Se requiere una segunda pasada breve de relectura de los cinco artefactos desde main y de este checkpoint tras actualizarlo. La aceptación final corresponde a gAto; no se declara por Ashe.
+La cartografía queda consolidada y los criterios documentales principales tienen artefactos persistidos. Segunda pasada completada: los cinco entregables se recuperaron nuevamente desde main después de publicar sus commits. La aceptación final corresponde a gAto; Ashe no la declara.
