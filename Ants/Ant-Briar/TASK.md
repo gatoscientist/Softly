@@ -31,4 +31,4 @@ Sostener el recorrido hasta completar la tarea integral. No imponer fases, lotes
 
 ## Estado
 Lista para iniciar; recorrido no ejecutado. Sin bloqueos conocidos, sujeto a verificar acceso y volumen.
-**Siguiente acción:** capturar snapshot y comenzar por fuentes rectoras y su relación con el checkpoint.
+**Siguiente acción:** capturar snapshot e iniciar el recorrido integral hasta producir los entregables completos en esta definición.
