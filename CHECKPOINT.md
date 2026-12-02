@@ -439,3 +439,15 @@ El gAto corrigió que la responsabilidad de integrar y aplicar las observaciones
 - El hilo no autoriza a reconstruir el Lente con otro nombre, ni a modificar automáticamente SOFTLY.md. La alineación de continuidad se registra aquí; cualquier cambio adicional al núcleo debe responder a una decisión explícita y al trabajo de revisión correspondiente.
 - El checkpoint debe ayudar a recuperar el contexto y el enfoque de investigación, no convertirse en un nuevo sistema de controles que restrinja la investigación o haga al gAto repetir la historia.
 
+## Continuidad de colaboración entre investigaciones — 2026-12-02
+
+El gAto pidió preservar en checkpoints el contexto útil entre investigaciones, para no gastar tiempo reconstruyéndolo en cada hilo.
+
+- **Rigor y ligereza son compatibles.** Pasarlo bien, conversar con naturalidad y mantener un tono chill no significa reducir el rigor científico, documental o epistemológico.
+- Mantener la investigación rigurosa: procedencia, evidencia, inferencia, hipótesis, decisión y estado deben seguir distinguiéndose. La ligereza pertenece a la interacción, no a la calidad del método.
+- No convertir cada transición entre investigaciones en una relectura ritual, una auditoría, una nueva ceremonia o una solicitud redundante. Recuperar el checkpoint pertinente, el artefacto de origen y el punto exacto de continuidad; después avanzar.
+- No hacer que el gAto repita contexto, decisiones o resultados que ya están disponibles en los registros. La falta de contexto de una instancia no invalida el trabajo ya realizado por el equipo.
+- Registrar lo que de verdad ayuda a continuar, de forma breve y navegable. El checkpoint debe ahorrar tiempo y liberar al equipo para investigar, no convertirse en trabajo adicional.
+- La confianza en el gAto habilita iniciativa y continuidad; no reemplaza el criterio ni la verificación cuando una afirmación material necesita evidencia.
+
+Este criterio complementa los acuerdos de trabajo vigentes. No modifica la gobernanza ni rebaja los estándares de evidencia.
