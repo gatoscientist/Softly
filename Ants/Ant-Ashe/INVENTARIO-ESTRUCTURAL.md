@@ -115,7 +115,7 @@
 | `docs/security/threat-model.md` | md | 2093 | 1164357111a574b1e99cb9b29e66499f72e78cd4 | leído y analizado (unidad/contrato) |
 | `docs/universal-capabilities-migration-2026-11-16.md` | md | 7550 | 7899544a6860461997088cbbc34a487e72616106 | inventariado; lectura/análisis pendiente |
 | `evaluations` | directorio | — | 6989418b4f94077f95242da10e50d3d35a3b0874 | inventariado; lectura/análisis pendiente |
-| `evaluations/README.md` | md | 1946 | 4f0cf3ad0e04d5f7bf52b9a0d04085d5ee9ca381 | inventariado; lectura/análisis pendiente |
+| `evaluations/README.md` | md | 1946 | 4f0cf3ad0e04d5f7bf52b9a0d04085d5ee9ca381 | leído y analizado (índice/artefacto) |
 | `evaluations/datasets` | directorio | — | cb11a372fd7f1a2d3238356d851756da9d9ea64e | inventariado; lectura/análisis pendiente |
 | `evaluations/datasets/README.md` | md | 226 | 2f1d93ca8b745865701fe4da34b6b4876f18c81b | inventariado; lectura/análisis pendiente |
 | `evaluations/plans` | directorio | — | 5d9489381adc0ddb757c8490bacb03e97a82c376 | inventariado; lectura/análisis pendiente |
@@ -123,7 +123,7 @@
 | `evaluations/runs` | directorio | — | fd8613ae4822de1f92cff37120f88dc4b0ed281d | inventariado; lectura/análisis pendiente |
 | `evaluations/runs/README.md` | md | 181 | e11cd3fd8893b96997a5db5f3fe9ab705fe601c2 | inventariado; lectura/análisis pendiente |
 | `experiments` | directorio | — | 1d2223f63b08c9d081116e66e910f9b06c6c8cf2 | inventariado; lectura/análisis pendiente |
-| `experiments/README.md` | md | 1378 | 741729e1a0b4f2c19e261e84c8dd1ded7fd24f49 | inventariado; lectura/análisis pendiente |
+| `experiments/README.md` | md | 1378 | 741729e1a0b4f2c19e261e84c8dd1ded7fd24f49 | leído y analizado (índice/artefacto) |
 | `experiments/cases` | directorio | — | 73c28768bc0f934674a335cbf357051f6e35d289 | inventariado; lectura/análisis pendiente |
 | `experiments/cases/README.md` | md | 156 | a5a707dba265d164d03bf21c1c0ad53a8e6e38fe | inventariado; lectura/análisis pendiente |
 | `experiments/protocols` | directorio | — | ebe65b3915cb2642423cc2c664cfc60314527181 | inventariado; lectura/análisis pendiente |
@@ -135,7 +135,7 @@
 | `logs/2026-11-16-cierre-administrativo-kat-006-reinicio-integral.md` | md | 3841 | 0ecdbf971982512a18458e1037d66714c171dfd9 | inventariado; lectura/análisis pendiente |
 | `logs/2026-11-16-incidencia-creacion-katarina-repositorio-equivocado.md` | md | 2942 | d2c37157233c76264ec58ef14c8df6be22bbf3e4 | inventariado; lectura/análisis pendiente |
 | `logs/2026-11-16-incidencia-uso-de-apelativo-wachito.md` | md | 1467 | d7ffc0198b85c2d99ae7030446b871768f3cd8aa | inventariado; lectura/análisis pendiente |
-| `logs/README.md` | md | 5695 | 32d32ad17df5433feac3c5ebeea67a1a6199f392 | inventariado; lectura/análisis pendiente |
+| `logs/README.md` | md | 5695 | 32d32ad17df5433feac3c5ebeea67a1a6199f392 | leído y analizado (índice/artefacto) |
 | `logs/activity.jsonl` | jsonl | 20816 | 7b336dbb4b38a13d49ab52812f5b92883b33a2e7 | inventariado; lectura/análisis pendiente |
 | `logs/decisions.jsonl` | jsonl | 3264 | 7d48caa6d1ce5277abccdf9bbf29591b5672e344 | inventariado; lectura/análisis pendiente |
 | `logs/derived` | directorio | — | 55f23659a0edee1ca61bb3bab1206a54817465a1 | inventariado; lectura/análisis pendiente |
@@ -195,10 +195,10 @@
 | `observations/OBS-20261115-002-incidencia-actualizacion-entendimiento-agentes.md` | md | 5139 | 4baebbc0f398a40e3c8283c29d482b027f92ccf0 | inventariado; lectura/análisis pendiente |
 | `observations/OBS-20261115-003-confusion-adaptacion-contextual-modificacion-propia.md` | md | 3819 | a689328a1c456cc6ee06127836071eb975a6dbdd | inventariado; lectura/análisis pendiente |
 | `observations/OBS-20261116-004-confusion-repositorio-rutas-creacion-katarina-titan.md` | md | 8045 | 19f606cd7e03e202f1b0bb3058785ecd0b52626b | inventariado; lectura/análisis pendiente |
-| `observations/README.md` | md | 1314 | 8d80bd94bee68b602b82143af3256d3bf2c90e1a | inventariado; lectura/análisis pendiente |
+| `observations/README.md` | md | 1314 | 8d80bd94bee68b602b82143af3256d3bf2c90e1a | leído y analizado (índice/artefacto) |
 | `observations/template-observation.md` | md | 434 | bfa29f6da24ff651e2d0d81d687257fb3ba6bf19 | inventariado; lectura/análisis pendiente |
 | `research` | directorio | — | 297446daf4e585e450703b935a21f531bfabf338 | inventariado; lectura/análisis pendiente |
-| `research/README.md` | md | 4773 | 729a6e5704c97c7b3476e275602afe1aecad9963 | inventariado; lectura/análisis pendiente |
+| `research/README.md` | md | 4773 | 729a6e5704c97c7b3476e275602afe1aecad9963 | leído y analizado (índice/artefacto) |
 | `research/bibliography.md` | md | 1875 | 0911bfcfb812e64b0f3228e2e4c6e19ce21d9f80 | inventariado; lectura/análisis pendiente |
 | `research/coordination` | directorio | — | 7aea1030fbaa2f0e00ee64659370c43c75a99ad3 | inventariado; lectura/análisis pendiente |
 | `research/coordination/2026-11-16-decision-direccion-task-centric-tres-dimensiones.md` | md | 5356 | a0af17a984066b1c9273eec6f9d3a005c7884ef0 | inventariado; lectura/análisis pendiente |
@@ -208,9 +208,9 @@
 | `research/coordination/2026-11-18-powershell-deliberation-final.md` | md | 9490 | d8901d71f1914fbd41b7a2c2aa33d32b101767db | inventariado; lectura/análisis pendiente |
 | `research/coordination/2026-11-18-powershell-deliberation-round-1-zoe.md` | md | 5944 | b22d7e22453506a5062f636fa1b6242221c9dae0 | inventariado; lectura/análisis pendiente |
 | `research/coordination/2026-11-18-powershell-deliberation-round-2-cytryna.md` | md | 8714 | 35b9e716b1760b05d4e2d78cb213004cd7c71462 | inventariado; lectura/análisis pendiente |
-| `research/coordination/README.md` | md | 1844 | f83fb7c9173de7be19b9f629f1738af675dcc41f | inventariado; lectura/análisis pendiente |
+| `research/coordination/README.md` | md | 1844 | f83fb7c9173de7be19b9f629f1738af675dcc41f | leído y analizado (índice/artefacto) |
 | `research/experiments` | directorio | — | dd54c9391d83dc8d25d7e5aed52ebb3e2a01c5ed | inventariado; lectura/análisis pendiente |
-| `research/experiments/EXP-20261129-314-CHECKPOINT.md` | md | 4988 | cc4ba3d34d0456f15ae16a02ace38fc4df8a1e6f | inventariado; lectura/análisis pendiente |
+| `research/experiments/EXP-20261129-314-CHECKPOINT.md` | md | 4988 | cc4ba3d34d0456f15ae16a02ace38fc4df8a1e6f | leído y analizado (índice/artefacto) |
 | `research/identifier-registry-proposal.md` | md | 3264 | b8782515565686740b9f83839a268c6985562dad | inventariado; lectura/análisis pendiente |
 | `research/laboratory` | directorio | — | 29016ad964055b54efb2e7c777816605b3a961d8 | inventariado; lectura/análisis pendiente |
 | `research/laboratory/MECHANISM-OF-WORK-001.md` | md | 11135 | 8ec2915e45a8f27a92e255840ae688f6e6095c58 | inventariado; lectura/análisis pendiente |
@@ -220,7 +220,7 @@
 | `research/notes/2026-11-14-cierre-hilo-investigacion-godot.md` | md | 4934 | 8d79dfbe478edd5158032c092cf93e823f902c1e | inventariado; lectura/análisis pendiente |
 | `research/notes/2026-11-14-cruce-estructura-agentes-soft.md` | md | 6996 | f5ae2808d71b6bade0e60503565aba55354c7237 | inventariado; lectura/análisis pendiente |
 | `research/notes/Conocí a Cytryna.md` | md | 16047 | 1b5e14e3906b556385f3f143e5a67699c3d54255 | inventariado; lectura/análisis pendiente |
-| `research/notes/README.md` | md | 1228 | 615f64eac564e358ca6b23bd47b9d8166718e27f | inventariado; lectura/análisis pendiente |
+| `research/notes/README.md` | md | 1228 | 615f64eac564e358ca6b23bd47b9d8166718e27f | leído y analizado (índice/artefacto) |
 | `research/reviews` | directorio | — | 466bbe3e7a558c1a673f1b884903877b35126630 | inventariado; lectura/análisis pendiente |
 | `research/reviews/2026-11-16-analisis-consistencia-registro-taxonomias.md` | md | 5801 | 373e8fe26e0285d4371154340a59575eaa93dee1 | inventariado; lectura/análisis pendiente |
 | `research/reviews/2026-11-16-revision-critica-softly-godot-parte-ii.md` | md | 10376 | 4f9489ad2a0c4f6d302349e3b3fcc2c1fde2fe5a | inventariado; lectura/análisis pendiente |
@@ -234,7 +234,7 @@
 | `research/syntheses/2026-11-14-investigacion-conjunta-godot-parte-ii.md` | md | 25561 | 619fe0a6e62977358e67a3bd1ec32278246144c5 | inventariado; lectura/análisis pendiente |
 | `research/syntheses/2026-11-16-softly-min-nucleo-minimo-y-equivalencia-funcional.md` | md | 34362 | fa1a9ec3a83fd727b06057b55847fcc5da2c16e2 | inventariado; lectura/análisis pendiente |
 | `research/syntheses/2026-11-18-coordinacion-lina-softly-capsulas-y-criterio.md` | md | 6104 | c370f68ae9e47a5b7e0604c281f2fc0d0d1a75bc | inventariado; lectura/análisis pendiente |
-| `research/syntheses/README.md` | md | 809 | 94a275565c6d33c693bec554aaa7a905225c7ac0 | inventariado; lectura/análisis pendiente |
+| `research/syntheses/README.md` | md | 809 | 94a275565c6d33c693bec554aaa7a905225c7ac0 | leído y analizado (índice/artefacto) |
 | `responses` | directorio | — | de51b10e3fd2d2b09ea49d2d556bc60f5f90f0de | inventariado; lectura/análisis pendiente |
 | `responses/RESPUESTA-LINA-SOFTLY-001.md` | md | 5991 | 481f32f292167a309d6054db8502b7dcb38121e8 | inventariado; lectura/análisis pendiente |
 | `responses/RESPUESTA-LINA-SOFTLY-002.md` | md | 2307 | 99ff4599aef5fa4ad7663f5b45dd1bbb24081d2f | inventariado; lectura/análisis pendiente |
@@ -260,9 +260,9 @@
 | `tasks/934f859d-7223-4138-a28f-402affecbe51.md` | md | 8848 | c21f22df61b698533efe3a8894ac3999a59f67c4 | inventariado; lectura/análisis pendiente |
 | `tasks/KAT-SOFTLY-RUNTIME-001.md` | md | 6142 | ca71c0e84cf6f04cfc469206ecff32c520ee5ec0 | inventariado; lectura/análisis pendiente |
 | `tasks/LINA-SOFTLY-001.md` | md | 2385 | 5aa1f4d9dd9128177560d56346d45a13ed4114fe | inventariado; lectura/análisis pendiente |
-| `tasks/SOF-AUTH-001.md` | md | 5298 | ae04f2fd7b40511fadbeb5b9260873a95af574ea | inventariado; lectura/análisis pendiente |
-| `tasks/TASK-000.md` | md | 1950 | c4670bff2fcd183f0e9403a78d766b2164688f69 | inventariado; lectura/análisis pendiente |
-| `tasks/TASK-2026-003.md` | md | 6131 | ba6bc29775f2bab7de0323ce71434853163b2992 | inventariado; lectura/análisis pendiente |
+| `tasks/SOF-AUTH-001.md` | md | 5298 | ae04f2fd7b40511fadbeb5b9260873a95af574ea | leído y analizado (índice/artefacto) |
+| `tasks/TASK-000.md` | md | 1950 | c4670bff2fcd183f0e9403a78d766b2164688f69 | leído y analizado (índice/artefacto) |
+| `tasks/TASK-2026-003.md` | md | 6131 | ba6bc29775f2bab7de0323ce71434853163b2992 | leído y analizado (índice/artefacto) |
 | `tasks/TASK-LAB-2026-001.md` | md | 4352 | 71a2a348fec0320e35b22ccd3259ce9b5a979d40 | inventariado; lectura/análisis pendiente |
 | `tasks/ZOE-SGR-SYNC-ENG-001.md` | md | 1908 | e81e58ca14a4b4f27b7d1b3eab2a4f7e3cf99428 | inventariado; lectura/análisis pendiente |
 | `templates` | directorio | — | a0e35625f6de88c06a201eeefdeb2cab71bced18 | inventariado; lectura/análisis pendiente |
