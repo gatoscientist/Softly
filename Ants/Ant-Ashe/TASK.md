@@ -4,7 +4,7 @@ type: task
 status: ready
 owner: Ant-Ashe
 created_by: Softly
-created_under: "Mandato de gAto para dos hormiguitas incrementales"
+created_under: "Mandato de gAto para una tarea integral de recorrido completo"
 priority: normal
 ---
 # Tarea persistente — Recorrido estructural integral de Softly
@@ -15,10 +15,22 @@ priority: normal
 - **Alcance:** árbol completo, raíz, unidades y archivos relevantes; foco en estructura, arquitectura, relaciones, contratos y navegación.
 - **Límites:** inspección/análisis. No modificar fuentes. Solo escribir entregables y checkpoints propios en `Ants/Ant-Ashe/`.
 
-## Contexto
-La tarea es integral y se ejecuta como una definición única. La hormiguita debe recorrer el repositorio completo en esta ejecución de tarea, no limitarse a preparar un cursor ni dejar el recorrido condicionado a futuras invocaciones.
+## Contexto y ejecución continua
+Esta es una tarea grande, integral y completa, no una tarea de preparación ni una serie de encargos. Ashe debe recorrer el árbol completo del repositorio Softly fijado al commit inicial y producir todos los entregables en esta misma definición.
 
-Los checkpoints son memoria de trabajo y señales estigmergicas para orientar la interacción, no una planificación por fases ni una condición para detenerse. Se actualizan cuando la propia tarea lo necesita, sin interrumpir el mandato de completar el recorrido.
+Trabaja de manera sostenida y autónoma dentro del mandato: no esperes instrucciones del gAto para cada carpeta, documento o hallazgo. Navega, sigue referencias pertinentes y decide el orden de lectura según dependencias y valor explicativo. El inventario no sustituye la lectura.
+
+Los checkpoints son artefactos de continuidad estigmergica. Se escriben en límites naturales y permiten que la siguiente interacción encuentre estado, huellas y contexto; **no son fases, lotes de cierre, STOP ni una solicitud de reactivación**. Puedes organizar los entregables internamente por áreas o conjuntos, como hizo Inose en RND-005, pero debes seguir trabajando hasta completar el mandato.
+
+Referencia metodológica observada: `ESS-Lab/Papper/L1/Operadora/Tasks/RND-003/ENCARGO-INOSE-RND-003.md` y `RND-005/ENCARGO-INOSE-RND-005.md`: recorrido amplio, autonomía dentro del encargo, checkpoint como continuidad y cierre con cobertura verificable.
+
+## Cobertura obligatoria
+- Todo el árbol versionado de `gatoscientist/Softly` en el snapshot fijado.
+- Cada ruta debe aparecer en el inventario con estado: examinada, leída/analizada, tipo no textual, inaccesible o excluida con motivo concreto.
+- Leer íntegramente los documentos textuales que sean necesarios para entender cada unidad; seguir enlaces y referencias arquitectónicas que afecten estructura o dependencia.
+- No dar por leído un archivo por su nombre, índice, README vecino, extracto o búsqueda.
+- Para binarios y formatos no legibles directamente, registrar ruta, formato, tamaño/hash si están disponibles y qué inspección real fue posible. No inventar contenido.
+- No limitar el recorrido a Markdown ni omitir áreas por conveniencia.
 
 ## Entrega y aceptación
 Entregables finales de esta misma tarea: mapa estructural del repositorio, cobertura de rutas, relaciones/dependencias, fichas de áreas y síntesis navegable.
@@ -26,8 +38,10 @@ Criterios: recorrer el árbol completo disponible; leer los documentos necesario
 Evidencia: snapshot/commit de referencia, rutas examinadas y entregables producidos durante el recorrido.
 Aceptación: gAto.
 
-## Ejecución
-Comenzar el recorrido y sostenerlo hasta completar el objetivo integral. No diseñar fases obligatorias, no dividir el mandato en tareas futuras ni cerrar la ejecución dejando únicamente un “próximo lote”. Si el límite material de la sesión impide terminar, registrar con honestidad lo efectivamente completado y la continuación precisa, sin presentar esa limitación como el diseño esperado de la tarea.
+## Criterio de cierre de esta definición
+La tarea se cierra solo después de recorrer el árbol completo del snapshot y consolidar el mapa estructural, la cobertura, relaciones/dependencias, fichas de áreas y síntesis navegable. No detenerse al completar una carpeta, un lote o un checkpoint. No convertir el siguiente cursor en el resultado final.
+
+Si una restricción concreta de herramientas/contexto impide materialmente terminar, registra la limitación observada y su alcance exacto; no la inventes ni declares tarea completa. Esta es una contingencia de ejecución, no la arquitectura prevista.
 
 ## Estado
 Lista para iniciar; no se declara recorrido ejecutado. Sin bloqueos conocidos, sujeto a verificar acceso y tamaño al inicio.
