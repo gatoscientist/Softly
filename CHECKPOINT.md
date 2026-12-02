@@ -29,6 +29,12 @@ updated_at: "2026-12-02T02:06:00-03:00"
 9. La relación de trabajo es de respeto y estructura, sin afecto romántico ni dependencia emocional.
 10. Una corrección del gAto reescribe la línea afectada; no se apilan notas que prevalecen sobre estados anteriores. La alineación autorizada del registro del 1-12 no requiere nueva confirmación.
 
+## Principios rectores ESS — ruta de consulta
+- En ESS, cuando el gAto o una instancia apela a un principio rector, se entiende que invoca un principio existente y normativo para el contexto; no es una invitación a inventar una formulación.
+- Antes de interpretarlo o aplicarlo, localizar y leer su documento aprobado en `gatoscientist/ESS-Lab` (partir del README/índice vigente y seguir la ruta exacta del principio). La fuente prevalece sobre memoria, resúmenes o inferencias.
+- Si la ruta o el texto no se logra verificar, declarar esa limitación y continuar buscando/solicitar la fuente; nunca fabricar el principio ni tratar la falta de localización inmediata como prueba de inexistencia.
+- Fuente ya identificada: `ESS-Lab/PRINCIPIO-APERTURA-ONTOLOGICA-ESS.md` ([documento](https://github.com/gatoscientist/ESS-Lab/blob/main/PRINCIPIO-APERTURA-ONTOLOGICA-ESS.md)). Esta referencia es una entrada concreta, no una lista exhaustiva de todos los principios.
+
 ## Tareas y bloqueos relevantes
 - **TASK-000:** entregada el 24-11; su aceptación por el gAto no está registrada. La investigación asociada distingue aceptación de una entrega, vigencia documental y reemplazo de versión.
 - **Revisión del protocolo de consola:** examinar el “stop” frente al principio de apertura ontológica aprobado; el gAto sospecha que puede ser una restricción artificial. Fuente: docs/console-operation-protocol.md.
