@@ -32,5 +32,35 @@
 **Función observada:** identifica activos, límites de confianza, amenazas agénticas y controles base, con énfasis en enforcement fuera del modelo, mínimo privilegio, validación, sandbox, aprobaciones y retest.
 **Relación:** complementa gobernanza: un texto de política no demuestra que el control esté aplicado técnicamente; se requiere evidencia de prueba.
 
-## 6. Áreas aún sin ficha suficiente
-Investigación, archivo histórico, logs/JSONL, observaciones, respuestas, tareas, evaluaciones/experimentos, taxonomías y perfiles individuales requieren lectura directa adicional. Su presencia está inventariada, no se declara comprendida en este corte.
+## 6. Investigación y método
+**Fuentes leídas:** `docs/research-method.md`, `research/README.md`, `research/coordination/README.md`, `research/notes/README.md`, `research/syntheses/README.md`.
+**Función:** la investigación separa fuentes, notas, síntesis y coordinación. El método exige procedencia, fecha, clase de fuente, limitaciones y calibración de afirmaciones; las síntesis deben incluir evidencia favorable/contraria, incertidumbre e implicaciones.
+**Dependencia:** fichas de fuente → notas/afirmaciones → síntesis; el índice no sustituye los originales. Prompts y decisiones de coordinación se mantienen diferenciados: un prompt no prueba inicio y una decisión de dirección no implica implementación.
+
+## 7. Observaciones y bitácora
+**Fuentes leídas:** `observations/README.md`, `logs/README.md`.
+**Función:** observación registra conducta y resultado sin atribuir causa; requiere contexto, evidencia y repetibilidad. Logs preserva eventos, decisiones, incidencias, observaciones, hilos, derivados y mantenimiento.
+**Relación:** observación no es incidencia automáticamente; hilo histórico no sustituye checkpoint; JSONL es registro documental, no ledger criptográfico ni sistema de activación. El README de logs distingue resúmenes de transcripciones y prohíbe inventar hechos o declarar persistencia no verificada.
+
+## 8. Evaluación y experimentos
+**Fuentes leídas:** `evaluations/README.md`, `experiments/README.md`.
+**Función:** evaluación contempla completitud, límites, herramientas, robustez, seguridad, recuperación, memoria, coste y calibración; experimentos exigen hipótesis falsable, baseline, configuración, variables, métricas y reproducción.
+**Estado de los índices:** los README informan que datasets, planes, runs, casos, protocolos y resultados no tienen artefactos sustantivos registrados en el snapshot, solo índices de preparación. Es una constatación de esos índices, no búsqueda completa de todas las rutas de resultados.
+
+## 9. Archivo y decisiones
+**Fuentes leídas:** `archive/README.md`, `decisions/README.md`, `decisions/ADR-0003-aislamiento-y-ledger-encadenado-mini-0.2.md`.
+**Función:** archive conserva snapshots y antecedentes retirados; los archivos históricos no son autoridad operativa automática. ADR registra contexto, alternativas/decisión, consecuencias, evidencia y revisión.
+**Caso observado:** ADR-0003 declara aceptación del prototipo Mini 0.2 y clasifica el resultado como prototipado/probado preliminarmente; las pruebas reportadas por la implementadora no equivalen a auditoría independiente. El documento conserva límites de concurrencia, TOCTOU y plataforma.
+
+## 10. Tareas de muestra y esquemas
+**Fuentes leídas:** `tasks/TASK-000.md`, `tasks/TASK-2026-003.md`, `tasks/934f859d-7223-4138-a28f-402affecbe51.md`, `schemas/task.schema.json`, `schemas/handoff.schema.json`, `schemas/research-record.schema.json`.
+**Observación:** tareas concretas distinguen entregado de aceptado, listo de iniciado y dependencias de deliberación; la asignación no implica notificación ni activación. Los schemas describen forma y enums, no garantizan validación runtime.
+**Tensión a verificar:** estados de la plantilla de tarea y del schema difieren. La observación se conserva para comparación con el resto del sistema, sin proponer migración unilateral.
+
+## 11. Gobernanza y seguridad
+**Fuentes leídas:** `docs/governance/README.md`, `docs/governance/CORE-PROTECTION-001.md`, `docs/security/threat-model.md`, `docs/security/git-governance-proposal.md`.
+**Función:** gobernanza delimita la autoridad de gAto sobre SOFTLY.md y separa investigar/documentar de autorizar/modificar. El modelo de amenazas identifica activos, límites de confianza y controles, aclarando que un control escrito no prueba aplicación técnica.
+**Estado de propuesta Git:** congelada, no normativa y no implementada; el documento prohíbe ejecutar cambios sin aprobación.
+
+## 12. Áreas aún sin ficha suficiente
+Quedan pendientes lectura directa de documentos individuales y de mayor extensión, perfiles y definiciones de agentes, moldes completos, cambios e incidentes, reset governance, registros JSONL, respuestas, corpus de investigación y archivo histórico completo. La lectura de índices y muestras no se declara cobertura de cada documento.
