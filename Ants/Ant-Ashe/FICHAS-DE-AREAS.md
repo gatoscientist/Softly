@@ -1,89 +1,117 @@
-# Fichas de áreas — cartografía Softly (corte inicial)
+---
+id: "FICHAS-DE-AREAS-ANT-ASHE"
+type: deliverable
+status: draft
+owner: Ant-Ashe
+task_id: "8cf41047-a837-47c9-8225-c04182e6e8fd"
+snapshot: "315e06712d28e74455e5d366e11086a90866248e"
+updated_at: 2026-12-02
+---
+# Fichas de áreas — cartografía estructural Softly
 
-**Snapshot:** `315e06712d28e74455e5d366e11086a90866248e`  
-**Estado:** fichas parciales basadas exclusivamente en archivos enumerados; áreas no incluidas siguen pendientes.
+**Corte:** árbol recursivo completo del commit `315e06712d28e74455e5d366e11086a90866248e` (261 entradas; 216 archivos; 45 directorios; `truncated=false`).
+**Alcance:** análisis documental estructural. No es auditoría de ejecución, permisos externos, ramas actuales ni aceptación por Dirección.
 
-## 1. Núcleo normativo y continuidad
-**Fuentes leídas:** `SOFTLY.md`, `README.md`, `CHECKPOINT.md`.
-**Función observada:** SOFTLY declara identidad, autoridad, arquitectura y límites; README ofrece navegación; checkpoint concentra estado activo y acciones habilitadas.
-**Relación:** README dirige a norma y continuidad. Norma define la tarea como unidad canónica y a GitHub como memoria documental, no como mecanismo que despierte sesiones.
-**Hallazgo:** en el cuerpo de SOFTLY existe una nota editorial sobre “Estado de puente hacia Softly 2.0” que reconoce que la etiqueta ya no corresponde cuando la versión declara 2.0.0. Registrar como inconsistencia textual localizada; no corregir fuente protegida.
+## 1. Núcleo normativo, orientación y memoria
 
-## 2. Coordinación y contratos
-**Fuentes leídas:** `docs/architecture/task-centric-coordination.md`, `contracts/README.md`, `contracts/tarea.md`, `contracts/entregable.md`, `contracts/checkpoint.md`, `schemas/README.md`, `schemas/task.schema.json`.
-**Función observada:** tareas como unidad coordinadora; plantilla de tarea articula mandato, entradas, aceptación, estado y cierre; entregable conserva resultado/evidencia/limitaciones; checkpoint es síntesis breve; schemas son declarativos.
-**Dependencias:** contrato README indexa cuatro clases; tarea referencia IDs/dependencias; schema define required/status/owner/dimension; coordinación task-centric remite schema y handoff.
-**Tensión documental:** la plantilla `contracts/tarea.md` enumera estados `accepted`, `delivered`, `accepted_by_requester` y `returned`, mientras `schemas/task.schema.json` define otro conjunto más reducido (`proposed/ready/in_progress/blocked/done/cancelled`). Esto es una divergencia entre representación operativa y contrato de datos, a verificar contra otros documentos; no se resuelve aquí.
+**Rutas:** `SOFTLY.md`, `CHECKPOINT.md`, `README.md`, `docs/README.md`.
+**Rol:** el núcleo define identidad, autoridad, límites y arquitectura; README orienta; checkpoint destila certezas y continuidad útil. El archivo conserva historia pero no despierta sesiones.
+**Dependencia:** los documentos subordinados deben interpretarse bajo la norma y su autoridad vigente; checkpoints son memoria operativa compacta, no fuente normativa paralela.
+**Hallazgo:** los documentos de entrada están bien diferenciados conceptualmente, pero varios índices/documentos subordinados arrastran estados obsoletos frente al núcleo/checkpoint de diciembre.
+**Límite:** no se modifica `SOFTLY.md`, especialmente por la protección explícita de `CORE-PROTECTION-001.md`.
 
-## 3. Catálogo, perfiles y moldes de agentes
-**Fuentes leídas:** `agents/README.md`, `agents/profiles/README.md`, `agents/templates/README.md`, `docs/architecture/agent-individual-specialization-model.md`.
-**Función observada:** catalogación documental de agentes diseñados/propuestos; estado de madurez depende de evidencia; separar definición maestra, brief, asignación de proyecto y sesión. Presencia de perfil o plantilla no implica agente desplegado.
-**Relaciones:** catálogo enlaza schemas de taxonomía, moldes, brief y protocolo de consola. El molde Inose conserva genealogía de abstracción posterior a estudiar Inose.
-**Hallazgo de navegación:** `agents/templates/README.md` repite el enlace “Handoff compacto” y presenta dos descripciones del molde canónico; posible duplicación editorial que requiere contrastar con plantilla real.
+## 2. Gobernanza, precedencia y autorización
 
-## 4. Gobernanza y protección del núcleo
-**Fuentes leídas:** `docs/governance/README.md`, `docs/governance/CORE-PROTECTION-001.md`.
-**Función observada:** define fuente de autoridad humana y frontera absoluta sobre cambios en `SOFTLY.md`; agentes pueden investigar y documentar discrepancias fuera del núcleo, no corregirlo por iniciativa propia.
-**Relación:** gobernanza declara la directiva como fundamental y aplicable a instancias, agentes, herramientas y procesos.
-**Implicación para Ashe:** análisis, mapas y fichas se escriben únicamente en su espacio propio; no se modifica ninguna fuente examinada.
+**Rutas:** `docs/governance/*`, `docs/changes/*`, `docs/incidents/*`, `docs/security/*`.
+**Rol:** gobernanza establece autoridad, límites, protección del núcleo, identidad directiva, resets y delegación. Los cambios e incidentes conservan historial de modificación y restauración.
+**Precedencia constatada:** `RESET-CORE-2026-002.md` versión 1.2.0 es la orden vigente en su ámbito; rectifica/sustituye elementos de RESET-001. Sus adendas 12.1/12.2 excluyen Runtime totalmente y cierran administrativamente dependencias que lo requieran. El dictamen de Dirección aclara que cierre administrativo no significa aceptación técnica.
+**Identidades:** tres operativas declaradas (Softly, Katarina, Audeline); Zoe es supervisión temporal y no cuarta identidad. Los catálogos históricos no pueden reactivar identidades.
+**Protección:** solo gAto puede ordenar cambios al núcleo; los hallazgos se documentan fuera de él. Las incidencias de 29-11 y 02-12 describen cambios no autorizados ya restaurados, no instrucciones activas.
+**Brecha:** el glosario y otros índices retienen vocabulario del reset, pero su propio estado histórico/propuesto impide atribuirles autoridad actual.
 
-## 5. Seguridad
-**Fuente leída:** `docs/security/threat-model.md`.
-**Función observada:** identifica activos, límites de confianza, amenazas agénticas y controles base, con énfasis en enforcement fuera del modelo, mínimo privilegio, validación, sandbox, aprobaciones y retest.
-**Relación:** complementa gobernanza: un texto de política no demuestra que el control esté aplicado técnicamente; se requiere evidencia de prueba.
+## 3. Arquitectura y coordinación
 
-## 6. Investigación y método
-**Fuentes leídas:** `docs/research-method.md`, `research/README.md`, `research/coordination/README.md`, `research/notes/README.md`, `research/syntheses/README.md`.
-**Función:** la investigación separa fuentes, notas, síntesis y coordinación. El método exige procedencia, fecha, clase de fuente, limitaciones y calibración de afirmaciones; las síntesis deben incluir evidencia favorable/contraria, incertidumbre e implicaciones.
-**Dependencia:** fichas de fuente → notas/afirmaciones → síntesis; el índice no sustituye los originales. Prompts y decisiones de coordinación se mantienen diferenciados: un prompt no prueba inicio y una decisión de dirección no implica implementación.
+**Rutas:** `docs/architecture/*`, `docs/operating-model.md`, `docs/knowledge-domains.md`, `docs/console-operation-protocol.md`.
+**Rol:** especifican modelo de agente individual, coordinación centrada en tareas, modos de trabajo, conocimiento y protocolo de consola.
+**Núcleo conceptual:** tres planos lógicos (definición, coordinación, ejecución); tarea como unidad canónica; tres dimensiones de coordinación (propia, pares, orquestación) y coordinación sistémica transversal. Los planos no implican servicios ejecutables.
+**Modelo de agente:** definición, brief, asignación y sesión son entidades diferentes. El modelo individual especializado de Inose es una abstracción posterior a su construcción/estudio; no fue el molde que creó Inose.
+**Límites:** propuestas de arquitectura/conocimiento no demuestran implementación. No existe Runtime en la arquitectura normativa ni debe usarse como alternativa.
+**Divergencia:** `operating-model.md` y `operational-modes-and-autocoordination.md` todavía describen el molde universal como canónico y obligatorio, pese a que el checkpoint vigente lo marca obsoleto. `docs/console-operation-protocol.md` aún dice que la incorporación al núcleo está pendiente, aunque `SOFTLY.md` y `CHECKPOINT.md` confirman que está incorporado.
 
-## 7. Observaciones y bitácora
-**Fuentes leídas:** `observations/README.md`, `logs/README.md`.
-**Función:** observación registra conducta y resultado sin atribuir causa; requiere contexto, evidencia y repetibilidad. Logs preserva eventos, decisiones, incidencias, observaciones, hilos, derivados y mantenimiento.
-**Relación:** observación no es incidencia automáticamente; hilo histórico no sustituye checkpoint; JSONL es registro documental, no ledger criptográfico ni sistema de activación. El README de logs distingue resúmenes de transcripciones y prohíbe inventar hechos o declarar persistencia no verificada.
+## 4. Contratos, schemas y modelos de datos
 
-## 8. Evaluación y experimentos
-**Fuentes leídas:** `evaluations/README.md`, `experiments/README.md`.
-**Función:** evaluación contempla completitud, límites, herramientas, robustez, seguridad, recuperación, memoria, coste y calibración; experimentos exigen hipótesis falsable, baseline, configuración, variables, métricas y reproducción.
-**Estado de los índices:** los README informan que datasets, planes, runs, casos, protocolos y resultados no tienen artefactos sustantivos registrados en el snapshot, solo índices de preparación. Es una constatación de esos índices, no búsqueda completa de todas las rutas de resultados.
+**Rutas:** `contracts/*`, `schemas/*`, `decisions/*`, `templates/*`.
+**Rol:** contratos y plantillas describen la forma de paquetes, tareas, entregables y checkpoints; schemas formalizan campos y enumeraciones; propuestas congeladas registran líneas de diseño sin activarlas.
+**Distinción:** schema válido no prueba enforcement semántico ni ejecución. `schemas/operating-mode-state.example.json` es ejemplo declarativo; `schemas/jsonl-event-schema-proposal.md` y `research/identifier-registry-proposal.md` están congelados/no normativos.
+**Brecha de estados:** `contracts/tarea.md` formaliza ciclo de vida documental y aceptación humana; `schemas/task.schema.json` modela estados compactos de coordinación. No es incompatibilidad probada, pero falta una tabla que relacione, por ejemplo, `delivered/accepted_by_requester/returned` con `done` u otros estados.
+**Catálogo:** `schemas/agent-taxonomy-registry.json` conserva taxonomía histórica; `schemas/identity-capability-registry-v2.json` refleja el modelo v2 de tres identidades y capacidades sin herencia automática. Se debe consultar registro y fuente de autoridad, no inferir vigencia por nombre del archivo.
 
-## 9. Archivo y decisiones
-**Fuentes leídas:** `archive/README.md`, `decisions/README.md`, `decisions/ADR-0003-aislamiento-y-ledger-encadenado-mini-0.2.md`.
-**Función:** archive conserva snapshots y antecedentes retirados; los archivos históricos no son autoridad operativa automática. ADR registra contexto, alternativas/decisión, consecuencias, evidencia y revisión.
-**Caso observado:** ADR-0003 declara aceptación del prototipo Mini 0.2 y clasifica el resultado como prototipado/probado preliminarmente; las pruebas reportadas por la implementadora no equivalen a auditoría independiente. El documento conserva límites de concurrencia, TOCTOU y plataforma.
+## 5. Identidades, perfiles y plantillas de agente
 
-## 10. Tareas de muestra y esquemas
-**Fuentes leídas:** `tasks/TASK-000.md`, `tasks/TASK-2026-003.md`, `tasks/934f859d-7223-4138-a28f-402affecbe51.md`, `schemas/task.schema.json`, `schemas/handoff.schema.json`, `schemas/research-record.schema.json`.
-**Observación:** tareas concretas distinguen entregado de aceptado, listo de iniciado y dependencias de deliberación; la asignación no implica notificación ni activación. Los schemas describen forma y enums, no garantizan validación runtime.
-**Tensión a verificar:** estados de la plantilla de tarea y del schema difieren. La observación se conserva para comparación con el resto del sistema, sin proponer migración unilateral.
+**Rutas:** `agents/profiles/*`, `agents/templates/*`, `agents/README.md`.
+**Rol:** índices, perfiles, briefs, moldes y handoffs describen definiciones y artefactos de agentes.
+**Estado actual:** el perfil de Lente de Perspectivas está preservado como historia inactiva desde el retiro del 01-12. Los dominios disciplinares se integran en una sola identidad; no son personajes, agentes ni turnos.
+**Inconsistencias:** `agents/templates/README.md` mantiene duplicidad de referencia al molde. Más grave, presenta como vigente el molde universal mientras el checkpoint actual lo declara obsoleto/fuera de ruta operativa.
+**Precaución:** un perfil o paquete documental no activa una identidad, no concede permiso y no demuestra capacidad. Las plantillas de handoff son auxiliares históricos según la arquitectura 1.1 y no crean por sí mismas recepción o sesión.
 
-## 11. Gobernanza y seguridad
-**Fuentes leídas:** `docs/governance/README.md`, `docs/governance/CORE-PROTECTION-001.md`, `docs/security/threat-model.md`, `docs/security/git-governance-proposal.md`.
-**Función:** gobernanza delimita la autoridad de gAto sobre SOFTLY.md y separa investigar/documentar de autorizar/modificar. El modelo de amenazas identifica activos, límites de confianza y controles, aclarando que un control escrito no prueba aplicación técnica.
-**Estado de propuesta Git:** congelada, no normativa y no implementada; el documento prohíbe ejecutar cambios sin aprobación.
+## 6. Investigación, fuentes y síntesis
 
-## 12. Áreas aún sin ficha suficiente
-Quedan pendientes lectura directa de documentos individuales y de mayor extensión, perfiles y definiciones de agentes, moldes completos, cambios e incidentes, reset governance, registros JSONL, respuestas, corpus de investigación y archivo histórico completo. La lectura de índices y muestras no se declara cobertura de cada documento.
+**Rutas:** `research/*`, `docs/research-method.md`.
+**Rol:** preserva bibliografía, fuentes, notas, deliberaciones de coordinación, revisiones y síntesis de investigaciones anteriores.
+**Naturaleza:** los documentos contienen información mixta: hechos según fuentes, opiniones, inferencias, hipótesis y propuestas. Las síntesis son derivados, no sustituyen fuentes primarias.
+**Hallazgos:** la investigación de integración Cytryna produce requisitos candidatos (permisos efectivos, aislamiento, procedencia, integración de entregables), no especificación aprobada. La propuesta de registro de identificadores está congelada. La investigación de coordinación conserva pregunta sistémica abierta como antecedente de diseño, no decisión de ampliar las tres dimensiones.
+**Límite:** presencia de investigación no implica investigación activa ni tarea en curso. Marco ESS queda archivada según el checkpoint actual y no debe reabrirse por la sola presencia de material en `research/`.
 
-## 13. Definición portable, perfiles y taxonomías
-**Fuentes leídas:** `agents/profiles/audelin.md`, `agents/profiles/camila.md`, `agents/profiles/camila.json`, `agents/templates/agent-generation-mold.md`, `agents/templates/agent-brief.md`, `agents/templates/agent-profile.md`, `docs/architecture/agent-model-v0.1.md`, `docs/architecture/agent-anatomy.md`, `schemas/agent-definition.schema.json`, `schemas/agent-taxonomy.schema.json`, `schemas/agent-taxonomy-registry.json`, `schemas/identity-capability-registry-v2.schema.json`, `schemas/registry-v1-to-v2-migration.md`.
-**Función observada:** el modelo portable separa definición del agente, brief, asignación contextual y sesión; la taxonomía registra dominio, competencias, disponibilidad y evidencia. Los schemas delimitan estructura, pero no conceden permisos ni despliegan agentes.
-**Perfiles:** Audelin figura como propuesto/experimental; Camila como Diseñado, con runtime no desplegado/demostrado. El JSON de Camila declara competencias y memoria documental, y deja paralelo/independencia sin demostrar.
-**Divergencia documental material:** `CHECKPOINT.md` declara obsoleto el molde universal y fuera de ruta operativa; el archivo `agents/templates/agent-generation-mold.md` también se rotula OBSOLETO. Sin embargo, `agents/templates/README.md` aún lo describe como molde canónico vigente y proceso de creación. La evidencia apunta a un índice desactualizado que contradice dos fuentes explícitas; se registra, no se corrige por esta tarea.
-**Taxonomía y migración:** el registro v1 preserva agentes/competencias declaradas; la migración v2 diferencia tres identidades operativas y paquetes históricos/candidatos sin autoridad. El schema v2 codifica esa cardinalidad y roles; esto es formalismo declarativo, no validación ejecutada.
+## 7. Observaciones y evidencia de comportamiento
 
+**Rutas:** `observations/*`.
+**Rol:** registra fenómenos, fricciones e incidentes observados en interacciones, y su plantilla exige distinguir observación de hipótesis.
+**Hallazgo:** algunas observaciones describen capacidad aparente o modificaciones de contexto, pero deben leerse dentro de su contexto de captura; no prueban por sí mismas ejecución persistente, causa interna ni capacidad reproducible.
+**Dependencia:** la observación puede alimentar investigación, pero no sustituye experimento ni decisión.
 
-## 14. Protocolos operativos, cambios e incidencias
-**Fuentes leídas:** `docs/console-operation-protocol.md`, `docs/architecture/operational-modes-and-autocoordination.md`, `docs/changes/2026-11-26-checkpoint-continuity.md`, `docs/changes/2026-11-26-incidencia-criterio-version-runtime.md`, `docs/changes/2026-12-01-retiro-lente-perspectivas.md`, `docs/incidents/INC-2026-11-29-SOFTLY.md`, `docs/incidents/INC-2026-12-02-CORE-PROTECTION.md`, `docs/governance/RESET-CORE-2026-002.md`, `docs/governance/CONSOLIDACION-RAMAS-RESET-CORE-002.md`, `docs/governance/RECTIFICACION-HANDOFF-LIMPIEZA-ESTIGMERGICA-2026-11-16.md`, `docs/universal-capabilities-migration-2026-11-16.md`.
-**Función observada:** protocolos y órdenes detallan alcance, autoridad, salvaguardas y evidencia; registros de cambio/incidencia conservan cronología y limitaciones. RESET-CORE-2026-002 se declara orden vigente que reemplaza disposiciones incompatibles de 001; la matriz de ramas distingue clasificación documental de consolidación física incompleta. Los informes de migración separan integración documental de runtime y agentes externos no migrados.
-**Contradicción de activación de consola:** `SOFTLY.md` incorpora el protocolo como obligatorio antes de operaciones de consola; `CHECKPOINT.md` indica que ya está incorporado; sin embargo, `docs/console-operation-protocol.md` mantiene frontmatter `proposed_pending_core_reference` y el texto dice que la referencia al núcleo está pendiente. `docs/README.md` y `agents/README.md` repiten ese pendiente. Es una divergencia de estado entre norma vigente y metadatos/índices; no se resuelve ni modifica aquí.
-**Contradicción de molde:** además de `agents/templates/README.md`, `docs/architecture/operational-modes-and-autocoordination.md` aún presenta el molde universal como canónico y operativo; el checkpoint raíz y el propio archivo de molde lo marcan obsoleto. Este conflicto afecta a más de un índice/contrato y debe escalarse con referencias exactas.
-**Lectura de incidentes:** los registros de 29-11 y 02-12 explicitan restauraciones verificadas y límites; la incidencia del 02-12 indica que es histórica para consulta, no tarea activa ni carga de arranque. Se respeta esa clasificación y no se abre el hilo externo.
+## 8. Logs, eventos y trazabilidad
 
+**Rutas:** `logs/*`, incluidos JSONL, mantenimiento, reset, derivados e hilos.
+**Rol:** registra eventos estructurados, mantenimientos, incidentes, cierres y memoria histórica.
+**Cobertura:** cuatro archivos JSONL fueron parseados línea a línea (29 registros válidos). Logs de mantenimiento y reset se leyeron directamente; incluyen cortes de 14–16 de noviembre, ramas/PR y situaciones previas a cambios posteriores.
+**Límite temporal:** esos recuentos y estados son evidencia histórica de aquellos cortes, no estado actual de ramas o PR.
+**Hilos:** `logs/README.md` y los documentos de archivo dicen consultar hilos bajo demanda y no cargarlos indiscriminadamente. Se leyeron tres hilos representativos y el hilo de construcción inicial de Audelin; los demás permanecen inventariados como archivo consultable.
 
-## 15. Evaluaciones y experimentos: contraste de índices con árbol real
-**Fuentes leídas:** `evaluations/datasets/README.md`, `evaluations/plans/README.md`, `evaluations/runs/README.md`, `experiments/cases/README.md`, `experiments/protocols/README.md`, `experiments/results/README.md`, además de los README raíz de ambas áreas.
-**Evaluaciones:** los tres subdirectorios contienen solo sus README en el snapshot; sus índices describen su función y coinciden con el estado de preparación.
-**Experimentos:** los README de protocols y results enlazan dos protocolos y dos resultados de Runtime Mini. Sin embargo, esas cuatro rutas no aparecen en el árbol de 315e067 ni se recuperan desde la rama actual de GitHub (404 verificado por ruta). Por tanto, el índice anuncia artefactos que no están presentes: enlaces rotos o referencias a entregables retirados/no publicados. No se afirma que los protocolos/resultados estén disponibles ni se usa su contenido como evidencia.
-**Conclusión:** la afirmación de `experiments/README.md` de que los subdirectorios contienen solo README es compatible con el árbol; las listas internas de protocols/results son las que contradicen esa ausencia. Debe verificarse si corresponde restaurar referencias/archivos o reclasificar los índices, sin hacerlo desde esta tarea.
+## 9. Tareas, respuestas y decisiones
 
+**Rutas:** `tasks/*`, `responses/*`, `decisions/*`.
+**Rol:** tareas expresan mandatos y estado; respuestas registran intercambios; ADR registra decisiones y trade-offs.
+**Hallazgos:** tareas de Runtime/KAT-006 quedan cerradas administrativamente donde dependen de Runtime; esto no equivale a aceptación técnica. El ticket Runtime con status `ready` no prevalece sobre RESET 12.1/12.2. ZOE-SGR-SYNC-ENG-001 consta como devuelta por duplicidad. SOF-AUTH-001 espera información explícita de gAto. La tarea del Lente se completó documentalmente y su aceptación se aclaró posteriormente; no permanece pendiente por el estado textual histórico anterior.
+**Respuestas:** las respuestas son evidencia de comunicación/cierre conversacional, no decisiones normativas sin autoridad explícita.
+
+## 10. Experimentación y evaluación
+
+**Rutas:** `experiments/*`, `evaluations/*`.
+**Rol:** preparación de casos, protocolos, resultados, datasets, planes y runs.
+**Estado:** las subáreas contienen README de preparación, no ejecuciones/datasets sustantivos en el snapshot. Los README de protocols/results enlazan cuatro archivos de Runtime Mini que no existen en el árbol y devuelven 404 al consultar main. Se registran como referencias rotas/ausentes.
+**Límite normativo:** las referencias Runtime son históricas y sus procesos dependientes están cerrados administrativamente; no se recrean como parte de esta cartografía.
+
+## 11. Archivo histórico
+
+**Rutas:** `archive/*`.
+**Rol:** preservar snapshots normativos, checkpoints anteriores, resultados y hilos históricos sin gobernar operación vigente.
+**Hallazgos:** `archive/README.md` identifica los snapshots, y `archive/v1.0-legacy/README.md` declara la superficie inactiva. El checkpoint histórico 1.1 de 24-11 contiene ideas/propuestas que no autorizan implementación actual; el 1.8 completo conserva continuidad anterior al checkpoint 2.0.0 y contiene estados contradictorios que deben resolverse por precedencia del registro vigente, no por lectura aislada.
+**Criterio:** preservación histórica no preserva autoridad.
+
+## 12. Agentes Ant y continuidad de esta tarea
+
+**Rutas:** `Ants/*`.
+**Rol:** carpeta de coordinación de agentes Ant. Briar tiene mandato equivalente para cartografía integral y checkpoint histórico que reportó limitación de tree API en su corte. Ashe obtuvo posteriormente el árbol completo y no hereda esa limitación.
+**Estado:** tarea Ashe permanece activa hasta entregar inventario, mapa, fichas, dependencias y síntesis trazable. Este documento pertenece a la entrega, no a la norma global.
+
+## 13. Estado de navegación
+
+- Árbol: completo y no truncado.
+- Archivos: 216 inventariados; las marcas de lectura individuales constan en `INVENTARIO-ESTRUCTURAL.md`.
+- Cuatro enlaces experimentales ausentes confirmados.
+- Referencias históricas y enlaces externos no se tratan como evidencia consultada automáticamente.
+- Los hilos históricos no leídos individualmente se excluyen de la carga rutinaria por regla expresa del repositorio, no por suposición de contenido.
+
+## 14. Límites de este entregable
+
+No se ejecutaron códigos, workflows, Runtime, scripts ni pruebas funcionales. No se consultaron ramas ni PR de otros repositorios en tiempo real. No se modificaron normas, tareas ni registros fuente. Las conclusiones se limitan al árbol snapshot y la lectura documental descrita.
