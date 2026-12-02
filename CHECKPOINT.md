@@ -32,8 +32,8 @@ updated_at: "2026-12-02T03:00:00-03:00"
 11. Dictamen del gAto: todo ESS debe conocer los principios rectores vigentes y sus rutas fuente verificables. Los principios pueden ser apelados; la apelación significa considerarlos o reconsiderarlos dentro del contexto, no tratarlos como una orden automática ni como autorización. Consultar la fuente y explicitar su pertinencia.
 
 ## Principios rectores ESS — registro y rutas
-- **Principio Rector del gAto:** «Mejor hecho que perfecto». Estado: aprobado y en vigencia desde 2026-12-02. Fuente: [gAto/PRINCIPIO-RECTOR-GATO.md](https://github.com/gatoscientist/gAto/blob/main/PRINCIPIO-RECTOR-GATO.md).
-- **Principio de apertura ontológica de ESS:** aprobado. Fuente: [ESS-Lab/PRINCIPIO-APERTURA-ONTOLOGICA-ESS.md](https://github.com/gatoscientist/ESS-Lab/blob/main/PRINCIPIO-APERTURA-ONTOLOGICA-ESS.md).
+- **Principio Rector del gAto:** «Mejor hecho que perfecto». Estado: aprobado y en vigencia desde 2026-12-02. Fuente: [gAto/PRINCIPIO-RECTOR-GATO.md](https://github.com/gatoscientist/ESS-Atlas/blob/main/PRINCIPIO-RECTOR-GATO.md).
+- **Principio de apertura ontológica de ESS:** aprobado. Fuente: [ESS-Lab/PRINCIPIO-APERTURA-ONTOLOGICA-ESS.md](https://github.com/gatoscientist/ESS-Atlas/blob/main/PRINCIPIO-APERTURA-ONTOLOGICA-ESS.md).
 - Esta lista registra las fuentes rectoras identificadas y se mantiene como ruta de acceso; no inventa formulaciones ni pretende cerrar la ontología de principios.
 - Antes de apelar, interpretar o aplicar un principio, abrir y leer su documento fuente. La memoria o la ruta no sustituyen el texto.
 - Si aparece una apelación a un principio cuya ruta no figura aquí, buscarlo en el README/índice vigente del repositorio correspondiente y verificar el documento aprobado. Si no se puede verificar, declarar la limitación y seguir buscando; nunca fabricar el contenido ni asumir que no existe.
@@ -50,8 +50,14 @@ updated_at: "2026-12-02T03:00:00-03:00"
 - **Revisión del protocolo de consola:** examinar el “stop” frente al principio de apertura ontológica aprobado; el gAto sospecha que puede ser una restricción artificial. Fuente: docs/console-operation-protocol.md.
 - Los experimentos, incluido 314 / Ashe, conservan estado y continuidad en sus checkpoints propios. Consultarlos al retomar; no duplicar aquí su contenido.
 
-## Acción habilitada inmediata
-Retomar las investigaciones activas desde sus checkpoints específicos, continuando el trabajo sin reabrir por defecto la revisión transversal del mecanismo de checkpoints. Responsable: Softly con el gAto.
+## Investigación vigente y continuidad del próximo hilo — CoreRes
+**CoreRes (`ESS-Lab/CoreRes`) es la investigación actual que compete a Softly y al gAto.** El próximo hilo debe entrar directamente en CoreRes, leyendo su [README](https://github.com/gatoscientist/ESS-Lab/blob/main/CoreRes/README.md) y [CHECKPOINT-CORES](https://github.com/gatoscientist/ESS-Lab/blob/main/CoreRes/CHECKPOINT-CORES.md), para deliberar con el Investigador Principal qué pregunta o línea conviene explorar primero.
+
+CoreRes es una etapa nueva de investigación sobre Softly. NSFW permanece como investigación precedente e historia íntegra; no se carga todo su corpus ni se continúa automáticamente desde su checkpoint. Consultar antecedentes de NSFW solo cuando una pregunta de CoreRes los haga pertinentes.
+
+No hay todavía pregunta experimental priorizada ni hallazgo nuevo registrado en CoreRes. El próximo hilo comienza desde esa apertura, no desde la cristalización de Orianna, la migración de Ants ni otros frentes. La migración de hormiguitas desde OLD hacia `Ants` queda postergada.
+
+Responsable: Softly con el gAto, Investigador Principal.
 
 ## Límites y fuentes
 **Límites**
@@ -70,3 +76,35 @@ Retomar las investigaciones activas desde sus checkpoints específicos, continua
 - Retiro del Lente: docs/changes/2026-12-01-retiro-lente-perspectivas.md.
 - Inose y orientación/hallazgos de Papper: ESS-Lab/Papper/L1/Operadora/Inose.md, ESS-Lab/Papper/ORIENTACION-INVESTIGACION.md y ESS-Lab/Papper/HALLAZGOS.md.
 - Lina-M: ESS-Lab/Linastein/Lina-M-ParaelgAto.md.
+
+
+## Continuidad de investigación — Deep Research cruzados (2026-12-02)
+
+El gAto pidió preservar el momento de investigación sin convertirlo en cierre ni corregir retrospectivamente las huellas. Se leyeron dos informes independientes y complementarios:
+
+- **Gemini:** [Anatomía de la continuidad en Orianna: persistencia externa, estigmergia diacrónica y termodinámica de la atención en ejecuciones prolongadas](https://github.com/gatoscientist/ESS-Lab/blob/main/Ants/investigaci_n_profunda_continuidad_y_estigmergia_en_orianna.md). Reconstruye evidencia operativa, separa hechos/reportes/hipótesis y límites, nombra la coordinación mediada por artefactos a través del tiempo, detecta fragilidades reales y propone líneas experimentales. La termodinámica de la atención queda como lente audaz y heurística, no medición física.
+- **Softly:** [Renovación del contexto, continuidad situada y variación estocástica](https://github.com/gatoscientist/ESS-Lab/blob/main/Papper/DEEP-RESEARCH-RENOVACION-CONTEXTO-ESTOCASTICIDAD-2026-12-02.md), commit `ff34e398b595c0faa7765e7fe902ede238bb7108`. Parte de la base externa ya establecida sobre continuidad con estado persistente y toma un recorrido distinto: pregunta si la variación de trayectorias generativas puede convertirse en exploración útil cuando el estado y las huellas sobreviven al reinicio.
+
+El gAto valoró especialmente: la conexión que recibió un nombre porque había fenómenos interesantes sin nomenclatura; la necesidad de descubrir fallos y fragilidades, no diseñar como si el sistema hubiera acertado a la primera; la distinción entre retención histórica y prominencia operativa/TTL; la guía experimental como orientación agradecida, no mandato; y la posibilidad de estudiar la herramienta/metodología Deep Research de Gemini como capacidad de investigación de la que Softly puede aprender. No se ha iniciado todavía una investigación de la herramienta en sí ni se atribuyen capacidades no inspeccionadas.
+
+La continuidad histórica de Softly —trabajar a través de ventanas conversacionales— precede a estos informes desde Softly v1. Se preserva como línea conocida del proyecto, no como descubrimiento nuevo de Gemini. Los informes aportan nomenclatura, reconstrucción, conexiones y nuevas preguntas sobre un fenómeno que el ecosistema ya venía investigando.
+
+Regla de preservación: los informes mantienen su autoría, recorrido y posibles errores. No se editan para armonizarlos. Se compararán como huellas complementarias cuando el gAto lo decida.
+
+
+## Continuidad para el próximo hilo — Ants y mapa de Clío (2026-12-02)
+
+El gAto revisó el mapa visual de Clío y notó la amplitud del recorrido, que se extendía por numerosos temas aunque Clío estuviera trabajando dentro de NSFW. Después reconoció la conexión: NSFW es también investigación sobre IA y sobre el propio sistema de trabajo; Softly forma parte de ese objeto de estudio. La amplitud del mapa no debe clasificarse automáticamente como desviación.
+
+Clío cerró su pasada documental/cartográfica concreta porque había completado el corpus y el mandato disponibles. **Ese cierre no cierra Ants ni la investigación general de las hormiguitas.** Ants permanece abierta y el gAto quiere continuarla en otro hilo. El checkpoint de investigación en ESS-Lab conserva la interpretación, los límites y la próxima continuidad: `ESS-Lab/Ants/CHECKPOINT-INVESTIGACION.md`.
+
+Al retomar, usar ese checkpoint y los Deep Research allí referenciados. No cargar ni reconstruir íntegramente este hilo. Comprender el mapa de Clío en su amplitud, distinguir sus relaciones de posibles líneas separadas y continuar la investigación desde lo que efectivamente está documentado.
+
+
+## Cristalización de Orianna e incidencia de diseño — 2026-12-02
+
+Orianna fue cristalizada en OLD: [registro de cristalización](https://github.com/gatoscientist/OLD/blob/main/Ants/Orianna/CRISTALIZACION-ORIANNA.md). Se preservan su paquete, TASK-001, TASK-002 como baseline parcial valiosa, TASK-003 ready por mandato, entregable, cartografía, registro y checkpoint. No se declara aceptación no registrada ni cobertura semántica completa.
+
+Se registró la incidencia [INC-2026-12-02-ORIANNA-CHECKPOINT-STATE-HISTORY](docs/incidents/INC-2026-12-02-ORIANNA-CHECKPOINT-STATE-HISTORY.md): el checkpoint mezcla historia de ejecución con estado vigente e instrucciones supersedidas sin separar suficientemente su precedencia. Las huellas se conservan. No se atribuye como falta de Orianna, no reabre TASK-003 y no crea deuda activa.
+
+La futura migración de las hormiguitas desde OLD hacia `Ants` queda como trabajo posterior, no ejecutado en esta actualización. Antes de mover, se preparará inventario, destino, preservación de historia y verificación.
