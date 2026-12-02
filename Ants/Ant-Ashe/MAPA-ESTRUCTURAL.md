@@ -59,3 +59,13 @@ Fichas iniciales por unidad: [FICHAS-DE-AREAS.md](FICHAS-DE-AREAS.md). Se regist
 - Lectura de tres tareas concretas muestra heterogeneidad de estados/mandatos y límites: TASK-000 entregada pendiente de aceptación; TASK-2026-003 ready, depende de deliberación del gAto y no autoriza modificar norma; SOF-AUTH-001 espera relato de gAto. El checkpoint EXP-314 distingue documentación, testimonio reportado y reconstrucción pendiente.
 
 Fichas de estas áreas se incorporarán a `FICHAS-DE-AREAS.md` tras contraste de fuentes adicionales.
+
+
+## Productos de esta continuación
+- [Fichas de áreas](FICHAS-DE-AREAS.md), ampliadas con lectura directa de arquitectura, gobernanza, método, investigación y registros.
+- [Relaciones y dependencias](RELACIONES-DEPENDENCIAS.md), mapa parcial de enlaces y contratos.
+- [Síntesis estructural](SINTESIS-ESTRUCTURAL.md), síntesis provisional, expresamente no final.
+- Conteo del árbol corregido: 201 Markdown + 10 JSON + 4 JSONL + 1 `.gitattributes` = 216 archivos; 45 directorios; 261 entradas. La etiqueta anterior «otros: 216» era un error de suma y fue rectificada en el inventario.
+
+## Incidencia de continuidad observada (reporte del gAto)
+El gAto reporta que a las 04:28 se inició la tarea y Ashe entregó un reporte, deteniéndose en vez de continuar el recorrido; el gAto tuvo que emitir una instrucción explícita «Trabaja!!». Registro el comportamiento como **interrupción después de un informe intermedio**, no como cierre ni como bloqueo del mandato. Esta evidencia es reportada por el gAto, no una traza autónoma de sesión. En esta continuación se retomó el análisis y se persistieron relaciones y síntesis parciales. Investigar el mecanismo que convierte una entrega intermedia en punto de detención; no normalizarlo como diseño de checkpoints.
