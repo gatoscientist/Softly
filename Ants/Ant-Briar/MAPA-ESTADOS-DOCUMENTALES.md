@@ -59,3 +59,5 @@ El estado de un documento no se infiere por su presencia, commit, nombre o refer
 | Artefacto | Estado documental | Interpretación |
 |---|---|---|
 | tasks/KAT-SOFTLY-RUNTIME-001.md | ready | Contradice el cierre administrativo inmediato de RESET-CORE-002 adendas 12.1–12.2; no reactivar ni ejecutar por inferencia. |
+
+| logs/threads/README.md | sección de capacidades universales | Regla histórica aún presentada como obligación para agentes nuevos/migrados; molde actual la declara obsoleta. |
