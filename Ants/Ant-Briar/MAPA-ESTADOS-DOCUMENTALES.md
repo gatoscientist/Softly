@@ -11,11 +11,11 @@ El estado de un documento no se infiere por su presencia, commit, nombre o refer
 
 | Artefacto | Estado observado en snapshot | Función / cautela |
 |---|---|---|
-| SOFTLY.md | v2.0.0, active | Norma central. Contiene divergencias internas con checkpoint y decisiones recientes. |
+| SOFTLY.md | v2.0.0, active | Norma central. El análisis identifica rezagos de índices, metadatos y estados locales que no cambian su precedencia. |
 | CHECKPOINT.md | v2.0.0, continuidad activa | Continuidad activa; consolida retiro aceptado del antiguo Lente, molde universal ratificado en producción, UUID implementado, consola incorporada y estados de tareas corregidos. |
 | docs/governance/CORE-PROTECTION-001.md | v1.0.1, vigente/fundamental | Reserva cambios de núcleo exclusivamente a gAto; limita el poder de escritura de Briar. |
 | docs/governance/RESET-CORE-2026-001.md | Orden histórica emitida | Reemplazada operativamente por RESET-CORE-002; preserva procedencia. |
-| docs/governance/RESET-CORE-2026-002.md | v1.2.0 emitida; reset consolidado parcialmente | Orden coordinada con adendas de Runtime; los criterios globales no se deben declarar cumplidos sin evidencia por repositorio. |
+| docs/governance/RESET-CORE-2026-002.md | v1.2.0, orden rectora vigente para el reset; la completitud global del ecosistema requiere evidencia externa por repositorio | Orden coordinada con adendas de Runtime; los criterios globales no se deben declarar cumplidos sin evidencia por repositorio. |
 | docs/console-operation-protocol.md | protocolo incorporado en el núcleo; frontmatter auxiliar conserva pending | `SOFTLY.md` y alineación posterior de gAto | La norma activa es obligatoria; el frontmatter/índice quedó desactualizado. |
 | docs/changes/2026-12-01-retiro-lente-perspectivas.md | retiro implementado y aceptado con observaciones | tarea 934f...; checkpoint 1.8 y alineación de gAto | El antiguo Lente de Softly está retirado; no confundirlo con lentes propios de otras identidades ni con menciones históricas. |
 | Ants/Ant-Briar/TASK.md | ready en el snapshot, mandato actualizado | Ordena recorrido completo, Git Trees API, análisis y entregables; no requiere detenerse por checkpoints. |
@@ -44,7 +44,7 @@ El estado de un documento no se infiere por su presencia, commit, nombre o refer
 - Continuidad: raíz CHECKPOINT.md, checkpoints de agentes/tareas y checkpoints de experimentos; son síntesis y curso de trabajo, no prueba de ejecución.
 - Tareas: tasks/ y Ants/*/TASK.md; los estados deben leerse junto a aceptación, dependencia y evidencia.
 - Investigación: research/, docs/architecture/, docs/changes/; muchas fuentes declaran propuesta, exploratoria o no normativa.
-- Experimentos/evaluación: experiments/ y evaluations/; los índices dicen que algunos subárboles solo tienen README de preparación, sin casos, planes o runs registrados.
+- Experimentos/evaluación: experiments/ y evaluations/; los subdirectorios `experiments/protocols/` y `experiments/results/` contienen solo README; los artefactos de protocolo/resultados Runtime Mini que citan los índices no aparecen en el snapshot. `evaluations/` también se conserva como estructura de preparación.
 - Registros: logs/*.jsonl y Markdown; capturan hechos declarados, pero no son ledger inmutable ni garantizan verificación externa.
 - Archivo: archive/, .old.md, perfil del lens retirado; preservación no implica autoridad.
 - Paquetes/perfiles: agents/; diseñado/propuesto no equivale a desplegado ni a runtime activo.
@@ -52,16 +52,8 @@ El estado de un documento no se infiere por su presencia, commit, nombre o refer
 
 ## Mapa de cobertura
 
-- Árbol: 261 entradas verificadas, completo (truncated=false).
-- Blobs: 216; 201 Markdown; 14 JSON/JSONL; 1 .gitattributes.
+- Árbol: 261 entradas verificadas, completo (`truncated=false`).
+- Blobs: 216; 201 Markdown; 10 JSON; 4 JSONL; 1 `.gitattributes`.
 - Lectura de contenido: 216/216 blobs leídos directamente desde el snapshot fijado: 201 Markdown, 10 JSON, 4 JSONL y `.gitattributes`.
 - Las 45 marcas `M` restantes corresponden a entradas `tree` (directorios) y no a archivos. La cobertura de contenido queda completa a nivel de blob; esto no certifica validación técnica, experimentos reproducibles, ejecución runtime ni aceptación de gAto.
 
-
-## Estado adicional de tarea
-
-| Artefacto | Estado documental | Interpretación |
-|---|---|---|
-| tasks/KAT-SOFTLY-RUNTIME-001.md | ready | Su estado local `ready` está superado por el cierre administrativo de RESET-CORE-002 adendas 12.1–12.2; no reactivar ni ejecutar por el estado local. |
-
-| logs/threads/README.md | sección de capacidades universales | Conserva texto universal heredado de cierre/incidencia; interpretarlo según la versión y el alcance del modelo, no como un principio transversal aplicable automáticamente. |
