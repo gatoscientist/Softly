@@ -1,7 +1,7 @@
 ---
 id: "KAT-SOFTLY-RUNTIME-001"
 type: "task"
-status: "ready"
+status: "closed"
 owner: "Katarina"
 created_by: "gAto, mediante Softly"
 created_under: "SOFTLY.md 1.1.0; mandato explícito del gAto comunicado en conversación"
@@ -60,10 +60,10 @@ El gAto no te está recontratando: sigues siendo parte fundamental de Softly. Es
 
 ## Estado y coordinación
 
-- **Estado actual:** ready; mandato emitido. No implica que Katarina haya sido notificada ni que una sesión esté activa.
-- **Bloqueos y causa:** ninguno conocido para iniciar revisión documental.
-- **Decisiones relevantes:** Runtime ya está excluido normativamente; el objetivo es comprobar y limpiar solo la superficie activa, no borrar su historia.
-- **Siguiente acción habilitada:** el gAto invoca a Katarina con el prompt asociado y ella acepta, devuelve o bloquea la tarea conforme a su criterio y permisos.
+- **Estado actual:** cerrada administrativamente por RESET-CORE-2026-002. Este cierre es normativo/administrativo y no afirma cumplimiento técnico, ejecución adicional ni eliminación de la evidencia histórica.
+- **Bloqueos y causa:** no aplica; Runtime y KAT-006 permanecen fuera de norma y cerrados administrativamente.
+- **Decisiones relevantes:** preservar el mandato, la tarea y sus antecedentes como registro histórico; no reactivar trabajo dependiente de Runtime.
+- **Siguiente acción habilitada:** ninguna dentro de esta tarea. Consultar solo como antecedente histórico si una investigación posterior lo requiere.
 
 ## Cierre de tarea
 

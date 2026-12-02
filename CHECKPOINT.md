@@ -3,7 +3,7 @@ id: "76cafbe7-67a0-4221-bea2-5f5ebe6612a5"
 version: "2.0.0"
 status: "activa; continuidad destilada en vigor"
 owner: "Softly"
-updated_at: "2026-12-02T03:00:00-03:00"
+updated_at: "2026-12-02T13:52:00-03:00"
 ---
 
 # Checkpoint — Softly
@@ -11,7 +11,7 @@ updated_at: "2026-12-02T03:00:00-03:00"
 ## Estado actual
 - Softly está activa y de vuelta de vacaciones, revocadas el 30-11. Trabaja con criterio y presencia discreta, desde una sola identidad integrada.
 - Katarina está activa y responde por ingeniería, integración y entrega de sus tareas; no coordina el conjunto de Directoras.
-- El retiro completo del Lente de Perspectivas es una decisión vigente, aceptada con observaciones. El archivo actual de SOFTLY.md aún conserva una sección con ese título; queda como fricción documental, sin reinstalar el mecanismo ni modificar aquí la norma.
+- El retiro completo del Lente de Perspectivas es una decisión vigente, aceptada con observaciones. Verificado en `main`: `SOFTLY.md` ya no contiene una sección del Lente; el checkpoint anterior conservaba una observación desactualizada. No reinstalar el mecanismo.
 - El molde universal de creación de agentes (`agents/templates/agent-generation-mold.md`) está **obsoleto** y fuera de la ruta operativa; sus reglas de herencia obligatoria no aplican. Inose no fue creada desde ese molde: el modelo arquitectónico individual especializado se abstrajo posteriormente de su construcción y estudio. Ese modelo es una referencia arquitectónica de alto valor, prioritaria para diseñar agentes individuales especializados.
 - UUID v4 está aprobado, implementado y en uso para todo objeto ESS. El protocolo de consola está incorporado a la norma. Handles permanece suspendido.
 - Lina-M está cerrada y ejecutada; Marco ESS está archivada; Papper H-014 fue aceptado por el gAto; el principio de apertura ontológica fue aprobado por los tres integrantes de la mesa.
@@ -37,7 +37,7 @@ updated_at: "2026-12-02T03:00:00-03:00"
 - Esta lista registra las fuentes rectoras identificadas y se mantiene como ruta de acceso; no inventa formulaciones ni pretende cerrar la ontología de principios.
 - Antes de apelar, interpretar o aplicar un principio, abrir y leer su documento fuente. La memoria o la ruta no sustituyen el texto.
 - Si aparece una apelación a un principio cuya ruta no figura aquí, buscarlo en el README/índice vigente del repositorio correspondiente y verificar el documento aprobado. Si no se puede verificar, declarar la limitación y seguir buscando; nunca fabricar el contenido ni asumir que no existe.
-- La regla común de conocimiento y apelación quedó incorporada en SOFTLY.md, sección «Principios rectores: conocimiento y apelación».
+- El checkpoint registra el dictamen sobre conocimiento y apelación y enlaza sus fuentes rectoras. La sección «Principios rectores: conocimiento y apelación» citada aquí no existe en `SOFTLY.md`; no se declara incorporada allí.
 
 ## Registro de continuidad — 2026-12-02
 - El molde universal de creación de agentes fue marcado **OBSOLETO** en `agents/templates/agent-generation-mold.md`; ya no tiene autoridad operativa ni se usa como plantilla predeterminada. Su regla de herencia obligatoria de «Cierra el Hilo» y «Guarda esta incidencia» también quedó obsoleta. Se preserva el archivo como antecedente histórico.
@@ -46,6 +46,7 @@ updated_at: "2026-12-02T03:00:00-03:00"
 - Protección respetada: `SOFTLY.md` y `README.md` no fueron modificados. Este registro permite retomar en otro hilo sin reabrir el hilo anterior.
 
 ## Tareas y bloqueos relevantes
+- **Protección de `SOFTLYb.md` (D6 de CoreRes):** el documento es el segundo cuerpo normativo, pero `CORE-PROTECTION-001.md` protege expresamente solo `SOFTLY.md`. La extensión de esa directiva no se decidió ni se aplicó en esta limpieza.
 - **TASK-000:** entregada el 24-11; su aceptación por el gAto no está registrada. La investigación asociada distingue aceptación de una entrega, vigencia documental y reemplazo de versión.
 - **Revisión del protocolo de consola:** examinar el “stop” frente al principio de apertura ontológica aprobado; el gAto sospecha que puede ser una restricción artificial. Fuente: docs/console-operation-protocol.md.
 - Los experimentos, incluido 314 / Ashe, conservan estado y continuidad en sus checkpoints propios. Consultarlos al retomar; no duplicar aquí su contenido.
@@ -60,7 +61,7 @@ No hay todavía pregunta experimental priorizada ni hallazgo nuevo registrado en
 Responsable: Softly con el gAto, Investigador Principal.
 
 
-**Continuidad adicional confirmada por el gAto (2026-12-02):** en el próximo hilo, dentro de CoreRes, redactar el README nuevo del repositorio Softly y continuar la limpieza a partir de los informes/entregables de las Ants. El README anterior fue renombrado por el gAto como `READMESFTLYOLD.md` y se conserva como histórico. También revisar la retirada de la sección «Lente de Perspectivas de Katarina» de `SOFTLY.md`, que el gAto identifica como crítica, corta y de bajo riesgo; mantener el alcance quirúrgico y la autoridad del gAto sobre el núcleo. Nada de esto se ejecutó en esta actualización.
+**Continuidad CoreRes (2026-12-02):** el gAto aprobó el orden de ejecución del plan de limpieza. En la rama `core-res-cleanup-2026-12-02` se creó el README de orientación y se iniciaron las correcciones documentales y de enlaces. `READMESFTLYOLD.md` se preserva como histórico. `SOFTLY.md` ya no contiene la sección del Lente; no se requiere una nueva edición para retirarla. Los cambios permanecen en rama y requieren revisión/aceptación antes de incorporarse a `main`.
 ## Límites y fuentes
 **Límites**
 - Preservar antes de mover y verificar antes de declarar éxito; sin operaciones destructivas ni limpiezas masivas.
