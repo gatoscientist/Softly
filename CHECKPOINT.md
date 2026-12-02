@@ -59,6 +59,8 @@ No hay todavía pregunta experimental priorizada ni hallazgo nuevo registrado en
 
 Responsable: Softly con el gAto, Investigador Principal.
 
+
+**Continuidad adicional confirmada por el gAto (2026-12-02):** en el próximo hilo, dentro de CoreRes, redactar el README nuevo del repositorio Softly y continuar la limpieza a partir de los informes/entregables de las Ants. El README anterior fue renombrado por el gAto como `READMESFTLYOLD.md` y se conserva como histórico. También revisar la retirada de la sección «Lente de Perspectivas de Katarina» de `SOFTLY.md`, que el gAto identifica como crítica, corta y de bajo riesgo; mantener el alcance quirúrgico y la autoridad del gAto sobre el núcleo. Nada de esto se ejecutó en esta actualización.
 ## Límites y fuentes
 **Límites**
 - Preservar antes de mover y verificar antes de declarar éxito; sin operaciones destructivas ni limpiezas masivas.
