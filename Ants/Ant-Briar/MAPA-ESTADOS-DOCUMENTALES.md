@@ -25,21 +25,18 @@ El estado de un documento no se infiere por su presencia, commit, nombre o refer
 
 | Artefacto | Estado documental | Interpretación |
 |---|---|---|
-| tasks/TASK-000.md | delivered; aceptación de gAto pendiente | Entrega no equivale a aceptación. |
-| tasks/TASK-2026-003.md | ready | Deliberación de Handles, dependencias ESS-Lab; no iniciada por el estado alone. |
-| tasks/934f859d-7223-4138-a28f-402affecbe51.md | delivered | Retiro del antiguo Lente implementado y aceptación confirmada posteriormente por gAto; el estado `delivered` conserva el estado de la tarea, no la aceptación final. |
-| decisions/ADR-0003... | accepted, histórico de Mini 0.2 | Su estado local requiere nota de supersesión/retiro conforme reset 002; no activar Runtime. |
-| research/coordination/2026-11-16-decision... | dirección adoptada para investigación/diseño | No autoriza piloto, migración ni implementación. |
-| schemas/jsonl-event-schema-proposal.md | congelada, no normativa | No se presume validador ni enforcement. |
-| schemas/identity-capability-registry-v2.json | referencia de trabajo no canónica; PR #8 NO-GO según índice | No reemplaza registry oficial por inferencia. |
-| schemas/agent-taxonomy-registry.json | registry 1.1.0 | Entrada histórica/legacy; estados active-standby no implican sesión y no reflejan el reset final. |
-
-| `tasks/KAT-SOFTLY-RUNTIME-001.md` | `ready` heredado | RESET-CORE-002, adendas 12.1–12.2, cierra administrativamente la vía Runtime; no ejecutar por el status local. |
-| `tasks/TASK-LAB-2026-001.md` | `in_progress` | Continuidad heredada; el checkpoint 1.8 dice que el laboratorio no se presume operativo por su diseño. |
-| `tasks/TASK-2026-003.md` | `ready` | Deliberación Handles que depende del gAto/Katarina; el estado no prueba notificación ni inicio. |
-| `tasks/ZOE-SGR-SYNC-ENG-001.md` | `returned` | Propuesta duplicada; la ruta efectiva es ZOE-SIGRID-SYNC-001 en otro repo. |
-| `tasks/LINA-SOFTLY-001.md` | `proposed` | Invitación de Lina, no asignación técnica. |
-| `tasks/SOF-AUTH-001.md` | `ready` | Depende de relato del gAto; no prueba que exista o se haya entregado una respuesta. |
+| `tasks/TASK-000.md` | delivered | Entrega registrada; aceptación del gAto se conserva como instancia separada. |
+| `tasks/TASK-2026-003.md` | ready | Deliberación Handles; no prueba notificación ni inicio. |
+| `tasks/934f859d-7223-4138-a28f-402affecbe51.md` | delivered | Retiro del antiguo Lente implementado y aceptado posteriormente con observaciones. |
+| `tasks/KAT-SOFTLY-RUNTIME-001.md` | ready (local, superado) | RESET-CORE-002 adendas 12.1–12.2 cierra administrativamente la vía Runtime; no ejecutar por el estado local. |
+| `tasks/TASK-LAB-2026-001.md` | in_progress | El checkpoint 1.8 indica que el laboratorio no debe presumirse operativo por su diseño. |
+| `tasks/ZOE-SGR-SYNC-ENG-001.md` | returned | Propuesta devuelta por duplicidad; remite a la tarea efectiva en Sigrid. |
+| `tasks/LINA-SOFTLY-001.md` | proposed | Invitación de conversación, no asignación técnica. |
+| `tasks/SOF-AUTH-001.md` | ready | Depende de un relato del gAto; el estado no acredita entrega ni aceptación. |
+| `decisions/ADR-0003...` | accepted (histórico) | Resultado reportado de Runtime Mini; no prevalece sobre su retiro administrativo posterior. |
+| `research/coordination/2026-11-16-decision...` | dirección adoptada para investigación/diseño | No autoriza piloto, migración ni implementación. |
+| `schemas/identity-capability-registry-v2.json` | no canónico / NO-GO según índice | No reemplaza al registry oficial por inferencia. |
+| `schemas/agent-taxonomy-registry.json` | registry 1.1.0 | Conserva declaraciones `active-standby`; no implica sesiones activas ni representa el reset final. |
 
 ## Clases y categorías del árbol
 
