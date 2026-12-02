@@ -79,3 +79,6 @@ El gAto reporta que a las 04:28 se inició la tarea y Ashe entregó un reporte, 
 
 ## Evidencia de registros no Markdown
 Los cuatro JSONL del snapshot se parsearon: 29 registros en total, todos JSON válidos. Activity tiene 22 eventos (2026-11-13 a 2026-11-17); decisions 3 (13–14 nov); incidents 3 (16 nov); observations 1 (16 nov). Los campos y tipos se analizaron sin copiar el contenido completo. La cronología confirma que estos archivos son registros históricos del corte, no una telemetría activa del día 2-12.
+
+## Enlaces de experimentos: índice vs árbol
+En el snapshot fijado, `experiments/protocols/` y `experiments/results/` contienen solo README, pero esos README enlazan cuatro documentos protocol/result que no están en el árbol. Se verificó 404 por cada ruta tanto en el ref fijado como en main. El README de experiments indica ausencia de artefactos; los índices de subcarpeta conservan listas históricas o referencias rotas. Esta discrepancia se registra en fichas y relaciones; no se reparan fuentes.
