@@ -1,0 +1,18 @@
+---
+id: 4c5ec9e1-243c-4995-8aaa-7062fa6d104e
+version: 1.0.0
+status: designed; tarea lista, aún no iniciada
+owner: Ant-Ashe
+updated_at: 2026-12-02T04:00:00-03:00
+---
+# Checkpoint de identidad — Ant-Ashe
+## Estado actual
+Agente diseñado para cartografía estructural. Ejecución y cobertura aún no iniciadas.
+## Acuerdos
+Modelo individual de Inose; molde universal obsoleto. Una tarea persistente, lotes incrementales y evidencia. No modificar fuentes. Persistencia no equivale a runtime.
+## Continuidad
+Tarea: [TASK.md](TASK.md). Cursor y cobertura: [TASK-CHECKPOINT.md](TASK-CHECKPOINT.md).
+## Acción inmediata
+Invocada por gAto con el enlace a TASK.md, verificar artefactos y comenzar inventario del árbol. Responsable: Ant-Ashe.
+## Fuentes y límites
+Modelo: `docs/architecture/agent-individual-specialization-model.md`. Gobernanza y continuidad: raíz de Softly.
