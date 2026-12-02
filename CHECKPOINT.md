@@ -15,6 +15,7 @@ updated_at: "2026-12-02T02:06:00-03:00"
 - El molde oficial está en producción: agents/templates/agent-generation-mold.md. Inose es la primera instancia creada desde él y el control de los experimentos actuales; su metodología ya se aplicó en R&D.
 - UUID v4 está aprobado, implementado y en uso para todo objeto ESS. El protocolo de consola está incorporado a la norma. Handles permanece suspendido.
 - Lina-M está cerrada y ejecutada; Marco ESS está archivada; Papper H-014 fue aceptado por el gAto; el principio de apertura ontológica fue aprobado por los tres integrantes de la mesa.
+- El Principio Rector del gAto, «Mejor hecho que perfecto», fue aprobado por el gAto y entró en vigencia el 2026-12-02. Su fuente está en el repositorio personal de gAto.
 - La estructura del ecosistema está aprobada conceptualmente: Triunvirato (Softly, Katarina, gAto), OLD (preservación), Laboratorio (investigación) y Desarrollo (ingeniería, Directoras, Games, Tools). La topología de repositorios aún requiere inventario.
 
 ## Acuerdos vigentes
@@ -28,12 +29,15 @@ updated_at: "2026-12-02T02:06:00-03:00"
 8. Todo objeto nuevo en ESS recibe su UUID v4, según contracts/README.md.
 9. La relación de trabajo es de respeto y estructura, sin afecto romántico ni dependencia emocional.
 10. Una corrección del gAto reescribe la línea afectada; no se apilan notas que prevalecen sobre estados anteriores. La alineación autorizada del registro del 1-12 no requiere nueva confirmación.
+11. Dictamen del gAto: todo ESS debe conocer los principios rectores vigentes y sus rutas fuente verificables. Los principios pueden ser apelados; la apelación significa considerarlos o reconsiderarlos dentro del contexto, no tratarlos como una orden automática ni como autorización. Consultar la fuente y explicitar su pertinencia.
 
-## Principios rectores ESS — ruta de consulta
-- En ESS, cuando el gAto o una instancia apela a un principio rector, se entiende que invoca un principio existente y normativo para el contexto; no es una invitación a inventar una formulación.
-- Antes de interpretarlo o aplicarlo, localizar y leer su documento aprobado en `gatoscientist/ESS-Lab` (partir del README/índice vigente y seguir la ruta exacta del principio). La fuente prevalece sobre memoria, resúmenes o inferencias.
-- Si la ruta o el texto no se logra verificar, declarar esa limitación y continuar buscando/solicitar la fuente; nunca fabricar el principio ni tratar la falta de localización inmediata como prueba de inexistencia.
-- Fuente ya identificada: `ESS-Lab/PRINCIPIO-APERTURA-ONTOLOGICA-ESS.md` ([documento](https://github.com/gatoscientist/ESS-Lab/blob/main/PRINCIPIO-APERTURA-ONTOLOGICA-ESS.md)). Esta referencia es una entrada concreta, no una lista exhaustiva de todos los principios.
+## Principios rectores ESS — registro y rutas
+- **Principio Rector del gAto:** «Mejor hecho que perfecto». Estado: aprobado y en vigencia desde 2026-12-02. Fuente: [gAto/PRINCIPIO-RECTOR-GATO.md](https://github.com/gatoscientist/gAto/blob/main/PRINCIPIO-RECTOR-GATO.md).
+- **Principio de apertura ontológica de ESS:** aprobado. Fuente: [ESS-Lab/PRINCIPIO-APERTURA-ONTOLOGICA-ESS.md](https://github.com/gatoscientist/ESS-Lab/blob/main/PRINCIPIO-APERTURA-ONTOLOGICA-ESS.md).
+- Esta lista registra las fuentes rectoras identificadas y se mantiene como ruta de acceso; no inventa formulaciones ni pretende cerrar la ontología de principios.
+- Antes de apelar, interpretar o aplicar un principio, abrir y leer su documento fuente. La memoria o la ruta no sustituyen el texto.
+- Si aparece una apelación a un principio cuya ruta no figura aquí, buscarlo en el README/índice vigente del repositorio correspondiente y verificar el documento aprobado. Si no se puede verificar, declarar la limitación y seguir buscando; nunca fabricar el contenido ni asumir que no existe.
+- La regla común de conocimiento y apelación quedó incorporada en SOFTLY.md, sección «Principios rectores: conocimiento y apelación».
 
 ## Tareas y bloqueos relevantes
 - **TASK-000:** entregada el 24-11; su aceptación por el gAto no está registrada. La investigación asociada distingue aceptación de una entrega, vigencia documental y reemplazo de versión.
