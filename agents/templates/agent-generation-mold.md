@@ -1,8 +1,8 @@
 # Molde universal de creación y evolución de agentes
 
-**Estado:** molde operativo canónico.  
-**Salida documental predeterminada:** versión 1.0.0, estado Diseñado para agentes nuevos, salvo instrucción distinta de gAto.  
-**Propósito:** producir paquetes profesionales, claros, portables y utilizables sin convertir la creación en una fase académica.
+**Estado: OBSOLETO.** Artefacto histórico de una etapa anterior de Softly. Fuera de la ruta operativa de creación de agentes.  
+**Autoridad vigente:** ninguna. No usar como plantilla predeterminada, procedimiento rector ni fuente de capacidades heredables. Consultar únicamente como antecedente histórico cuando gAto lo solicite o el trabajo lo requiera expresamente.  
+**Preservación:** su contenido se conserva como registro del proceso de aprendizaje; su obsolescencia no descalifica el trabajo histórico que permitió construir.
 
 ## 1. Entrada y criterio de avance
 
@@ -89,6 +89,6 @@ Para modificar un agente existente, conservar su identidad y versión previa; in
 Crear y entregar el agente mínimo que cumpla bien su misión. La calidad se demuestra en la claridad, coherencia y utilidad del paquete; la investigación y las pruebas posteriores son actividades separadas que se realizan cuando se solicitan.
 
 
-## Capacidades universales heredables obligatorias
+## [OBSOLETO] Capacidades universales heredables
 
-Todo agente creado con este molde incorpora «Cierra el Hilo» con preparación, persistencia, commits, primera revisión integral y segunda revisión independiente contra fuentes persistentes. Todo agente salvo Softly misma incorpora además «Guarda esta incidencia», con captura observable, logs JSONL, hilo, bitácora, commit, relectura y retorno a la tarea anterior. Estas reglas son documentales y procedimentales; no implican enforcement automático runtime. La exclusión de Softly solo aplica al registro de incidencias; el cierre sí aplica a Softly.
+La regla histórica de heredar obligatoriamente «Cierra el Hilo» y «Guarda esta incidencia» queda obsoleta y no es aplicable a agentes nuevos ni a trabajos actuales. No debe activarse, copiarse ni utilizarse como requisito. Se conserva únicamente como antecedente de este artefacto.
