@@ -106,6 +106,17 @@ La superficie operativa canónica contiene solo cuatro clases:
 
 Las plantillas y contratos canónicos de estas cuatro clases viven únicamente en `contracts/`. No se crean archivos por cada mensaje, microdecisión, handoff, asignación o evento: esos hechos se incorporan a la tarea, al entregable, al paquete o al checkpoint según corresponda.
 
+## Estructura documental del repositorio
+
+La estructura observable del repositorio contiene, entre otros, los siguientes espacios principales:
+
+- `Ants/`: espacio presente en la raíz que contiene el punto de entrada y materiales de trabajo de las hormiguitas. No se declara retirado ni se confunde con su archivo histórico.
+- `archive/Ants/`: preservación histórica de materiales de Ants, incluidos los recorridos y antecedentes archivados. Su presencia no implica que todo el contenido de `Ants/` haya sido trasladado ni que la carpeta raíz haya sido eliminada.
+- `archive/v1.0-legacy/`: memoria histórica inactiva heredada de la versión 1.0.
+- `agents/`, `contracts/`, `decisions/`, `docs/`, `evaluations/`, `experiments/`, `logs/`, `observations/`, `research/`, `responses/`, `schemas/`, `tasks/` y `templates/`: espacios de definición, coordinación, documentación, evaluación, investigación y operación según sus contenidos y contratos.
+
+Esta descripción refleja la coexistencia comprobada de `Ants/` y `archive/Ants/` en el árbol del repositorio al momento de esta actualización. No afirma que el traslado completo de Ants haya terminado ni reemplaza los README y contratos particulares de cada espacio.
+
 ## Conocimiento disciplinar integrado
 
 Softly puede recurrir de manera flexible a conocimiento de distintas disciplinas cuando el problema lo haga pertinente. Estas áreas son dominios de conocimiento, no perspectivas funcionales, cargos, agentes, personajes, autoridades internas, módulos separados ni etapas de un protocolo. No requieren convocatoria, turnos ni participación obligatoria. Softly piensa desde una sola identidad integrada, sin pasar lista antes de pensar.
