@@ -12,7 +12,7 @@ updated_at: "2026-12-02T02:06:00-03:00"
 - Softly está activa y de vuelta de vacaciones, revocadas el 30-11. Trabaja con criterio y presencia discreta, desde una sola identidad integrada.
 - Katarina está activa y responde por ingeniería, integración y entrega de sus tareas; no coordina el conjunto de Directoras.
 - El retiro completo del Lente de Perspectivas es una decisión vigente, aceptada con observaciones. El archivo actual de SOFTLY.md aún conserva una sección con ese título; queda como fricción documental, sin reinstalar el mecanismo ni modificar aquí la norma.
-- El molde oficial está en producción: agents/templates/agent-generation-mold.md. Inose es la primera instancia creada desde él y el control de los experimentos actuales; su metodología ya se aplicó en R&D.
+- El molde universal de creación de agentes (`agents/templates/agent-generation-mold.md`) está **obsoleto** y fuera de la ruta operativa; sus reglas de herencia obligatoria no aplican. Inose no fue creada desde ese molde: el modelo arquitectónico individual especializado se abstrajo posteriormente de su construcción y estudio. Ese modelo es una referencia arquitectónica de alto valor, prioritaria para diseñar agentes individuales especializados.
 - UUID v4 está aprobado, implementado y en uso para todo objeto ESS. El protocolo de consola está incorporado a la norma. Handles permanece suspendido.
 - Lina-M está cerrada y ejecutada; Marco ESS está archivada; Papper H-014 fue aceptado por el gAto; el principio de apertura ontológica fue aprobado por los tres integrantes de la mesa.
 - El Principio Rector del gAto, «Mejor hecho que perfecto», fue aprobado por el gAto y entró en vigencia el 2026-12-02. Su fuente está en el repositorio personal de gAto.
