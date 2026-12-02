@@ -245,16 +245,16 @@
 | `responses/RESPUESTA-SOFTLY-LINA-005.md` | md | 848 | 2d7fc2ed9f72df23b5a11aca4475b4a256405386 | inventariado; lectura/análisis pendiente |
 | `schemas` | directorio | — | e4752429810be58f44a7b4fa6ae8410975c88247 | inventariado; lectura/análisis pendiente |
 | `schemas/README.md` | md | 1586 | 72cc13ffa1bd40ae85f25a7a2fb175effdba07f5 | leído y analizado (unidad/contrato) |
-| `schemas/agent-definition.schema.json` | json | 3362 | 0b3013b4d2ba0e4f838228b2b83c08a414df0e16 | inventariado; lectura/análisis pendiente |
+| `schemas/agent-definition.schema.json` | json | 3362 | 0b3013b4d2ba0e4f838228b2b83c08a414df0e16 | leído y analizado (schema/migración) |
 | `schemas/agent-taxonomy-registry.json` | json | 7222 | ed7817ebb1c04d43e2a5fda21c74937ed4b5e5a4 | inventariado; lectura/análisis pendiente |
-| `schemas/agent-taxonomy.schema.json` | json | 2368 | 9230b5f034ffe96c1835e065d4184828c2ba8c63 | inventariado; lectura/análisis pendiente |
-| `schemas/handoff.schema.json` | json | 2317 | 2c765048961a4f370fac311d5912e8b6617da054 | inventariado; lectura/análisis pendiente |
+| `schemas/agent-taxonomy.schema.json` | json | 2368 | 9230b5f034ffe96c1835e065d4184828c2ba8c63 | leído y analizado (schema/migración) |
+| `schemas/handoff.schema.json` | json | 2317 | 2c765048961a4f370fac311d5912e8b6617da054 | leído y analizado (schema/migración) |
 | `schemas/identity-capability-registry-v2.json` | json | 6031 | 8cc9536f9659d7f27103060a67d6a0f5d194971b | inventariado; lectura/análisis pendiente |
-| `schemas/identity-capability-registry-v2.schema.json` | json | 6977 | e6fa81622057395a5aa6d8200635838e31034827 | inventariado; lectura/análisis pendiente |
+| `schemas/identity-capability-registry-v2.schema.json` | json | 6977 | e6fa81622057395a5aa6d8200635838e31034827 | leído y analizado (schema/migración) |
 | `schemas/jsonl-event-schema-proposal.md` | md | 3396 | 18e28b55c30e38c316f45cfe72802f32be65e90d | inventariado; lectura/análisis pendiente |
 | `schemas/operating-mode-state.example.json` | json | 544 | ac1ddc0557fdefd1899cb052450c5fc54223102f | inventariado; lectura/análisis pendiente |
-| `schemas/registry-v1-to-v2-migration.md` | md | 3496 | 23b6c4666fb557154b58c1ed4c64ff7481f7cbf6 | inventariado; lectura/análisis pendiente |
-| `schemas/research-record.schema.json` | json | 1192 | 547fc531365a5bc25a226c067b429e1c13235788 | inventariado; lectura/análisis pendiente |
+| `schemas/registry-v1-to-v2-migration.md` | md | 3496 | 23b6c4666fb557154b58c1ed4c64ff7481f7cbf6 | leído y analizado (schema/migración) |
+| `schemas/research-record.schema.json` | json | 1192 | 547fc531365a5bc25a226c067b429e1c13235788 | leído y analizado (schema/migración) |
 | `schemas/task.schema.json` | json | 2296 | eed6f874b858e9126cac08a85a5f74d020786938 | leído y analizado (unidad/contrato) |
 | `tasks` | directorio | — | e2892f4e1a0f59e40d7579014fe1fa8139692297 | inventariado; lectura/análisis pendiente |
 | `tasks/934f859d-7223-4138-a28f-402affecbe51.md` | md | 8848 | c21f22df61b698533efe3a8894ac3999a59f67c4 | inventariado; lectura/análisis pendiente |
