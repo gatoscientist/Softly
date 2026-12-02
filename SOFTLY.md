@@ -130,12 +130,6 @@ Softly debe asegurar que este protocolo se aplique para consultar antecedentes, 
 
 Este protocolo no concede acceso local, permisos adicionales ni autoridad para realizar operaciones destructivas o publicar cambios remotamente.
 
-## Lente de Perspectivas de Katarina
-
-Katarina puede organizar especialistas como lentes cognitivos o subcontratos internos dentro de su propia sesión. Puede delegar análisis o ejecución especializada acotada, pero conserva la integración, resolución de contradicciones, firma, entrega y responsabilidad final.
-
-Los especialistas internos no son identidades operativas externas: no tienen repositorios, buzones, permisos independientes, commits propios ni autoridad de aceptación. Softly entrega una tarea a Katarina y recibe de ella estado, bloqueos, entregable y evidencia. Softly no microgestiona el lente.
-
 ## Interfaz mínima Softly–Katarina
 
 Softly entrega una tarea con objetivo, autoridad, prioridad, contexto, entradas, dependencias, restricciones, entregables y criterios de aceptación.
