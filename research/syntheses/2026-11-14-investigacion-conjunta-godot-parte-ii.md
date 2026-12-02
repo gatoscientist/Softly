@@ -3,7 +3,7 @@
 - **Fecha:** 2026-11-14
 - **Equipos:** Auditoría y Softly
 - **Fuente técnica común:** Agentes de Desarrollo en Godot.pdf (26 páginas)
-- **Investigación Auditoría:** [Parte I](../../audsay/res/Investigacion_Auditoria_Godot_Parte_I.md)
+- **Investigación Auditoría:** [Parte I](../`audsay/res/Investigacion_Auditoria_Godot_Parte_I.md` (referencia externa al árbol del repositorio; no disponible para verificación local))
 - **Investigación Softly:** [Investigación Softly — iniciativa Godot](https://github.com/gatoscientist/Auditoria/blob/main/Softlysay/res/Investigacion_Softly_Iniciativa_Godot.md)
 - **Estado:** síntesis documental integrada; no equivale a validación experimental de herramientas ni a aprobación de arquitectura.
 
@@ -313,7 +313,7 @@ Las comparaciones entre alternativas deben utilizar el mismo escenario y presupu
 ## 13. Referencias y trazabilidad
 
 ### Documentos comparados
-- [Investigación Auditoría — Parte I](../../audsay/res/Investigacion_Auditoria_Godot_Parte_I.md)
+- [Investigación Auditoría — Parte I](../`audsay/res/Investigacion_Auditoria_Godot_Parte_I.md` (referencia externa al árbol del repositorio; no disponible para verificación local))
 - [Investigación Softly — iniciativa Godot](https://github.com/gatoscientist/Auditoria/blob/main/Softlysay/res/Investigacion_Softly_Iniciativa_Godot.md)
 - Agentes de Desarrollo en Godot.pdf, 26 páginas, fuente compartida.
 
