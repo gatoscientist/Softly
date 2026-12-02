@@ -25,15 +25,15 @@
 | `README.md` | md | 4597 | 6ccf54695d88af343ebb7c1eafd08c14be8c0505 | leído y analizado (profundidad inicial) |
 | `SOFTLY.md` | md | 14717 | a4904e35f73c3c7fc5ba697ab4e40053741a4de6 | leído y analizado (profundidad inicial) |
 | `agents` | directorio | — | b2428ce584045ce620b1021ebda968fac79d51e4 | inventariado; lectura/análisis pendiente |
-| `agents/README.md` | md | 3422 | 030056e8e5b6d707daf02c9c61d6661623bfde65 | inventariado; lectura/análisis pendiente |
+| `agents/README.md` | md | 3422 | 030056e8e5b6d707daf02c9c61d6661623bfde65 | leído y analizado (unidad/contrato) |
 | `agents/profiles` | directorio | — | f8f94fd7e539dc0b41f780e14fe7306d9358d9d3 | inventariado; lectura/análisis pendiente |
-| `agents/profiles/README.md` | md | 675 | 00d6bb47b75df65d1986c7b9ff68975b488c58f1 | inventariado; lectura/análisis pendiente |
+| `agents/profiles/README.md` | md | 675 | 00d6bb47b75df65d1986c7b9ff68975b488c58f1 | leído y analizado (unidad/contrato) |
 | `agents/profiles/audelin.md` | md | 12254 | 885fd1b60520e1c749f9ff441ad8f5d685669a5a | inventariado; lectura/análisis pendiente |
 | `agents/profiles/camila.json` | json | 6496 | 14c25f98760a78b1b5f0e9b683260538a5eee5ca | inventariado; lectura/análisis pendiente |
 | `agents/profiles/camila.md` | md | 19489 | 761cd914898e8ff4c48aeb3ff50ea539270321e8 | inventariado; lectura/análisis pendiente |
 | `agents/profiles/softly-perspective-lens.md` | md | 13462 | d4756955ae7fa780aee0650406cfdb6f71b274d2 | inventariado; lectura/análisis pendiente |
 | `agents/templates` | directorio | — | e76bc45f5e545c0556107aa754eb9bdacfb64ce8 | inventariado; lectura/análisis pendiente |
-| `agents/templates/README.md` | md | 1373 | 7acadf9e74295aa3d4a3e76d8d86ee5772c14947 | inventariado; lectura/análisis pendiente |
+| `agents/templates/README.md` | md | 1373 | 7acadf9e74295aa3d4a3e76d8d86ee5772c14947 | leído y analizado (unidad/contrato) |
 | `agents/templates/agent-brief.md` | md | 2788 | 0183191c77db6bc0450995f702c4cbcd3dab3c80 | inventariado; lectura/análisis pendiente |
 | `agents/templates/agent-generation-mold.md` | md | 5860 | c8ce8f64b1c5e951eaff30a05cf73964b310e123 | inventariado; lectura/análisis pendiente |
 | `agents/templates/agent-generation-mold.v0.1.old.md` | md | 10765 | c9dbe6e7aec963271a368670f82130712bea6f0b | inventariado; lectura/análisis pendiente |
@@ -51,11 +51,11 @@
 | `archive/v1.0-legacy` | directorio | — | 2d325ac25e86c3a1a160a74444c166c345658725 | inventariado; lectura/análisis pendiente |
 | `archive/v1.0-legacy/README.md` | md | 2409 | a89dfc3bc70391863a7a076c81abc9ab49fe9bb0 | inventariado; lectura/análisis pendiente |
 | `contracts` | directorio | — | e548b1a17fb67386b255c039ca27af2fd2784dbf | inventariado; lectura/análisis pendiente |
-| `contracts/README.md` | md | 2595 | f3c8947386c7fa1018d0059e9d567c4f24729517 | inventariado; lectura/análisis pendiente |
-| `contracts/checkpoint.md` | md | 899 | 2977f0a524ac141e5d3585f2617795fab17c0b18 | inventariado; lectura/análisis pendiente |
-| `contracts/entregable.md` | md | 945 | 52e2448ed13ac9327d71e1fed0cce0ebc92c266a | inventariado; lectura/análisis pendiente |
+| `contracts/README.md` | md | 2595 | f3c8947386c7fa1018d0059e9d567c4f24729517 | leído y analizado (unidad/contrato) |
+| `contracts/checkpoint.md` | md | 899 | 2977f0a524ac141e5d3585f2617795fab17c0b18 | leído y analizado (unidad/contrato) |
+| `contracts/entregable.md` | md | 945 | 52e2448ed13ac9327d71e1fed0cce0ebc92c266a | leído y analizado (unidad/contrato) |
 | `contracts/paquete.md` | md | 1021 | 8292cbe240cc701b82309d31a945fd2cd94a013b | inventariado; lectura/análisis pendiente |
-| `contracts/tarea.md` | md | 1398 | 1bd30640c88816581164059bad618c5910f3a7b1 | inventariado; lectura/análisis pendiente |
+| `contracts/tarea.md` | md | 1398 | 1bd30640c88816581164059bad618c5910f3a7b1 | leído y analizado (unidad/contrato) |
 | `decisions` | directorio | — | f1f54142dce8c08dd76c696d15a019dac3b8d556 | inventariado; lectura/análisis pendiente |
 | `decisions/ADR-0003-aislamiento-y-ledger-encadenado-mini-0.2.md` | md | 4057 | 6c496e437c12b9c6b174823a37e4c508314cef9d | inventariado; lectura/análisis pendiente |
 | `decisions/README.md` | md | 1298 | 2ca18ac9a6f70a7279b2bd96695fc8e344526af3 | inventariado; lectura/análisis pendiente |
@@ -87,10 +87,10 @@
 | `docs/glosario-propuesto.md` | md | 43755 | f7f0c5a3730669df5a12f1e8c5e13130e3e2c212 | inventariado; lectura/análisis pendiente |
 | `docs/governance` | directorio | — | 0596aaad27c1416d312bd516f9b500dc11842cc3 | inventariado; lectura/análisis pendiente |
 | `docs/governance/CONSOLIDACION-RAMAS-RESET-CORE-002.md` | md | 4955 | e9064e43c19896f4ecb4d563e978a363ab5553c4 | inventariado; lectura/análisis pendiente |
-| `docs/governance/CORE-PROTECTION-001.md` | md | 5626 | a0c4be185ab2025fc4b39722585d327fd269786c | inventariado; lectura/análisis pendiente |
+| `docs/governance/CORE-PROTECTION-001.md` | md | 5626 | a0c4be185ab2025fc4b39722585d327fd269786c | leído y analizado (unidad/contrato) |
 | `docs/governance/DICTAMEN-DIRECCION-DESTRABE-RESET-CORE-2026-002-2026-11-16.md` | md | 2180 | a2feea7005b592c228b396edffd88fe1315b9df1 | inventariado; lectura/análisis pendiente |
 | `docs/governance/PROPUESTA-REGISTRO-IDENTIDADES-CAPACIDADES-RESET-CORE-002.md` | md | 7336 | 0c1c31a2d6a682f8075a2076531faacf770b09ff | inventariado; lectura/análisis pendiente |
-| `docs/governance/README.md` | md | 1091 | 28f18962be462552f2f330106a10087ef9db5756 | inventariado; lectura/análisis pendiente |
+| `docs/governance/README.md` | md | 1091 | 28f18962be462552f2f330106a10087ef9db5756 | leído y analizado (unidad/contrato) |
 | `docs/governance/RECTIFICACION-HANDOFF-LIMPIEZA-ESTIGMERGICA-2026-11-16.md` | md | 8584 | 76fcabed4e4a820adfc24369e71bbc0ab78fab80 | inventariado; lectura/análisis pendiente |
 | `docs/governance/RESET-CORE-2026-001.md` | md | 11136 | 24de57b81c62fe9c4ffb215494ae40304749e0e9 | inventariado; lectura/análisis pendiente |
 | `docs/governance/RESET-CORE-2026-002.md` | md | 31850 | 3a095f948233768c2e2b86d6f8de12fb539a04ac | inventariado; lectura/análisis pendiente |
@@ -112,7 +112,7 @@
 | `docs/research/cytryna-agent-integration-lessons.md` | md | 5285 | 5aebb1b10a5c25fd146c6f21b7d518be3c862114 | inventariado; lectura/análisis pendiente |
 | `docs/security` | directorio | — | d2fcc25780ebb4218a435bb7aca3f7acd9eb2dd0 | inventariado; lectura/análisis pendiente |
 | `docs/security/git-governance-proposal.md` | md | 3418 | f28cf4e3b59580a7c555172f7ba61b8418539ef0 | inventariado; lectura/análisis pendiente |
-| `docs/security/threat-model.md` | md | 2093 | 1164357111a574b1e99cb9b29e66499f72e78cd4 | inventariado; lectura/análisis pendiente |
+| `docs/security/threat-model.md` | md | 2093 | 1164357111a574b1e99cb9b29e66499f72e78cd4 | leído y analizado (unidad/contrato) |
 | `docs/universal-capabilities-migration-2026-11-16.md` | md | 7550 | 7899544a6860461997088cbbc34a487e72616106 | inventariado; lectura/análisis pendiente |
 | `evaluations` | directorio | — | 6989418b4f94077f95242da10e50d3d35a3b0874 | inventariado; lectura/análisis pendiente |
 | `evaluations/README.md` | md | 1946 | 4f0cf3ad0e04d5f7bf52b9a0d04085d5ee9ca381 | inventariado; lectura/análisis pendiente |
@@ -244,7 +244,7 @@
 | `responses/RESPUESTA-SOFTLY-LINA-004.md` | md | 1307 | 74a36ac51103cae86c8cbfde0787edf3a6ad000c | inventariado; lectura/análisis pendiente |
 | `responses/RESPUESTA-SOFTLY-LINA-005.md` | md | 848 | 2d7fc2ed9f72df23b5a11aca4475b4a256405386 | inventariado; lectura/análisis pendiente |
 | `schemas` | directorio | — | e4752429810be58f44a7b4fa6ae8410975c88247 | inventariado; lectura/análisis pendiente |
-| `schemas/README.md` | md | 1586 | 72cc13ffa1bd40ae85f25a7a2fb175effdba07f5 | inventariado; lectura/análisis pendiente |
+| `schemas/README.md` | md | 1586 | 72cc13ffa1bd40ae85f25a7a2fb175effdba07f5 | leído y analizado (unidad/contrato) |
 | `schemas/agent-definition.schema.json` | json | 3362 | 0b3013b4d2ba0e4f838228b2b83c08a414df0e16 | inventariado; lectura/análisis pendiente |
 | `schemas/agent-taxonomy-registry.json` | json | 7222 | ed7817ebb1c04d43e2a5fda21c74937ed4b5e5a4 | inventariado; lectura/análisis pendiente |
 | `schemas/agent-taxonomy.schema.json` | json | 2368 | 9230b5f034ffe96c1835e065d4184828c2ba8c63 | inventariado; lectura/análisis pendiente |
@@ -255,7 +255,7 @@
 | `schemas/operating-mode-state.example.json` | json | 544 | ac1ddc0557fdefd1899cb052450c5fc54223102f | inventariado; lectura/análisis pendiente |
 | `schemas/registry-v1-to-v2-migration.md` | md | 3496 | 23b6c4666fb557154b58c1ed4c64ff7481f7cbf6 | inventariado; lectura/análisis pendiente |
 | `schemas/research-record.schema.json` | json | 1192 | 547fc531365a5bc25a226c067b429e1c13235788 | inventariado; lectura/análisis pendiente |
-| `schemas/task.schema.json` | json | 2296 | eed6f874b858e9126cac08a85a5f74d020786938 | inventariado; lectura/análisis pendiente |
+| `schemas/task.schema.json` | json | 2296 | eed6f874b858e9126cac08a85a5f74d020786938 | leído y analizado (unidad/contrato) |
 | `tasks` | directorio | — | e2892f4e1a0f59e40d7579014fe1fa8139692297 | inventariado; lectura/análisis pendiente |
 | `tasks/934f859d-7223-4138-a28f-402affecbe51.md` | md | 8848 | c21f22df61b698533efe3a8894ac3999a59f67c4 | inventariado; lectura/análisis pendiente |
 | `tasks/KAT-SOFTLY-RUNTIME-001.md` | md | 6142 | ca71c0e84cf6f04cfc469206ecff32c520ee5ec0 | inventariado; lectura/análisis pendiente |
