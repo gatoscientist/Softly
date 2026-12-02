@@ -8,7 +8,7 @@
 
 | Ruta | Tipo | Bytes | Blob SHA | Estado |
 |---|---|---:|---|---|
-| `.gitattributes` | gitattributes | 66 | dfe0770424b2a19faf507a501ebfc23be8f54e7b | inventariado; lectura/análisis pendiente |
+| `.gitattributes` | gitattributes | 66 | dfe0770424b2a19faf507a501ebfc23be8f54e7b | leído y analizado (cuerpo consultado directamente) |
 | `Ants` | directorio | — | f6908681b5c61fed8e9e695a1f8e35a78c08da29 | inventariado; lectura/análisis pendiente |
 | `Ants/Ant-Ashe` | directorio | — | baa1d1c0dc886295ffa9773ebf8177c1eed2efbf | inventariado; lectura/análisis pendiente |
 | `Ants/Ant-Ashe/AGENT.md` |md|3080|cfd0ce31299c047f6bec5594178942e7eeb9698e| leído y analizado (alcance registrado) |
@@ -46,9 +46,9 @@
 | `archive/RES-20261114-001.v1.old.md` |md|2659|1f26ee1c06a18a5f7037dd7c3c1bf5dc539cb0c2| leído y clasificado como histórico |
 | `archive/SOFTLY.v0.2.old.md` |md|11137|75283c7798a7f448901c7ae613c58a9aef1acb72| leído y clasificado como histórico |
 | `archive/operating-model.old.md` |md|7193|4438397fd5c2b43d39cd92841e97970d79cd56fc| leído y clasificado como histórico |
-| `archive/threads` | directorio | — | f5f0bd6a751cce50ef1113811748878b8489587d | inventariado; lectura/análisis pendiente |
+| `archive/threads` | directorio | — | f5f0bd6a751cce50ef1113811748878b8489587d | excluido: archivo histórico consultable bajo demanda |
 | `archive/threads/2026-11-13-hilo-audelin.md` |md|10595|c93b675b67f9435b46fa944d3a70699a8e890a25| leído y clasificado como histórico |
-| `archive/v1.0-legacy` | directorio | — | 2d325ac25e86c3a1a160a74444c166c345658725 | inventariado; lectura/análisis pendiente |
+| `archive/v1.0-legacy` | directorio | — | 2d325ac25e86c3a1a160a74444c166c345658725 | excluido: archivo histórico consultable bajo demanda |
 | `archive/v1.0-legacy/README.md` |md|2409|a89dfc3bc70391863a7a076c81abc9ab49fe9bb0| leído y clasificado como histórico |
 | `contracts` | directorio | — | e548b1a17fb67386b255c039ca27af2fd2784dbf | inventariado; lectura/análisis pendiente |
 | `contracts/README.md` |md|2595|f3c8947386c7fa1018d0059e9d567c4f24729517| leído y analizado (alcance registrado) |
@@ -288,3 +288,13 @@ Se releyó el inventario línea por línea y se corrigieron estados para refleja
 Los archivos de logs/threads/ no leídos individualmente se clasifican como archivo de consulta bajo demanda: logs/README.md y archive/v1.0-legacy/README.md señalan expresamente que no deben cargarse indiscriminadamente ni leerse por rutina. Se consultaron tres hilos representativos y el hilo archivado de construcción de Audelin, suficiente para conocer el contrato y la estructura de los registros. Los documentos restantes se mantienen inventariados sin atribuirles contenido.
 
 La lectura no equivale a validación técnica ni aceptación de los resultados históricos. Los artefactos de otros repositorios enlazados desde Softly son referencias externas al snapshot; no se asumió que su contenido quedara verificado por la mención.
+
+## Cobertura consolidada de TASK2 (2026-12-02)
+
+- Árbol Git recursivo verificado: 261 entradas, 216 archivos, 45 directorios, `truncated=false`, snapshot `315e06712d28e74455e5d366e11086a90866248e`.
+- Tipos presentes: 201 Markdown, 10 JSON, 4 JSONL y un `.gitattributes`; no hay binarios en el snapshot.
+- La tabla individual diferencia archivos leídos directamente, lectura parcial por segmentos y exclusión histórica/bajo demanda. Las exclusiones de `logs/threads/` siguen `logs/threads/README.md`; las de `archive/` siguen `archive/README.md` y `archive/v1.0-legacy/README.md`.
+- Los cuatro JSONL se inspeccionaron completos: 29 líneas JSON válidas, ninguna inválida.
+- Las referencias a cuatro protocolos/resultados Runtime en `experiments/protocols/README.md` y `experiments/results/README.md` no corresponden a blobs presentes en el snapshot; sus destinos se consultaron y respondieron 404.
+- Las referencias externas a otros repositorios no se consideran cubiertas por este árbol.
+- Lectura parcial no significa revisión íntegra. Exclusión no significa lectura. Estas categorías no se suman como cobertura textual completa.
