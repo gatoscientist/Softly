@@ -152,31 +152,31 @@ No son blobs del snapshot fijado y no se recuperan desde main (404). El contenid
 
 ### 10.1 Registro de identidades v2
 
-La relación entre RESET y el registro v2 queda confirmada: \`docs/governance/DICTAMEN-DIRECCION-DESTRABE-RESET-CORE-2026-002-2026-11-16.md\`, punto 1, ratifica el modelo v2 como canónico sujeto a verificación independiente; RESET-CORE-2026-002 lo usa como modelo final de tres identidades. La nota de \`schemas/README.md\` que lo llama no canónico y NO-GO conserva un estado anterior y no prevalece sobre la ratificación. El registro 1.0.0 permanece histórico, no un catálogo paralelo vigente.
+La relación entre RESET y el registro v2 queda confirmada: `docs/governance/DICTAMEN-DIRECCION-DESTRABE-RESET-CORE-2026-002-2026-11-16.md`, punto 1, ratifica el modelo v2 como canónico sujeto a verificación independiente; RESET-CORE-2026-002 lo usa como modelo final de tres identidades. La nota de `schemas/README.md` que lo llama no canónico y NO-GO conserva un estado anterior y no prevalece sobre la ratificación. El registro 1.0.0 permanece histórico, no un catálogo paralelo vigente.
 
 ### 10.2 Retiro del Lente
 
-\`agents/profiles/softly-perspective-lens.md\` abre con estado retirado/inactivo a 2026-12-01 y una advertencia explícita de que no prescribe ni convoca. Sin embargo, la sección 10 del mismo archivo conserva la frase «Estado actual: Activa». Es una contradicción interna residual. \`docs/changes/2026-12-01-retiro-lente-perspectivas.md\` y el checkpoint vigente corroboran el retiro. La cartografía adopta la decisión más reciente y registra la línea contradictoria, sin corregir la fuente.
+`agents/profiles/softly-perspective-lens.md` abre con estado retirado/inactivo a 2026-12-01 y una advertencia explícita de que no prescribe ni convoca. Sin embargo, la sección 10 del mismo archivo conserva la frase «Estado actual: Activa». Es una contradicción interna residual. `docs/changes/2026-12-01-retiro-lente-perspectivas.md` y el checkpoint vigente corroboran el retiro. La cartografía adopta la decisión más reciente y registra la línea contradictoria, sin corregir la fuente.
 
 ### 10.3 Molde universal
 
-El cuerpo de \`agents/templates/agent-generation-mold.md\` se declara expresamente OBSOLETO, fuera de la ruta operativa y sin autoridad. Aun así, \`agents/templates/README.md\`, \`agents/README.md\`, \`docs/operating-model.md\`, \`docs/architecture/operational-modes-and-autocoordination.md\` y \`docs/architecture/taxonomy-and-mold-validation.md\` continúan describiéndolo como canónico/rector. El checkpoint actual lo mantiene fuera de la ruta. Esta es una divergencia de referencias cruzadas de alto impacto potencial porque puede reactivar instrucciones retiradas a través de índices o documentos subordinados.
+El cuerpo de `agents/templates/agent-generation-mold.md` se declara expresamente OBSOLETO, fuera de la ruta operativa y sin autoridad. Aun así, `agents/templates/README.md`, `agents/README.md`, `docs/operating-model.md`, `docs/architecture/operational-modes-and-autocoordination.md` y `docs/architecture/taxonomy-and-mold-validation.md` continúan describiéndolo como canónico/rector. El checkpoint actual lo mantiene fuera de la ruta. Esta es una divergencia de referencias cruzadas de alto impacto potencial porque puede reactivar instrucciones retiradas a través de índices o documentos subordinados.
 
 ### 10.4 Protocolo de consola
 
-El núcleo \`SOFTLY.md\`, el checkpoint actual y \`docs/changes/2026-11-26-checkpoint-continuity.md\` afirman que la referencia normativa al protocolo fue incorporada. El frontmatter/cuerpo de \`docs/console-operation-protocol.md\`, \`docs/README.md\` y \`agents/README.md\` conservan una nota previa de activación pendiente. La divergencia es de estado documental; no autoriza a eliminar el procedimiento ni a cambiar el núcleo.
+El núcleo `SOFTLY.md`, el checkpoint actual y `docs/changes/2026-11-26-checkpoint-continuity.md` afirman que la referencia normativa al protocolo fue incorporada. El frontmatter/cuerpo de `docs/console-operation-protocol.md`, `docs/README.md` y `agents/README.md` conservan una nota previa de activación pendiente. La divergencia es de estado documental; no autoriza a eliminar el procedimiento ni a cambiar el núcleo.
 
 ### 10.5 Estados de tarea
 
-\`contracts/tarea.md\` describe el ciclo documental (incluye \`accepted\`, \`delivered\`, \`accepted_by_requester\`, \`returned\`); \`schemas/task.schema.json\` describe el ciclo compacto de coordinación (\`proposed\`, \`ready\`, \`in_progress\`, \`blocked\`, \`done\`, \`cancelled\`). No se encontró una tabla explícita de correspondencia. La evidencia no permite afirmar incompatibilidad lógica: pueden ser dos máquinas de estado relacionadas para fines distintos, pero la interfaz entre ambas no está definida.
+`contracts/tarea.md` describe el ciclo documental (incluye `accepted`, `delivered`, `accepted_by_requester`, `returned`); `schemas/task.schema.json` describe el ciclo compacto de coordinación (`proposed`, `ready`, `in_progress`, `blocked`, `done`, `cancelled`). No se encontró una tabla explícita de correspondencia. La evidencia no permite afirmar incompatibilidad lógica: pueden ser dos máquinas de estado relacionadas para fines distintos, pero la interfaz entre ambas no está definida.
 
 ## 11. Cobertura por clase de fuente
 
-La cobertura se expresa con precisión en \`INVENTARIO-ESTRUCTURAL.md\`: lectura directa/analítica, lectura parcial por segmentos y exclusión justificada bajo demanda para archivos históricos. Los cuatro JSONL se inspeccionaron completos (29/29 líneas válidas). Los hilos antiguos se dejan bajo demanda conforme a \`logs/threads/README.md\`; el archivo histórico se consulta selectivamente conforme a \`archive/README.md\`. No se afirma lectura de cada transcripción antigua ni de todos los grandes snapshots íntegros.
+La cobertura se expresa con precisión en `INVENTARIO-ESTRUCTURAL.md`: lectura directa/analítica, lectura parcial por segmentos y exclusión justificada bajo demanda para archivos históricos. Los cuatro JSONL se inspeccionaron completos (29/29 líneas válidas). Los hilos antiguos se dejan bajo demanda conforme a `logs/threads/README.md`; el archivo histórico se consulta selectivamente conforme a `archive/README.md`. No se afirma lectura de cada transcripción antigua ni de todos los grandes snapshots íntegros.
 
 ## 12. Integridad de enlaces
 
-Se verificaron cuatro destinos inexistentes enlazados desde los índices experimentales (dos protocolos y dos resultados Runtime Mini). Los cuatro no existen en el árbol del snapshot y las recuperaciones por la rama actual devolvieron 404. No se reconstruye su contenido a partir de los nombres. Se distinguen de los snapshots de resultados históricos que sí están preservados bajo \`archive/\`.
+Se verificaron cuatro destinos inexistentes enlazados desde los índices experimentales (dos protocolos y dos resultados Runtime Mini). Los cuatro no existen en el árbol del snapshot y las recuperaciones por la rama actual devolvieron 404. No se reconstruye su contenido a partir de los nombres. Se distinguen de los snapshots de resultados históricos que sí están preservados bajo `archive/`.
 
 ## 13. Límite temporal y de ejecución
 
