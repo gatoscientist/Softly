@@ -112,3 +112,11 @@ Clasificación: **evolución** cuando una decisión posterior sustituye delibera
 - `tasks/KAT-SOFTLY-RUNTIME-001.md` permanece `ready` y conserva una siguiente acción de auditoría/retirada, aunque RESET-CORE-2026-002 adendas 12.1–12.2 ordenan cierre administrativo inmediato de todo proceso, tarea, espera o estado que requiera Runtime; prohíben mantenerlo como pending/blocked/future y declaran que no requiere ejecución adicional.
 - El contenido de KAT-SOFTLY-RUNTIME-001 está fechado bajo SOFTLY 1.1 y es antecedente de la implementación de retiro. Su estado no refleja la adenda superior del reset.
 - No reabrir ni ejecutar la tarea por inferencia; la auditoría la registra como un estado local que debería alinearse administrativamente por el responsable/autoridad.
+
+
+## D-16. Obligaciones universales de hilo/incidencia sobreviven en índice de logs
+**Clasificación:** conflicto entre regla histórica y molde actualizado.
+
+- `logs/threads/README.md` contiene una sección que declara que agentes nuevos/migrados deben cumplir universalmente «Guarda esta incidencia» y «Cierra el Hilo», incluyendo Softly.
+- `agents/templates/agent-generation-mold.md` marca explícitamente como obsoleta la herencia universal de esas capacidades y prohíbe activarla como requisito de agentes nuevos o trabajos actuales.
+- El README de logs es un índice de uso vigente (no se identifica como snapshot histórico) y puede imponer obligaciones retiradas. Debe distinguirse la regla histórica del procedimiento actual; Briar no edita el índice ni resuelve el mandato.
