@@ -1,7 +1,7 @@
 ---
 id: 89ba1bed-6385-4b49-98d4-b35945a8d8ad
-version: 1.3.0
-status: in_progress; traversal underway; not complete
+version: 1.4.0
+status: in_progress; resumed after intermediate report; not complete
 owner: Ant-Ashe
 updated_at: 2026-12-02
 task_id: 8cf41047-a837-47c9-8225-c04182e6e8fd
@@ -10,17 +10,25 @@ snapshot: 315e06712d28e74455e5d366e11086a90866248e
 # Checkpoint de tarea — Ant-Ashe
 
 ## Ejecución observada
+- **Incidencia de continuidad reportada por gAto:** a las 04:28 se inició la tarea; Ashe entregó un informe y se detuvo. gAto tuvo que emitir «Trabaja!!» para que continuara. Este informe era intermedio, no cierre ni bloqueo. En esta continuación la tarea se retomó efectivamente. No se atribuye causa interna sin traza.
 - Árbol Git Trees API recursivo capturado y validado: `truncated=false`, 261 entradas, 216 archivos; snapshot `315e06712d28e74455e5d366e11086a90866248e`.
 - Inventario completo persistido, con ruta/tipo/tamaño/blob SHA y estados separados de inventario y lectura.
 - Lectura/análisis iniciado en núcleo normativo/continuidad, coordinación y contratos, schemas, catálogo de agentes/moldes, gobernanza/protección del núcleo, seguridad, índices de investigación, observaciones, logs, evaluación/experimentos y tareas de muestra.
 - Mapa estructural y fichas de áreas publicados. Hallazgos documentados incluyen diferencias de estados entre plantilla de tarea y schema, duplicación editorial en índice de moldes y nota editorial inconsistente en SOFTLY. Se preservan como observaciones; no se modificaron fuentes.
 
 ## Artefactos
+- `RELACIONES-DEPENDENCIAS.md`: commit `398347f8a987af845ba0292828b5f8ed0b268caa`.
+- `SINTESIS-ESTRUCTURAL.md`: commit `b8083fbfd6311ebef7dd9eb352670b1160b0f928`.
+- `INVENTARIO-ESTRUCTURAL.md`: corrección del conteo de extensiones y marcas de lectura; commit `c3122141f406288d51d2bdc54b5431f2f5e9cd65`.
+- `MAPA-ESTRUCTURAL.md`: nuevos enlaces y registro de continuidad; commit `112157417478f289d1d1a1cbdf5e37aaf88bd6c9`.
+- `FICHAS-DE-AREAS.md`: investigación, gobernanza, logs, esquemas, perfiles y moldes; commits `41ad26ecf11e1eabc1abb3c29c0be33952f4de13` y `c9794ac09b3507f5d9f2c24119e2b18fcbffc5f7`.
+- `TASK.md`: estado actualizado a `in_progress`; commit `cef6156b6fa88f98a19ca1e670ff315a2abc5e29`.
 - `INVENTARIO-ESTRUCTURAL.md` actualizado en commit `aecda3191272ddbfb17f2f0c6981dd1ff48ebd1d`.
 - `MAPA-ESTRUCTURAL.md` actualizado en commit `484be902c0139aa20ce7eed905ae0c673bb7bed1`.
 - `FICHAS-DE-AREAS.md` commit `0d6877352f132134138098b12278b70bc5a6aef6`.
 
 ## Cobertura
+- Se inspeccionaron los cuatro JSONL del snapshot: 22 activity, 3 decisions, 3 incidents y 1 observation; 29 líneas JSON válidas, 0 inválidas. Se registraron estructura de campos, tipos y rango temporal en el análisis; no se transcribieron registros.
 Inventario completo del snapshot. Lectura integral todavía pendiente: la mayoría de documentos extensos e individuales no han sido analizados; estados de inventario lo indican. No se declara cierre.
 
 ## Continuidad
