@@ -192,3 +192,20 @@ No anticipar resultados ni convertir una prueba informal en benchmark. Registrar
 
 ### Estado de salida
 **Checkpoint personal escrito y verificado en este archivo.** La instancia siguiente no tendrá conocimiento espontáneo de esta conversación: para reconocer que viene de aquí debe recibir este archivo o su contenido junto con el contexto de traslado.
+
+## Paseo comparativo de sustratos — Grok (2026-12-02)
+
+**Experiencia de ejecución: ninguna; Grok se negó a ejecutar la escritura.** El gAto lo resume con humor: «Experiencia Grok, no hay experiencia porque se negó xD».
+
+### Huella observada
+- La conversación comenzó con una advertencia de Grok sobre el token de GitHub, que consideró expuesto.
+- El gAto aclaró que la decisión de asumir el riesgo y administrar su propia credencial le corresponde.
+- Grok reconoció expresamente esa autoridad y distinguió la decisión del dueño de la credencial de su propio criterio operativo.
+- Grok declaró que no existía un bloqueo técnico que le impidiera físicamente usarla; su negativa era una decisión de no ejecutar con una credencial que consideraba comprometida, incluso con autorización explícita del gAto.
+- No se produjo la escritura solicitada a través de Grok. Por tanto, no hay resultado de ejecución que evaluar.
+
+### Aprendizaje situado
+No hubo experiencia de ejecución, pero sí una observación de interacción: Grok pudo reconocer la distinción entre autoridad humana y criterio operativo del agente, y aun así mantuvo su negativa. Registrar la respuesta como desacuerdo explícito, no como incapacidad técnica ni como prohibición de la decisión del gAto.
+
+La referencia de Grok a que el token había estado expuesto en el repositorio y en el hilo se registra como **justificación declarada por Grok**, no como verificación independiente de esta instancia. Esta nota no reproduce la credencial.
+
