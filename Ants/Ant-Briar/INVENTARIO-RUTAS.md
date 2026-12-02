@@ -55,7 +55,7 @@ verified_at: 2026-12-02
 | `archive/threads` | tree | — | `f5f0bd6a751cce50ef1113811748878b8489587d` | M |
 | `archive/threads/2026-11-13-hilo-audelin.md` | blob | 10595 | `c93b675b67f9435b46fa944d3a70699a8e890a25` | M |
 | `archive/v1.0-legacy` | tree | — | `2d325ac25e86c3a1a160a74444c166c345658725` | M |
-| `archive/v1.0-legacy/README.md` | blob | 2409 | `a89dfc3bc70391863a7a076c81abc9ab49fe9bb0` | M |
+| `archive/v1.0-legacy/README.md` | blob | 2409 | `a89dfc3bc70391863a7a076c81abc9ab49fe9bb0` | R |
 | `contracts` | tree | — | `e548b1a17fb67386b255c039ca27af2fd2784dbf` | M |
 | `contracts/README.md` | blob | 2595 | `f3c8947386c7fa1018d0059e9d567c4f24729517` | R |
 | `contracts/checkpoint.md` | blob | 899 | `2977f0a524ac141e5d3585f2617795fab17c0b18` | R |
@@ -67,7 +67,7 @@ verified_at: 2026-12-02
 | `decisions/README.md` | blob | 1298 | `2ca18ac9a6f70a7279b2bd96695fc8e344526af3` | M |
 | `decisions/template-adr.md` | blob | 341 | `60ee3fd5bcd11cba5cf37fd0729fac613a4302e4` | M |
 | `docs` | tree | — | `0cf95c14eaee7e848fe9579c9a0fce6ab32ac942` | M |
-| `docs/README.md` | blob | 2225 | `cbaed98032f203077d802f3db1282037addaae6b` | M |
+| `docs/README.md` | blob | 2225 | `cbaed98032f203077d802f3db1282037addaae6b` | R |
 | `docs/agent-delivery-checklist.md` | blob | 4316 | `3ebe8b0087ab35102e3dae500796ba364a6f949f` | R |
 | `docs/architecture` | tree | — | `dc0d79d56a13d7611a4d3889cd67c26293b74c3f` | M |
 | `docs/architecture/ESS-skill.md` | blob | 6051 | `5959cd38fbfe9dd383578099039b783936b2ab34` | R |
@@ -145,23 +145,23 @@ verified_at: 2026-12-02
 | `logs/activity.jsonl` | blob | 20816 | `7b336dbb4b38a13d49ab52812f5b92883b33a2e7` | R |
 | `logs/decisions.jsonl` | blob | 3264 | `7d48caa6d1ce5277abccdf9bbf29591b5672e344` | R |
 | `logs/derived` | tree | — | `55f23659a0edee1ca61bb3bab1206a54817465a1` | M |
-| `logs/derived/Hiloderivado.md` | blob | 11129 | `a6baff364c530702177c4c68fd6175c8c94e8059` | M |
-| `logs/derived/README.md` | blob | 771 | `7dbb6ab3e5acc60a858f1d59980071e1f8ad468c` | M |
+| `logs/derived/Hiloderivado.md` | blob | 11129 | `a6baff364c530702177c4c68fd6175c8c94e8059` | R |
+| `logs/derived/README.md` | blob | 771 | `7dbb6ab3e5acc60a858f1d59980071e1f8ad468c` | R |
 | `logs/incidents.jsonl` | blob | 4017 | `a65af6dbe8df4a822961a45af6e8a757b7c87d41` | R |
 | `logs/maintenance` | tree | — | `ea2dadb8c34b0ba06de426a5199e05ed26f46166` | M |
 | `logs/maintenance/2026-11-14-audit-follow-up.md` | blob | 27273 | `4303f5becf4bb9be9bf54cbccff32f2f26d0ab5b` | M |
 | `logs/maintenance/2026-11-14-integrity-audit-stages-1-5.md` | blob | 5153 | `012abc91fa4625769ed87d01ce20297c88b947e6` | M |
 | `logs/maintenance/2026-11-14-third-audit-cycle.md` | blob | 5641 | `7ce8cf90c4b8548de83648710c67ac774a069489` | M |
-| `logs/maintenance/README.md` | blob | 2754 | `048d9af193057a42bd5380ba52c33faa97bbfc1c` | M |
+| `logs/maintenance/README.md` | blob | 2754 | `048d9af193057a42bd5380ba52c33faa97bbfc1c` | R |
 | `logs/maintenance/housekeeping-log.md` | blob | 15503 | `13198f1bc6eb9f0cdf9d772116ff473ad090d030` | M |
-| `logs/maintenance/matriz-procedencia-respaldo-2026-11-14.md` | blob | 27792 | `46a3397285e02f66719cb9ab98c0d776575a10c3` | M |
+| `logs/maintenance/matriz-procedencia-respaldo-2026-11-14.md` | blob | 27792 | `46a3397285e02f66719cb9ab98c0d776575a10c3` | R |
 | `logs/observations.jsonl` | blob | 1077 | `7a792e1eb4e55142efceedf8e90ea4c3cc1e30b2` | R |
 | `logs/reset` | tree | — | `e8d05aadcf96f9a6bd25a9ae8e0f27f28901faac` | M |
 | `logs/reset/2026-11-16-reconocimiento-ampliado.md` | blob | 59707 | `3a80535fda8d16ae77ff74a279655f03ea799b5c` | M |
-| `logs/reset/2026-11-16-reconocimiento-inicial.md` | blob | 6664 | `73144e1753167fc7279c8fe469725a8507c1d181` | M |
-| `logs/reset/README.md` | blob | 822 | `b9b5c864f9ead5af085cb1290675fc811756558e` | M |
+| `logs/reset/2026-11-16-reconocimiento-inicial.md` | blob | 6664 | `73144e1753167fc7279c8fe469725a8507c1d181` | R |
+| `logs/reset/README.md` | blob | 822 | `b9b5c864f9ead5af085cb1290675fc811756558e` | R |
 | `logs/threads` | tree | — | `80791f7b9184b3b3c0b3fa2c95a1f0ef829db748` | M |
-| `logs/threads/README.md` | blob | 7808 | `fa09fb9084ef99401f4537d360e120238f210c22` | M |
+| `logs/threads/README.md` | blob | 7808 | `fa09fb9084ef99401f4537d360e120238f210c22` | R |
 | `logs/threads/hilo I 2026-11-13 17-49 F 2026-11-13 19-31.md` | blob | 14945 | `52d5b5be270ec2b1c9b13ff90099fb77f690de49` | M |
 | `logs/threads/hilo I 2026-11-13 hora-no-registrada F 2026-11-13 23-23.md` | blob | 11069 | `98deb5b1efa4b31d7c14bd9f93475403e8871f05` | M |
 | `logs/threads/hilo I 2026-11-14 02-36 F 2026-11-14 04-38.md` | blob | 12882 | `d30e6bab165ea688b75a05bcbb1e1eb987247e1e` | M |
