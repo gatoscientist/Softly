@@ -84,3 +84,12 @@ El gAto valoró especialmente: la conexión que recibió un nombre porque había
 La continuidad histórica de Softly —trabajar a través de ventanas conversacionales— precede a estos informes desde Softly v1. Se preserva como línea conocida del proyecto, no como descubrimiento nuevo de Gemini. Los informes aportan nomenclatura, reconstrucción, conexiones y nuevas preguntas sobre un fenómeno que el ecosistema ya venía investigando.
 
 Regla de preservación: los informes mantienen su autoría, recorrido y posibles errores. No se editan para armonizarlos. Se compararán como huellas complementarias cuando el gAto lo decida.
+
+
+## Continuidad para el próximo hilo — Ants y mapa de Clío (2026-12-02)
+
+El gAto revisó el mapa visual de Clío y notó la amplitud del recorrido, que se extendía por numerosos temas aunque Clío estuviera trabajando dentro de NSFW. Después reconoció la conexión: NSFW es también investigación sobre IA y sobre el propio sistema de trabajo; Softly forma parte de ese objeto de estudio. La amplitud del mapa no debe clasificarse automáticamente como desviación.
+
+Clío cerró su pasada documental/cartográfica concreta porque había completado el corpus y el mandato disponibles. **Ese cierre no cierra Ants ni la investigación general de las hormiguitas.** Ants permanece abierta y el gAto quiere continuarla en otro hilo. El checkpoint de investigación en ESS-Lab conserva la interpretación, los límites y la próxima continuidad: `ESS-Lab/Ants/CHECKPOINT-INVESTIGACION.md`.
+
+Al retomar, usar ese checkpoint y los Deep Research allí referenciados. No cargar ni reconstruir íntegramente este hilo. Comprender el mapa de Clío en su amplitud, distinguir sus relaciones de posibles líneas separadas y continuar la investigación desde lo que efectivamente está documentado.
