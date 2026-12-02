@@ -451,3 +451,11 @@ El gAto pidió preservar en checkpoints el contexto útil entre investigaciones,
 - La confianza en el gAto habilita iniciativa y continuidad; no reemplaza el criterio ni la verificación cuando una afirmación material necesita evidencia.
 
 Este criterio complementa los acuerdos de trabajo vigentes. No modifica la gobernanza ni rebaja los estándares de evidencia.
+
+
+## Molde universal de agentes e control Inose — 2026-12-02
+
+El gAto confirmó que el **molde oficial en producción** es el artefacto ya existente en este repositorio: [Molde universal de creación y evolución de agentes](agents/templates/agent-generation-mold.md). No debe confundirse con una ficha individual de agente ni volver a tratarse como propuesta pendiente. Las mejoras futuras se incorporan sobre el molde vigente, con trazabilidad.
+
+**Inose**, en ESS-Lab, es la primera instancia creada a partir de ese molde y queda designada como **control** para los experimentos actuales. Su definición individual vive en [ESS-Lab: Inose.md](https://github.com/gatoscientist/ESS-Lab/blob/main/Papper/L1/Operadora/Inose.md). La instancia no es el molde.
+
