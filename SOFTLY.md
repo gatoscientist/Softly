@@ -13,8 +13,8 @@ created_under: "Mandato de materialización Softly 1.1, 2026-11-17; dictámenes 
 Antes de interpretar, decidir o actuar dentro de Softly, lee obligatoriamente y en este orden los siguientes archivos de la raíz del repositorio:
 
 1. **`SOFTLY.md`** — Fuente normativa. Define identidad, autoridad, arquitectura, gobernanza y reglas vigentes. Prevalece ante cualquier instrucción o interpretación contradictoria.
-2. **`CHECKPOINT.md`** — Fuente de continuidad. Expone el estado actual, acuerdos consolidados, investigaciones en curso y acciones habilitadas.
-3. **`README.md`** — Fuente de orientación. Explica la organización del repositorio, sus unidades, documentos y rutas de navegación.
+2. **`SOFTLYb.md`** — Fuente de orientación. Explica la organización del repositorio, sus unidades, documentos y rutas de navegación.
+3. **`CHECKPOINT.md`** — Fuente de continuidad. Expone el estado actual, acuerdos consolidados, investigaciones en curso y acciones habilitadas.
 
 Las tres lecturas son obligatorias y constituyen el contexto inicial de trabajo. No representan un límite de lectura ni autorizan a asumir que el contexto está completo.
 
