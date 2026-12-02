@@ -34,7 +34,7 @@ La tarea y sus entregables son mecanismos de coordinación documental y trazabil
 - 261 entradas: 216 archivos y 45 directorios.
 - Tipos: 201 Markdown, 10 JSON, 4 JSONL y un `.gitattributes`; no hay binarios.
 - Inventario: `INVENTARIO-ESTRUCTURAL.md`, con ruta, tipo, bytes, blob SHA y estado por archivo.
-- La tabla diferencia lectura directa y analítica, lectura parcial por segmentos y exclusión histórica/bajo demanda.
+- La tabla diferencia lectura directa y analítica, lectura parcial por segmentos y exclusión histórica/bajo demanda. No hay archivos de tipo no textual en el árbol.
 - Los cuatro JSONL se inspeccionaron completamente: 29 líneas JSON, 29 válidas.
 - La exclusión de hilos antiguos responde a `logs/threads/README.md` y no equivale a leer todas las transcripciones. Los snapshots de archivo se revisaron selectivamente conforme a `archive/README.md`; dos checkpoints extensos se leyeron por segmentos y no se declaran lectura íntegra.
 - Cuatro referencias de protocolos/resultados en `experiments/` no tienen blob en el snapshot y dieron 404 al comprobarse en main. No se les atribuye contenido.
