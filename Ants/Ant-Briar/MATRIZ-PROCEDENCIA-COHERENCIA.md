@@ -38,7 +38,7 @@ Jerarquía usada para interpretar:
 
 - **Norma y autoridad:** el núcleo, la identidad de gAto y CORE-PROTECTION-001 establecen límites explícitos. Los documentos subordinados no pueden autorizar cambios de `SOFTLY.md`.
 - **Continuidad:** CHECKPOINT v2.0 y la alineación archivada 1.8 recogen decisiones posteriores: retiro aceptado del antiguo Lente, ratificación del molde en producción y protocolo de consola incorporado. Las cabeceras de artefactos e índices heredados no siempre reflejan esa alineación.
-- **Contratos:** las cuatro clases físicas y el UUID v4 se expresan en `contracts/README.md`; handoff es interfaz, no quinta clase. El schema handoff no obliga `task_id` aunque el texto lo describe como vínculo estable, por lo que la interoperabilidad task-centric no queda estructuralmente asegurada.
+- **Contratos:** las cuatro clases físicas y el UUID v4 se expresan en `contracts/README.md`; handoff es interfaz, no quinta clase. El schema de handoff exige `task_id`, pero el contrato task-centric permite omitirlo cuando no hay tarea registrada; esa excepción no puede serializarse.
 - **Investigación:** los informes de coordinación preservan el estado “recomendación/no implementado”, y la decisión de Dirección adopta B como dirección de investigación sin autorizar piloto. Es una distinción documental correcta.
 - **Historia:** archivos de archive y documentos .old conservan procedencia. El problema no es preservar historia, sino mantener referencias activas que la presentan como vigente.
 - **Registros:** JSONL guarda eventos y decisiones observables; la propuesta de schema está congelada/no normativa. Los registros son trazabilidad documental, no ledger criptográficamente inmutable.
