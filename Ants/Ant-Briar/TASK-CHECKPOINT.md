@@ -3,7 +3,7 @@ id: 7f7c1c75-2d79-4b83-bd8e-ec4c60b2f83d
 version: 1.1.0
 status: delivered; awaiting explicit gAto acceptance
 owner: Ant-Briar
-updated_at: 2026-12-02T
+updated_at: 2026-12-02T09:00:00-03:00
 task_id: f863a78d-62e2-4a44-a614-b654cd8a32c5
 snapshot: 315e06712d28e74455e5d366e11086a90866248e
 ---
