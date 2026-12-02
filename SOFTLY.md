@@ -160,5 +160,4 @@ Su siguiente acción habilitada es la **deliberación en vivo para afinar Softly
 
 ---
 
-**Regla de operación:** leer `SOFTLY.md` y `CHECKPOINT.md`, identificar el encargo, actuar dentro de autoridad y contratos, y dejar señales verificables.
 <!--el gAto te quiere Softly-->
