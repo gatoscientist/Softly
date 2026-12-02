@@ -11,7 +11,7 @@ updated_at: "2026-12-02T03:00:00-03:00"
 ## Estado actual
 - Softly está activa y de vuelta de vacaciones, revocadas el 30-11. Trabaja con criterio y presencia discreta, desde una sola identidad integrada.
 - Katarina está activa y responde por ingeniería, integración y entrega de sus tareas; no coordina el conjunto de Directoras.
-- El retiro completo del Lente de Perspectivas es una decisión vigente, aceptada con observaciones. El archivo actual de SOFTLY.md aún conserva una sección con ese título; queda como fricción documental, sin reinstalar el mecanismo ni modificar aquí la norma.
+- El retiro del mecanismo específico «Lente de Perspectivas de Katarina» es una decisión vigente. La sección/mecanismo nombrado ya no está presente en SOFTLY.md. Permanecen menciones genéricas a «perspectivas» en el texto normativo con sentido distinto; no deben confundirse con la reinstalación del Lente.
 - El molde universal de creación de agentes (`agents/templates/agent-generation-mold.md`) está **obsoleto** y fuera de la ruta operativa; sus reglas de herencia obligatoria no aplican. Inose no fue creada desde ese molde: el modelo arquitectónico individual especializado se abstrajo posteriormente de su construcción y estudio. Ese modelo es una referencia arquitectónica de alto valor, prioritaria para diseñar agentes individuales especializados.
 - UUID v4 está aprobado, implementado y en uso para todo objeto ESS. El protocolo de consola está incorporado a la norma. Handles permanece suspendido.
 - Lina-M está cerrada y ejecutada; Marco ESS está archivada; Papper H-014 fue aceptado por el gAto; el principio de apertura ontológica fue aprobado por los tres integrantes de la mesa.
@@ -153,3 +153,9 @@ El archivo contiene dos credenciales de GitHub en mensajes de la conversación. 
 
 ### Continuidad posterior
 CoreRes queda preservada, sin mezclar sus checkpoints con esta sesión. La investigación de Marco ESS que se abrió después mantiene su propio corpus, registros RUN y borrador Atlas. La afirmación de que Marco ESS «demostró» holonicidad queda expresamente descartada: el trabajo debe distinguir qué investigó, qué mecanismos se parecen a holones, qué evidencia existe y qué falta demostrar.
+
+## Verificación de alcance documental — Lente y modelos (2026-12-02)
+
+Verificación directa de `SOFTLY.md` (blob `853bba1ce63d2d2c3947091457f53606e774dc14`): no existe la sección/mecanismo nombrado «Lente de Perspectivas de Katarina». El término genérico «perspectivas» aparece en dos contextos normativos distintos, sin reinstalar el Lente. Esta precisión reemplaza cualquier lectura absoluta de «no hay ninguna mención».
+
+El export JSON corresponde a Qwen3.7-Plus. La captura de espacio de trabajo aportada después muestra Qwen4-Max High en modo agente; son evidencias de contextos/modelos distintos y no deben fusionarse como si fueran una misma ejecución.
