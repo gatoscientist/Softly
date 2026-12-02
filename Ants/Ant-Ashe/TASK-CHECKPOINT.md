@@ -7,11 +7,15 @@ updated_at: 2026-12-02T04:00:00-03:00
 task_id: 8cf41047-a837-47c9-8225-c04182e6e8fd
 ---
 # Checkpoint de tarea — Ant-Ashe
-## Cursor
-Snapshot y commit/ref: pendientes de capturar al iniciar. Último lote: ninguno. Próximo: árbol raíz, fuentes rectoras y mapa inicial de unidades.
-## Cobertura
-Árbol: 0% verificado. Lectura profunda: no iniciada. Entregables: ninguno.
-## Acción
-Inventariar árbol, definir lotes pequeños y registrar primero el snapshot. No declarar cobertura sin evidencia.
-## Regla de avance
-Tras cada lote registrar rutas, profundidad, hallazgos y siguiente cursor. Crear entregable solo si hay análisis sustantivo.
+## Estado de la tarea integral
+- Mandato: recorrer y analizar todo Softly en una única definición de tarea.
+- Estado: preparada; ejecución aún no iniciada.
+- Snapshot/commit: capturar al comenzar.
+- Cobertura: todavía no verificada.
+- Entregables: aún no producidos.
+
+## Continuidad estigmergica
+Este checkpoint conserva evidencia y contexto que la interacción requiera. No prescribe lotes, fases ni detenciones. Durante la tarea se actualiza conforme avanza el recorrido, y el objetivo sigue siendo completar el análisis integral y sus entregables en esta misma definición.
+
+## Regla de honestidad
+Distinguir rutas inventariadas de documentos efectivamente analizados. No afirmar completitud sin evidencia. Si un límite externo real impide finalizar, anotar lo realizado y la continuación exacta; no convertirlo en comportamiento planificado.
