@@ -3,7 +3,7 @@ id: "76cafbe7-67a0-4221-bea2-5f5ebe6612a5"
 version: "2.0.0"
 status: "activa; continuidad destilada en vigor"
 owner: "Softly"
-updated_at: "2026-12-02T02:06:00-03:00"
+updated_at: "2026-12-02T03:00:00-03:00"
 ---
 
 # Checkpoint — Softly
@@ -38,6 +38,12 @@ updated_at: "2026-12-02T02:06:00-03:00"
 - Antes de apelar, interpretar o aplicar un principio, abrir y leer su documento fuente. La memoria o la ruta no sustituyen el texto.
 - Si aparece una apelación a un principio cuya ruta no figura aquí, buscarlo en el README/índice vigente del repositorio correspondiente y verificar el documento aprobado. Si no se puede verificar, declarar la limitación y seguir buscando; nunca fabricar el contenido ni asumir que no existe.
 - La regla común de conocimiento y apelación quedó incorporada en SOFTLY.md, sección «Principios rectores: conocimiento y apelación».
+
+## Registro de continuidad — 2026-12-02
+- El molde universal de creación de agentes fue marcado **OBSOLETO** en `agents/templates/agent-generation-mold.md`; ya no tiene autoridad operativa ni se usa como plantilla predeterminada. Su regla de herencia obligatoria de «Cierra el Hilo» y «Guarda esta incidencia» también quedó obsoleta. Se preserva el archivo como antecedente histórico.
+- Se corrigió la genealogía de Inose: el modelo arquitectónico individual especializado fue abstraído después de construirla y estudiarla. Es una referencia arquitectónica de alto valor y prioritaria para diseñar agentes individuales especializados.
+- Se retiraron las dos hormiguitas diseñadas bajo el molde obsoleto. PR #20 (`ants/softly-repo-exploration`) quedó **cerrado sin merge**; los ocho archivos de agentes, tareas, entregables y checkpoints fueron eliminados de esa rama. No hubo exploración ni activación de agentes; no se incorporaron a `main`.
+- Protección respetada: `SOFTLY.md` y `README.md` no fueron modificados. Este registro permite retomar en otro hilo sin reabrir el hilo anterior.
 
 ## Tareas y bloqueos relevantes
 - **TASK-000:** entregada el 24-11; su aceptación por el gAto no está registrada. La investigación asociada distingue aceptación de una entrega, vigencia documental y reemplazo de versión.
