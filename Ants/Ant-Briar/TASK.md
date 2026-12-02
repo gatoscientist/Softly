@@ -24,6 +24,13 @@ Los checkpoints son huellas estigmergicas de continuidad. Se actualizan en lími
 
 Referencia metodológica observada: `ESS-Lab/Papper/L1/Operadora/Tasks/RND-003/ENCARGO-INOSE-RND-003.md` y `RND-005/ENCARGO-INOSE-RND-005.md`: alcance amplio, trabajo autónomo, checkpoints no equivalentes a detener y aceptación basada en cobertura y evidencia.
 
+## Protocolo obligatorio de acceso y recorrido
+1. Captura el commit y consulta el árbol completo mediante GitHub Git Trees API: `https://api.github.com/repos/gatoscientist/Softly/git/trees/<REF>?recursive=1`, donde `<REF>` es el commit fijado o la rama resuelta a su SHA.
+2. Verifica `tree`, `truncated: false` y registra el SHA. No inventaries desde búsquedas parciales.
+3. Si falla, prueba lectura recursiva por directorios (`contents`) y registra errores concretos por ruta. El fallo de una vía no demuestra que todas estén bloqueadas.
+4. En este entorno se comprobó que el endpoint recursivo funciona: snapshot consultado `315e06712d28e74455e5d366e11086a90866248e`, 261 entradas, 216 archivos, 201 Markdown y 15 JSON/JSONL, `truncated: false`. Revalida al iniciar.
+5. Continúa con el análisis integral y la producción de entregables. No cierres como bloqueada sin error reproducible y alternativas probadas. Si un recurso de herramienta falla, busca otra vía autorizada y sigue con el resto mientras preservas la evidencia.
+
 ## Cobertura obligatoria
 - Todo el árbol versionado de `gatoscientist/Softly` en el snapshot fijado.
 - Inventariar cada ruta y declarar estado real de revisión.
