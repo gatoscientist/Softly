@@ -30,7 +30,7 @@ Todos los artefactos están en `main`, bajo `Ants/Ant-Briar/`.
 
 | Artefacto | Commit de actualización |
 |---|---|
-| `INVENTARIO-RUTAS.md` | `2d6e054b95d453c9801e048a5d3f6f15870c1f56` |
+| `INVENTARIO-RUTAS.md` | `07ce8b6e2e8af39970601e110e3508ebff3b070d` |
 | `DIVERGENCIAS-MATERIALES.md` | `5165de017760a9750af7954ef21b1cb17256ecc8` |
 | `MATRIZ-PROCEDENCIA-COHERENCIA.md` | `cccc49ef865a46ff878334972944604dc53f2082` |
 | `MAPA-ESTADOS-DOCUMENTALES.md` | `607a5fdcf4910d8f90ddefc8e4b159adacc6dc99` |
