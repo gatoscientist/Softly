@@ -8,32 +8,32 @@ status: draft_analytical_deliverable
 Clasificación: **evolución** cuando una decisión posterior sustituye deliberadamente una anterior; **conflicto** cuando dos fuentes actualmente presentadas como aplicables son incompatibles; **histórico** cuando la fuente se preserva pero ya no gobierna; **alcance distinto** cuando las afirmaciones aplican a objetos/fechas distintos; **ambigüedad** cuando falta una regla o el estado no permite resolver; **no verificable** cuando la evidencia disponible no permite concluir.
 
 ## D-01. Runtime: norma de retiro frente a artefactos con estado aceptado
-**Clasificación:** evolución explícita + conflicto de estado residual.
+**Clasificación:** evolución explícita + referencia administrativa desactualizada.
 
 - **Fuentes:** `SOFTLY.md` declara Runtime excluido de la arquitectura; RESET-CORE-2026-002, adendas 12.1 y 12.2, ordena su retiro de vigencia y cierre administrativo de todos los elementos dependientes. En sentido contrario, `decisions/README.md`, `decisions/ADR-0003-aislamiento-y-ledger-encadenado-mini-0.2.md` y `logs/decisions.jsonl` aún presentan Mini 0.1/0.2 como decisiones aceptadas y protocolos/resultados bajo `experiments/` los describen como ejecutados/probados preliminarmente.
 - **Qué puede concluirse:** las ADR son historia de evolución, pero en este snapshot su estado/ubicación no está armonizado con la adenda vinculante de retiro. No deben reactivar Runtime ni imponer pendientes.
 - **No hacer:** Briar no borra, reescribe ADRs ni cambia sus estados. Se registra la discrepancia para tratamiento autorizado.
 
-## D-02. Molde universal: obsoleto vs referido como canónico
-**Clasificación:** conflicto documental de vigencia.
+## D-02. Molde universal: ratificación posterior vs índices/modelos heredados
+**Clasificación:** evolución explícita + referencias históricas no reconciliadas.
 
-- **Fuentes:** `CHECKPOINT.md` y `agents/templates/agent-generation-mold.md` dicen OBSOLETO/fuera de ruta. `docs/operating-model.md` y `docs/architecture/operational-modes-and-autocoordination.md` aún indican aplicar el molde como canónico; `agents/README.md` también remite a él como fuente vigente.
-- **Impacto:** instrucciones de arranque/creación pueden hacer que una instancia siga una plantilla retirada.
-- **Tratamiento:** marcar los documentos de coordinación como divergentes; requiere actualización bajo autoridad, no reinterpretación local.
+- **Fuentes:** `archive/CHECKPOINT-1.8.0-2026-12-02.full.md`, sección «Molde universal de agentes e control Inose», registra que gAto confirmó el molde como artefacto oficial en producción e indicó que no debe tratarse como propuesta pendiente. En contraste, `agent-generation-mold.md` y `agents/templates/README.md` contienen marcas de obsolescencia heredadas; `docs/operating-model.md`, `docs/architecture/operational-modes-and-autocoordination.md` y `agents/README.md` lo describen como canónico.
+- **Impacto:** el archivo y sus índices no presentan un estado único; el checkpoint archivado y el mandato expreso más reciente restauran la autoridad productiva del molde. No se puede inferir qué partes antiguas del propio cuerpo deben restaurarse o excluirse sin reconciliar versión y alcance.
+- **Tratamiento:** retirar la afirmación anterior de que el molde está retirado. Documentar la ratificación y la discrepancia de cabeceras, sin cambiar fuentes.
 
-## D-03. Lente de Perspectivas: retiro declarado vs sección en núcleo
-**Clasificación:** evolución registrada + conflicto de consistencia.
+## D-03. Lente de Perspectivas: retiro aceptado vs rastros históricos
+**Clasificación:** evolución explícita; no se sostiene el conflicto nuclear anterior.
 
-- **Fuentes:** CHECKPOINT v2.0 registra retiro completo al 2026-12-01; `docs/changes/2026-12-01-retiro-lente-perspectivas.md` y `agents/profiles/softly-perspective-lens.md` lo identifican como retirado/histórico. `SOFTLY.md` todavía contiene la sección “Lente de Perspectivas de Katarina” con comportamiento operativo.
-- **Impacto:** la fuente normativa principal conserva instrucciones incompatibles con la decisión de retiro.
-- **Clasificación temporal:** el perfil lens es histórico; la sección en SOFTLY no está marcada como tal.
+- **Fuentes:** la orden de retiro de la tarea `934f859d-7223-4138-a28f-402affecbe51.md`, `docs/changes/2026-12-01-retiro-lente-perspectivas.md` y el checkpoint 1.8 registran retiro e implementación. La alineación explícita de gAto en `archive/CHECKPOINT-1.8.0-2026-12-02.full.md` confirma que la decisión fue tomada y la entrega aceptada con observaciones. El perfil antiguo se conserva como antecedente histórico. Las menciones de perspectivas en otros agentes, como la cápsula interna de Katarina, son objetos diferentes.
+- **Impacto:** evitar reactivar el mecanismo o tratar su aceptación como pendiente. La matriz de estados debe describir restos documentales por alcance, no afirmar que el núcleo vigente sigue imponiendo el Lente retirado.
+- **Tratamiento:** se retira el falso positivo «SOFTLY mantiene sección activa del antiguo Lente»; toda mención residual exige verificar a qué lente/objeto se refiere.
 
-## D-04. Protocolo de consola: obligatorio en núcleo vs pendiente de incorporación
-**Clasificación:** conflicto de activación normativa.
+## D-04. Protocolo de consola: activación normativa y referencias desfasadas
+**Clasificación:** norma explícita + índices no reconciliados.
 
-- **Fuentes:** `SOFTLY.md` establece consulta obligatoria previa a toda operación de consola. `docs/console-operation-protocol.md` se declara `proposed_pending_core_reference` y afirma que activación universal espera modificación por gAto; CHECKPOINT v2.0 mantiene esa decisión pendiente; `agents/README.md` también dice que la activación formal sigue pendiente.
-- **Impacto:** el cuerpo del núcleo ya incorpora obligación, mientras el propio protocolo y checkpoint sostienen que aún no está formalizada.
-- **Tratamiento:** no elegir unilateralmente qué fuente prevalece; escalar como contradicción normativa a gAto.
+- **Fuentes:** `SOFTLY.md` incorpora el protocolo universal de operación de consola como instrucción obligatoria. El checkpoint 1.8 conserva un estado anterior que decía que faltaba la referencia en el núcleo; más adelante, la alineación de gAto confirma que está incorporado en la norma. `docs/console-operation-protocol.md`, `agents/README.md` y otros índices conservan `proposed_pending_core_reference` o pendiente.
+- **Impacto:** el núcleo ya contiene la obligación y los índices/documento auxiliar no actualizan el estado. No corresponde presentar la activación como pendiente.
+- **Tratamiento:** registrar el rezago de referencias; no cambiar la norma ni su alcance desde esta auditoría.
 
 ## D-05. Catálogo taxonómico 1.1.0 vs tres identidades vigentes
 **Clasificación:** evolución de registro + estado residual.
@@ -42,12 +42,12 @@ Clasificación: **evolución** cuando una decisión posterior sustituye delibera
 - **Impacto:** un consumidor del registry 1.1.0 puede interpretar agentes retirados como disponibles; la evidencia del campo dice disponibilidad declarada, no proceso activo, pero el conjunto tampoco representa el reset vigente.
 - **Tratamiento:** identificar 1.1.0 como histórico/legacy o revisar el vínculo de catálogo por decisión de gAto; no modificar aquí.
 
-## D-06. Handoff: tarea central vs esquema no exige vínculo de tarea
-**Clasificación:** desajuste contractual/ambigüedad.
+## D-06. Handoff: opcionalidad conceptual vs obligatoriedad estructural
+**Clasificación:** conflicto de contrato/interoperabilidad.
 
-- **Fuentes:** `SOFTLY.md` y `contracts/README.md` hacen de la tarea la unidad canónica; `agents/templates/handoff.md` requiere incluir `TASK_ID` si existe. `schemas/handoff.schema.json` lo describe como ID estable “cuando” está vinculado, pero `task_id` no figura en la lista `required`, mientras sí exige `assignment_id`.
-- **Impacto:** el schema permite transferencias no ligadas a una tarea y no fuerza trazabilidad de ciclo de vida.
-- **Clasificación:** no necesariamente contradicción si se permiten handoffs ad hoc; falta una regla de excepción explícita frente al mandato task-centric.
+- **Fuentes:** `docs/architecture/task-centric-coordination.md`, sección 4, dice que `task_id` es opcional cuando el handoff no está vinculado a una tarea registrada. `schemas/handoff.schema.json`, en cambio, lo incluye en `required` y exige string no vacío.
+- **Impacto:** un handoff ad hoc permitido por el contrato conceptual no puede validarse con el schema vigente. La obligación de task_id cuando sí existe tarea está correctamente expresada; falta representar la excepción.
+- **Tratamiento:** se registra como brecha de serialización; la auditoría no cambia schema ni contrato.
 
 ## D-07. Checkpoint de Briar: bloqueo antiguo frente a nueva instrucción de acceso
 **Clasificación:** evolución de tarea / checkpoint desactualizado.
@@ -85,11 +85,12 @@ Clasificación: **evolución** cuando una decisión posterior sustituye delibera
 - TASK-2026-003 está `ready`, con siguiente acción en deliberación directa y dependencias de archivos ESS-Lab no presentes en el árbol Softly. Estado ready no demuestra recepción/inicio.
 - Tareas del reset y cierres administrativos deben distinguirse de aceptación técnica conforme a sus contratos.
 
-## D-12. Cobertura de auditoría declarada
-**Clasificación:** limitación verificable, no contradicción de fuentes.
+## D-12. Cobertura de lectura y alcance de los resultados
+**Clasificación:** cobertura semántica completa de blobs del snapshot verificada.
 
-- El tree recursivo completo se verificó; la inspección de contenido en esta interacción fue selectiva. Los documentos de investigación previos también distinguen inspección de árbol de lectura selectiva (p.ej., coordinación universal).
-- El inventario separa lectura directa (R) y metadata-only (M). No se declara contenido íntegro revisado para rutas M. Esta limitación impide aceptar el criterio de “cada documento leído y contrastado” aunque sí permite evidenciar divergencias materiales de alto impacto.
+- El árbol contiene 216 blobs: 201 Markdown, 10 JSON, 4 JSONL y un `.gitattributes`.
+- El inventario asigna `R` a los 216 blobs y `M` a 45 entradas de tipo tree (directorios). El contenido textual fue leído desde el ref fijado; los directorios se incluyen como rutas estructurales, no como documentos pendientes.
+- La cobertura de lectura no equivale a validación experimental, auditoría externa ni aceptación de gAto. Los informes distinguen esos niveles.
 
 ## D-13. RESET-CORE-002 clasificado como legado inactivo
 **Clasificación:** conflicto de estado documental.
@@ -114,9 +115,9 @@ Clasificación: **evolución** cuando una decisión posterior sustituye delibera
 - No reabrir ni ejecutar la tarea por inferencia; la auditoría la registra como un estado local que debería alinearse administrativamente por el responsable/autoridad.
 
 
-## D-16. Obligaciones universales de hilo/incidencia sobreviven en índice de logs
-**Clasificación:** conflicto entre regla histórica y molde actualizado.
+## D-16. Obligaciones heredadas de cierre/incidencia
+**Clasificación:** evolución de modelo general y riesgo de referencia cruzada.
 
-- `logs/threads/README.md` contiene una sección que declara que agentes nuevos/migrados deben cumplir universalmente «Guarda esta incidencia» y «Cierra el Hilo», incluyendo Softly.
-- `agents/templates/agent-generation-mold.md` marca explícitamente como obsoleta la herencia universal de esas capacidades y prohíbe activarla como requisito de agentes nuevos o trabajos actuales.
-- El README de logs es un índice de uso vigente (no se identifica como snapshot histórico) y puede imponer obligaciones retiradas. Debe distinguirse la regla histórica del procedimiento actual; Briar no edita el índice ni resuelve el mandato.
+- `docs/architecture/agent-model-v0.1.md` incluye Cierra el Hilo y Guarda esta incidencia como protocolos universales. `docs/architecture/general-agent-model-principles-v0.1.md` aclara que los calendarios y responsabilidades son reglas de proceso particulares, no principios transversales universales. `logs/threads/README.md` conserva lenguaje imperativo para agentes nuevos/migrados. La alineación posterior de gAto y el molde vigente ratificado el 2-12 dejan obsoleta la herencia universal anterior.
+- **Impacto:** el índice de hilos puede hacer que se importen obligaciones antiguas en contextos donde ya no aplican. No se debe borrar su historia ni generalizar la regla a toda familia de agentes.
+- **Tratamiento:** clasificar como referencia heredada que requiere lectura contextual; no como conflicto con el molde actualmente ratificado.
