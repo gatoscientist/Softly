@@ -54,3 +54,5 @@ Se leyeron directamente en el snapshot (no solo por referencia): `README.md`, `S
 Softly tiene una base de gobernanza y contratos razonablemente explícita, con buena separación entre autoridad, propuesta, ejecución y evidencia. La principal debilidad observada no es ausencia de reglas, sino **deriva de estado entre documentos**: decisiones nuevas y checkpoints ya actualizados coexisten con índices, ADRs, moldes, perfiles y protocolos que siguen usando vocabulario o autoridad de etapas anteriores.
 
 La acción de gobierno que corresponde no es que Briar “arregle” las fuentes. La auditoría identifica y documenta; el gAto decide correcciones normativas y los responsables autorizados las ejecutan.
+| RESET-CORE-002 como orden vigente | docs/governance/RESET-CORE-2026-002.md, cabecera y precedencia | archive/v1.0-legacy/README.md | Conflicto de clasificación temporal: archivo legacy incluye la orden vigente dentro de materiales inactivos. |
+| Versión normativa Softly | SOFTLY.md, cabecera v2.0.0 active | Sección “Estado de puente hacia Softly 2.0”; CHECKPOINT v2.0.0 | Residuo de transición: la norma declara 2.0 activa y aún se describe como 1.1 puente. |
