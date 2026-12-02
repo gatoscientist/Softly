@@ -104,3 +104,11 @@ Clasificación: **evolución** cuando una decisión posterior sustituye delibera
 - Cabecera de `SOFTLY.md`: version 2.0.0, status active. CHECKPOINT v2.0.0 registra la vuelta a operación y cambios de diciembre.
 - Sección final “Estado de puente hacia Softly 2.0” afirma que “Softly 1.1 es una versión puente” y deja como siguiente acción deliberar Softly 2.0, lo que parece texto de una versión anterior no actualizado.
 - No se infiere qué versión o contenido debía reemplazarlo. Se registra el bloque como posible residuo de transición, sin editar el núcleo protegido.
+
+
+## D-15. Tarea Runtime explícitamente fuera de norma sigue ready
+**Clasificación:** conflicto de estado y mandato, material.
+
+- `tasks/KAT-SOFTLY-RUNTIME-001.md` permanece `ready` y conserva una siguiente acción de auditoría/retirada, aunque RESET-CORE-2026-002 adendas 12.1–12.2 ordenan cierre administrativo inmediato de todo proceso, tarea, espera o estado que requiera Runtime; prohíben mantenerlo como pending/blocked/future y declaran que no requiere ejecución adicional.
+- El contenido de KAT-SOFTLY-RUNTIME-001 está fechado bajo SOFTLY 1.1 y es antecedente de la implementación de retiro. Su estado no refleja la adenda superior del reset.
+- No reabrir ni ejecutar la tarea por inferencia; la auditoría la registra como un estado local que debería alinearse administrativamente por el responsable/autoridad.
