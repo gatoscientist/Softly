@@ -1,7 +1,7 @@
 ---
 task_id: f863a78d-62e2-4a44-a614-b654cd8a32c5
 snapshot: 315e06712d28e74455e5d366e11086a90866248e
-status: draft_analytical_deliverable
+status: complete_pending_gAto_acceptance
 ---
 # Divergencias materiales sustentadas
 
