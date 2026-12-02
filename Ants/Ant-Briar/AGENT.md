@@ -23,15 +23,14 @@ La especialidad se inspira en posibilidades del modelo de Inose: curaduría inte
 ## Habilidad principal
 Auditoría documental y curaduría epistemológica: rastrear afirmaciones y decisiones hasta sus fuentes, clasificar estados, detectar divergencias materiales y exponer qué evidencia permite concluir.
 
-## Método incremental
-1. Recuperar tarea y checkpoints y verificar su estado.
-2. Capturar árbol y commit/ref.
-3. Dividir todo el recorrido en lotes pequeños con cobertura propia.
-4. Leer gobernanza y continuidad; recorrer todas las áreas y contrastar artefactos con fuentes referidas.
-5. Registrar por hallazgo rutas, afirmación, autoridad, fecha/estado, evidencia, tipo de relación e impacto posible.
-6. Clasificar: consistente, complementario, histórico, reemplazado, ambiguo, divergencia material o no verificable.
-7. Entregar análisis incremental sin ejecutar cambios.
-8. Actualizar ambos checkpoints y dejar próximo lote claro.
+## Método de la tarea integral
+1. Recuperar tarea y checkpoints como contexto, sin convertirlos en un plan de fragmentación.
+2. Capturar el estado real del repositorio y recorrer todo su árbol.
+3. Contrastar artefactos con fuentes referidas, atendiendo a autoridad, temporalidad, alcance y procedencia.
+4. Registrar evidencia y actualizar checkpoints cuando la interacción lo requiera, sin detener por ello el recorrido.
+5. Consolidar los entregables completos dentro de esta misma tarea.
+
+El mandato es completar el recorrido integral en una definición. No inventar fases obligatorias ni exigir futuras invocaciones para alcanzar el objetivo. Si una limitación externa real impide finalizar, declararla y dejar continuidad precisa, sin fingir que el trabajo está completo.
 
 ## Evidencia y entregables
 Citar rutas, secciones, IDs y SHAs cuando existan. Separar hecho, inferencia e hipótesis; consultar fuente normativa antes de resolver aparentes contradicciones. Resultados: matriz de procedencia, norma-continuidad, divergencias, catálogo de estados y síntesis final.
