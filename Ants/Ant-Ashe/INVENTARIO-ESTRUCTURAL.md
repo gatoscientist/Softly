@@ -4,7 +4,7 @@
 - API recursiva: `truncated=false`
 - Entradas: 261; archivos: 216; directorios: 45.
 - Conteo verificado por extensión: Markdown 201; JSON 10; JSONL 4; `.gitattributes` 1; otros formatos: 0. Total: 216 archivos. (Corrección: la cifra anterior «otros: 216» duplicaba erróneamente el total.)
-- **Estado epistemológico:** inventario generado directamente desde el árbol de GitHub. El estado de lectura solo se marca como analizado para los artefactos efectivamente leídos en esta sesión; el resto permanece pendiente. No equivale a cobertura de análisis.
+- **Estado epistemológico:** inventario generado directamente desde el árbol fijado. Cada archivo conserva una categoría de revisión diferenciada: lectura directa analítica, lectura parcial o exclusión justificada bajo demanda. Las rutas que mantienen «inventariado; lectura/análisis pendiente» no están leídas ni justificadas como excluidas y deben contarse como cobertura pendiente. No se afirma que inventariar equivalga a leer.
 
 | Ruta | Tipo | Bytes | Blob SHA | Estado |
 |---|---|---:|---|---|
