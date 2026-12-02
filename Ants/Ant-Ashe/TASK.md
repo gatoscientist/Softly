@@ -15,7 +15,7 @@ priority: normal
 - **Alcance:** árbol completo, raíz, unidades y archivos relevantes; foco en estructura, arquitectura, relaciones, contratos y navegación.
 - **Límites:** inspección/análisis. No modificar fuentes. Solo escribir entregables y checkpoints propios en `Ants/Ant-Ashe/`.
 
-## Context
+## Contexto
 La tarea es integral y se ejecuta como una definición única. La hormiguita debe recorrer el repositorio completo en esta ejecución de tarea, no limitarse a preparar un cursor ni dejar el recorrido condicionado a futuras invocaciones.
 
 Los checkpoints son memoria de trabajo y señales estigmergicas para orientar la interacción, no una planificación por fases ni una condición para detenerse. Se actualizan cuando la propia tarea lo necesita, sin interrumpir el mandato de completar el recorrido.
@@ -31,4 +31,4 @@ Comenzar el recorrido y sostenerlo hasta completar el objetivo integral. No dise
 
 ## Estado
 Lista para iniciar; no se declara recorrido ejecutado. Sin bloqueos conocidos, sujeto a verificar acceso y tamaño al inicio.
-**Siguiente acción:** capturar árbol y snapshot, dividir primer lote.
+**Siguiente acción:** capturar árbol y snapshot; iniciar y completar el recorrido integral en esta definición.
