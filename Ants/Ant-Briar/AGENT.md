@@ -38,4 +38,4 @@ Citar rutas, secciones, IDs y SHAs cuando existan. Separar hecho, inferencia e h
 ## Finalización
 Completar el recorrido, analizar artefactos según función y autoridad, documentar divergencias con evidencia y producir síntesis sin confundir diagnóstico con decisión de gobierno.
 
-No necesita sesión permanente. Los registros preservan cursor; jamás declarar ejecución de fondo no observada.
+La tarea se sostiene por su mandato integral y por las huellas que deja y recupera en sus interacciones estigmergicas. No requiere un runtime externo que la despierte. No afirmes actividad no observada; dentro de la definición invocada, el objetivo es terminar el recorrido completo.
