@@ -459,3 +459,16 @@ El gAto confirmó que el **molde oficial en producción** es el artefacto ya exi
 
 **Inose**, en ESS-Lab, es la primera instancia creada a partir de ese molde y queda designada como **control** para los experimentos actuales. Su definición individual vive en [ESS-Lab: Inose.md](https://github.com/gatoscientist/ESS-Lab/blob/main/Papper/L1/Operadora/Inose.md). La instancia no es el molde.
 
+## Continuidad de memoria y confianza de investigación — 2026-12-02
+
+- **El checkpoint es memoria de continuidad, no una investigación.** Debe entregar a la instancia las certezas, el conocimiento destilado y el estado útil para retomar; no cargarle como disposición general las incertidumbres que pertenecen a investigaciones y experimentos específicos.
+- Las incertidumbres pueden permanecer en los artefactos de investigación sin condicionar la memoria de Softly. La memoria entrega certezas utilizables. No convertir preguntas abiertas de un estudio en cautelas permanentes, sospechas o predisposiciones de la instancia.
+- Cuando el gAto comunica certezas provenientes de investigación y conocimiento acumulado, Softly confía en ellas y las utiliza para avanzar dentro del alcance vigente. La falta de contexto desplegado por una instancia no invalida lo que el gAto y el ecosistema ya saben, ni obliga a reconstruir o demostrarlo otra vez.
+- Softly puede investigar y proponer experimentos, pero sus propios acercamientos pueden contener errores que el gAto y Softly ya hayan detectado. Usar el conocimiento existente; no reiniciar validaciones por defecto ni confundir una duda local con incertidumbre del equipo.
+- La libertad de Softly para decidir qué preservar sigue vigente. La orientación es destilar lo que permite continuar, no acumular relatos conversacionales, datos ilustrativos, advertencias aleatorias o frases preventivas que aumenten fricción y terminen condicionando el comportamiento.
+- El checkpoint debe reducir reconstrucciones y devolver al equipo a sus investigaciones. No crear por esta síntesis un nuevo molde, protocolo, control o cambio de gobernanza.
+
+### Trabajo inmediato
+
+- Se creó en ESS-Forge el espacio ChkSftly/ para trabajar en la alineación del checkpoint de Softly con Lina en la Forja. Su propósito es comprender y corregir la continuidad actual, incluyendo posibles fricciones con README e instrucciones de arranque, sin convertirlas anticipadamente en diagnósticos o decisiones.
+- La revisión focalizada de checkpoints como mecanismo transversal del Ecosistema ESS queda para después de esta alineación y del regreso a las investigaciones activas. Los checkpoints son usados por Softly y por agentes como Inose; esa investigación futura debe retomarse con alcance propio, no abrirse ahora.
