@@ -86,7 +86,7 @@ verified_at: 2026-12-02
 | `docs/architecture/task-centric-coordination.md` | blob | 7042 | `c485aed4c48d743bf1fb449fe3583cdb50b44353` | R |
 | `docs/architecture/taxonomy-and-mold-validation.md` | blob | 3969 | `85f2f93923964486d49cfd77093456df9db0db9b` | M |
 | `docs/changes` | tree | — | `299645511a2374a1a3a163d0408cae4b7ef09ad2` | M |
-| `docs/changes/2026-11-26-checkpoint-continuity.md` | blob | 2834 | `aeb75c64ef8afc06e11d9e717743f7e480a4448b` | M |
+| `docs/changes/2026-11-26-checkpoint-continuity.md` | blob | 2834 | `aeb75c64ef8afc06e11d9e717743f7e480a4448b` | R |
 | `docs/changes/2026-11-26-incidencia-criterio-version-runtime.md` | blob | 2947 | `5619e3cc00aa28841d66783a283ad156983f9b7e` | M |
 | `docs/changes/2026-12-01-retiro-lente-perspectivas.md` | blob | 9040 | `125686684881bda1c1f7497c207b77aa5db74659` | R |
 | `docs/console-operation-protocol.md` | blob | 12289 | `e99c7b469b1b5f5b9f0444d6b55384b1bba6c051` | R |
@@ -228,8 +228,8 @@ verified_at: 2026-12-02
 | `research/notes/Conocí a Cytryna.md` | blob | 16047 | `1b5e14e3906b556385f3f143e5a67699c3d54255` | R |
 | `research/notes/README.md` | blob | 1228 | `615f64eac564e358ca6b23bd47b9d8166718e27f` | M |
 | `research/reviews` | tree | — | `466bbe3e7a558c1a673f1b884903877b35126630` | M |
-| `research/reviews/2026-11-16-analisis-consistencia-registro-taxonomias.md` | blob | 5801 | `373e8fe26e0285d4371154340a59575eaa93dee1` | M |
-| `research/reviews/2026-11-16-revision-critica-softly-godot-parte-ii.md` | blob | 10376 | `4f9489ad2a0c4f6d302349e3b3fcc2c1fde2fe5a` | M |
+| `research/reviews/2026-11-16-analisis-consistencia-registro-taxonomias.md` | blob | 5801 | `373e8fe26e0285d4371154340a59575eaa93dee1` | R |
+| `research/reviews/2026-11-16-revision-critica-softly-godot-parte-ii.md` | blob | 10376 | `4f9489ad2a0c4f6d302349e3b3fcc2c1fde2fe5a` | R |
 | `research/sources` | tree | — | `53318292482b04f9d3759668333e95b06a78bf40` | M |
 | `research/sources/2026-11-agent-design-landscape.md` | blob | 8462 | `b7b3510e90a19cc6494209d21ab9b82bd17c00bb` | R |
 | `research/sources/README.md` | blob | 516 | `23ede26a9c493bb7b055f4dc892fbce5b190debc` | M |
@@ -238,15 +238,15 @@ verified_at: 2026-12-02
 | `research/syntheses/2026-11-13-linea-base-contaminacion-multirrama-titan.md` | blob | 21122 | `8acbc404414c23e6c82ef27b943c13125505d5f7` | R |
 | `research/syntheses/2026-11-13-proposito-y-diseno-investigacion-agentes-blandos.md` | blob | 26440 | `b7e4b8441360e8fb506f9ed52ccdb5f037f85081` | R |
 | `research/syntheses/2026-11-14-investigacion-conjunta-godot-parte-ii.md` | blob | 25561 | `619fe0a6e62977358e67a3bd1ec32278246144c5` | R |
-| `research/syntheses/2026-11-16-softly-min-nucleo-minimo-y-equivalencia-funcional.md` | blob | 34362 | `fa1a9ec3a83fd727b06057b55847fcc5da2c16e2` | M |
-| `research/syntheses/2026-11-18-coordinacion-lina-softly-capsulas-y-criterio.md` | blob | 6104 | `c370f68ae9e47a5b7e0604c281f2fc0d0d1a75bc` | M |
+| `research/syntheses/2026-11-16-softly-min-nucleo-minimo-y-equivalencia-funcional.md` | blob | 34362 | `fa1a9ec3a83fd727b06057b55847fcc5da2c16e2` | R |
+| `research/syntheses/2026-11-18-coordinacion-lina-softly-capsulas-y-criterio.md` | blob | 6104 | `c370f68ae9e47a5b7e0604c281f2fc0d0d1a75bc` | R |
 | `research/syntheses/README.md` | blob | 809 | `94a275565c6d33c693bec554aaa7a905225c7ac0` | R |
 | `responses` | tree | — | `de51b10e3fd2d2b09ea49d2d556bc60f5f90f0de` | M |
-| `responses/RESPUESTA-LINA-SOFTLY-001.md` | blob | 5991 | `481f32f292167a309d6054db8502b7dcb38121e8` | M |
-| `responses/RESPUESTA-LINA-SOFTLY-002.md` | blob | 2307 | `99ff4599aef5fa4ad7663f5b45dd1bbb24081d2f` | M |
-| `responses/RESPUESTA-LINA-SOFTLY-003.md` | blob | 1465 | `869ca9288c86e59432687b69aaf7a85ef3590d71` | M |
-| `responses/RESPUESTA-LINA-SOFTLY-004.md` | blob | 1243 | `9e2ab1b0389891677c89f3e04b1870ee215c5e38` | M |
-| `responses/RESPUESTA-SOFTLY-LINA-003.md` | blob | 1809 | `69f51d2c3c399e3f2057cd5b336655dc8c61f5c9` | M |
+| `responses/RESPUESTA-LINA-SOFTLY-001.md` | blob | 5991 | `481f32f292167a309d6054db8502b7dcb38121e8` | R |
+| `responses/RESPUESTA-LINA-SOFTLY-002.md` | blob | 2307 | `99ff4599aef5fa4ad7663f5b45dd1bbb24081d2f` | R |
+| `responses/RESPUESTA-LINA-SOFTLY-003.md` | blob | 1465 | `869ca9288c86e59432687b69aaf7a85ef3590d71` | R |
+| `responses/RESPUESTA-LINA-SOFTLY-004.md` | blob | 1243 | `9e2ab1b0389891677c89f3e04b1870ee215c5e38` | R |
+| `responses/RESPUESTA-SOFTLY-LINA-003.md` | blob | 1809 | `69f51d2c3c399e3f2057cd5b336655dc8c61f5c9` | R |
 | `responses/RESPUESTA-SOFTLY-LINA-004.md` | blob | 1307 | `74a36ac51103cae86c8cbfde0787edf3a6ad000c` | M |
 | `responses/RESPUESTA-SOFTLY-LINA-005.md` | blob | 848 | `2d7fc2ed9f72df23b5a11aca4475b4a256405386` | M |
 | `schemas` | tree | — | `e4752429810be58f44a7b4fa6ae8410975c88247` | M |
