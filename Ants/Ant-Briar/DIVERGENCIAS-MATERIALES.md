@@ -90,3 +90,17 @@ Clasificación: **evolución** cuando una decisión posterior sustituye delibera
 
 - El tree recursivo completo se verificó; la inspección de contenido en esta interacción fue selectiva. Los documentos de investigación previos también distinguen inspección de árbol de lectura selectiva (p.ej., coordinación universal).
 - El inventario separa lectura directa (R) y metadata-only (M). No se declara contenido íntegro revisado para rutas M. Esta limitación impide aceptar el criterio de “cada documento leído y contrastado” aunque sí permite evidenciar divergencias materiales de alto impacto.
+
+## D-13. RESET-CORE-002 clasificado como legado inactivo
+**Clasificación:** conflicto de estado documental.
+
+- `archive/v1.0-legacy/README.md` incluye explícitamente RESET-CORE-2026-002, sus dictámenes y rectificaciones dentro de la superficie histórica inactiva “de Softly 1.1”. En contraste, `docs/governance/RESET-CORE-2026-002.md` se identifica como orden vigente v1.2.0, y CHECKPOINT v2.0 la cita como fuente de identidad/Runtime y continuidad.
+- El archivo de archive aclara que su clasificación es semántica/de carga y no mueve ni reescribe fuentes. Aun así, su afirmación de “no prevalece sobre contratos 1.1” puede inducir a tratar la orden actual como no operativa.
+- La clasificación histórica no debe aplicarse a la orden vigente sin una actualización explícita del índice, bajo autoridad de gAto.
+
+## D-14. Softly v2.0 se presenta simultáneamente como versión puente 1.1
+**Clasificación:** conflicto de versión/continuidad, probablemente transición editorial incompleta.
+
+- Cabecera de `SOFTLY.md`: version 2.0.0, status active. CHECKPOINT v2.0.0 registra la vuelta a operación y cambios de diciembre.
+- Sección final “Estado de puente hacia Softly 2.0” afirma que “Softly 1.1 es una versión puente” y deja como siguiente acción deliberar Softly 2.0, lo que parece texto de una versión anterior no actualizado.
+- No se infiere qué versión o contenido debía reemplazarlo. Se registra el bloque como posible residuo de transición, sin editar el núcleo protegido.
