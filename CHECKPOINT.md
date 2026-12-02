@@ -60,6 +60,7 @@ Retomar las investigaciones activas desde sus checkpoints específicos, continua
 - Gobernanza y contratos: SOFTLY.md y contracts/. Método: docs/research-method.md.
 - Snapshot íntegro anterior: archive/CHECKPOINT-1.8.0-2026-12-02.full.md.
 - Incidente del 29-11: docs/incidents/INC-2026-11-29-SOFTLY.md.
+- **Incidencia crítica de núcleo, 2026-12-02:** docs/incidents/INC-2026-12-02-CORE-PROTECTION.md. La instancia modificó SOFTLY.md sin autorización; restauración exacta verificada. Hilo de referencia y commits constan en el artefacto.
 - Retiro del Lente: docs/changes/2026-12-01-retiro-lente-perspectivas.md.
 - Inose y orientación/hallazgos de Papper: ESS-Lab/Papper/L1/Operadora/Inose.md, ESS-Lab/Papper/ORIENTACION-INVESTIGACION.md y ESS-Lab/Papper/HALLAZGOS.md.
 - Lina-M: ESS-Lab/Linastein/Lina-M-ParaelgAto.md.
