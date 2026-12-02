@@ -10,17 +10,17 @@ Este directorio conserva la historia documental de hilos cerrados. Los archivos 
 - [Hilo del 15-11-2026, 05:04–hora no registrada — autonomía de Softly y corrección del cierre documental](hilo%20I%202026-11-15%2005-04%20F%20hora-no-registrada.md)
 - [Hilo del 15-11-2026, prueba externa — observación de dos modos de funcionamiento; sin decisiones ni cambios](hilo%20I%202026-11-15%20prueba%20externa%20F%20hora-no-registrada.md)
 - [Hilo del 15-11-2026, 04:01–05:01 — deliberación sobre la identidad, origen y emergencia de Softly](hilo%20I%202026-11-15%2004-01%20F%202026-11-15%2005-01.md)
-- [Hilo del 14-11-2026, hora inicial no registrada–17:17 — sincronización final DEVAGENTS TITAN y cierre documental](hilo%20I%202026-11-14%20hora-no-registrada%20F%202026-11-14%2017-17.md)
-- [Hilo del 14-11-2026, hora inicial no registrada–13:06 — cierre de auditoría y continuidad de Softly](hilo%20I%202026-11-14%20hora-no-registrada%20F%202026-11-14%2013-06.md)
-- [Hilo del 14-11-2026, horas no registradas — mantenimiento y continuidad de Softly](hilo%20I%202026-11-14%20hora-no-registrada%20F%20hora-no-registrada.md)
+- [Hilo del 14-11-2026, hora inicial no registrada–17:17 — sincronización final DEVAGENTS TITAN y cierre documental](hilo%20I%20hora-no-registrada%20F%202026-11-14%2017-17.md)
+- [Hilo del 14-11-2026, hora inicial no registrada–13:06 — cierre de auditoría y continuidad de Softly](hilo%20I%20hora-no-registrada%20F%202026-11-14%2013-06.md)
+- [Hilo del 14-11-2026, horas no registradas — mantenimiento y continuidad de Softly](hilo%20I%20hora-no-registrada%20F%20hora-no-registrada.md)
 - [Hilo del 13-11-2026, 17:49–19:31](hilo%20I%202026-11-13%2017-49%20F%202026-11-13%2019-31.md)
 - [Hilo del 13-11-2026, hora inicial no registrada–23:23](hilo%20I%202026-11-13%20hora-no-registrada%20F%202026-11-13%2023-23.md)
 - [Hilo del 14-11-2026, 02:36–04:38](hilo%20I%202026-11-14%2002-36%20F%202026-11-14%2004-38.md)
-- [Hilo del 14-11-2026, horas no registradas](hilo%20I%202026-11-14%20hora-no-registrada%20F%20hora-no-registrada.md)
+- [Hilo del 14-11-2026, horas no registradas](hilo%20I%20hora-no-registrada%20F%20hora-no-registrada.md)
 - [Hilo del 14-11-2026, hora inicial no registrada–11:25](hilo%20I%202026-11-14%20hora-no-registrada%20F%202026-11-14%2011-25.md)
 - [Hilo del 15-11-2026, hora no registrada — demonio de síntesis y continuidad](hilo%20I%202026-11-15%2018-23%20F%20hora-no-registrada.md)
-- [Hilo del 14-11-2026, hora inicial no registrada–14:54 — creación de Katarina AgentDEV y cierre](hilo%20I%202026-11-14%20hora-no-registrada%20F%202026-11-14%2014-54.md)
-- [Hilo del 14-11-2026, 19:43–hora no registrada — creación e inicialización de Melina y cierre](hilo%20I%202026-11-14%2019-43%20F%20hora-no-registrada.md)
+- [Hilo del 14-11-2026, hora inicial no registrada–14:54 — creación de Katarina AgentDEV y cierre](hilo%20I%20hora-no-registrada%20F%202026-11-14%2014-54.md)
+- [Hilo del 14-11-2026, 19:43–hora no registrada — creación e inicialización de Melina y cierre](hilo%20I%202026-11-14%2019-43%20F%202026-11-14%20hora-no-registrada.md)
 
 ## Uso
 
@@ -30,11 +30,11 @@ Consultar bajo demanda cuando un antecedente sea necesario. El checkpoint vigent
 
 - [Hilo del 16-11-2026 — experimento de creación del equipo Dra. Katarina](hilo%20III%202026-11-16%20hora-no-registrada%20F%20hora-no-registrada%20%E2%80%94%20experimento%20equipo%20Dra%20Katarina.md)
 - [Hilo del 16-11-2026 — arquitectura colaborativa y continuidad hacia Softly](hilo%20IV%202026-11-16%20hora-no-registrada%20F%20hora-no-registrada%20%E2%80%94%20arquitectura%20colaborativa%20y%20continuidad%20hacia%20Softly.md)
-- [Hilo del 16-11-2026 — responsabilidad de mejora continua y cierre](hilo%20V%202026-11-16%20hora-no-registrada%20F%20hora-no-registrada%20%E2%80%94%20responsabilidad%20de mejora continua y cierre.md)
+- [Hilo del 16-11-2026 — responsabilidad de mejora continua y cierre](hilo%20V%202026-11-16%20hora-no-registrada%20F%20hora-no-registrada%20%E2%80%94%20responsabilidad%20de%20mejora%20continua%20y%20cierre.md)
 - [Hilo VI del 16-11-2026 — continuidad y activación de TITAN y CYTRYNA](hilo%20VI%202026-11-16%20hora-no-registrada%20F%20hora-no-registrada%20%E2%80%94%20continuidad%20activaci%C3%B3n%20TITAN%20y%20CYTRYNA.md)
 - [Hilo VII del 16-11-2026, hora inicial no registrada–06:06 — investigación SOFTLY-MIN y cierre documental de Katarina](hilo%20VII%202026-11-16%20hora-no-registrada%20F%202026-11-16%2006-06%20%E2%80%94%20investigaci%C3%B3n%20SOFTLY-MIN%20y%20cierre%20Katarina.md)
 - [Hilo VIII del 16-11-2026, hora inicial no registrada–06:44 — relectura de mandatos y realineación de Katarina 2.0.0](hilo%20VIII%202026-11-16%20hora-no-registrada%20F%202026-11-16%2006-44%20%E2%80%94%20relectura%20de%20mandatos%20y%20realineaci%C3%B3n%20Katarina%202.0.0.md)
-- [Hilo IX del 16-11-2026, hora inicial no registrada–06:46 — compromiso de honestidad y cierre](hilo%20IX%202026-11-16%20hora-no-registrada%20F%202026-11-16%2006-46%20%E2%80%94%20compromiso%20de honestidad y cierre.md)
+- [Hilo IX del 16-11-2026, hora inicial no registrada–06:46 — compromiso de honestidad y cierre](hilo%20IX%202026-11-16%20hora-no-registrada%20F%202026-11-16%2006-46%20%E2%80%94%20compromiso%20de%20honestidad%20y%20cierre.md)
 
 ## Registro histórico de capacidades y criterio de cierre
 
