@@ -3,7 +3,7 @@
 - Snapshot commit: `315e06712d28e74455e5d366e11086a90866248e`
 - API recursiva: `truncated=false`
 - Entradas: 261; archivos: 216; directorios: 45.
-- Archivos Markdown: 201; JSON: 10; JSONL: 4; otros: 216.
+- Conteo verificado por extensión: Markdown 201; JSON 10; JSONL 4; `.gitattributes` 1; otros formatos: 0. Total: 216 archivos. (Corrección: la cifra anterior «otros: 216» duplicaba erróneamente el total.)
 - **Estado epistemológico:** inventario generado directamente desde el árbol de GitHub. El estado de lectura solo se marca como analizado para los artefactos efectivamente leídos en esta sesión; el resto permanece pendiente. No equivale a cobertura de análisis.
 
 | Ruta | Tipo | Bytes | Blob SHA | Estado |
@@ -42,7 +42,7 @@
 | `archive` | directorio | — | 0ef8f3ed6ebda234b8a27fb455a191382cc04bce | inventariado; lectura/análisis pendiente |
 | `archive/CHECKPOINT-1.1-2026-11-24.full.md` | md | 83440 | 9f0be3167a72d0d03c054d4405c4744bd5ac3e60 | inventariado; lectura/análisis pendiente |
 | `archive/CHECKPOINT-1.8.0-2026-12-02.full.md` | md | 77086 | 149682b4989388b900371ce5f37a8d1ca7ed4118 | inventariado; lectura/análisis pendiente |
-| `archive/README.md` | md | 1934 | 338fe2e8c351e4bd3a6a0200c152bdbdfd383475 | inventariado; lectura/análisis pendiente |
+| `archive/README.md` | md | 1934 | 338fe2e8c351e4bd3a6a0200c152bdbdfd383475 | leído y analizado (alcance anotado en fichas) |
 | `archive/RES-20261114-001.v1.old.md` | md | 2659 | 1f26ee1c06a18a5f7037dd7c3c1bf5dc539cb0c2 | inventariado; lectura/análisis pendiente |
 | `archive/SOFTLY.v0.2.old.md` | md | 11137 | 75283c7798a7f448901c7ae613c58a9aef1acb72 | inventariado; lectura/análisis pendiente |
 | `archive/operating-model.old.md` | md | 7193 | 4438397fd5c2b43d39cd92841e97970d79cd56fc | inventariado; lectura/análisis pendiente |
@@ -57,23 +57,23 @@
 | `contracts/paquete.md` | md | 1021 | 8292cbe240cc701b82309d31a945fd2cd94a013b | inventariado; lectura/análisis pendiente |
 | `contracts/tarea.md` | md | 1398 | 1bd30640c88816581164059bad618c5910f3a7b1 | leído y analizado (unidad/contrato) |
 | `decisions` | directorio | — | f1f54142dce8c08dd76c696d15a019dac3b8d556 | inventariado; lectura/análisis pendiente |
-| `decisions/ADR-0003-aislamiento-y-ledger-encadenado-mini-0.2.md` | md | 4057 | 6c496e437c12b9c6b174823a37e4c508314cef9d | inventariado; lectura/análisis pendiente |
-| `decisions/README.md` | md | 1298 | 2ca18ac9a6f70a7279b2bd96695fc8e344526af3 | inventariado; lectura/análisis pendiente |
+| `decisions/ADR-0003-aislamiento-y-ledger-encadenado-mini-0.2.md` | md | 4057 | 6c496e437c12b9c6b174823a37e4c508314cef9d | leído y analizado (alcance anotado en fichas) |
+| `decisions/README.md` | md | 1298 | 2ca18ac9a6f70a7279b2bd96695fc8e344526af3 | leído y analizado (alcance anotado en fichas) |
 | `decisions/template-adr.md` | md | 341 | 60ee3fd5bcd11cba5cf37fd0729fac613a4302e4 | inventariado; lectura/análisis pendiente |
 | `docs` | directorio | — | 0cf95c14eaee7e848fe9579c9a0fce6ab32ac942 | inventariado; lectura/análisis pendiente |
-| `docs/README.md` | md | 2225 | cbaed98032f203077d802f3db1282037addaae6b | inventariado; lectura/análisis pendiente |
+| `docs/README.md` | md | 2225 | cbaed98032f203077d802f3db1282037addaae6b | leído y analizado (alcance anotado en fichas) |
 | `docs/agent-delivery-checklist.md` | md | 4316 | 3ebe8b0087ab35102e3dae500796ba364a6f949f | inventariado; lectura/análisis pendiente |
 | `docs/architecture` | directorio | — | dc0d79d56a13d7611a4d3889cd67c26293b74c3f | inventariado; lectura/análisis pendiente |
-| `docs/architecture/ESS-skill.md` | md | 6051 | 5959cd38fbfe9dd383578099039b783936b2ab34 | inventariado; lectura/análisis pendiente |
+| `docs/architecture/ESS-skill.md` | md | 6051 | 5959cd38fbfe9dd383578099039b783936b2ab34 | leído y analizado (alcance anotado en fichas) |
 | `docs/architecture/ESS.old.md` | md | 4536 | 99c8900903f2b2f7258901d41b3097694c50bbb7 | inventariado; lectura/análisis pendiente |
-| `docs/architecture/README.md` | md | 1839 | 5cc28e261b0a1401d24aafb53e6dc94e6a584455 | inventariado; lectura/análisis pendiente |
+| `docs/architecture/README.md` | md | 1839 | 5cc28e261b0a1401d24aafb53e6dc94e6a584455 | leído y analizado (alcance anotado en fichas) |
 | `docs/architecture/agent-anatomy.md` | md | 2155 | 2da4e7d9688d86a8ded9204d131a066824d0d96a | inventariado; lectura/análisis pendiente |
 | `docs/architecture/agent-individual-specialization-model.md` | md | 13045 | 8e26306f4ae5eb81e27f3d776c4ee29407280271 | leído y analizado (profundidad inicial) |
 | `docs/architecture/agent-model-handoff-2026-11-13.md` | md | 8107 | c246816f756ec7b759572307b084c1d9b2fa6e0b | inventariado; lectura/análisis pendiente |
 | `docs/architecture/agent-model-v0.1.md` | md | 10986 | 57d71101e50bd000b72bcfc0c78c7fb2a1ae3483 | inventariado; lectura/análisis pendiente |
 | `docs/architecture/coordination-patterns.md` | md | 1604 | 5eb30f7c18cad2972a44a5411bcd5cd96681210d | inventariado; lectura/análisis pendiente |
 | `docs/architecture/general-agent-model-principles-v0.1.md` | md | 8522 | 894bfb2c9747c462ca699afb25784042984a8b1a | inventariado; lectura/análisis pendiente |
-| `docs/architecture/knowledge-architecture.md` | md | 6638 | 05b5ef622b731f078e075098c7f1ff25dfd651c3 | inventariado; lectura/análisis pendiente |
+| `docs/architecture/knowledge-architecture.md` | md | 6638 | 05b5ef622b731f078e075098c7f1ff25dfd651c3 | leído y analizado (alcance anotado en fichas) |
 | `docs/architecture/knowledge-data-model-v0.1.md` | md | 16892 | 553fa0674abdc89b71d2d595ab51a3c7175b0ac9 | inventariado; lectura/análisis pendiente |
 | `docs/architecture/knowledge-domain-model.md` | md | 9875 | 85d368789f920ddea29882d001942f2499f4633c | inventariado; lectura/análisis pendiente |
 | `docs/architecture/operational-modes-and-autocoordination.md` | md | 3939 | fc7d8250fe638ef8a13cbb69faa0677af9a92d07 | inventariado; lectura/análisis pendiente |
@@ -105,9 +105,9 @@
 | `docs/incidents` | directorio | — | 967b87b63445777b63c3de275fa98f77a1474581 | inventariado; lectura/análisis pendiente |
 | `docs/incidents/INC-2026-11-29-SOFTLY.md` | md | 9448 | 7e14e4704516b2544d952c6b47953f61c715b52f | inventariado; lectura/análisis pendiente |
 | `docs/incidents/INC-2026-12-02-CORE-PROTECTION.md` | md | 6510 | b3414eb4cb18bcbc9ee4d114f2ba338c4a3a478e | inventariado; lectura/análisis pendiente |
-| `docs/knowledge-domains.md` | md | 3342 | 5afe10c70b96636c6c4a52f2944b1f221fb24f14 | inventariado; lectura/análisis pendiente |
-| `docs/operating-model.md` | md | 3708 | 893f3fe89d29c9ba630686bf63af4f0c30b2b26e | inventariado; lectura/análisis pendiente |
-| `docs/research-method.md` | md | 2741 | 3196cff8a46f904eecd51ad6ed6175a36ac6f059 | inventariado; lectura/análisis pendiente |
+| `docs/knowledge-domains.md` | md | 3342 | 5afe10c70b96636c6c4a52f2944b1f221fb24f14 | leído y analizado (alcance anotado en fichas) |
+| `docs/operating-model.md` | md | 3708 | 893f3fe89d29c9ba630686bf63af4f0c30b2b26e | leído y analizado (alcance anotado en fichas) |
+| `docs/research-method.md` | md | 2741 | 3196cff8a46f904eecd51ad6ed6175a36ac6f059 | leído y analizado (alcance anotado en fichas) |
 | `docs/research` | directorio | — | 4352d6294349e7a399e5df811a4cdff74e912ab1 | inventariado; lectura/análisis pendiente |
 | `docs/research/cytryna-agent-integration-lessons.md` | md | 5285 | 5aebb1b10a5c25fd146c6f21b7d518be3c862114 | inventariado; lectura/análisis pendiente |
 | `docs/security` | directorio | — | d2fcc25780ebb4218a435bb7aca3f7acd9eb2dd0 | inventariado; lectura/análisis pendiente |
@@ -257,7 +257,7 @@
 | `schemas/research-record.schema.json` | json | 1192 | 547fc531365a5bc25a226c067b429e1c13235788 | leído y analizado (schema/migración) |
 | `schemas/task.schema.json` | json | 2296 | eed6f874b858e9126cac08a85a5f74d020786938 | leído y analizado (unidad/contrato) |
 | `tasks` | directorio | — | e2892f4e1a0f59e40d7579014fe1fa8139692297 | inventariado; lectura/análisis pendiente |
-| `tasks/934f859d-7223-4138-a28f-402affecbe51.md` | md | 8848 | c21f22df61b698533efe3a8894ac3999a59f67c4 | inventariado; lectura/análisis pendiente |
+| `tasks/934f859d-7223-4138-a28f-402affecbe51.md` | md | 8848 | c21f22df61b698533efe3a8894ac3999a59f67c4 | leído y analizado (alcance anotado en fichas) |
 | `tasks/KAT-SOFTLY-RUNTIME-001.md` | md | 6142 | ca71c0e84cf6f04cfc469206ecff32c520ee5ec0 | inventariado; lectura/análisis pendiente |
 | `tasks/LINA-SOFTLY-001.md` | md | 2385 | 5aa1f4d9dd9128177560d56346d45a13ed4114fe | inventariado; lectura/análisis pendiente |
 | `tasks/SOF-AUTH-001.md` | md | 5298 | ae04f2fd7b40511fadbeb5b9260873a95af574ea | leído y analizado (índice/artefacto) |
@@ -269,3 +269,7 @@
 | `templates/README.md` | md | 437 | fff667544ba7d7c52067a4151c16a8bdee0d715c | inventariado; lectura/análisis pendiente |
 | `templates/experiment-report.md` | md | 626 | cec748ce371f71b4bda68f678ad48be40b3e5d2d | inventariado; lectura/análisis pendiente |
 | `templates/source-review.md` | md | 586 | fb34cbd66ad96bc53b420793c2a888e530bb9dbf | inventariado; lectura/análisis pendiente |
+
+
+## Corrección de conteo y avance de lectura (2026-12-02)
+El conteo de extensiones fue recalculado desde el árbol API del snapshot fijado: 201 `.md`, 10 `.json`, 4 `.jsonl` y 1 `.gitattributes` (216 archivos). Se corrigió el total erróneo en el encabezado. Se marcaron como leídas solo las rutas consultadas directamente en esta continuación; la marca no significa auditoría exhaustiva de cada contenido.
