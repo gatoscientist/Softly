@@ -1,6 +1,6 @@
 ---
 document_type: operational_protocol
-status: proposed_pending_core_reference
+status: incorporated
 version: 1.0.0
 created: 2026-11-26
 owner: Softly
@@ -24,7 +24,7 @@ Se consulta **antes de preparar o ejecutar el primer bloque de consola de una ta
 
 No exige consultar el documento para conversaciones que no impliquen preparar ni ejecutar operaciones de consola.
 
-**Estado de activación:** este documento está creado y publicado como protocolo propuesto. Su incorporación como referencia obligatoria al núcleo `SOFTLY.md` queda pendiente de una modificación realizada por el gAto. Hasta entonces, no debe afirmarse que la activación normativa universal ya está formalizada.
+**Estado de activación:** el protocolo está incorporado como referencia normativa en `SOFTLY.md`. Este documento desarrolla el procedimiento y no amplía permisos.
 
 ## 3. Preflight: consultar antes de actuar
 
@@ -197,4 +197,4 @@ Repetir una tarea sin justificación, generar respaldos equivalentes o producir 
 
 ---
 
-**Relación con el núcleo:** este protocolo desarrolla el procedimiento operativo. No modifica ni sustituye `SOFTLY.md`. La referencia normativa que ordene su consulta debe ser incorporada allí por el gAto.
+**Relación con el núcleo:** este protocolo desarrolla el procedimiento operativo. La referencia normativa de consulta está incorporada en `SOFTLY.md`; el protocolo no modifica ni sustituye el núcleo.
