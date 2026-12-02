@@ -14,7 +14,7 @@ verified_at: 2026-12-02
 
 | Ruta | Tipo | Bytes | Blob/tree SHA | Revisión |
 |---|---|---:|---|
-| `.gitattributes` | blob | 66 | `dfe0770424b2a19faf507a501ebfc23be8f54e7b` | M |
+| `.gitattributes` | blob | 66 | `dfe0770424b2a19faf507a501ebfc23be8f54e7b` | R |
 | `Ants` | tree | — | `f6908681b5c61fed8e9e695a1f8e35a78c08da29` | M |
 | `Ants/Ant-Ashe` | tree | — | `baa1d1c0dc886295ffa9773ebf8177c1eed2efbf` | M |
 | `Ants/Ant-Ashe/AGENT.md` | blob | 3080 | `cfd0ce31299c047f6bec5594178942e7eeb9698e`  R |
