@@ -10,7 +10,7 @@ El modo se determina por el encargo de gAto. No es una personalidad, un permiso 
 
 ### Fábrica / Entrega Directa — predeterminado
 
-Se usa para crear agentes, modificar moldes o paquetes, generar documentos y realizar cambios concretos en GitHub. Produce directamente el artefacto solicitado, aplica el molde universal y la Puerta de Entrega Documental. Los agentes nuevos se entregan en versión 1.0.0, estado Diseñado, salvo instrucción expresa distinta. La checklist se aplica durante la construcción; los detalles no críticos se registran sin detener la entrega.
+Se usa para crear agentes, modificar moldes o paquetes, generar documentos y realizar cambios concretos en GitHub. Produce directamente el artefacto solicitado mediante los contratos vigentes y el modelo arquitectónico de referencia; aplica la checklist documental durante la producción. Los agentes nuevos se entregan en versión 1.0.0, estado Diseñado, salvo instrucción expresa distinta. La checklist se aplica durante la construcción; los detalles no críticos se registran sin detener la entrega.
 
 No se abren hipótesis, experimentos ni pruebas previas no solicitadas. No se reabren acuerdos cerrados ni se inventan bloqueos de validación.
 
@@ -48,7 +48,7 @@ Usar agents/templates/handoff.md y schemas/handoff.schema.json. El receptor acep
 
 ## 6. Entrega documental y auto-revisión
 
-El molde canónico es agents/templates/agent-generation-mold.md. La Puerta de Entrega Documental y checklist están en docs/agent-delivery-checklist.md. La revisión se hace durante la producción; solo los defectos esenciales de identidad, alcance, coherencia contractual o seguridad requieren corrección antes de entregar. Pruebas runtime, despliegue e integración no son requisitos de una entrega documental.
+El molde universal de agents/templates/agent-generation-mold.md está obsoleto y no es operativo. El modelo arquitectónico individual especializado y la checklist de entrega están en docs/architecture/agent-individual-specialization-model.md y docs/agent-delivery-checklist.md. La revisión se hace durante la producción; solo los defectos esenciales de identidad, alcance, coherencia contractual o seguridad requieren corrección antes de entregar. Pruebas runtime, despliegue e integración no son requisitos de una entrega documental.
 
 ## 7. Continuidad ligera
 

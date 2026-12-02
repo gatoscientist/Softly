@@ -60,6 +60,6 @@ El estado Diseñado es el estado correcto de una entrega documental completa. No
 Cuando una tarea se deriva a un especialista sin dominio acreditado, el agente debe señalar el desajuste y transferirla a un par adecuado. No se resuelve atribuyendo competencias por contexto o conveniencia. Este control previene recurrencias de observaciones de derivación incorrecta, sin convertir cada creación de agente en una investigación de incidentes.
 
 
-## Capacidades universales obligatorias en el molde
+## Registro histórico de capacidades atribuidas al molde
 
-Todo agente producido recibe «Cierra el Hilo» con preparación, persistencia, commits, primera revisión y segunda revisión independiente contra fuentes persistentes. Todo agente salvo Softly misma recibe «Guarda esta incidencia», con captura observable, registro JSONL, hilo, bitácora, commit, relectura y retorno a la tarea anterior. Son reglas documentales heredables; no implican controles automáticos runtime. Consultar las capacidades universales descritas en el molde y la checklist de entrega.
+Este apartado conserva la descripción histórica de capacidades que se asociaron al molde universal. El molde está obsoleto y sus reglas de herencia obligatoria ya no tienen vigencia. No se presume que «Cierra el Hilo» o «Guarda esta incidencia» sean capacidades universales ni se heredan por defecto. Su uso requiere una definición vigente, explícita y aplicable al agente o tarea. La checklist documental actual se consulta por separado en [docs/agent-delivery-checklist.md](../agent-delivery-checklist.md).

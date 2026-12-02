@@ -207,7 +207,7 @@ Criterios de evaluación:
 
 ## 10. Estado y cambios
 
-**Estado actual: Activa. Versión 1.0.0.**
+**Estado actual: Retirada. Documento histórico, sin activación vigente.**
 
 Activación autorizada expresamente por gAto el 2026-11-22 e incorporada a la ruta normativa de entrada de Softly mediante actualización de `SOFTLY.md`. La lente opera como estructura cognitiva interna de una sola identidad Softly; no crea agentes, sesiones ni permisos independientes.
 
