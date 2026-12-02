@@ -1,7 +1,7 @@
 ---
 id: 8cf41047-a837-47c9-8225-c04182e6e8fd
 type: task
-status: ready
+status: in_progress
 owner: Ant-Ashe
 created_by: Softly
 created_under: "Mandato de gAto para una tarea integral de recorrido completo"
@@ -51,5 +51,5 @@ La tarea se cierra solo después de recorrer el árbol completo del snapshot y c
 Si una restricción concreta de herramientas/contexto impide materialmente terminar, registra la limitación observada y su alcance exacto; no la inventes ni declares tarea completa. Esta es una contingencia de ejecución, no la arquitectura prevista.
 
 ## Estado
-Lista para iniciar; no se declara recorrido ejecutado. Sin bloqueos conocidos, sujeto a verificar acceso y tamaño al inicio.
-**Siguiente acción:** capturar árbol y snapshot; iniciar y completar el recorrido integral en esta definición.
+Ejecución iniciada y retomada en esta definición. Árbol recursivo y snapshot verificados; inventario completo; análisis por áreas en curso; entregables parciales ya persistidos. Sin bloqueo técnico confirmado. El informe intermedio no constituye término ni autoriza detener el recorrido.
+**Siguiente acción:** continuar lectura directa de rutas pendientes, completar fichas y relaciones, verificar cobertura y consolidar entregables integrales en esta misma tarea.
