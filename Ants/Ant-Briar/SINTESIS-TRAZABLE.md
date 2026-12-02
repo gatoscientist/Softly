@@ -58,3 +58,13 @@ No realizar correcciones de fuentes desde Briar. Entregar al gAto la matriz de d
 - [Divergencias materiales](DIVERGENCIAS-MATERIALES.md)
 - [Mapa de estados documentales](MAPA-ESTADOS-DOCUMENTALES.md)
 
+
+
+## Divergencias añadidas en la lectura ampliada
+
+La revisión posterior del índice de archivo y de las tareas agregó tres puntos materiales:
+- RESET-CORE-002 v1.2.0 aparece en archive/v1.0-legacy/README.md dentro de la lista de materiales inactivos, aunque la orden vigente y el checkpoint actual la citan como fuente aplicable. El índice de archivo advierte que su clasificación es semántica y no mueve archivos, pero la referencia puede confundir la autoridad.
+- SOFTLY.md declara v2.0.0 activa y conserva al final un bloque que presenta Softly 1.1 como versión puente. La transición editorial parece incompleta, sin inferir qué texto debería reemplazarlo.
+- KAT-SOFTLY-RUNTIME-001 conserva status ready, mientras RESET-CORE-002 adendas 12.1–12.2 ordenan el cierre administrativo de tareas/procesos dependientes de Runtime y prohíben mantenerlos pendientes o bloqueados. Se documenta como conflicto de estado; Briar no la ejecuta ni la cambia.
+
+La síntesis y el índice de entrega se actualizaron con estos hallazgos. La cobertura semántica completa continúa pendiente; los entregables siguen siendo parciales.
