@@ -52,3 +52,13 @@ Se distinguen referencias explícitas leídas, dependencias contractuales descri
 
 ## Límite
 Las relaciones aquí registradas derivan de documentos efectivamente consultados. No se declara cobertura completa del árbol, lectura de todos los destinos ni validación automática de enlaces.
+
+## Dependencias y divergencias adicionales verificadas
+- `docs/architecture/agent-model-v0.1.md` define la relación lógica Agent Definition → Project Brief → Project Assignment → Work Session; permisos y memoria quedan contextualizados en asignación, no heredados automáticamente.
+- `schemas/agent-definition.schema.json` formaliza la definición portable y fija madurez documental predeterminada `Diseñado`; no activa runtime.
+- `schemas/agent-taxonomy.schema.json` y el registro v1/v2 conectan perfil, taxonomía, competencias declaradas, disponibilidad y evidencia. La migración v2 distingue identidades operativas y paquetes sin autoridad.
+- `docs/governance/CORE-PROTECTION-001.md` restringe cualquier modificación de `SOFTLY.md` a orden explícita de gAto y manos de gAto/Katarina como ejecutora; la investigación de discrepancias se deriva a artefactos externos.
+- `docs/architecture/operational-modes-and-autocoordination.md`, `agents/templates/README.md` y `docs/console-operation-protocol.md` presentan estados que no están alineados con `SOFTLY.md` y `CHECKPOINT.md`: molde universal aún como canónico vs obsoleto; protocolo de consola con activación pendiente vs referencia ya incorporada en norma.
+- `docs/changes/2026-12-01-retiro-lente-perspectivas.md` enlaza mandato, cambio, fuentes y commits; sus verificaciones documentales no son evidencia de ejecución de un mecanismo runtime.
+- `docs/governance/RESET-CORE-2026-002.md` declara tres identidades operativas, coordinación Softly, ingeniería Katarina y auditoría Audeline; Zoe aparece como asignación temporal, no identidad adicional.
+- `docs/governance/CONSOLIDACION-RAMAS-RESET-CORE-002.md` relaciona repositorios, ramas divergidas y PR; declara la clasificación documental completada, pero consolidación física y protección de ramas pendientes.
