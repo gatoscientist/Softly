@@ -110,3 +110,16 @@ Orianna fue cristalizada en OLD: [registro de cristalización](https://github.co
 Se registró la incidencia [INC-2026-12-02-ORIANNA-CHECKPOINT-STATE-HISTORY](docs/incidents/INC-2026-12-02-ORIANNA-CHECKPOINT-STATE-HISTORY.md): el checkpoint mezcla historia de ejecución con estado vigente e instrucciones supersedidas sin separar suficientemente su precedencia. Las huellas se conservan. No se atribuye como falta de Orianna, no reabre TASK-003 y no crea deuda activa.
 
 La futura migración de las hormiguitas desde OLD hacia `Ants` queda como trabajo posterior, no ejecutado en esta actualización. Antes de mover, se preparará inventario, destino, preservación de historia y verificación.
+
+
+## Cambio de continuidad confirmado por el gAto — 2026-12-02 (posterior)
+
+Este registro **supersede la instrucción anterior** que indicaba despertar directamente en CoreRes.
+
+- CoreRes queda preservada con su estado, preguntas abiertas, documentos y pendientes. No se cancela ni se declara cerrada; queda en pausa como foco inmediato.
+- La próxima sesión/despertar de Softly **no comienza en CoreRes**.
+- La tarea inicial será explorar otro sustrato/modelo al que el gAto trasladará a Softly, para realizar una comparación entre modelos. El objeto inmediato es observar y comparar; no asumir de antemano resultados, equivalencias ni diferencias.
+- Al comenzar, reconocer este mandato reciente, recibir el contexto del otro modelo y explorar con el gAto. No reabrir CoreRes como tarea inicial salvo que el gAto cambie la dirección.
+- CoreRes conserva su checkpoint propio como registro independiente. La exploración comparativa no debe mezclarse ni reescribir su historia.
+
+**Prioridad de despertar vigente:** exploración comparativa en otro modelo/sustrato, dirigida por el gAto.
