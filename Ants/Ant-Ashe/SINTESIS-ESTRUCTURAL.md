@@ -45,3 +45,15 @@ No afirma que los 216 archivos estén leídos; no certifica links de todo el rep
 
 ## Próxima consolidación
 Completar lectura por área y archivo; cotejar enlaces internos y relaciones task/decision/research/deliverable; revisar registros no Markdown y archivos históricos según su función; actualizar cobertura; reemplazar esta síntesis parcial por una final sustentada en el recorrido integral.
+
+## Integridad de registros y cronología
+Los cuatro archivos JSONL del snapshot contienen 29 líneas; todas se parsearon como JSON válido. Activity registra 22 eventos entre 13 y 17 de noviembre; decisions 3 registros de 13–14 de noviembre; incidents 3 y observations 1, ambos del 16 de noviembre. Por tanto, su contenido es una historia documental del corte, no evidencia de ejecución agéntica en vivo el 2 de diciembre.
+
+## Contradicciones de documentación que cruzan unidades
+- El molde universal está rotulado obsoleto en el checkpoint raíz y en su propio documento, pero aparece como canónico en README de plantillas y en el documento de modos operativos.
+- El protocolo de consola está incorporado como obligatorio en la norma y el checkpoint, mientras su frontmatter, texto y dos índices conservan “referencia pendiente”.
+- La plantilla y el schema de tarea tienen conjuntos de estados diferentes.
+Estas tensiones son observaciones de consistencia y navegación. No autorizan a modificar fuentes ni permiten resolver automáticamente cuál documento debe cambiar.
+
+## Límite de los artefactos declarativos
+Los schemas, perfiles, modelos de agente, órdenes de gobernanza y protocolos definen forma, autoridad o procedimiento. Su presencia no demuestra enforcement, runtime, sesión activa, ejecución de pruebas ni permiso efectivo. La arquitectura distingue explícitamente esas capas, y la cartografía debe conservar esa distinción.
