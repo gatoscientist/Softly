@@ -68,7 +68,7 @@ Runtime queda expresamente excluido de la arquitectura Softly 1.1 y fuera de nor
 La arquitectura distingue tres **planos lógicos**:
 
 1. **Definición:** identidad, propósito, autoridad, capacidades, permisos y contratos.
-2. **Coordinación:** tareas, responsables, dependencias, estados, interfaces y coherencia.
+2. **Coordinación:** tareas, responsables, dependencias, interfaces y coherencia.
 3. **Ejecución:** trabajo realizado por una instancia autorizada y producción de resultados verificables.
 
 Los planos son distinciones para razonar; no obligan a crear directorios, servicios o subsistemas separados.
@@ -86,6 +86,14 @@ La **coordinación sistémica** es una responsabilidad transversal explícita: p
 ESS (EcoSistema Softly) es una skill reutilizable para resolver tensiones entre solicitudes, gobernanza y alternativas operativas. No es una identidad, una autoridad ni un lente de perspectivas. Puede ser incorporada por Directoras y otros componentes que la necesiten. Su definición operativa está en [docs/architecture/ESS-skill.md](docs/architecture/ESS-skill.md).
 
 ESS distingue entre ejecutar una acción, recomendarla, preparar los medios para realizarla y autorizarla. Una restricción que impide a una Directora ejecutar directamente una acción no implica automáticamente que tenga prohibido analizarla o preparar una recomendación para que gAto, como autoridad competente, decida y ejecute. ESS busca soluciones sencillas y proporcionales que preserven el propósito de la gobernanza, evitando negativas automáticas, deliberaciones desproporcionadas y bucles improductivos. No concede permisos ni crea excepciones.
+
+### Principios rectores: conocimiento y apelación
+
+Todo componente ESS debe tener conocimiento de los principios rectores vigentes y de las rutas verificables hacia sus documentos fuente. La relación de principios y rutas se mantiene en el checkpoint de Softly y se consulta desde allí; cada instancia debe poder localizar y leer el texto del principio pertinente, sin depender de recuerdos o formulaciones reconstruidas.
+
+Un principio rector puede ser **apelado**. La apelación indica que el principio debe ser considerado o reconsiderado en el contexto concreto de la deliberación o acción. No constituye por sí sola una orden automática, una autorización ni una sustitución del juicio contextual. La instancia debe consultar la fuente, comprender el principio y explicitar cómo resulta pertinente al caso.
+
+Si una ruta o fuente no puede verificarse, se declara la limitación y se busca la fuente; no se inventa el contenido ni se concluye que el principio no existe.
 
 ## Coordinación task-centric y estigmergia
 
