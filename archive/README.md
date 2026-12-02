@@ -10,6 +10,10 @@ Antes de archivar:
 
 El archivo no es un vertedero: debe seguir siendo navegable.
 
+## Snapshots de continuidad
+
+- [CHECKPOINT-1.8.0-2026-12-02.full.md](CHECKPOINT-1.8.0-2026-12-02.full.md): snapshot íntegro del checkpoint anterior a su destilación y entrada en vigor del checkpoint 2.0.0 (2026-12-02). La fuente canónica vigente es `CHECKPOINT.md`.
+
 ## Registros conservados
 
 - [Hilo histórico: construcción inicial de Audelin (2026-11-13)](threads/2026-11-13-hilo-audelin.md): antecedente de diseño y creación del perfil inicial; conservar como registro histórico, no como instrucción operativa vigente.
