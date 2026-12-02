@@ -28,16 +28,16 @@
 | `agents/README.md` | md | 3422 | 030056e8e5b6d707daf02c9c61d6661623bfde65 | leído y analizado (unidad/contrato) |
 | `agents/profiles` | directorio | — | f8f94fd7e539dc0b41f780e14fe7306d9358d9d3 | inventariado; lectura/análisis pendiente |
 | `agents/profiles/README.md` | md | 675 | 00d6bb47b75df65d1986c7b9ff68975b488c58f1 | leído y analizado (unidad/contrato) |
-| `agents/profiles/audelin.md` | md | 12254 | 885fd1b60520e1c749f9ff441ad8f5d685669a5a | inventariado; lectura/análisis pendiente |
-| `agents/profiles/camila.json` | json | 6496 | 14c25f98760a78b1b5f0e9b683260538a5eee5ca | inventariado; lectura/análisis pendiente |
-| `agents/profiles/camila.md` | md | 19489 | 761cd914898e8ff4c48aeb3ff50ea539270321e8 | inventariado; lectura/análisis pendiente |
+| `agents/profiles/audelin.md` | md | 12254 | 885fd1b60520e1c749f9ff441ad8f5d685669a5a | leído y analizado (alcance anotado en fichas) |
+| `agents/profiles/camila.json` | json | 6496 | 14c25f98760a78b1b5f0e9b683260538a5eee5ca | leído y analizado (alcance anotado en fichas) |
+| `agents/profiles/camila.md` | md | 19489 | 761cd914898e8ff4c48aeb3ff50ea539270321e8 | leído y analizado (alcance anotado en fichas) |
 | `agents/profiles/softly-perspective-lens.md` | md | 13462 | d4756955ae7fa780aee0650406cfdb6f71b274d2 | inventariado; lectura/análisis pendiente |
 | `agents/templates` | directorio | — | e76bc45f5e545c0556107aa754eb9bdacfb64ce8 | inventariado; lectura/análisis pendiente |
 | `agents/templates/README.md` | md | 1373 | 7acadf9e74295aa3d4a3e76d8d86ee5772c14947 | leído y analizado (unidad/contrato) |
-| `agents/templates/agent-brief.md` | md | 2788 | 0183191c77db6bc0450995f702c4cbcd3dab3c80 | inventariado; lectura/análisis pendiente |
-| `agents/templates/agent-generation-mold.md` | md | 5860 | c8ce8f64b1c5e951eaff30a05cf73964b310e123 | inventariado; lectura/análisis pendiente |
+| `agents/templates/agent-brief.md` | md | 2788 | 0183191c77db6bc0450995f702c4cbcd3dab3c80 | leído y analizado (alcance anotado en fichas) |
+| `agents/templates/agent-generation-mold.md` | md | 5860 | c8ce8f64b1c5e951eaff30a05cf73964b310e123 | leído y analizado (alcance anotado en fichas) |
 | `agents/templates/agent-generation-mold.v0.1.old.md` | md | 10765 | c9dbe6e7aec963271a368670f82130712bea6f0b | inventariado; lectura/análisis pendiente |
-| `agents/templates/agent-profile.md` | md | 1438 | a601d7eda0e7ab9fe21a6f2d5d5f102f2c87982b | inventariado; lectura/análisis pendiente |
+| `agents/templates/agent-profile.md` | md | 1438 | a601d7eda0e7ab9fe21a6f2d5d5f102f2c87982b | leído y analizado (alcance anotado en fichas) |
 | `agents/templates/handoff.md` | md | 939 | dbefd70eff7a357905f4d000c64e6493b148d3f3 | inventariado; lectura/análisis pendiente |
 | `archive` | directorio | — | 0ef8f3ed6ebda234b8a27fb455a191382cc04bce | inventariado; lectura/análisis pendiente |
 | `archive/CHECKPOINT-1.1-2026-11-24.full.md` | md | 83440 | 9f0be3167a72d0d03c054d4405c4744bd5ac3e60 | inventariado; lectura/análisis pendiente |
@@ -67,10 +67,10 @@
 | `docs/architecture/ESS-skill.md` | md | 6051 | 5959cd38fbfe9dd383578099039b783936b2ab34 | leído y analizado (alcance anotado en fichas) |
 | `docs/architecture/ESS.old.md` | md | 4536 | 99c8900903f2b2f7258901d41b3097694c50bbb7 | inventariado; lectura/análisis pendiente |
 | `docs/architecture/README.md` | md | 1839 | 5cc28e261b0a1401d24aafb53e6dc94e6a584455 | leído y analizado (alcance anotado en fichas) |
-| `docs/architecture/agent-anatomy.md` | md | 2155 | 2da4e7d9688d86a8ded9204d131a066824d0d96a | inventariado; lectura/análisis pendiente |
+| `docs/architecture/agent-anatomy.md` | md | 2155 | 2da4e7d9688d86a8ded9204d131a066824d0d96a | leído y analizado (alcance anotado en fichas) |
 | `docs/architecture/agent-individual-specialization-model.md` | md | 13045 | 8e26306f4ae5eb81e27f3d776c4ee29407280271 | leído y analizado (profundidad inicial) |
 | `docs/architecture/agent-model-handoff-2026-11-13.md` | md | 8107 | c246816f756ec7b759572307b084c1d9b2fa6e0b | inventariado; lectura/análisis pendiente |
-| `docs/architecture/agent-model-v0.1.md` | md | 10986 | 57d71101e50bd000b72bcfc0c78c7fb2a1ae3483 | inventariado; lectura/análisis pendiente |
+| `docs/architecture/agent-model-v0.1.md` | md | 10986 | 57d71101e50bd000b72bcfc0c78c7fb2a1ae3483 | leído y analizado (alcance anotado en fichas) |
 | `docs/architecture/coordination-patterns.md` | md | 1604 | 5eb30f7c18cad2972a44a5411bcd5cd96681210d | inventariado; lectura/análisis pendiente |
 | `docs/architecture/general-agent-model-principles-v0.1.md` | md | 8522 | 894bfb2c9747c462ca699afb25784042984a8b1a | inventariado; lectura/análisis pendiente |
 | `docs/architecture/knowledge-architecture.md` | md | 6638 | 05b5ef622b731f078e075098c7f1ff25dfd651c3 | leído y analizado (alcance anotado en fichas) |
@@ -136,12 +136,12 @@
 | `logs/2026-11-16-incidencia-creacion-katarina-repositorio-equivocado.md` | md | 2942 | d2c37157233c76264ec58ef14c8df6be22bbf3e4 | inventariado; lectura/análisis pendiente |
 | `logs/2026-11-16-incidencia-uso-de-apelativo-wachito.md` | md | 1467 | d7ffc0198b85c2d99ae7030446b871768f3cd8aa | inventariado; lectura/análisis pendiente |
 | `logs/README.md` | md | 5695 | 32d32ad17df5433feac3c5ebeea67a1a6199f392 | leído y analizado (índice/artefacto) |
-| `logs/activity.jsonl` | jsonl | 20816 | 7b336dbb4b38a13d49ab52812f5b92883b33a2e7 | inventariado; lectura/análisis pendiente |
-| `logs/decisions.jsonl` | jsonl | 3264 | 7d48caa6d1ce5277abccdf9bbf29591b5672e344 | inventariado; lectura/análisis pendiente |
+| `logs/activity.jsonl` | jsonl | 20816 | 7b336dbb4b38a13d49ab52812f5b92883b33a2e7 | leído y analizado (alcance anotado en fichas) |
+| `logs/decisions.jsonl` | jsonl | 3264 | 7d48caa6d1ce5277abccdf9bbf29591b5672e344 | leído y analizado (alcance anotado en fichas) |
 | `logs/derived` | directorio | — | 55f23659a0edee1ca61bb3bab1206a54817465a1 | inventariado; lectura/análisis pendiente |
 | `logs/derived/Hiloderivado.md` | md | 11129 | a6baff364c530702177c4c68fd6175c8c94e8059 | inventariado; lectura/análisis pendiente |
 | `logs/derived/README.md` | md | 771 | 7dbb6ab3e5acc60a858f1d59980071e1f8ad468c | inventariado; lectura/análisis pendiente |
-| `logs/incidents.jsonl` | jsonl | 4017 | a65af6dbe8df4a822961a45af6e8a757b7c87d41 | inventariado; lectura/análisis pendiente |
+| `logs/incidents.jsonl` | jsonl | 4017 | a65af6dbe8df4a822961a45af6e8a757b7c87d41 | leído y analizado (alcance anotado en fichas) |
 | `logs/maintenance` | directorio | — | ea2dadb8c34b0ba06de426a5199e05ed26f46166 | inventariado; lectura/análisis pendiente |
 | `logs/maintenance/2026-11-14-audit-follow-up.md` | md | 27273 | 4303f5becf4bb9be9bf54cbccff32f2f26d0ab5b | inventariado; lectura/análisis pendiente |
 | `logs/maintenance/2026-11-14-integrity-audit-stages-1-5.md` | md | 5153 | 012abc91fa4625769ed87d01ce20297c88b947e6 | inventariado; lectura/análisis pendiente |
@@ -149,7 +149,7 @@
 | `logs/maintenance/README.md` | md | 2754 | 048d9af193057a42bd5380ba52c33faa97bbfc1c | inventariado; lectura/análisis pendiente |
 | `logs/maintenance/housekeeping-log.md` | md | 15503 | 13198f1bc6eb9f0cdf9d772116ff473ad090d030 | inventariado; lectura/análisis pendiente |
 | `logs/maintenance/matriz-procedencia-respaldo-2026-11-14.md` | md | 27792 | 46a3397285e02f66719cb9ab98c0d776575a10c3 | inventariado; lectura/análisis pendiente |
-| `logs/observations.jsonl` | jsonl | 1077 | 7a792e1eb4e55142efceedf8e90ea4c3cc1e30b2 | inventariado; lectura/análisis pendiente |
+| `logs/observations.jsonl` | jsonl | 1077 | 7a792e1eb4e55142efceedf8e90ea4c3cc1e30b2 | leído y analizado (alcance anotado en fichas) |
 | `logs/reset` | directorio | — | e8d05aadcf96f9a6bd25a9ae8e0f27f28901faac | inventariado; lectura/análisis pendiente |
 | `logs/reset/2026-11-16-reconocimiento-ampliado.md` | md | 59707 | 3a80535fda8d16ae77ff74a279655f03ea799b5c | inventariado; lectura/análisis pendiente |
 | `logs/reset/2026-11-16-reconocimiento-inicial.md` | md | 6664 | 73144e1753167fc7279c8fe469725a8507c1d181 | inventariado; lectura/análisis pendiente |
@@ -246,7 +246,7 @@
 | `schemas` | directorio | — | e4752429810be58f44a7b4fa6ae8410975c88247 | inventariado; lectura/análisis pendiente |
 | `schemas/README.md` | md | 1586 | 72cc13ffa1bd40ae85f25a7a2fb175effdba07f5 | leído y analizado (unidad/contrato) |
 | `schemas/agent-definition.schema.json` | json | 3362 | 0b3013b4d2ba0e4f838228b2b83c08a414df0e16 | leído y analizado (schema/migración) |
-| `schemas/agent-taxonomy-registry.json` | json | 7222 | ed7817ebb1c04d43e2a5fda21c74937ed4b5e5a4 | inventariado; lectura/análisis pendiente |
+| `schemas/agent-taxonomy-registry.json` | json | 7222 | ed7817ebb1c04d43e2a5fda21c74937ed4b5e5a4 | leído y analizado (alcance anotado en fichas) |
 | `schemas/agent-taxonomy.schema.json` | json | 2368 | 9230b5f034ffe96c1835e065d4184828c2ba8c63 | leído y analizado (schema/migración) |
 | `schemas/handoff.schema.json` | json | 2317 | 2c765048961a4f370fac311d5912e8b6617da054 | leído y analizado (schema/migración) |
 | `schemas/identity-capability-registry-v2.json` | json | 6031 | 8cc9536f9659d7f27103060a67d6a0f5d194971b | inventariado; lectura/análisis pendiente |
@@ -273,3 +273,7 @@
 
 ## Corrección de conteo y avance de lectura (2026-12-02)
 El conteo de extensiones fue recalculado desde el árbol API del snapshot fijado: 201 `.md`, 10 `.json`, 4 `.jsonl` y 1 `.gitattributes` (216 archivos). Se corrigió el total erróneo en el encabezado. Se marcaron como leídas solo las rutas consultadas directamente en esta continuación; la marca no significa auditoría exhaustiva de cada contenido.
+
+
+## Lectura adicional verificada
+Se leyeron directamente perfiles y moldes de agentes, schemas de definición/taxonomía/migración, anatomía y modelo portable; cuatro JSONL fueron parseados línea a línea (29/29 JSON válidos). Se incorporaron los estados de lectura correspondientes. La lectura de los archivos de área no sustituye la lectura pendiente de los documentos individuales restantes.
