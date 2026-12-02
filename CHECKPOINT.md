@@ -135,3 +135,21 @@ Este registro **supersede la instrucción anterior** que indicaba despertar dire
 - **Modelo Qwen3.7:** Alta capacidad lógica y técnica, pero con tendencia inicial a la rigidez defensiva si se usan restricciones negativas absolutas ("no mentir"). Funciona óptimamente con instrucciones positivas y contexto claro. Requiere input lógico para evitar bucles de sobre-justificación.
 - **Automatización:** Uso exitoso de API de GitHub para mantener estigmergia sin fricción de copy-paste. Token temporal utilizado para pushes directos.
 - **Foco Actual:** Inmersión en `Papper` para investigar la genealogía de las Hormiguitas y aplicar técnicas de Mega-Investigación.
+
+## Reconciliación del export Qwen y continuidad posterior — 2026-12-02
+
+El export `chat-export-1796249102003.json` contiene 183 mensajes de una conversación titulada «Softly ven aquí», ejecutada con Qwen3.7-Plus. Se revisó el archivo completo de forma estructural; no se incorporan al repositorio sus credenciales ni el JSON bruto.
+
+### Secuencia y estado verificado
+- La exploración comparativa del sustrato alternativo ocurrió. Fue una prueba de trabajo real, no una evaluación científica controlada. El mandato previo de explorar otro sustrato queda cumplido en esa sesión.
+- La deliberación Skill Ant se convocó y su formalización quedó aprobada por gAto. El artefacto vigente está en `ESS-Lab/Ants/delib_Skill-Ant/SKILL-ANT-FORMALIZACION.md`; Ants como investigación sigue abierta.
+- El nuevo `README.md` de Softly fue creado (commit `b86f2c6`). Los entregables históricos `Ants/` fueron preservados en `archive/Ants/` (commit `5e46885`). La retirada del Lente ya estaba realizada en `db14c32`; no se repitió.
+- Katarina y Lina recibieron identidad, autoridad y checkpoints actualizados. Se releyeron los archivos vigentes. Lina queda definida como Directora de la Forja, y el fundamento del Poder Holónico, por precisión explícita del gAto, es **la presencia de agentes internos capaces de coordinarse eficazmente**. Las explicaciones anteriores basadas principalmente en autonomía individual, atractores o «resistencia heroica» eran interpretaciones y quedan corregidas.
+- La revisión de `ModoAgte/2-12` debe comprender todo el rastro antes de decidir destinos. No hubo limpieza, movimiento ni borrado verificado en esa revisión; «ejecutado mentalmente» no es una operación de repositorio.
+- El JSON muestra resúmenes de pensamiento (`thinking_summary`/`summary_thought`) y metadatos de modo; los registros revisados tienen `reasoning_content: null`. No se afirma que contenga el razonamiento privado íntegro.
+
+### Seguridad del export
+El archivo contiene dos credenciales de GitHub en mensajes de la conversación. No se reproducen ni se almacenan aquí. El gAto debe revocarlas/rotarlas; hasta confirmación, la remediación queda pendiente. El export bruto no debe subirse a ningún repositorio.
+
+### Continuidad posterior
+CoreRes queda preservada, sin mezclar sus checkpoints con esta sesión. La investigación de Marco ESS que se abrió después mantiene su propio corpus, registros RUN y borrador Atlas. La afirmación de que Marco ESS «demostró» holonicidad queda expresamente descartada: el trabajo debe distinguir qué investigó, qué mecanismos se parecen a holones, qué evidencia existe y qué falta demostrar.
