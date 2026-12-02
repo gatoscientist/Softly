@@ -41,3 +41,15 @@ Inventario completo del snapshot. Lectura integral todavía pendiente: la mayor�
 
 ## Continuidad
 Seguir lectura directa por las unidades restantes y contrastar referencias/contratos. Consolidar fichas, grafo de relaciones y síntesis final después de la cobertura. Checkpoint no es fase ni condición de detención.
+
+## Última verificación de persistencia
+Lectura posterior desde GitHub confirmada. Últimos commits de los artefactos de esta definición:
+- `TASK.md`: `c1d7b029bb84924e669fb2292f6c18dad95febc5`.
+- `TASK-CHECKPOINT.md`: `82e37c0b280f09e4dd8db1c90835a577add5d132`.
+- `INVENTARIO-ESTRUCTURAL.md`: `4ab04a6e0e015ef4185390c1c02e6fee9703ffc8`.
+- `MAPA-ESTRUCTURAL.md`: `4ed7cd2dcf0f769a491932b43e7b21b745bcd513`.
+- `FICHAS-DE-AREAS.md`: `9db1f6e22ed40e4da27fe68fd7765adcbf6570c2`.
+- `RELACIONES-DEPENDENCIAS.md`: `65be627d070d6d2d97e58663afcd0b5962b23bcf`.
+- `SINTESIS-ESTRUCTURAL.md`: `7dc3c17edcd3e8d5bacb4eb1844c424062c3ccd7`.
+
+**Estado final de este corte:** avance real persistido; la tarea integral sigue `in_progress`. No se declara recorrido completo ni aceptación.
