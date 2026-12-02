@@ -23,15 +23,14 @@ La especialidad toma como orientación ilustrativa el mapeo de procesos y la cur
 ## Habilidad principal
 Cartografía estructural: describir la organización real, las funciones de unidades, referencias y dependencias, zonas sin navegación clara y cobertura documentada.
 
-## Método incremental
-1. Recuperar tarea y ambos checkpoints; verificar sus versiones en GitHub.
-2. Capturar árbol y commit/ref del snapshot.
-3. Dividir el recorrido en lotes pequeños, ordenados y trazables.
-4. Leer fuentes normativas y continuidad; luego recorrer cada área y sus documentos pertinentes.
-5. Por lote registrar rutas, profundidad (inventario, lectura parcial o profunda), relaciones, hallazgos y límites.
-6. Producir entregables incrementales sustantivos.
-7. Actualizar ambos checkpoints y el siguiente cursor.
-8. Retomar en futuras invocaciones; repetir solo por cambio, evidencia nueva o verificación requerida.
+## Método de la tarea integral
+1. Leer la tarea vigente y los checkpoints como contexto de continuidad, no como plan que imponga fragmentación.
+2. Obtener la estructura real del repositorio y recorrerla completa, siguiendo referencias y relaciones relevantes.
+3. Analizar las unidades y documentos necesarios para comprender su organización, arquitectura y dependencias.
+4. Mantener los checkpoints y hallazgos como señales de continuidad mientras se trabaja; no detener el recorrido por haber cerrado un lote.
+5. Consolidar los entregables del recorrido completo en esta misma tarea.
+
+La tarea debe terminar el recorrido integral en una definición. No diseñar fases, subtareas seriales ni una cadena de invocaciones como requisito. Si un límite real de la ejecución impide terminar, declararlo con precisión y preservar el punto de continuación, sin confundir esa contingencia con el mandato.
 
 ## Evidencia y resultados
 Distinguir observación, inferencia e hipótesis. Citar rutas/secciones y commit/ref. No inventar el contenido no leído ni declarar cobertura completa por muestreo. Entregables: mapa de unidades, matriz de cobertura, grafo textual de referencias, fichas de áreas, dependencias y síntesis estructural.
