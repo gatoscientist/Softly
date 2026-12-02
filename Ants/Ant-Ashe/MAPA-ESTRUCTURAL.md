@@ -69,3 +69,13 @@ Fichas de estas áreas se incorporarán a `FICHAS-DE-AREAS.md` tras contraste de
 
 ## Incidencia de continuidad observada (reporte del gAto)
 El gAto reporta que a las 04:28 se inició la tarea y Ashe entregó un reporte, deteniéndose en vez de continuar el recorrido; el gAto tuvo que emitir una instrucción explícita «Trabaja!!». Registro el comportamiento como **interrupción después de un informe intermedio**, no como cierre ni como bloqueo del mandato. Esta evidencia es reportada por el gAto, no una traza autónoma de sesión. En esta continuación se retomó el análisis y se persistieron relaciones y síntesis parciales. Investigar el mecanismo que convierte una entrega intermedia en punto de detención; no normalizarlo como diseño de checkpoints.
+
+## Contradicciones de navegación y estado detectadas
+- **Molde universal:** el checkpoint raíz y `agents/templates/agent-generation-mold.md` lo declaran OBSOLETO; `agents/templates/README.md` y `docs/architecture/operational-modes-and-autocoordination.md` aún lo presentan como canónico. La contradicción está en dos índices/documentos operativos, no solo en un enlace duplicado.
+- **Protocolo de consola:** `SOFTLY.md` y `CHECKPOINT.md` lo hacen obligatorio/incorporado; frontmatter y texto de `docs/console-operation-protocol.md`, además de `docs/README.md` y `agents/README.md`, dicen que la referencia al núcleo está pendiente.
+- **Estados de tarea:** `contracts/tarea.md` y `schemas/task.schema.json` enumeran estados diferentes. Es necesario mapearlos contra los estados de los archivos de tarea y el modelo task-centric antes de concluir si hay incompatibilidad.
+- **Estructura del conocimiento:** `knowledge-domain-model.md` y `knowledge-data-model-v0.1.md` distinguen modelo conceptual y propuesta de datos; ambas son diseños, no base implementada.
+- **Modelo de agente:** `agent-model-v0.1.md` es propuesta pendiente de validación; no debe mezclarse con contrato canónico ni ejecución.
+
+## Evidencia de registros no Markdown
+Los cuatro JSONL del snapshot se parsearon: 29 registros en total, todos JSON válidos. Activity tiene 22 eventos (2026-11-13 a 2026-11-17); decisions 3 (13–14 nov); incidents 3 (16 nov); observations 1 (16 nov). Los campos y tipos se analizaron sin copiar el contenido completo. La cronología confirma que estos archivos son registros históricos del corte, no una telemetría activa del día 2-12.
