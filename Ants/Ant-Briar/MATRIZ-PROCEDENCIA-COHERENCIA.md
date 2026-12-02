@@ -58,3 +58,5 @@ La acción de gobierno que corresponde no es que Briar “arregle” las fuentes
 | Versión normativa Softly | SOFTLY.md, cabecera v2.0.0 active | Sección “Estado de puente hacia Softly 2.0”; CHECKPOINT v2.0.0 | Residuo de transición: la norma declara 2.0 activa y aún se describe como 1.1 puente. |
 
 | Cierre administrativo de Runtime | RESET-CORE-002, adendas 12.1–12.2 | tasks/KAT-SOFTLY-RUNTIME-001.md, status ready | Conflicto material de estado: la tarea sigue lista para ejecutar pese al cierre explícito de procesos dependientes. |
+
+| Obligaciones de cierre/incidencia | agents/templates/agent-generation-mold.md, sección de capacidades universales obsoletas | logs/threads/README.md, sección de capacidades universales | Conflicto: índice activo de logs mantiene requisito universal retirado del molde. |
