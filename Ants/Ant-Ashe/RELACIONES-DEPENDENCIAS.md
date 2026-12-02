@@ -1,7 +1,7 @@
 ---
 id: "RELACIONES-DEPENDENCIAS-ANT-ASHE"
 type: deliverable
-status: draft
+status: delivered_pending_acceptance
 owner: Ant-Ashe
 task_id: "8cf41047-a837-47c9-8225-c04182e6e8fd"
 snapshot: "315e06712d28e74455e5d366e11086a90866248e"
