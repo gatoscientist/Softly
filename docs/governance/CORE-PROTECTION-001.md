@@ -1,7 +1,7 @@
 ---
 id: CORE-PROTECTION-001
 title: Directiva de protección de los cuerpos constitutivos de Softly
-version: 1.0.1
+version: 1.0.2
 status: vigente
 issued: 2026-11-27
 authority: gAto
