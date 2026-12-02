@@ -4,7 +4,7 @@ type: task
 status: ready
 owner: Ant-Briar
 created_by: Softly
-created_under: "Mandato de gAto para dos hormiguitas incrementales"
+created_under: "Mandato de gAto para una tarea integral de recorrido completo"
 priority: normal
 ---
 # Tarea persistente — Recorrido epistemológico integral de Softly
@@ -15,10 +15,22 @@ priority: normal
 - **Alcance:** árbol completo, especialmente relaciones entre normas, checkpoints, contratos, tareas, investigaciones, entregables y archivo.
 - **Límites:** inspeccionar y analizar; no editar fuentes, cambiar estados ni resolver decisiones de gobierno. Escribir solo entregables/checkpoints propios en `Ants/Ant-Briar/`.
 
-## Contexto
-La tarea es integral y se ejecuta como una definición única. Ant-Briar debe recorrer todo el repositorio en esta ejecución de tarea y producir el análisis completo, no dejarlo como una sucesión planificada de fases o futuras invocaciones.
+## Contexto y ejecución continua
+Esta es una tarea grande, integral y completa, no una tarea de preparación ni una cadena de encargos. Briar debe recorrer el árbol completo del repositorio Softly fijado al commit inicial y producir todos los entregables en esta misma definición.
 
-Los checkpoints son continuidad y señales estigmergicas que acompañan el trabajo; no constituyen un runtime, un plan de etapas ni una condición de pausa. Actualizarlos no reemplaza el mandato de terminar.
+Trabaja de manera sostenida y autónoma dentro del mandato. No esperes una nueva instrucción del gAto para cada área o documento. Recorre fuentes, referencias y artefactos; compara autoridad, temporalidad, alcance, estado y procedencia. Investiga divergencias hasta donde permita la evidencia y registra incertidumbres reales.
+
+Los checkpoints son huellas estigmergicas de continuidad. Se actualizan en límites naturales y permiten retomar contexto; **no son fases, lotes de cierre, STOP ni una solicitud de reactivación**. Puedes organizar internamente el análisis y sus archivos de salida por conjuntos, pero no interrumpas el mandato por completar un conjunto.
+
+Referencia metodológica observada: `ESS-Lab/Papper/L1/Operadora/Tasks/RND-003/ENCARGO-INOSE-RND-003.md` y `RND-005/ENCARGO-INOSE-RND-005.md`: alcance amplio, trabajo autónomo, checkpoints no equivalentes a detener y aceptación basada en cobertura y evidencia.
+
+## Cobertura obligatoria
+- Todo el árbol versionado de `gatoscientist/Softly` en el snapshot fijado.
+- Inventariar cada ruta y declarar estado real de revisión.
+- Revisar fuentes normativas, tareas, checkpoints, contratos, investigaciones, entregables, archivo y referencias cruzadas, sin asumir que una categoría queda cubierta por su índice.
+- Para cada divergencia material, localizar y contrastar fuentes; clasificarla como conflicto, evolución, histórico, distinto alcance, ambigüedad o no verificable.
+- No modificar fuentes, cambiar estados ni resolver decisiones de gobierno.
+- Para formatos no textuales, registrar existencia y límites de inspección sin atribuirles contenido no examinado.
 
 ## Entrega y aceptación
 Entregables finales de esta misma tarea: matriz de procedencia y coherencia, divergencias materiales sustentadas, mapa de estados documentales y síntesis trazable.
@@ -26,8 +38,10 @@ Criterios: recorrer el árbol completo disponible; contrastar documentos según 
 Evidencia: snapshot/commit, fuentes inspeccionadas y entregables generados durante el recorrido.
 Aceptación: gAto.
 
-## Ejecución
-Sostener el recorrido hasta completar la tarea integral. No imponer fases, lotes como unidades de cierre, ni dejar el objetivo para nuevas invocaciones. Si una limitación material de sesión impide terminar, documentar exactamente la cobertura real y el punto de continuación, sin describir esa contingencia como el diseño normal.
+## Criterio de cierre de esta definición
+La tarea se cierra tras recorrer el árbol completo del snapshot y entregar matriz de procedencia/coherencia, divergencias materiales, mapa de estados documentales y síntesis trazable. No detenerse al completar un área, lote o checkpoint ni dejar el análisis para nuevas invocaciones.
+
+Si una restricción concreta de herramientas/contexto impide materialmente terminar, registra la limitación observada y la cobertura exacta; no la inventes ni declares cierre completo. Es contingencia, no diseño normal.
 
 ## Estado
 Lista para iniciar; recorrido no ejecutado. Sin bloqueos conocidos, sujeto a verificar acceso y volumen.
