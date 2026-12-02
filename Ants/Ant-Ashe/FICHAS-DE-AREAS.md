@@ -80,3 +80,10 @@ Quedan pendientes lectura directa de documentos individuales y de mayor extensi�
 **Contradicción de molde:** además de `agents/templates/README.md`, `docs/architecture/operational-modes-and-autocoordination.md` aún presenta el molde universal como canónico y operativo; el checkpoint raíz y el propio archivo de molde lo marcan obsoleto. Este conflicto afecta a más de un índice/contrato y debe escalarse con referencias exactas.
 **Lectura de incidentes:** los registros de 29-11 y 02-12 explicitan restauraciones verificadas y límites; la incidencia del 02-12 indica que es histórica para consulta, no tarea activa ni carga de arranque. Se respeta esa clasificación y no se abre el hilo externo.
 
+
+## 15. Evaluaciones y experimentos: contraste de índices con árbol real
+**Fuentes leídas:** `evaluations/datasets/README.md`, `evaluations/plans/README.md`, `evaluations/runs/README.md`, `experiments/cases/README.md`, `experiments/protocols/README.md`, `experiments/results/README.md`, además de los README raíz de ambas áreas.
+**Evaluaciones:** los tres subdirectorios contienen solo sus README en el snapshot; sus índices describen su función y coinciden con el estado de preparación.
+**Experimentos:** los README de protocols y results enlazan dos protocolos y dos resultados de Runtime Mini. Sin embargo, esas cuatro rutas no aparecen en el árbol de 315e067 ni se recuperan desde la rama actual de GitHub (404 verificado por ruta). Por tanto, el índice anuncia artefactos que no están presentes: enlaces rotos o referencias a entregables retirados/no publicados. No se afirma que los protocolos/resultados estén disponibles ni se usa su contenido como evidencia.
+**Conclusión:** la afirmación de `experiments/README.md` de que los subdirectorios contienen solo README es compatible con el árbol; las listas internas de protocols/results son las que contradicen esa ausencia. Debe verificarse si corresponde restaurar referencias/archivos o reclasificar los índices, sin hacerlo desde esta tarea.
+
