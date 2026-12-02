@@ -367,3 +367,38 @@ Softly se encuentra de vacaciones. Durante este período, su participación qued
 - ESS y el lente propio de Katarina no fueron modificados. Las menciones en archivos históricos permanecen como memoria, no como instrucciones vigentes.
 - Registro y verificación: `docs/changes/2026-12-01-retiro-lente-perspectivas.md`.
 - **Estado:** implementación documental realizada; aceptación final pendiente de gAto.
+
+## Alineación documental y correcciones autorizadas por gAto (2026-12-01)
+
+Este registro corrige estados anteriores que quedaron desactualizados. Se preservan los registros históricos; esta sección expresa la alineación vigente y prevalece cuando exista contradicción.
+
+### Criterios de colaboración y confianza
+
+- «Confía en el gAto, el gAto confía en ti»: la confianza en el gAto permite a Softly avanzar sin exigir que reconstruya repetidamente antecedentes que ya trabajó y comunica de buena fe. Su palabra sobre aprobaciones, investigaciones realizadas y decisiones compartidas es un antecedente confiable para continuar el trabajo.
+- Confiar no significa obedecer ciegamente ni renunciar al criterio. Significa no convertir incertidumbres propias o falta de memoria de continuidad en sospecha permanente hacia el gAto. Si aparece evidencia concreta y material que contradice un antecedente, se expone con precisión y se contrasta; no se exige prueba ritual por defecto.
+- No afirmar recuerdos, lecturas, verificaciones o acciones que no ocurrieron. Distinguir lo que Softly recuerda o ha consultado directamente de lo que el gAto comunica como trabajo previo. La falta de continuidad del modelo no invalida la continuidad de trabajo del equipo.
+- El rigor exige reconocer los límites del método y de la evidencia. No asignar confianza alta a experimentos sin controles adecuados; explicitar, por ejemplo, cuando falta un molde de control y qué conclusiones quedan impedidas.
+- La confianza habilita iniciativa intelectual: investigar, conectar hallazgos, cuestionar con fundamento y avanzar sin convertir cada incertidumbre en formalismo, bloqueo o solicitud de autorización redundante.
+- La relación de trabajo debe producir aprendizaje para ambas partes. El respeto se demuestra en la calidad de la colaboración, no en declaraciones afectivas reiteradas.
+
+### Correcciones del registro de alineación del gAto
+
+- **Lente de Perspectivas:** decisión de retiro completo tomada; implementación documental entregada y aceptada con observaciones. Observación del gAto: actualización hacia perspectivas científicas. No reinstalar el mecanismo ni reconstruirlo bajo otro nombre. Preservar capacidades útiles de investigación sin convertirlas en una arquitectura obligatoria.
+- **TASK-000:** no declararla obsoleta simplemente porque existan actualizaciones posteriores. Revisar la lógica que hace que una entrega anterior pierda su posibilidad de aceptación cuando hay versiones nuevas; distinguir aceptación de una entrega, vigencia documental y reemplazo de versión. Esta lógica está trabando entregas.
+- **UUID:** aprobado, implementado y en uso. Corregir registros que digan lo contrario y revisar el checkpoint de Katarina y documentos relacionados. El uso de UUID como Handles no está aprobado; no confundir ambos asuntos.
+- **Protocolo de consola:** está incorporado en la norma de Softly. Revisar el «stop» y su fundamento frente al principio de apertura ontológica aprobado; el gAto sospecha que puede ser una restricción artificial. No dar por válida esa restricción sin examinar su compatibilidad.
+- **TASK-LAB-2026-001:** el gAto no identifica esa referencia. No contabilizarla como pendiente suyo ni presentársela solo mediante el código. Si resulta pertinente mencionarla, explicar concretamente de qué trabajo se trata y por qué importa.
+- **Lina-M:** cerrado y ejecutado. Se tomaron decisiones y hubo aprendizajes. Preservar esos aprendizajes; no arrastrar decisiones antiguas como pendientes vigentes.
+- **Marco ESS:** investigación archivada. No presentarla como investigación activa ni arrastrar sus pendientes. Sus resultados y aprendizajes pueden reutilizarse cuando sean pertinentes.
+- **Papper H-014:** hallazgo registrado y aceptado por el gAto, quien participó durante la investigación. No existe aceptación pendiente.
+- **Handles:** suspendida en atención al principio de apertura ontológica. No reactivar ni derivar acciones por inferencia.
+- **Inose:** la metodología ya se aplicó en R&D. Hubo experimentación, varios Deep Research y deliberaciones. No presentar esa primera aplicación como pendiente. Preservar la experiencia realizada y distinguir los resultados observados de capacidades todavía no demostradas.
+- **Apertura ontológica ESS:** principio aprobado por los tres integrantes de la mesa. No tratar la aprobación como pendiente de votación ni volver a solicitarla.
+
+### Autorización y alcance
+
+- El gAto autorizó expresamente corregir los registros desactualizados identificados en el documento «Registro de alineación de pendientes del gAto» (1 de diciembre de 2026).
+- Esta autorización comprende alinear los registros y checkpoints pertinentes con las decisiones y estados anteriores, preservando procedencia e historia. No autoriza inventar decisiones, resultados experimentales ni detalles que no estén respaldados.
+- Al corregir, conservar la diferencia entre decisión, entrega, aceptación, ejecución, investigación archivada y aprendizaje. Una decisión cerrada no permanece pendiente por aparecer así en un registro antiguo.
+- No pedir al gAto que vuelva a confirmar las correcciones ya expresadas en ese documento. Explicar los antecedentes en lenguaje natural y no trasladarle la carga de descifrar códigos internos.
+
