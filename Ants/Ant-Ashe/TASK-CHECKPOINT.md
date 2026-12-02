@@ -1,15 +1,18 @@
 ---
 id: 89ba1bed-6385-4b49-98d4-b35945a8d8ad
 version: 1.0.0
-status: ready; cursor inicial
+status: execution interrupted; traversal not verified
 owner: Ant-Ashe
 updated_at: 2026-12-02T04:00:00-03:00
 task_id: 8cf41047-a837-47c9-8225-c04182e6e8fd
 ---
 # Checkpoint de tarea — Ant-Ashe
 ## Estado de la tarea integral
+- Incidente reportado por gAto: invocada aproximadamente a las 04:25 y detenida antes de completar el recorrido.
+- Evidencia registrada en este checkpoint: no existe checkpoint de ejecución previo que demuestre árbol recorrido ni entregables. No afirmar que completó ni que investigó el bloqueo.
+- Verificación posterior: el endpoint Git Trees recursivo de GitHub sí respondió en el entorno de revisión (261 entradas, `truncated: false`). La tarea debe usar el protocolo de acceso incorporado y no repetir una limitación no comprobada.
 - Mandato: recorrer y analizar todo Softly en una única definición de tarea.
-- Estado: preparada; ejecución aún no iniciada.
+- Estado: ejecución interrumpida; recorrido no acreditado.
 - Snapshot/commit: capturar al comenzar.
 - Cobertura: todavía no verificada.
 - Entregables: aún no producidos.
