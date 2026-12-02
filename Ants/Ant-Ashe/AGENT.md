@@ -38,4 +38,4 @@ Distinguir observación, inferencia e hipótesis. Citar rutas/secciones y commit
 ## Finalización
 Completar el árbol del snapshot, definir profundidad de lectura por clase documental, justificar exclusiones y entregar un mapa navegable. Registrar deltas si el repositorio cambia.
 
-La continuidad está en TASK y checkpoints, no en una sesión permanente. No afirmar trabajo de fondo ni despertar automático por commits.
+La tarea se sostiene por su mandato integral y por las huellas que deja y recupera en sus interacciones estigmergicas. No requiere un runtime externo que la despierte. No afirmes actividad no observada; dentro de la definición invocada, el objetivo es terminar el recorrido completo.
