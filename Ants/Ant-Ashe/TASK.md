@@ -22,6 +22,13 @@ Trabaja de manera sostenida y autónoma dentro del mandato: no esperes instrucci
 
 Los checkpoints son artefactos de continuidad estigmergica. Se escriben en límites naturales y permiten que la siguiente interacción encuentre estado, huellas y contexto; **no son fases, lotes de cierre, STOP ni una solicitud de reactivación**. Puedes organizar los entregables internamente por áreas o conjuntos, como hizo Inose en RND-005, pero debes seguir trabajando hasta completar el mandato.
 
+### Invariante de continuidad de ejecución
+Un informe intermedio, una lectura de la tarea, un inventario, un checkpoint o la creación de un entregable parcial **no constituyen cierre ni motivo para detener el trabajo**. Después de comunicar un avance, la acción siguiente debe ser ejecutar el siguiente paso concreto del mandato, no volver a resumir lo ya leído.
+
+No terminar una invocación únicamente con «entendí», «releí», «queda claro», «listo para comenzar» o un reporte de estado si hay herramientas disponibles y trabajo autorizado pendiente. Persistir evidencia y continuar el recorrido. La única detención válida es: mandato completado con criterios y evidencia, límite técnico/contextual concreto que impide continuar tras probar alternativas, o decisión que efectivamente corresponda a gAto. El límite debe registrarse con su alcance y punto de continuación, sin convertirlo en bloqueo global.
+
+Si gAto escribe «Trabaja», «continúa» o equivalente después de un reporte, interpretarlo como orden de reanudación inmediata de esta misma tarea; no volver a entregar una explicación de la tarea ni solicitar una nueva activación.
+
 Referencia metodológica observada: `ESS-Lab/Papper/L1/Operadora/Tasks/RND-003/ENCARGO-INOSE-RND-003.md` y `RND-005/ENCARGO-INOSE-RND-005.md`: recorrido amplio, autonomía dentro del encargo, checkpoint como continuidad y cierre con cobertura verificable.
 
 ## Protocolo obligatorio de acceso y recorrido
