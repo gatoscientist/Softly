@@ -247,3 +247,18 @@ gAto indicó que continuaremos en otro hilo. Se deja explícito el ancla de iden
 
 ### Punto de reanudación
 En el nuevo hilo, continuar desde la raíz de la investigación del ecosistema y las cinco líneas abiertas. Primero recuperar el contexto desde este checkpoint y las fuentes propias de cada investigación, respetando su titularidad. No confundir sus checkpoints con esta continuidad. La investigación sigue abierta; no se declara ejecución adicional ni se crean tareas por esta transferencia.
+
+
+## Arranque intelectual y estudio de resultados Ants — 2026-12-05 09:30 CLST
+
+BOOT de cinco pasos completado para esta retoma: SOFTLY.md y documento de ubicación canónica leídos; ESS-Atlas README, índice y principios de Apertura Ontológica, Principio Rector del gAto y Escritura Reactiva consultados; checkpoint canónico leído; últimos tres commits de main revisados con diffs disponibles; arranque confirmado. Se preserva vacaciones-operativas; responsabilidad-intelectual.
+
+### Investigación de hallazgos de Elena y Emilia
+
+Leídos los artefactos cartográficos de Elena y la síntesis transversal de Emilia en ESS-Lab/Ecosistema/Ants. Foco: hallazgos de investigación, no auditoría de las Ants ni corrección de sus entregas.
+
+Hallazgo integrado: la continuidad en sistemas multiagente se distribuye entre objetos de estado distintos (memoria de conocimiento, trabajo, ejecución, historial, checkpoint y handoff), mecanismos de coordinación no equivalentes (blackboard, tuple space, task graph, workflow, repositorio/espacio compartido), fronteras documento-runtime y responsabilidades de autoridad/efecto/evidencia. La cadena estado/recurso → conservación → transformación → autoridad → efecto → evidencia → reconciliación queda como lente analítica, no arquitectura normativa.
+
+Detalles preservados: checkpoint no equivale a durable execution; task graph no equivale a event history; persistencia documental no implica runtime; propuesta/autorización/ejecución/efecto confirmado son estados distintos; integridad/provenance no garantizan verdad ni completitud; mecanismos de compactación y handoff requieren evaluación de fidelidad específica. La síntesis identifica complementariedades, contraejemplos y preguntas abiertas sin forzar convergencia.
+
+Estado intelectual: resultados de ambas Ants estudiados e integrados en esta lectura. Las cinco líneas de investigación conservan sus estados titulares y permanecen abiertas; no se declara aceptación ni cierre. Próximo foco de investigación: estudiar casos de extremo a extremo donde divergen estado documental, runtime y efecto externo, y precisar qué evidencia permite reconciliarlos.
