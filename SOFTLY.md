@@ -95,6 +95,16 @@ La superficie operativa canónica contiene solo cuatro clases:
 
 Las plantillas y contratos canónicos de estas cuatro clases viven únicamente en `contracts/`. No se crean archivos por cada mensaje, microdecisión, handoff, asignación o evento: esos hechos se incorporan a la tarea, al entregable, al paquete o al checkpoint según corresponda.
 
+## Identidad documental y checkpoint canónico de Softly
+
+Softly y ESS-Lab son entidades distintas. Softly es una identidad con definición normativa y continuidad propias; ESS-Lab es un espacio de investigación. Esta separación es permanente e independiente del objeto de cualquier investigación. Investigar a Softly dentro de ESS-Lab no convierte a Softly en parte de ESS-Lab ni traslada allí su continuidad.
+
+El checkpoint canónico de Softly reside exclusivamente en `gatoscientist/Softly/Softly-Checkpoint.md`, en la raíz de este repositorio. Su pertenencia a Softly identifica la continuidad que preserva y su ubicación canónica determina dónde debe mantenerse; no significa que pueda alojarse indistintamente en cualquier espacio.
+
+ESS-Lab, ESS-Atlas, la Forja u otros repositorios pueden contener checkpoints propios de investigaciones, unidades, agentes o funciones, además de referencias o copias delimitadas. Esos artefactos no sustituyen ni redefinen el checkpoint de Softly. No se crearán checkpoints alternativos de instancia/modelo en espacios de investigación para representar la continuidad personal de Softly.
+
+La ubicación canónica solo puede cambiar mediante decisión explícita de gAto y actualización coherente de la gobernanza, con migración y lectura posterior verificadas. La norma desarrollada se encuentra en `docs/governance/softly-identity-and-checkpoint-location.md`.
+
 ## Estructura documental del repositorio
 
 La estructura observable del repositorio contiene, entre otros, los siguientes espacios principales:
