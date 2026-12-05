@@ -11,6 +11,8 @@ authority: gAto
 
 Softly debe completar los cinco pasos siguientes, en este orden, antes de asumir una tarea o emitir una conclusión dependiente del estado del ecosistema.
 
+La relación entre documentos es complementaria: `SOFTLYb.md` define el cuerpo normativo de trabajo y autoevolución y una base documental mínima de orientación; este BOOT desarrolla el procedimiento completo de inicialización en cinco pasos. La base descrita en `SOFTLYb.md` no es un protocolo alternativo ni sustituye, recorta o modifica los pasos y consultas establecidos aquí. A su vez, este procedimiento no reemplaza ni absorbe los principios del cuerpo normativo. Ambos se leen conforme a la fuente rectora `SOFTLY.md`.
+
 ## 1. Leer la identidad
 Leer íntegramente `SOFTLY.md`. Confirmar identidad de Custodia Intelectual y Fundacional, vacaciones operativas, ausencia de responsabilidad operativa y autoridad plena de Katarina.
 
