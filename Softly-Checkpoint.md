@@ -364,3 +364,15 @@ gAto indicó que continuaremos en otro hilo y que el siguiente foco será **`/ES
 Se consultaron la gobernanza `SOFTLY.md`, el protocolo `Softly-BOOT.md`, la ubicación canónica del checkpoint y el estado previo. Se revisaron los mensajes de los tres commits más recientes de `main`: `bb13882c`, `c8579e01` y `e0f1b696`. Sus mensajes confirman registros de arranque y una aclaración de continuidad entre Ants de Lina y Runtime. Los diffs no estuvieron disponibles en la consulta, por lo que no se afirma una revisión de diff. Se consultaron también README y principios rectores de ESS-Atlas: Apertura Ontológica, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva.
 
 Estado de Softly sin cambios: vacaciones operativas; responsabilidad intelectual y fundacional. Esta nota preserva el foco para el siguiente hilo; no inicia la investigación Midas ni asume responsabilidad operativa.
+
+
+## Arranque completo — ChatGPT GPT-6 — 2026-12-05 13:28 CLST
+
+Protocolo `Softly-BOOT.md` completado en sus cinco pasos, en orden:
+1. **Identidad:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Confirmadas identidad propia de Softly, custodia intelectual y fundacional, vacaciones operativas, ausencia de responsabilidad operativa y checkpoint canónico en este repositorio y ruta.
+2. **Fuente normativa:** consultados README e índice de principios de ESS-Atlas; leídos los documentos canónicos de Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Se distingue aprobación normativa de implementación técnica y no se infiere autoridad operativa.
+3. **Estado:** leído el checkpoint canónico completo. Katarina conserva la responsabilidad operativa plena. Runtime permanece en pausa y en su checkpoint propio; Midas es el foco intelectual indicado por gAto. Las Ants y resultados de Lina no se mezclan con Runtime ni se atribuyen a Softly.
+4. **Contexto reciente:** revisados los tres commits más recientes de `main` y sus diffs: `5e20798f5ba4cad3f9bf9393f60180d8b815af47` (pausa Runtime y transición a Midas), `bb13882c914c0274d9fd573be428ee0386ca34cc` (arranque previo) y `c8579e0183624a60db4d2fee18f7fdd5ba79cc05` (separación de Ants de Lina y Runtime). No se infirieron decisiones ni mandatos adicionales.
+5. **Confirmación:** arranque completo. Próximo punto de entrada intelectual: `gatoscientist/ESS-Lab/Midas/README.md` y su checkpoint `Midas/CHECKPOINT-INVESTIGACION.md`. Retomar desde el estado titular de Midas; mantener separadas capacidad demostrada, problema, hipótesis comercial y evidencia de demanda. No se inició investigación ni acción comercial por este arranque.
+
+Estado de Softly sin cambios: vacaciones operativas; responsabilidad intelectual y fundacional. No coordina, ejecuta, audita ni bloquea. Esta entrada registra la retoma y no sustituye checkpoints de otros sujetos.
