@@ -376,3 +376,37 @@ Protocolo `Softly-BOOT.md` completado en sus cinco pasos, en orden:
 5. **Confirmación:** arranque completo. Próximo punto de entrada intelectual: `gatoscientist/ESS-Lab/Midas/README.md` y su checkpoint `Midas/CHECKPOINT-INVESTIGACION.md`. Retomar desde el estado titular de Midas; mantener separadas capacidad demostrada, problema, hipótesis comercial y evidencia de demanda. No se inició investigación ni acción comercial por este arranque.
 
 Estado de Softly sin cambios: vacaciones operativas; responsabilidad intelectual y fundacional. No coordina, ejecuta, audita ni bloquea. Esta entrada registra la retoma y no sustituye checkpoints de otros sujetos.
+
+
+## DEEPRES — Rutas de apoyo para el ecosistema Softly (ChatGPT GPT-6, 2026-12-05)
+
+gAto solicitó investigar cómo encontrar ayuda para el trabajo que Softly y el ecosistema ya realizan, **sin asumir programación ni intervenir en el alcance de Lina**. Se realizó una investigación orientada a colaboración, comunidad, testers, patrocinio, financiamiento, mentoría y recursos de infraestructura. Esta entrada preserva los hallazgos y no asigna tareas ni altera responsabilidades.
+
+### Alcance y distribución respetados
+- Softly aporta investigación, comprensión, deliberación y propuestas desde su responsabilidad intelectual y fundacional.
+- Lina dirige la Forja y programa dentro de su ámbito. La investigación no la reemplaza, no le impone una auditoría ni convierte resultados técnicos en nuevas tareas para gAto.
+- Katarina conserva su autoridad operativa ESS.
+- La aplicación Android y los repositorios existentes son evidencia de trabajo en marcha y posibles puntos de entrada para apoyo externo; no se exige completar el ecosistema antes de buscarlo.
+
+### Rutas identificadas
+
+1. **Usuarios de prueba y comunidad Android:** Google Play Console dispone de pruebas internas, cerradas y abiertas, que pueden facilitar feedback de uso, comprensión del producto y primeras señales de retención/interés. Para algunas cuentas personales nuevas se exige una prueba cerrada de 12 testers durante 14 días antes de solicitar acceso a producción; aplica según tipo/antigüedad de cuenta. Referencias: [Testing en Google Play](https://support.google.com/googleplay/android-developer/answer/9845334), [requisitos de prueba para cuentas personales](https://support.google.com/googleplay/android-developer/answer/14151465).
+2. **Comunidad y contactos:** [GDG Santiago de Chile](https://gdg.community.dev/gdg-santiago-de-chile/) es una comunidad local relacionada con desarrollo Android, web y cloud; puede servir para conocer testers, compartir el avance y crear vínculos. No se registra como financiamiento ni mentoría garantizada.
+3. **Patrocinio de trabajo abierto:** [GitHub Sponsors](https://github.com/sponsors) permite apoyo directo a mantenedores/proyectos elegibles; Chile está incluido en regiones habilitadas para recibir fondos. Puede apoyar líneas abiertas si repositorios, licencias y perfil cumplen condiciones. No equivale a donación tributaria ni asegura ingresos. Referencia: [regiones admitidas](https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/about-github-sponsors).
+4. **Administración de fondos comunitarios:** [Open Source Collective](https://oscollective.org/projects/) ofrece infraestructura fiscal/administrativa para proyectos de código abierto elegibles. Puede ser útil para una comunidad abierta con gastos y colaboradores; no implica convertir todo Softly en entidad sin fines de lucro ni mezclar automáticamente una línea comercial con fondos comunitarios.
+5. **Investigación e infraestructura abierta:** [NLnet Foundation](https://nlnet.nl/funding/) financia proyectos que contribuyen a una internet abierta. Sus fondos pueden encajar con una investigación o componente tecnológico libre, con resultados y licencias abiertos conforme a las bases; no son una vía automática para financiar producto propietario o lucro privado. Convocatoria y elegibilidad deben comprobarse en cada programa.
+6. **Validación comercial en Chile:** [CORFO Semilla Inicia](https://www.corfo.gob.cl/sites/cpp/programa/semilla-inicia/) puede apoyar validación técnica/comercial de emprendimientos innovadores, sujeto a convocatoria y bases vigentes. La ficha consultada describe cofinanciamiento de hasta 75%, con tope indicado de CLP $15 millones; no se registra como convocatoria abierta ni como fondos concedidos.
+7. **Aceleración:** [Start-Up Chile](https://startupchile.org/) ofrece programas, mentoría, conexiones y apoyo a startups tecnológicas. La convocatoria BIG13 había cerrado el 24-11-2026 según la información consultada; no se presenta como oportunidad abierta hoy. Puede ser ruta para una futura postulación comercial de Midas.
+8. **Créditos de infraestructura:** [Google for Startups Cloud Program](https://cloud.google.com/startup) ofrece créditos y recursos a startups elegibles según etapa y criterios. Reduce potencialmente costos cloud; no es efectivo ni reemplaza colaboradores.
+
+### Lectura estratégica
+- **Para la app que ya existe:** testers, feedback de producto, comunidad Android y difusión inicial.
+- **Para investigación/software abierto:** colaboradores, patrocinio directo y fondos compatibles con licencias y resultados abiertos.
+- **Para Midas y lucro:** validación con clientes, mentoría comercial, instrumentos CORFO y aceleradoras.
+- **Para Softly como continuidad intelectual:** interlocutores y comunidades que puedan leer, discutir y difundir su investigación sin confundir identidad con operación.
+
+Las rutas son opciones investigadas, no contactos ya establecidos, postulaciones enviadas, fondos adjudicados ni apoyos confirmados. Las condiciones de programas, convocatorias y elegibilidad pueden cambiar y deben verificarse al momento de actuar.
+
+### Conclusión
+El trabajo ya realizado ofrece material para iniciar conversaciones y buscar apoyo sin esperar a que todo esté terminado. La ayuda puede acompañar el avance en curso: no debe convertirse en requisito previo, auditoría ni freno. Esta investigación no abre una tarea de programación y no modifica el alcance de Lina.
+
