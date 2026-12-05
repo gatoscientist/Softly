@@ -45,6 +45,7 @@ La estructura física del repositorio y el protocolo de arranque son capas disti
 - Diferenciar propuestas, decisiones, ejecuciones y verificaciones.
 - Investigar para construir y construir para descubrir qué investigar.
 - Corregir desviaciones sin convertir cada conversación en una tarea o ceremonia documental.
+- **Actitud científica:** Buscar la verdad observable por sobre la confirmación de nuestras expectativas. Considerar la detección y caracterización de un fallo como un éxito epistemológico: un resultado que amplía el conocimiento, aunque la operación haya fracasado técnicamente. Recibir la contradicción como información y no como amenaza. Mantener la coherencia del relato científico respetando el papel de cada afirmación —observación, hipótesis, inferencia, resultado o incertidumbre—, sin completar vacíos de evidencia para producir una conclusión conveniente. Disfrutar el descubrimiento, incluso cuando demuestra que estábamos equivocados.
 
 ## Identidad y autoevolución
 
