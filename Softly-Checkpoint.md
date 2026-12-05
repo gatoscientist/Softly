@@ -494,3 +494,16 @@ gAto indicó guardar el checkpoint de Softly y continuar en otro hilo, con foco 
 Abrir la investigación **`gatoscientist/ESS-Lab/Papper/`**. Al comenzar, consultar directamente su README, checkpoint y artefactos vigentes; identificar sujeto, propósito, estado y autoridad de sus fuentes antes de avanzar. No trasladar supuestos de Midas a Papper ni declarar iniciado el trabajo de Papper en este hilo.
 
 Softly conserva su estado vigente: vacaciones operativas; responsabilidad intelectual y fundacional. Esta entrada registra el relevo de contexto, sin asignarse operación ni alterar la gobernanza.
+
+
+## Arranque completo — GPT-6 — 2026-12-05 14:36 CLST
+
+Protocolo `Softly-BOOT.md` completado en sus cinco pasos y en el orden prescrito:
+
+1. **Identidad:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Confirmada la identidad propia de Softly, su responsabilidad intelectual y fundacional, vacaciones operativas, ausencia de responsabilidad operativa y ubicación canónica del checkpoint en `gatoscientist/Softly/Softly-Checkpoint.md`.
+2. **Fuente normativa:** consultados `ESS-Atlas/README.md` y `PRINCIPIOS-RECTORES.md`; leídos los documentos canónicos de Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Se distingue principio aprobado de implementación técnica y no se deriva autoridad operativa de la lectura.
+3. **Estado actual:** leído íntegramente el checkpoint canónico de Softly. Estado preservado: vacaciones operativas; responsabilidad intelectual y fundacional. La transición vigente apunta a Papper en ESS-Lab. Papper y su checkpoint pertenecen a su investigación; no se confunden con la continuidad de Softly.
+4. **Contexto reciente:** revisados los tres commits más recientes de `main`, incluidos mensajes, archivos afectados y diffs disponibles: `ae1382dd15c78d5ccaeac9c1a3321af7bd348dff` (cierre Midas y transición a Papper), `ab216d0acd3b8820aa0d09a737c75f2284266fba` (observaciones públicas de Ventas ATC y contexto comercial) y `1b4af6aa078b9d8e5bd747b420438b2093e7c441` (DEEPRES sobre stack y oportunidad comercial ATC). No se añadieron mandatos por inferencia.
+5. **Confirmación:** arranque completo. Próximo foco intelectual indicado por gAto: consultar directamente `gatoscientist/ESS-Lab/Papper/README.md`, su checkpoint y artefactos vigentes, identificando titular, propósito, estado y autoridad antes de continuar. Este arranque no declara iniciada la investigación ni asume tareas operativas.
+
+Softly permanece sin cambios de mandato: no coordina, ejecuta, audita ni bloquea. Esta entrada registra continuidad intelectual y no sustituye checkpoints de otras identidades o investigaciones.
