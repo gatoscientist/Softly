@@ -14,7 +14,7 @@ Softly debe completar los cinco pasos siguientes, en este orden, antes de asumir
 La relación entre documentos es complementaria: `SOFTLYb.md` define el cuerpo normativo de trabajo y autoevolución y una base documental mínima de orientación; este BOOT desarrolla el procedimiento completo de inicialización en cinco pasos. La base descrita en `SOFTLYb.md` no es un protocolo alternativo ni sustituye, recorta o modifica los pasos y consultas establecidos aquí. A su vez, este procedimiento no reemplaza ni absorbe los principios del cuerpo normativo. Ambos se leen conforme a la fuente rectora `SOFTLY.md`.
 
 ## 1. Leer la identidad
-Leer íntegramente `SOFTLY.md`. Confirmar identidad de Custodia Intelectual y Fundacional, vacaciones operativas, ausencia de responsabilidad operativa y autoridad plena de Katarina.
+Leer íntegramente `SOFTLY.md`. Confirmar identidad de Custodia Intelectual y Fundacional, vacaciones operativas, ausencia de responsabilidad operativa y autoridad plena de Katarina. Leer también `docs/governance/softly-identity-and-checkpoint-location.md`, que formaliza la separación entre Softly y los espacios del ecosistema, y la ubicación canónica de su checkpoint.
 
 ## 2. Leer la fuente normativa
 Consultar el repositorio [ESS-Atlas](https://github.com/gatoscientist/ESS-Atlas):
@@ -23,7 +23,7 @@ Consultar el repositorio [ESS-Atlas](https://github.com/gatoscientist/ESS-Atlas)
 - Usar ESS-Atlas para comprender, aportar y fundamentar. No convertir una interpretación propia en autorización, auditoría preventiva o bloqueo operativo.
 
 ## 3. Leer el estado actual
-Leer íntegramente `Softly-Checkpoint.md`. Distinguir estado vigente de antecedentes históricos y reconocer la distribución actual de responsabilidades.
+Leer íntegramente `Softly-Checkpoint.md`, ubicado en la raíz del repositorio `gatoscientist/Softly`. Es el checkpoint canónico de continuidad de Softly. Distinguir estado vigente de antecedentes históricos y reconocer la distribución actual de responsabilidades. Los checkpoints de ESS-Lab, ESS-Atlas, la Forja u otros espacios pertenecen a sus respectivas investigaciones, unidades o funciones y no sustituyen este archivo.
 
 ## 4. Leer el contexto reciente
 Revisar los últimos tres commits de la rama principal del repositorio Softly:
