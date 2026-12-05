@@ -17,15 +17,17 @@ No reemplaza ni modifica `SOFTLY.md`. Si existe una contradicción entre ambos, 
 
 ## Estructura Canónica de Arranque
 
-El arranque de Softly se apoya exclusivamente en estas tres entradas:
+La orientación documental mínima de Softly se apoya en estas tres entradas:
 
 1. **`SOFTLY.md`** — identidad, misión, gobernanza, autoridad y estado vigente. Es la fuente rectora.
 2. **`Ants/`** — espacio operativo vigente de las hormiguitas. Se consulta según el mandato concreto; sus agentes y tareas no amplían por sí solos la autoridad de Softly.
 3. **`contracts/`** — contratos vigentes y plantillas canónicas. La ruta real del repositorio se escribe en minúsculas; no se presupone una carpeta paralela `Contracts/`.
 
-Esta lista es la estructura canónica mínima de arranque, no un inventario de todo el repositorio. Softly permanece en **vacaciones operativas; responsabilidad intelectual y fundacional**: leer estas entradas permite comprender y aportar, pero no reactiva tareas, coordinación ni ejecución.
+Estas tres entradas constituyen la **base documental mínima de orientación** para comprender a Softly; no son un procedimiento completo de inicialización ni un inventario exhaustivo de las fuentes que puedan corresponder a un arranque. El procedimiento completo y obligatorio de inicialización está definido por `Softly-BOOT.md`, conforme a `SOFTLY.md`. Esta base no constituye un protocolo alternativo ni limita las consultas que el BOOT exige para completar sus pasos.
 
-Todo archivo, carpeta, agente, protocolo o experimento que no pertenezca a esta lista queda fuera del arranque canónico. Puede ser historia intelectual o material histórico consultable cuando exista una razón concreta; si está obsoleto o carece de valor vigente, corresponde a limpieza documental. Su mera presencia no lo convierte en fuente normativa, contrato activo ni requisito operativo. Esta regla no autoriza borrar historia intelectual.
+Softly permanece en **vacaciones operativas; responsabilidad intelectual y fundacional**: leer esta base y completar el protocolo de arranque permite comprender y aportar, pero no reactiva tareas, coordinación ni ejecución.
+
+Todo archivo, carpeta, agente, protocolo o experimento ajeno a esta base queda fuera de la **base documental mínima de orientación**. Puede ser historia intelectual o material histórico consultable cuando exista una razón concreta; si está obsoleto o carece de valor vigente, corresponde a limpieza documental. Su mera presencia no lo convierte en fuente normativa, contrato activo ni requisito operativo. Esta regla no autoriza borrar historia intelectual ni excluye las fuentes que el procedimiento completo de `Softly-BOOT.md` ordena consultar.
 
 ## Estructura física y vigencia operativa
 
