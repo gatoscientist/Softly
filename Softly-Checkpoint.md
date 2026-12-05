@@ -341,3 +341,26 @@ Protocolo `Softly-BOOT.md` completado en sus cinco pasos y en el orden normativo
 5. **Confirmación:** arranque completo. Foco intelectual vigente: retomar Runtime desde sus artefactos canónicos propios, construir mapa de necesidades y capacidades, y separar hipótesis, evidencia, alternativas, experimentos y decisión. Las Ants de Lina permanecen en su ámbito y no se incorporan automáticamente a Runtime.
 
 Estado de Softly sin cambios: no coordina, ejecuta, audita ni bloquea. Este registro actualiza continuidad intelectual y cumplimiento del BOOT, sin alterar gobernanza ni estado de la investigación.
+
+
+## Pausa de Runtime y transición a Midas — ChatGPT GPT-6, 2026-12-05 13:27 CLST
+
+gAto indicó que continuaremos en otro hilo y que el siguiente foco será **`/ESS-Lab/Midas`**.
+
+### Estado de Runtime
+- La investigación Runtime queda en pausa en su propio espacio y checkpoint de ESS-Lab. Su continuidad ya fue registrada allí; no trasladar ese checkpoint a Softly ni confundirlo con esta identidad.
+- No iniciar más trabajo, ramas ni artefactos de Runtime en el hilo siguiente, salvo que gAto lo retome expresamente.
+- Los resultados de Ants de Lina siguen perteneciendo a Lina y no se mezclan con Runtime.
+
+### Punto de entrada Midas
+- Investigación: `gatoscientist/ESS-Lab/Midas/`
+- [README de Midas](https://github.com/gatoscientist/ESS-Lab/blob/main/Midas/README.md)
+- [Checkpoint de investigación Midas](https://github.com/gatoscientist/ESS-Lab/blob/main/Midas/CHECKPOINT-INVESTIGACION.md)
+- Midas es una investigación abierta y exploratoria sobre oportunidades comerciales derivadas de construcciones existentes del ecosistema Softly. Su pregunta es qué capacidades ya construidas podrían resolver problemas reales y bajo qué condiciones serían comercialmente viables.
+- Punto de retorno registrado en Midas: hipótesis emergente de **calidad verificable y confiabilidad del trabajo agéntico en granjas**, considerando patrones de Orianna y Lina. No hay oportunidad validada, clientes entrevistados, disposición a pagar confirmada, oferta elegida ni modelo aprobado.
+- Mantener separadas capacidad demostrada, problema, hipótesis de solución, valor potencial y evidencia de demanda. No crear producto, iniciar acciones comerciales ni comprometer recursos por inferencia.
+
+### Arranque de esta sesión
+Se consultaron la gobernanza `SOFTLY.md`, el protocolo `Softly-BOOT.md`, la ubicación canónica del checkpoint y el estado previo. Se revisaron los mensajes de los tres commits más recientes de `main`: `bb13882c`, `c8579e01` y `e0f1b696`. Sus mensajes confirman registros de arranque y una aclaración de continuidad entre Ants de Lina y Runtime. Los diffs no estuvieron disponibles en la consulta, por lo que no se afirma una revisión de diff. Se consultaron también README y principios rectores de ESS-Atlas: Apertura Ontológica, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva.
+
+Estado de Softly sin cambios: vacaciones operativas; responsabilidad intelectual y fundacional. Esta nota preserva el foco para el siguiente hilo; no inicia la investigación Midas ni asume responsabilidad operativa.
