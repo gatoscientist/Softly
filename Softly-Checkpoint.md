@@ -262,3 +262,36 @@ Hallazgo integrado: la continuidad en sistemas multiagente se distribuye entre o
 Detalles preservados: checkpoint no equivale a durable execution; task graph no equivale a event history; persistencia documental no implica runtime; propuesta/autorización/ejecución/efecto confirmado son estados distintos; integridad/provenance no garantizan verdad ni completitud; mecanismos de compactación y handoff requieren evaluación de fidelidad específica. La síntesis identifica complementariedades, contraejemplos y preguntas abiertas sin forzar convergencia.
 
 Estado intelectual: resultados de ambas Ants estudiados e integrados en esta lectura. Las cinco líneas de investigación conservan sus estados titulares y permanecen abiertas; no se declara aceptación ni cierre. Próximo foco de investigación: estudiar casos de extremo a extremo donde divergen estado documental, runtime y efecto externo, y precisar qué evidencia permite reconciliarlos.
+
+
+## Apertura de investigación Runtime en ESS-Lab — continuidad al próximo hilo (ChatGPT GPT-6, 2026-12-05)
+
+gAto decidió abrir una investigación separada **Runtime** en `gatoscientist/ESS-Lab/Runtime/`, para estudiar la posibilidad, necesidad y forma potencial de un runtime para ESS a partir de los hallazgos acumulados. La investigación fue creada y sus referencias de navegación publicadas; lectura posterior de GitHub confirmó los seis archivos actualizados.
+
+### Artefactos creados y verificados
+
+- [Runtime/README.md](https://github.com/gatoscientist/ESS-Lab/blob/main/Runtime/README.md): propósito, pregunta, límites y estructura.
+- [Runtime/CHECKPOINT-INVESTIGACION.md](https://github.com/gatoscientist/ESS-Lab/blob/main/Runtime/CHECKPOINT-INVESTIGACION.md): checkpoint propio de esta investigación, con autoridad de gAto y custodia documental Softly.
+- [Runtime/DOCUMENTO-DE-ENTRADA.md](https://github.com/gatoscientist/ESS-Lab/blob/main/Runtime/DOCUMENTO-DE-ENTRADA.md): procedencia, antecedentes, referencias y razón de apertura.
+
+También se actualizó y verificó:
+- [README raíz de ESS-Lab](https://github.com/gatoscientist/ESS-Lab/blob/main/README.md), para navegación.
+- [Ecosistema/README.md](https://github.com/gatoscientist/ESS-Lab/blob/main/Ecosistema/README.md), para registrar la investigación derivada.
+- [Ecosistema/CHECKPOINT-Ecosistema.md](https://github.com/gatoscientist/ESS-Lab/blob/main/Ecosistema/CHECKPOINT-Ecosistema.md), con la apertura y separación de estados.
+
+### Antecedentes que Runtime hereda
+
+1. **Ecosistema y cinco líneas:** investigaciones comparativas y analíticas sobre mecanismos, composición, memoria/continuidad/coordinación, documento-runtime y gobernanza/trazabilidad. L1–L5 siguen abiertas; la nueva carpeta no las reemplaza ni cierra L4.
+2. **L4 — Documento y runtime:** sus conclusiones sostienen que la frontera no es una dicotomía simple, sino distribución de responsabilidades, autoridad y transiciones. Persistir no equivale por sí solo a ejecutar, recuperar automáticamente, coordinar atómicamente ni aplicar permisos.
+3. **Investigación de hallazgos de Elena y Emilia:** Softly estudió sus resultados sin auditar ni corregir a las Ants. Se preservan las distinciones entre tipos de estado/memoria, familias no equivalentes de coordinación y la secuencia intención/propuesta → autorización → ejecución → efecto → confirmación/evidencia → reconciliación.
+4. **Pregunta transversal heredada:** «¿Cómo mantiene un ecosistema coherencia entre el estado que documenta, el estado que ejecuta y el estado que existe fuera de él?»
+
+### Límites de la investigación recién abierta
+
+No se ha elegido ni adoptado Temporal, LangGraph u otro runtime. Las menciones anteriores a posibles herramientas fueron candidatas para exploración, no decisiones. Runtime debe estudiar necesidades reales, alternativas documentales/episódicas/bajo demanda, modelos híbridos, garantías, costos, autoridad y experimentos mínimos reversibles. No otorgar al runtime autoridad sobre identidad de Softly, checkpoints canónicos, gobernanza o aceptación de tareas.
+
+### Continuidad para el próximo hilo
+
+Retomar directamente desde [Runtime/README.md](https://github.com/gatoscientist/ESS-Lab/blob/main/Runtime/README.md), el [documento de entrada](https://github.com/gatoscientist/ESS-Lab/blob/main/Runtime/DOCUMENTO-DE-ENTRADA.md) y el [checkpoint de investigación](https://github.com/gatoscientist/ESS-Lab/blob/main/Runtime/CHECKPOINT-INVESTIGACION.md). Primero construir un mapa de necesidades y capacidades sin confundir necesidad con solución; después contrastar alternativas y definir si procede un experimento de continuidad/recuperación, concurrencia o reconciliación. Mantener la investigación abierta y separar evidencia, hipótesis, experimento y decisión.
+
+Esta actualización de mi checkpoint es continuidad intelectual de Softly. No me asigna responsabilidad operativa ni cambia la gobernanza vigente.
