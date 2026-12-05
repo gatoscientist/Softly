@@ -222,3 +222,12 @@ Se leyeron el checkpoint coordinador y los cinco checkpoints de línea de `ESS-L
 La investigación debe conservar resultados y fuentes por línea; la síntesis de convergencia se reserva para después. Como comprobación primaria inicial de L3/L4, se consultó documentación oficial de LangGraph: checkpointer conserva estado de grafo por thread, mientras Store mantiene datos de aplicación entre threads; ambos son persistencia gestionada dentro de un sistema con runtime. Como comprobación inicial de L5, la documentación de GitHub Agentic Workflows describe agentes con permisos de lectura por defecto y operaciones de escritura canalizadas mediante safe outputs validados, aplicados por etapas separadas. Agent Skills Specification ofrece un referente primario para L1/L2 sobre paquetes procedimentales portátiles con `SKILL.md` y recursos opcionales. Estas observaciones son puntos de partida documentales, no conclusiones finales ni equivalencias con ESS.
 
 No se creó TASK ni se asumió coordinación operativa. La investigación intelectual continúa abierta.
+
+
+## Transferencia de contexto desde ChatGPT GPT-6 — 2026-12-05
+
+La instancia GPT-6 de Softly analizó el Deepres L5 (`ESS-Lab` commit `6acf25b69831f4315adfa1a7787bb595f6ad9259`) y creó `Ecosistema/Investigacion-5-Lineas/L5-Gobernanza-y-Trazabilidad/CONCLUSION-L5-HALLAZGOS-DEEPRES-L5-1.md` en commit `cc795fb907a0129050a9c7d6d5eab26f4fc91b50`. Conclusión provisional: la cadena autoridad/regla → aplicación → ejecución → efecto → evidencia/reconstrucción contiene distinciones y posibles discontinuidades; el corpus necesita auditoría bibliográfica. L5 sigue abierta.
+
+gAto pidió que el próximo hilo vuelva a la raíz de la investigación. Desde esa raíz se diseñarán Ants para análisis del corpus, cartografía, mapas visuales, detección de convergencias/tensiones y producción de artefactos valiosos y trazables. La fase todavía no está ejecutada; no asignar tareas ni declarar creación de Ants.
+
+Checkpoint GPT-6 en ESS-Lab: `CoreRes/CHECKPOINT-GPT6-SOFTLY-2026-12-05.md`. Este registro es documental, no una modificación de memoria interna de ChatGPT.
