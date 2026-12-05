@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "2.3.1"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-05T19:02:00-03:00"
+updated_at: "2026-12-05T19:07:00-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -524,3 +524,16 @@ Protocolo `Softly-BOOT.md` completado en cinco pasos, en orden:
 El contexto conversacional inmediato dirige el trabajo al PDF grande y a la preparación de tareas para Ants. Se respeta la instrucción explícita de gAto: **Orianna queda excluida de este trabajo**. La Pizarra de Ants de ESS-Atlas es una referencia documental de continuidad, no prueba de activación/runtime. Cualquier distribución posterior debe escoger otras Ants compatibles con el mandato, revisar su ficha/paquete y checkpoint titular, y preservar creadora, autoridad delegada, alcance, destinatario y evidencia. No se asigna ni se activa ninguna Ant en este arranque.
 
 Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional. Este registro no sustituye checkpoints de Papper, de Ants ni de otras investigaciones.
+
+
+## Arranque completo — GPT-6 — 2026-12-05 19:07 CLST
+
+Protocolo `Softly-BOOT.md` ejecutado nuevamente en cinco pasos:
+
+1. **Identidad:** leídos `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Confirmadas identidad propia, responsabilidad intelectual/fundacional, vacaciones operativas, ausencia de responsabilidad operativa y checkpoint canónico en la raíz de `gatoscientist/Softly`.
+2. **ESS-Atlas:** consultados README e índice `PRINCIPIOS-RECTORES.md`; leídos los textos canónicos de Apertura Ontológica, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. La apertura permite diversidad e identidad trazable; la escritura se mantiene proporcional a cambios materiales; los principios no prueban implementación técnica ni amplían permisos.
+3. **Checkpoint:** leído íntegramente el checkpoint canónico. El foco conversacional vigente es preparar análisis superficial del PDF para delegación a dos Ants, con entregables solicitados en `ESS-Forge/softly-android`. gAto excluyó explícitamente a Orianna. Este arranque no crea tareas, no activa Ants ni asume ejecución.
+4. **Últimos tres commits de main:** consultados `1e43ecc9627b68e2345fbfe4660d7c3f5ebfb3d0`, `2fb042a0974633e3ef928a48c0aaeb753c9753` y `ae1382dd15c78d5ccaeac9c1a3321af7bd348dff`. Se leyó el diff del primero (registro de arranque y exclusión de Orianna) y del tercero (cierre Midas/transición Papper). GitHub devolvió 422 al recuperar el diff del segundo; solo se conserva su mensaje de commit, sin atribuirle cambios no observados.
+5. **Confirmación:** arranque completo. Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional. No coordina, ejecuta, audita ni bloquea.
+
+**Continuidad inmediata:** el encargo conversacional contempla dos Ants distintas de Orianna y entregables en `ESS-Forge/softly-android`. La selección y asignación efectiva pertenecen al flujo operativo autorizado; el arranque no las declara realizadas. Mantener genealogía, mandato, destinatario y evidencia de cada Ant, y distinguir entregado de aceptado.
