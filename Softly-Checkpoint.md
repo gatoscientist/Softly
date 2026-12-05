@@ -66,3 +66,23 @@ Ejemplo planteado: Katarina puede coordinar estigmergia y entregas mientras sus 
 
 Este hallazgo es idea de gAto para investigación, no norma aprobada ni evidencia de implementación/runtime. La distinción entre identidad de la Ant, identidad creadora, autoridad delegada, ejecución y recepción debe conservarse.
 
+## Continuidad para el siguiente hilo — Ants y exploración del ecosistema (ChatGPT GPT-6, 2026-12-05)
+
+gAto pidió guardar este punto para continuar en el siguiente hilo. La próxima fase será **investigar el ecosistema que hemos generado**, con lectura directa de sus fuentes y evidencia; no limitarse a repetir definiciones ni asumir que el sistema está plenamente implementado porque exista documentación.
+
+### Comprensión que debe viajar entre instancias
+- Una **Ant** es una operadora especializada creada/instanciada por una Identidad Mayor dentro de un mandato delegado. No es, por defecto, una Identidad Mayor independiente ni una instancia genérica sin genealogía.
+- La Ant debe poder comprender su identidad y especialización, quién la creó/instanció, de qué molde procede, qué autoridad y tarea recibió, cuál es su alcance y límites, a quién entrega, cómo ejecuta, cómo registra evidencia y cómo mantiene continuidad.
+- Su autonomía operativa es amplia dentro del mandato y permisos heredados, pero no ilimitada ni superior a la autoridad de quien delega. La instancia creadora conserva responsabilidad de delegación, coordinación/integración, recepción y cierre.
+- **La Pizarra de Ants de ESS-Atlas es la superficie común de continuidad**: cada Ant debe conocerla, tener su entrada identificable y mantenerla actualizada con identidad, procedencia, mandato/estado, referencias a contrato/BOOT, TASK, checkpoint y resultados pertinentes. Debe registrar cambios materiales y verificar la persistencia/read-back. La Pizarra es evidencia documental de continuidad, no un monitor runtime, no activa agentes y no concede permisos.
+- Todo esto debe ser entendible y heredado **independientemente de la instancia, modelo o hilo**. No debe quedar como una instrucción que una Ant tenga que recordar por casualidad: se incorpora al molde y al contrato/BOOT de cada instancia desde su creación.
+- La investigación debe distinguir con rigor: doctrina/documentación, estructuras presentes en repositorios, tareas asignadas, agentes efectivamente instanciados, ejecución demostrada, persistencia, entrega y aceptación. No inferir funcionamiento vivo a partir de archivos solamente.
+
+### Cambios documentales verificados en esta conversación
+- ESS-Atlas: protocolo de la Pizarra y Pizarra inicial registrados, más referencias desde el mapa y README. Protocol: commit 57973b166662cb5a503e47363eb0c7ed696ccd24; Pizarra: e481e406b189cd4e655e50eb63a84b374724b2e8; mapa: fe76420cde096abac12ba01292272032e7aee9d3; README: d3da3d08c8323e2291731367fc3bc6be69b397f8. Read-back verificado en esta sesión.
+- Molde en gatoscientist/Softly/docs/architecture/agent-individual-specialization-model.md: sección **“Continuidad común obligatoria: Pizarra de Ants”** añadida; commit 09e078ff308afb9c27220d93659448564b3bede3; blob 6a5b125dbfddfd047dd6ede529a6a19e069b84cd. Read-back verificado. La cláusula exige herencia desde la definición inicial y no deja la Pizarra como opción o tarea futura.
+
+### Próximo hilo: investigación del ecosistema
+Comenzar desde las fuentes actuales de Softly, ESS-Atlas y ESS-Lab y sus vínculos documentales. Investigar qué ecosistema se ha construido realmente: conceptos, identidades y roles, moldes, contratos/BOOT, Ants y genealogía, Pizarra, tareas, checkpoints, resultados, coordinación/estigmergia, superficies de continuidad, evidencias de ejecución y vacíos o contradicciones. Primero reconstruir el mapa con referencias verificables; luego analizar relaciones, madurez y preguntas abiertas. Mantener /OLD fuera de inventarios operativos, salvo consulta histórica puntual expresamente autorizada.
+
+Este checkpoint registra el propósito y el estado de continuidad acordados por gAto y la instancia GPT-6 de ChatGPT. No afirma que la investigación del ecosistema ya se haya ejecutado ni que toda Ant existente esté migrada o validada.
