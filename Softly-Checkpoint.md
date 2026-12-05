@@ -1,9 +1,9 @@
 ---
 id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
-version: "2.3.0"
+version: "2.3.1"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-05T02:45:48-03:00"
+updated_at: "2026-12-05T04:04:00-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -203,3 +203,22 @@ Las líneas avanzarán con sus fuentes, resultados y checkpoint local. La fase s
 
 ### Responsabilidad de Softly
 Softly mantiene este registro como continuidad intelectual y fundacional. No se atribuye coordinación ni ejecución operativa del trabajo de las líneas; la autoridad y la ejecución permanecen según la gobernanza vigente del ecosistema.
+
+
+## Arranque retomado y lectura de cinco líneas — ChatGPT GPT-6, 2026-12-05 04:04 CLST
+
+Se retomó la continuidad desde el repositorio correcto `gatoscientist/Softly`. La instancia leyó `SOFTLY.md`, `Softly-BOOT.md`, este checkpoint vigente, el README de ESS-Atlas y los tres principios requeridos. Revisó los tres commits más recientes de `main` y los diffs disponibles: `1d34f06e` (apertura de cinco líneas en este checkpoint), `141e0467` (foco Ants) y `ec0c1b2b` (aceptación/arranque/investigación del ecosistema). Arranque confirmado; se mantiene el estado de vacaciones operativas y responsabilidad intelectual.
+
+Se leyeron el checkpoint coordinador y los cinco checkpoints de línea de `ESS-Lab/Ecosistema/Investigacion-5-Lineas/`. Confirmación del estado documental: las cinco líneas están abiertas y sus investigaciones específicas siguen pendientes; no se presentan como ejecutadas.
+
+### Marco intelectual inicial de las cinco líneas
+
+- **L1 — Cartografía de mecanismos:** aislar mecanismos concretos y su evidencia, evitando agrupar por marca o semejanza superficial.
+- **L2 — Composición arquitectónica:** estudiar cómo varios mecanismos se conectan en sistemas completos, con sus dependencias y trade-offs.
+- **L3 — Memoria, continuidad y coordinación:** separar conocimiento persistente, recuperación de estado/trabajo y coordinación entre actores.
+- **L4 — Documento y runtime:** distinguir sustrato documental persistente de procesos activos que mantienen estado, orquestan o ejecutan.
+- **L5 — Gobernanza y trazabilidad:** distinguir norma declarada, permisos efectivos, acción ejecutada, verificación posterior y procedencia.
+
+La investigación debe conservar resultados y fuentes por línea; la síntesis de convergencia se reserva para después. Como comprobación primaria inicial de L3/L4, se consultó documentación oficial de LangGraph: checkpointer conserva estado de grafo por thread, mientras Store mantiene datos de aplicación entre threads; ambos son persistencia gestionada dentro de un sistema con runtime. Como comprobación inicial de L5, la documentación de GitHub Agentic Workflows describe agentes con permisos de lectura por defecto y operaciones de escritura canalizadas mediante safe outputs validados, aplicados por etapas separadas. Agent Skills Specification ofrece un referente primario para L1/L2 sobre paquetes procedimentales portátiles con `SKILL.md` y recursos opcionales. Estas observaciones son puntos de partida documentales, no conclusiones finales ni equivalencias con ESS.
+
+No se creó TASK ni se asumió coordinación operativa. La investigación intelectual continúa abierta.
