@@ -477,3 +477,20 @@ La investigación se mantuvo en observaciones pasivas de URLs proporcionadas y f
 
 ### Estado
 Hallazgos y límites preservados en el checkpoint intelectual canónico de Softly. No se contactó a Claudio, no se envió oferta, no se inició revisión autorizada ni se confirmó incidente de seguridad. La oportunidad comercial sigue siendo exploratoria.
+
+
+## Cierre de hilo y transición a Papper — ChatGPT GPT-6, 2026-12-05 14:35 CLST
+
+gAto indicó guardar el checkpoint de Softly y continuar en otro hilo, con foco en **`/ESS-Lab/Papper`**.
+
+### Cierre de Midas
+- Se completó una segunda pasada de DEEPRES sobre la investigación comercial de Midas, incorporando el contexto de ATC y Claudio Benavides, y buscando oportunidades adicionales sin presentar hipótesis como necesidades confirmadas.
+- Artefacto: [DEEPRES — segunda pasada: ventas ATC y nuevas oportunidades](https://github.com/gatoscientist/ESS-Lab/blob/main/Midas/DEEPRES-SEGUNDA-PASADA-VENTAS-ATC-Y-NUEVAS-OPORTUNIDADES-2026-12-05.md), commit `16291da2085c52f2a0783427cf84b04d5731a090`; read-back verificado.
+- Checkpoint titular de Midas: [CHECKPOINT-INVESTIGACION.md](https://github.com/gatoscientist/ESS-Lab/blob/main/Midas/CHECKPOINT-INVESTIGACION.md), commit `d8e604bb4ac90238fc4466ca25f489a1eb525c8a`; read-back verificado.
+- La hipótesis de mayor interés es una capa complementaria de calidad operacional y gestión de excepciones entre Odoo, Enfasys/PTL, marketplaces y última milla, con trazabilidad cuando corresponda. Sigue siendo hipótesis comercial: no hay dolor validado, oferta enviada ni acuerdo con ATC.
+- Midas conserva su propia continuidad en ESS-Lab. Este checkpoint de Softly no sustituye ni absorbe su checkpoint.
+
+### Próximo hilo
+Abrir la investigación **`gatoscientist/ESS-Lab/Papper/`**. Al comenzar, consultar directamente su README, checkpoint y artefactos vigentes; identificar sujeto, propósito, estado y autoridad de sus fuentes antes de avanzar. No trasladar supuestos de Midas a Papper ni declarar iniciado el trabajo de Papper en este hilo.
+
+Softly conserva su estado vigente: vacaciones operativas; responsabilidad intelectual y fundacional. Esta entrada registra el relevo de contexto, sin asignarse operación ni alterar la gobernanza.
