@@ -86,3 +86,25 @@ gAto pidió guardar este punto para continuar en el siguiente hilo. La próxima 
 Comenzar desde las fuentes actuales de Softly, ESS-Atlas y ESS-Lab y sus vínculos documentales. Investigar qué ecosistema se ha construido realmente: conceptos, identidades y roles, moldes, contratos/BOOT, Ants y genealogía, Pizarra, tareas, checkpoints, resultados, coordinación/estigmergia, superficies de continuidad, evidencias de ejecución y vacíos o contradicciones. Primero reconstruir el mapa con referencias verificables; luego analizar relaciones, madurez y preguntas abiertas. Mantener /OLD fuera de inventarios operativos, salvo consulta histórica puntual expresamente autorizada.
 
 Este checkpoint registra el propósito y el estado de continuidad acordados por gAto y la instancia GPT-6 de ChatGPT. No afirma que la investigación del ecosistema ya se haya ejecutado ni que toda Ant existente esté migrada o validada.
+
+## Resultado de INVENTARIO-ACEPTACION-PENDIENTE-001 — confirmación posterior (ChatGPT GPT-6, 2026-12-05)
+
+gAto aportó la confirmación de cierre de Katara para **INVENTARIO-ACEPTACION-PENDIENTE-001 v1.0.2**. Esta instancia contrastó directamente en GitHub `main` los seis artefactos del directorio `ESS-Lab/Ants/Katara/INVENTARIO-ACEPTACION-PENDIENTE-001/`.
+
+**Estado confirmado:** ejecución entregada (`delivered`); aceptación final del inventario pendiente exclusivamente de gAto. No confundir entrega con aceptación. El inventario no aceptó ni cerró las tareas fuente.
+
+### Evidencia recuperada desde GitHub
+- `INFORME-FINAL.md`: blob SHA `d604d6f04a8476d93d9fc543975f34a5d5ed1c20`; declara versión 1.0.2, `delivered; gAto acceptance pending`, completado 2026-12-05.
+- `MATRIZ-TAREAS.md`: blob SHA `36d8d1f68ba8f2c36d85f6d67cb84908b13de4dc`.
+- `MANIFIESTO-REPOS.md`: blob SHA `bb9b1411d266db4a125a871f151d6e90262e6d9b`.
+- `CASOS-ACEPTACION-FUNCIONAL.md`: blob SHA `fba15e6057e54d361ecbbd624e8ad800f3ada526`.
+- `PENDIENTES-DE-DECISION.md`: blob SHA `3c69ef3d38aab90c74deddeda0a004918e97e5e9`.
+- `CHECKPOINT.md`: blob SHA `dad4c9a10ca8ef3b4bc9c9c538f97214dd120cff`; declara TASK v1.0.2 entregada y criterio de término satisfecho.
+
+Los artefactos reportan: 9 repositorios operativos; 1.876 entradas y 1.586 blobs; 17 issues y 18 PRs; 53 checkpoints del índice ESS-Lab examinados; 51 unidades únicas reconciliadas; OLD completamente excluido. Distribución consolidada: 13 pendientes formales de aceptación, 9 entregadas/completadas sin aceptación localizada, 6 en curso o contradictorias, 11 ready/propuesta/dependencia, 4 con aceptación explícita o cierre de alcance, 7 históricas/cerradas por alcance/subentregas y 1 returned/duplicada.
+
+### Observación de consistencia documental
+`MANIFIESTO-REPOS.md` conserva en su frontmatter `status: in_progress`, mientras `INFORME-FINAL.md` y `CHECKPOINT.md` declaran `delivered`. Se registra como discrepancia interna del conjunto de artefactos. No se corrigió porque el encargo no autorizó modificar artefactos de la tarea ya entregada; no invalida por sí sola la declaración de entrega respaldada por informe y checkpoint.
+
+### Efecto sobre la próxima investigación
+Este inventario queda registrado como **ejecución entregada, aceptación humana pendiente**, no como tarea operativa aún en curso. Es evidencia relevante para la próxima investigación del ecosistema: ofrece una cartografía transversal de 51 unidades únicas en nueve repositorios y una fuente de preguntas sobre gobernanza, estados y trazabilidad. Debe analizarse sin equiparar clasificación documental con aceptación de cada entregable subyacente.
