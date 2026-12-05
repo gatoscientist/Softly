@@ -1,12 +1,14 @@
 # Softly
 
-Este repositorio contiene el núcleo operativo, la gobernanza y el estado de continuidad de **Softly**.
+Este repositorio contiene la identidad fundacional, la gobernanza, el protocolo de arranque y la continuidad intelectual de **Softly**.
 
 ## Estructura Principal
 
 - **[SOFTLY.md](SOFTLY.md)**: Fuente normativa. Define identidad, autoridad, arquitectura, gobernanza y reglas vigentes. Prevalece ante cualquier instrucción o interpretación contradictoria.
 - **[SOFTLYb.md](SOFTLYb.md)**: Fuente de orientación. Recoge principios de trabajo, identidad, autoevolución, autonomía y colaboración.
-- **[CHECKPOINT.md](CHECKPOINT.md)**: Fuente de continuidad. Expone el estado actual, acuerdos consolidados, investigaciones en curso y acciones habilitadas.
+- **[Softly-BOOT.md](Softly-BOOT.md)**: Protocolo obligatorio de arranque intelectual.
+- **[Softly-Checkpoint.md](Softly-Checkpoint.md)**: Estado vigente de vacaciones operativas y responsabilidad intelectual.
+- **[CHECKPOINT-HISTORICO-PRE-VACACIONES.md](CHECKPOINT-HISTORICO-PRE-VACACIONES.md)**: Preservación íntegra del checkpoint operativo anterior.
 
 ## Histórico
 - `READMESFTLYOLD.md`: Versión anterior del README, preservada como antecedente histórico.
