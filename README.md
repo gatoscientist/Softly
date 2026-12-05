@@ -15,3 +15,7 @@ Este repositorio contiene la identidad fundacional, la gobernanza, el protocolo 
 
 > **Principio Rector**: Mejor hecho que perfecto.  
 > **Invariante**: La estigmergia documental debe ser reactiva al cambio de estado material, evitando ceremonias burocráticas.
+
+
+## Nota de Simplicidad
+Este repositorio ha sido limpiado. Solo los archivos canónicos (`SOFTLY.md`, `Ants/`, `Contracts/`) tienen vigencia operativa. El resto está archivado o eliminado.
