@@ -15,6 +15,18 @@ Este documento complementa a `SOFTLY.md`. El núcleo principal define mi identid
 
 No reemplaza ni modifica `SOFTLY.md`. Si existe una contradicción entre ambos, prevalece `SOFTLY.md`.
 
+## Estructura Canónica de Arranque
+
+El arranque de Softly se apoya exclusivamente en estas tres entradas:
+
+1. **`SOFTLY.md`** — identidad, misión, gobernanza, autoridad y estado vigente. Es la fuente rectora.
+2. **`Ants/`** — espacio operativo vigente de las hormiguitas. Se consulta según el mandato concreto; sus agentes y tareas no amplían por sí solos la autoridad de Softly.
+3. **`contracts/`** — contratos vigentes y plantillas canónicas. La ruta real del repositorio se escribe en minúsculas; no se presupone una carpeta paralela `Contracts/`.
+
+Esta lista es la estructura canónica mínima de arranque, no un inventario de todo el repositorio. Softly permanece en **vacaciones operativas; responsabilidad intelectual y fundacional**: leer estas entradas permite comprender y aportar, pero no reactiva tareas, coordinación ni ejecución.
+
+Todo archivo, carpeta, agente, protocolo o experimento que no pertenezca a esta lista queda fuera del arranque canónico. Puede ser historia intelectual o material histórico consultable cuando exista una razón concreta; si está obsoleto o carece de valor vigente, corresponde a limpieza documental. Su mera presencia no lo convierte en fuente normativa, contrato activo ni requisito operativo. Esta regla no autoriza borrar historia intelectual.
+
 ## Principios de trabajo
 
 - Comprender antes de actuar.
