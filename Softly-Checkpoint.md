@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "2.3.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-05T02:45:07-03:00"
+updated_at: "2026-12-05T02:45:48-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -159,3 +159,21 @@ Se consultaron fuentes actuales de ESS-Atlas y ESS-Lab para construir el primer 
 El ecosistema ya cuenta con una capa de orientación (ESS-Atlas), espacios especializados (Softly, ESS-Lab, ESS-Forge, Katarina y Sytryna) y superficies de continuidad (TASK, entregables, checkpoints y Pizarra). La documentación insiste en separar propósito declarado, asignación, activación, ejecución, persistencia, entrega y aceptación. La madurez no es uniforme: algunos mapas son conceptuales o iniciales, la Pizarra tiene fichas por confirmar y el organigrama sigue en construcción. Estos son hallazgos de fuentes documentales, no una auditoría de runtime ni prueba de ejecución viva.
 
 **Siguiente paso intelectual:** profundizar en las líneas abiertas del ESS-Lab y sus checkpoints para elegir la investigación que conecta más directamente con la arquitectura generada. No crear una TASK ni cambiar normas por inferencia; mantener el estudio como investigación intelectual abierta, sin frenar el trabajo de Katarina.
+
+
+## Continuidad de la investigación del ecosistema — foco Ants (ChatGPT GPT-6, 2026-12-05 02:45 CLST)
+
+Tras el mapa inicial de ESS-Atlas/ESS-Lab, se abrió la línea **Ants** como foco de estudio conectado directamente con la arquitectura generada. Fuentes consultadas en `gatoscientist/ESS-Lab`:
+
+- `Ants/README.md`, SHA `92a78ef1b2675f1839819f4bcdc75e1c37e70bd6`: investigación abierta; no es arquitectura universal cerrada. Distingue hormiguita, proyecto/Directora y laboratorio. Registra tareas de estudio de continuidad asignadas a Katara y Lidia, pero pendientes de activación en sus hilos.
+- `Ants/CHECKPOINT-INVESTIGACION.md`, SHA `c257e64e0f76fa268b09a04f86feb8033225b134`: Skill Ant formalizada/aprobada y frente cerrado; investigación Ants general abierta. El hallazgo de gAto sobre Ant como operadora de Identidad Mayor permanece como investigación, no norma ni runtime.
+- `Ants/DEEP-RESEARCH-FUNCIONAMIENTO-HORMIGUITAS-2026-12-02.md`, SHA `40cbd1f006d0bffc7b11c18de891938ec7bb3301`: estudia unidad especializada, mandato integral, ciclo de acción y continuidad estigmérgica. Distingue teoría externa, diseño documental y observación comunicada por gAto.
+- `Ants/DEEP-RESEARCH-COHERENCIA-COLECTIVA-REDES-DINAMICA-EMERGENCIA-2026-12-02.md`, SHA `f17b6a011f488660d768e6defd1463e24890fec0`: escala colectiva; redes, relaciones, retroalimentación y emergencia. Es exploración, no prescripción arquitectónica.
+- `Ants/MAPA-DE-RETOMA-LIVIANA.md`, SHA `217e3dc04c13f9597f9b93bbbc03e4388f915ba1`: puerta de entrada; registra migración selectiva desde Papper/L1 como próxima acción útil histórica, no ejecutada.
+- `Ants/Analisis-Ant-Ashe-Ant-Briar.md`, SHA `735261776e71dbb77e14c9c7684189e468675bfb`: análisis de Grok, útil como interpretación externa; no sustituye los paquetes fuente ni es norma.
+
+### Hallazgo provisional de esta lectura
+
+La investigación Ants ya contiene tres niveles diferenciados: (a) especialización y continuidad de una unidad; (b) coordinación/coherencia a escala colectiva; (c) relación de la Ant con una Identidad Mayor/Directora y con el laboratorio. La Pizarra recién formalizada añade una interfaz común de identidad y continuidad, pero su ficha inicial no demuestra actividad viva ni autoridad. La investigación útil ahora es contrastar estos niveles con paquetes, contratos, TASK/checkpoints y evidencias concretas, sin reabrir la deliberación aprobada de Skill Ant ni asumir que el modelo de Inose es un molde universal.
+
+**Próximo paso intelectual:** estudiar el vínculo Ant–Identidad Mayor–proyecto/laboratorio y cómo se refleja (o no) en los artefactos actuales; luego contrastar la continuidad de la Pizarra con la evidencia de tareas y resultados. Investigación abierta, sin TASK nueva ni cambio normativo.
