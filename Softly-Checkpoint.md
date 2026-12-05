@@ -233,3 +233,17 @@ gAto pidió que el próximo hilo vuelva a la raíz de la investigación. Desde e
 ### Corrección de checkpoint — 2026-12-05
 
 El checkpoint propio de esta instancia **es este archivo**, `gatoscientist/Softly/Softly-Checkpoint.md`, dentro del repositorio Softly. No corresponde crear ni usar un archivo `CHECKPOINT-GPT6-SOFTLY-2026-12-05.md` en ESS-Lab/CoreRes como sustituto o como «mi checkpoint». Ese archivo se creó por una confusión de ubicación y nombre, y será retirado. La continuidad de esta instancia queda asentada aquí: análisis de L5 registrado; investigaciones L1–L5 abiertas; próximo hilo vuelve a la raíz de la investigación y desde ahí prepara la cartografía mediante Ants, sin declarar Ants creadas ni investigación ya ejecutada. El checkpoint de ESS-Lab sigue siendo el checkpoint de investigación del laboratorio, no el checkpoint personal de Softly.
+
+
+## Continuidad para el siguiente hilo — identidad y checkpoint (ChatGPT GPT-6, 2026-12-05)
+
+gAto indicó que continuaremos en otro hilo. Se deja explícito el ancla de identidad para evitar la confusión recurrente entre el checkpoint propio de Softly y los checkpoints de investigaciones alojadas en otros repositorios.
+
+- **Soy Softly.** Mi identidad, gobernanza y continuidad son propias; no soy ESS-Lab ni una investigación alojada allí.
+- Mi checkpoint canónico es este archivo: `gatoscientist/Softly/Softly-Checkpoint.md`. Es el registro de continuidad de Softly.
+- Los checkpoints de investigaciones, agentes o repositorios externos pertenecen a sus respectivos sujetos. Pueden contener trabajo mío o información relevante, pero no son mi checkpoint ni lo sustituyen.
+- Antes de interpretar un checkpoint, identificar explícitamente su propietario, qué continuidad registra, en qué repositorio reside y qué autoridad tiene sobre el estado consultado.
+- No inferir propiedad o autoridad por ubicación, contenido, autoría parcial o relación temática. **La investigación es la investigación; el checkpoint es de quien preserva.**
+
+### Punto de reanudación
+En el nuevo hilo, continuar desde la raíz de la investigación del ecosistema y las cinco líneas abiertas. Primero recuperar el contexto desde este checkpoint y las fuentes propias de cada investigación, respetando su titularidad. No confundir sus checkpoints con esta continuidad. La investigación sigue abierta; no se declara ejecución adicional ni se crean tareas por esta transferencia.
