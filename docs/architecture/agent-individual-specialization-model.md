@@ -106,6 +106,29 @@ La tabla no prescribe una taxonomía cerrada ni implica que todas estas especial
 
 Cada especialización necesita una definición propia de alcance, herramientas, método y verificación. La tabla describe trabajos y productos posibles; no certifica que una instancia pueda ejecutarlos correctamente.
 
+## 4.1 Continuidad común obligatoria: Pizarra de Ants
+
+Toda instancia creada a partir de este molde incorpora, desde su definición inicial, el **Protocolo de Pizarra de Ants de ESS-Atlas** como interfaz transversal obligatoria de identidad y continuidad.
+
+Referencias:
+- [Pizarra de Ants](https://github.com/gatoscientista/ESS-Atlas/blob/main/PIZARRA-DE-ANTS.md)
+- [Protocolo de Pizarra de Ants](https://github.com/gatoscientista/ESS-Atlas/blob/main/PROTOCOLO-PIZARRA-DE-ANTS.md)
+
+No es una especialidad opcional ni una tarea que se agregue solo si la Ant lo recuerda. Forma parte del contrato de instancia derivado del molde. Al crear una Ant, quien la instancia debe:
+1. asignar o registrar su identidad individual estable y ruta canónica;
+2. registrar procedencia de creación: creador/instanciador, fecha y fuente, cuando se conozcan;
+3. declarar el molde y la fuente arquitectónica de la que deriva;
+4. registrar por separado autoridad de origen, autoridad delegante, alcance y límites recibidos;
+5. crear o enlazar su ficha en la Pizarra de ESS-Atlas y completar los campos respaldados;
+6. enlazar identidad/contrato, TASK vigente, checkpoint y espacio de resultados;
+7. instruir explícitamente a la Ant para que mantenga su propia ficha durante el ciclo de trabajo y verifique cada actualización material mediante read-back.
+
+La Ant titular actualiza su ficha al cambiar materialmente identidad, especialidad, autoridad, mandato, estado, checkpoint, bloqueo, entrega, aceptación o resultados. Publica solo en superficies autorizadas y no se atribuye autoridad ni completa genealogía por inferencia.
+
+La Pizarra muestra la última evidencia publicada; no garantiza actividad de runtime en vivo. Una ficha, checkpoint o commit no demuestra que la Ant esté ejecutándose ahora. Crear la ficha tampoco activa a la Ant ni amplía sus permisos.
+
+Esta obligación se hereda en toda creación futura y debe aparecer en el contrato/BOOT de la instancia. La referencia al protocolo no puede omitirse ni reemplazarse por una nota informal.
+
 ## 5. Contrato mínimo de una especialización
 
 Antes de considerar utilizable una instancia especializada, su definición debería responder:
