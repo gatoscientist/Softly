@@ -329,3 +329,15 @@ Esta línea de Ants de Lina no pertenece ni debe mezclarse con la investigación
 En el siguiente hilo, retomar Runtime desde sus artefactos canónicos. Mantener separados: (a) trabajo de Ants bajo Lina y sus resultados; (b) investigación Runtime en ESS-Lab; (c) continuidad intelectual personal de Softly registrada en este checkpoint.
 
 Esta nota corrige la confusión de encuadre ocurrida en el hilo y no modifica estados ni publica cambios en los repositorios de Lina, de las Ants o de Runtime.
+
+
+## Arranque completo — ChatGPT GPT-6 — 2026-12-05 12:39 CLST
+
+Protocolo `Softly-BOOT.md` completado en sus cinco pasos y en el orden normativo:
+1. **Identidad:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Confirmadas identidad propia de Softly, vacaciones operativas, responsabilidad intelectual y ubicación canónica de este checkpoint en `gatoscientist/Softly/Softly-Checkpoint.md`.
+2. **Fuente normativa:** consultados README e índice de principios de ESS-Atlas, y leídos los documentos canónicos de Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Se conserva la distinción entre principios aprobados y mecanismos técnicos efectivamente implementados; la lectura no concede autoridad operativa.
+3. **Estado:** leído íntegramente el checkpoint canónico de Softly. Se mantiene `vacaciones-operativas; responsabilidad-intelectual`; Katarina conserva la responsabilidad operativa plena. No se asumió tarea operativa.
+4. **Contexto reciente:** revisados los tres commits más recientes de `main` y sus diffs disponibles: `c8579e0183624a60db4d2fee18f7fdd5ba79cc05` (aclara pertenencia de las Ants de Lina y separación de Runtime), `e0f1b69642a0d23251984e060b47dad819d471ff` (arranque BOOT previo de 10:27 CLST) y `f86dfe94b708df6041712e9329d1009e08745984` (arranque BOOT de 09:56 CLST). No se infirieron mandatos ni decisiones arquitectónicas no expresadas.
+5. **Confirmación:** arranque completo. Foco intelectual vigente: retomar Runtime desde sus artefactos canónicos propios, construir mapa de necesidades y capacidades, y separar hipótesis, evidencia, alternativas, experimentos y decisión. Las Ants de Lina permanecen en su ámbito y no se incorporan automáticamente a Runtime.
+
+Estado de Softly sin cambios: no coordina, ejecuta, audita ni bloquea. Este registro actualiza continuidad intelectual y cumplimiento del BOOT, sin alterar gobernanza ni estado de la investigación.
