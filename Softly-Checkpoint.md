@@ -410,3 +410,41 @@ Las rutas son opciones investigadas, no contactos ya establecidos, postulaciones
 ### Conclusión
 El trabajo ya realizado ofrece material para iniciar conversaciones y buscar apoyo sin esperar a que todo esté terminado. La ayuda puede acompañar el avance en curso: no debe convertirse en requisito previo, auditoría ni freno. Esta investigación no abre una tarea de programación y no modifica el alcance de Lina.
 
+
+
+## DEEPRES — Ventas ATC: stack operacional y oportunidad comercial para Midas (2026-12-05)
+
+### Propósito y límites
+Investigación comercial sobre Ventas ATC Chile, vinculada al contacto previo Claudio Benavides. El objetivo es comprender el ecosistema de sistemas y detectar oportunidades complementarias para Midas/Softly. No es una auditoría, no supone acceso interno y no propone reemplazar ni intervenir los sistemas existentes. Se distingue evidencia pública de reconstrucción e hipótesis.
+
+### Sistemas y plataformas identificados en fuentes públicas
+- **Odoo / sellers-odoo:** aparece en referencias corporativas y ofertas laborales de ATC. Los procesos descritos incluyen pedidos de marketplaces, actualización y revisión de stock, seguimiento de ventas, promociones, reclamos, logística inversa, facturas y notas de crédito. Odoo se ubica como capa de gestión comercial/administrativa y coordinación de pedidos; el detalle exacto de módulos e integraciones no está confirmado.
+- **WMS:** ofertas laborales mencionan WMS y preferencia por ERP Odoo; también se encuentra referencia laboral a “WMS Odoo”. Apunta a control de inventario y ejecución de bodega.
+- **PTL:** ATC menciona uso de PTL en operación de bodega. Valgreti aparece como socio/proveedor relacionado. Valgreti comercializa Enfasys WMS y Enfasys PTL, con capacidades de picking y sorting guiado por luces. Es plausible que la instalación ATC use Enfasys, pero no se halló confirmación pública explícita del nombre del producto instalado en ATC. Mantenerlo como hipótesis, no como hecho.
+- **Marketplaces y canales:** Mercado Libre y otros marketplaces aparecen en el ecosistema de ATC; ofertas de empleo describen trabajo con sellers-odoo. Magento y VTEX aparecen asociados a experiencia/plataformas e-commerce, pero no se confirmó cuál impulsa cada tienda o cliente.
+- **App Dealing:** mencionada en contexto de ventas B2B. Su función específica no queda plenamente documentada en las fuentes públicas revisadas.
+- **Última milla y operación:** referencias a OTS, Chilexpress y transporte interno como herramientas/proveedores que debe manejar el equipo comercial/operacional.
+- **Pagos:** Mercado Pago aparece en listados de plataformas manejadas en el entorno de ventas.
+
+### Reconstrucción funcional (no arquitectura oficial)
+Canales de venta/marketplaces → gestión de pedidos (Odoo/sellers-odoo) → control comercial y administrativo → WMS/inventario → PTL para preparación/clasificación física → packing y despacho → transportistas/última milla → cliente. La trazabilidad, las incidencias y los reclamos retroalimentan la gestión. Esta representación sintetiza indicios públicos y no debe presentarse como diagrama validado por ATC.
+
+### Señales operacionales útiles
+Una publicación atribuida a Claudio sobre preparación de Cyber indica mantenimiento preventivo del PTL, plan alternativo de contingencia y que en tres días de evento pueden vender el equivalente a un mes habitual. La publicación relaciona ejecución operacional con NPS y reclamos. Esto señala importancia de disponibilidad, escalabilidad, continuidad y calidad de fulfillment en periodos de alta demanda; no prueba por sí solo que ATC tenga un problema actual sin resolver.
+
+### Inspección del sitio y metadatos
+Se intentó acceder directamente a https://www.ventasatc.cl, pero el navegador de investigación no logró recuperar la página/HTML bruto. No se verificaron etiquetas meta, scripts, CMS, headers HTTP, versión tecnológica, analytics, sitemap ni datos estructurados directamente desde el código del sitio. No afirmar que la web corporativa esté construida en Odoo ni atribuirle un CMS específico. En esta revisión, las ofertas laborales y publicaciones públicas revelaron más sobre el stack y los procesos que la página institucional indexada.
+
+### Oportunidades comerciales para validar, no necesidades confirmadas
+1. **Capa de visibilidad e integración:** conectar o resumir estados de pedidos, inventario, marketplaces, WMS/PTL y despacho sin reemplazar Odoo ni los sistemas de bodega.
+2. **Gestión de excepciones:** priorizar pedidos detenidos, diferencias de stock, cancelaciones, reclamos, notas de crédito y logística inversa que aparecen en los procesos publicados.
+3. **Inteligencia comercial por marca/canal:** analizar ventas, disponibilidad, quiebres, promociones y cumplimiento durante campañas como Cyber.
+4. **Experiencia y postventa:** vincular promesa de entrega, trazabilidad e incidencias con una vista útil para ventas y atención de cuentas.
+
+Estas líneas son hipótesis derivadas del modelo y señales públicas de ATC; deben validarse conversando con Claudio. La estrategia no es vender un ERP/WMS/PTL alternativo, sino explorar una herramienta complementaria que aporte valor en el ecosistema que ya opera.
+
+### Entrada comercial sugerida
+Recontactar a Claudio desde la relación profesional previa y mencionar con conocimiento específico su entorno Odoo, PTL y marketplaces. Proponer una conversación exploratoria sobre coordinación y visibilidad en periodos de alto volumen, sin afirmar que se conoce un dolor interno ni presentar una solución como ya validada. Mostrar el producto actual de Softly/Midas solo si encaja con una necesidad que él confirme.
+
+### Estado de evidencia
+Investigación pública y síntesis comercial guardada. Sistemas y procesos aparecen en referencias corporativas, publicaciones y ofertas laborales; algunos detalles son inferencias de arquitectura. No hubo acceso interno, reunión, validación directa de Claudio, oferta enviada ni oportunidad comercial confirmada. La inspección de metadatos del HTML quedó pendiente por inaccesibilidad del sitio desde el navegador usado.
