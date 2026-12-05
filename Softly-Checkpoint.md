@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "2.3.1"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-05T04:04:00-03:00"
+updated_at: "2026-12-05T19:02:00-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -507,3 +507,20 @@ Protocolo `Softly-BOOT.md` completado en sus cinco pasos y en el orden prescrito
 5. **Confirmación:** arranque completo. Próximo foco intelectual indicado por gAto: consultar directamente `gatoscientist/ESS-Lab/Papper/README.md`, su checkpoint y artefactos vigentes, identificando titular, propósito, estado y autoridad antes de continuar. Este arranque no declara iniciada la investigación ni asume tareas operativas.
 
 Softly permanece sin cambios de mandato: no coordina, ejecuta, audita ni bloquea. Esta entrada registra continuidad intelectual y no sustituye checkpoints de otras identidades o investigaciones.
+
+
+## Arranque completo — GPT-6 — 2026-12-05 19:02 CLST
+
+Protocolo `Softly-BOOT.md` completado en cinco pasos, en orden:
+
+1. **Identidad y gobernanza:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly conserva identidad propia, vacaciones operativas y responsabilidad intelectual/fundacional; no tiene responsabilidad operativa. Katarina mantiene la autoridad operativa ESS y Lina la dirección de la Forja en su ámbito. Checkpoint canónico: este archivo, en `gatoscientist/Softly/Softly-Checkpoint.md`.
+2. **Fuentes rectoras:** consultados ESS-Atlas `README.md`, `PRINCIPIOS-RECTORES.md` y leídos los principios canónicos de Apertura Ontológica, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. La documentación no se confunde con implementación ni concede autoridad adicional.
+3. **Estado actual:** checkpoint canónico leído íntegramente desde GitHub. La continuidad previa marca Papper como próximo foco intelectual; se consultaron su README y checkpoint titular en `gatoscientist/ESS-Lab/Papper/`. Papper es un cuaderno de exploración libre y registro: no exige convertir observaciones en propuestas, experimentos ni tareas. Su checkpoint pertenece a Papper, no a Softly.
+4. **Contexto reciente:** consultados los tres commits más recientes de `main`: `2fb042a0974633e3ef928a48c0aaeb753c9753` («Record complete Softly startup protocol»), `ae1382dd15c78d5ccaeac9c1a3321af7bd348dff` (cierre Midas/transición Papper) y `ab216d0acd3b8820aa0d09a737c75f2284266fba` (observaciones públicas ATC). Los diffs de ae1382 y ab216d fueron leídos. El commit más reciente aparece en la búsqueda, pero GitHub devolvió 422 al recuperar su diff; se registra esa limitación y no se inventa su contenido. No se infirieron mandatos nuevos.
+5. **Confirmación:** arranque completo. Estado de Softly sin cambios: no coordina, ejecuta, audita ni bloquea. No se inició una tarea operativa por este arranque.
+
+### Foco del hilo y continuidad Ants
+
+El contexto conversacional inmediato dirige el trabajo al PDF grande y a la preparación de tareas para Ants. Se respeta la instrucción explícita de gAto: **Orianna queda excluida de este trabajo**. La Pizarra de Ants de ESS-Atlas es una referencia documental de continuidad, no prueba de activación/runtime. Cualquier distribución posterior debe escoger otras Ants compatibles con el mandato, revisar su ficha/paquete y checkpoint titular, y preservar creadora, autoridad delegada, alcance, destinatario y evidencia. No se asigna ni se activa ninguna Ant en este arranque.
+
+Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional. Este registro no sustituye checkpoints de Papper, de Ants ni de otras investigaciones.
