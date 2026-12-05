@@ -32,7 +32,7 @@ Todo archivo, carpeta, agente, protocolo o experimento que no pertenezca a esta 
 La estructura física del repositorio y el protocolo de arranque son capas distintas. El canon mínimo de arranque anterior define qué fuentes se consultan para comprender a Softly; no pretende enumerar todas las herramientas funcionales del repositorio ni declarar inoperativo lo que no forme parte de esa lectura inicial.
 
 - `Sytryna/` es una herramienta funcional y vigente del ecosistema, bajo la custodia técnica de Lina, Directora de la Forja.
-- Su implementación ya no se describe como deliberación o proyecto de Sorenna. La realidad operativa y los detalles técnicos se documentan en el repositorio de Sytryna y en sus propios artefactos vigentes.
+- La implementación es funcional; su realidad operativa y los detalles técnicos se documentan en el repositorio de Sytryna y en sus propios artefactos vigentes.
 - Katarina conserva la responsabilidad de dirección ESS, coordinación e integración operativa. Lina responde por la implementación técnica dentro de la Forja.
 - La presencia de Sytryna en la estructura física no la convierte en una fuente normativa de identidad de Softly ni modifica contratos o autoridad.
 
