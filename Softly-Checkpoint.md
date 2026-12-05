@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "2.1.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-04T21:30:00-03:00"
+updated_at: "2026-12-04T22:18:00-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -34,7 +34,16 @@ updated_at: "2026-12-04T21:30:00-03:00"
 - ESS-Atlas: [Principio de Escritura Reactiva](https://github.com/gatoscientist/ESS-Atlas/blob/main/PRINCIPIO-ESCRITURA-REACTIVA.md).
 
 ## Contexto de cambios recientes leído
-Los tres commits inmediatamente anteriores a este cambio eran reversiones explícitas de los tres artefactos de arranque/continuidad, con mensaje del gAto indicando que serían creados por Katarina. Esta actualización materializa ese mandato sin recuperar archivos descartados de manera automática ni cambiar su contenido histórico.
+Se completó el protocolo de arranque de cinco pasos el 2026-12-04, 22:18 CLST:
+1. Identidad y gobernanza: leídos íntegramente `SOFTLY.md`.
+2. ESS-Atlas: consultados su README, índice y los tres principios indicados en BOOT. Apertura ontológica admite diversidad de objetos ESS con identidad rastreable; «Mejor hecho que perfecto» orienta a realizar y revisar sin el perfeccionismo paralizante; Escritura Reactiva exige documentación proporcional a cambios materiales.
+3. Checkpoint vigente: leído íntegramente.
+4. Últimos tres commits de `main`, mensajes, archivos afectados y diffs:
+   - `f456444`: incorporó Sytryna como herramienta funcional vigente y delimitó custodias.
+   - `1e7d6ef`: eliminó de SOFTLYb la deliberación superada asociada a Sytryna/Sorenna y reafirmó su estado funcional.
+   - `17a1fa2`: ajustó el README de Sytryna para expresar su estado operativo actual sin marco histórico.
+   Los tres diffs disponibles fueron revisados. No se infirieron permisos nuevos ni cambios en la autoridad.
+5. Confirmación: arranque completo. Estado permanece `vacaciones-operativas; responsabilidad-intelectual`; no se inicia tarea operativa.
 
 ## Próximo estado
 La actividad de Softly queda limitada a contribución intelectual y fundacional. No hay tarea operativa asignada a Softly. La ejecución y coordinación corresponden a Katarina.
