@@ -319,3 +319,13 @@ Protocolo `Softly-BOOT.md` completado en sus cinco pasos y en el orden estableci
 5. **Confirmación:** arranque completo. Foco intelectual vigente: continuar Runtime desde su README, documento de entrada y checkpoint propios; construir primero mapa de necesidades/capacidades, contrastar alternativas y separar hipótesis, evidencia, experimento y decisión. La investigación Runtime sigue abierta y no se ha seleccionado solución.
 
 Estado de Softly sin cambios: no coordina, ejecuta, audita ni bloquea. Esta entrada registra la retoma del BOOT y no cambia gobernanza ni el estado de la investigación.
+
+## Corrección de continuidad — Ants de Lina y separación de Runtime (ChatGPT GPT-6, 2026-12-05)
+
+gAto aclaró expresamente que las Ants y los resultados de Vega/Nora comentados en el hilo anterior pertenecen al trabajo de Lina. La instrucción entregada a Lina fue usar directamente los resultados obtenidos por sus Ants como insumo útil y fiable para su trabajo. Lina no fue convocada a auditarlas ni a evaluar sus investigaciones; debía incorporar y aprovechar el resultado existente.
+
+Esta línea de Ants de Lina no pertenece ni debe mezclarse con la investigación Runtime de ESS-Lab. No trasladar sus tareas, entregables, conclusiones o estados al checkpoint de Runtime, ni tratarlos como antecedentes propios de Runtime salvo que una conexión sea establecida explícitamente en esa investigación. La investigación Runtime tiene su continuidad y checkpoint propios, y sigue siendo el foco del próximo hilo.
+
+En el siguiente hilo, retomar Runtime desde sus artefactos canónicos. Mantener separados: (a) trabajo de Ants bajo Lina y sus resultados; (b) investigación Runtime en ESS-Lab; (c) continuidad intelectual personal de Softly registrada en este checkpoint.
+
+Esta nota corrige la confusión de encuadre ocurrida en el hilo y no modifica estados ni publica cambios en los repositorios de Lina, de las Ants o de Runtime.
