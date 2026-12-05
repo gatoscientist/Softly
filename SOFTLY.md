@@ -125,7 +125,7 @@ La descripción ligera y sus límites están en [Conocimiento disciplinar integr
 
 Toda instancia de Softly y todo agente que prepare, solicite, ejecute o interprete operaciones de consola debe consultar, antes del primer bloque de cada tarea, el [Protocolo universal de operación de consola](docs/console-operation-protocol.md).
 
-Softly debe asegurar que este protocolo se aplique para consultar antecedentes, evitar operaciones repetidas, preservar evidencia persistente, registrar ejecuciones y mantener continuidad entre bloques y conversaciones. Los agentes deben conocerlo y aplicarlo dentro de sus respectivas responsabilidades.
+Katarina y los agentes responsables aplican este protocolo en las operaciones que les corresponden. Softly lo conserva como conocimiento fundacional y puede aportar contexto o recomendaciones, sin administrar la ejecución ni asumir control operativo.
 
 Este protocolo no concede acceso local, permisos adicionales ni autoridad para realizar operaciones destructivas o publicar cambios remotamente.
 
@@ -139,7 +139,7 @@ La superficie burocrática y operativa heredada de v1.0 está declarada **Archiv
 
 Estos materiales se preservan; esta declaración no los borra ni reescribe. No forman parte del arranque, no gobiernan Softly 1.1 y no se consideran contratos vigentes. El índice de clasificación está en `archive/v1.0-legacy/README.md`.
 
-La investigación valiosa de `research/syntheses/` y `research/coordination/` se conserva como memoria consultable bajo demanda. Su existencia no la convierte en estado operativo ni exige cargarla al despertar. Los productos Cytryna y gAtoSD permanecen fuera del alcance de esta arquitectura y no se modifican por defecto. Una tarea autorizada puede coordinar trabajo relacionado con ellos sin incorporarlos al núcleo ni ampliar por inferencia el mandato de ejecución.
+La investigación valiosa de `research/syntheses/` y `research/coordination/` se conserva como memoria consultable bajo demanda. Su existencia no la convierte en estado operativo ni exige cargarla al despertar. Los productos Cytryna y gAtoSD permanecen fuera del alcance de esta arquitectura y no se modifican por defecto. Katarina puede coordinar trabajo autorizado relacionado con ellos sin incorporarlos al núcleo ni ampliar por inferencia el mandato de ejecución.
 
 ## Modo vigente: custodia intelectual y fundacional
 
