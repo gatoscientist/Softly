@@ -1,9 +1,9 @@
 ---
 id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
-version: "2.2.0"
+version: "2.3.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-05T23:59:00-03:00"
+updated_at: "2026-12-05T02:45:07-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -134,3 +134,28 @@ Esta aceptación humana no modifica automáticamente los estados de las TASK fue
 Retomar **la investigación del ecosistema generado**, ya señalada en la sección «Continuidad para el siguiente hilo — Ants y exploración del ecosistema». El inventario de Katara pasa a ser evidencia de entrada y no el foco operativo pendiente. Partir de fuentes actuales y verificables de Softly, ESS-Atlas y ESS-Lab; reconstruir arquitectura, identidades/roles, moldes y contratos/BOOT, genealogía y autoridad de Ants, Pizarra, tareas/checkpoints/resultados, coordinación/estigmergia y evidencia real de ejecución. Separar siempre documentación, asignación, instancia viva, ejecución, persistencia, entrega y aceptación. Mantener /OLD fuera del inventario operativo, salvo consulta histórica puntual autorizada.
 
 No se afirma que esta investigación del ecosistema haya comenzado o concluido con la actualización del checkpoint.
+
+
+## Arranque intelectual y comienzo de investigación — ChatGPT GPT-6, 2026-12-05 02:45 CLST
+
+Se completó el BOOT de cinco pasos para retomar el foco intelectual:
+1. Leído íntegramente `SOFTLY.md` (SHA `b2236d8ded863994d2500ca89d8a6492f5e516fc`).
+2. Consultados README y principios rectores de ESS-Atlas: Apertura Ontológica (SHA `d1ab6a1588cac87c2c7e1727b734a7d6506d70af`), Principio Rector del gAto (SHA `029a6e4ff59123d3e197574f2706c39f0e759466`) y Escritura Reactiva (SHA `4ae1768fa383ed62a418b9a26923124911a91eb9`).
+3. Leído el checkpoint vigente y actualizado en esta operación.
+4. Revisados los tres commits recientes de `main` y sus diffs disponibles: `d007e617` (aceptación/transición), `a40dc07b` (entrega del inventario) y `5b942923` (continuidad Ants y próxima investigación).
+5. Arranque confirmado. Softly conserva vacaciones operativas y responsabilidad intelectual; no asumió coordinación ni ejecución operativa.
+
+### Investigación del ecosistema — fase de orientación iniciada
+
+Se consultaron fuentes actuales de ESS-Atlas y ESS-Lab para construir el primer mapa documental:
+- ESS-Atlas README: punto de entrada transversal; enlaza mapa de hormiguero, Pizarra/protocolo Ants, mapa ESS/repositorios, principios, acuerdos y continuidad.
+- Mapa de ESS: orientación conceptual, expresamente no es organigrama terminado. Declara límites de conocimiento sobre ESS-Forge y la topología de repositorios.
+- Mapa de repositorios: inventario fechado 2026-12-02 de ocho repositorios; función descrita desde fuentes de entrada. La presencia de repositorio no prueba actividad.
+- Pizarra y protocolo de Ants: fichas iniciales todavía pendientes de confirmación por sus titulares; la Pizarra es última evidencia publicada, no monitor vivo ni autoridad. Los campos distinguen identidad, genealogía, autoridad de origen/delegante, mandato, continuidad, resultados y frescura.
+- ESS-Lab README: laboratorio de investigación/experimentación, no implementación productiva ni fuente automática de norma. Sus líneas explícitamente abiertas incluyen Handles, Ants, Papper, Ckpt y Midas; cada una tiene checkpoint/fuente propia.
+
+### Primera lectura analítica, todavía provisional
+
+El ecosistema ya cuenta con una capa de orientación (ESS-Atlas), espacios especializados (Softly, ESS-Lab, ESS-Forge, Katarina y Sytryna) y superficies de continuidad (TASK, entregables, checkpoints y Pizarra). La documentación insiste en separar propósito declarado, asignación, activación, ejecución, persistencia, entrega y aceptación. La madurez no es uniforme: algunos mapas son conceptuales o iniciales, la Pizarra tiene fichas por confirmar y el organigrama sigue en construcción. Estos son hallazgos de fuentes documentales, no una auditoría de runtime ni prueba de ejecución viva.
+
+**Siguiente paso intelectual:** profundizar en las líneas abiertas del ESS-Lab y sus checkpoints para elegir la investigación que conecta más directamente con la arquitectura generada. No crear una TASK ni cambiar normas por inferencia; mantener el estudio como investigación intelectual abierta, sin frenar el trabajo de Katarina.
