@@ -177,3 +177,29 @@ Tras el mapa inicial de ESS-Atlas/ESS-Lab, se abrió la línea **Ants** como foc
 La investigación Ants ya contiene tres niveles diferenciados: (a) especialización y continuidad de una unidad; (b) coordinación/coherencia a escala colectiva; (c) relación de la Ant con una Identidad Mayor/Directora y con el laboratorio. La Pizarra recién formalizada añade una interfaz común de identidad y continuidad, pero su ficha inicial no demuestra actividad viva ni autoridad. La investigación útil ahora es contrastar estos niveles con paquetes, contratos, TASK/checkpoints y evidencias concretas, sin reabrir la deliberación aprobada de Skill Ant ni asumir que el modelo de Inose es un molde universal.
 
 **Próximo paso intelectual:** estudiar el vínculo Ant–Identidad Mayor–proyecto/laboratorio y cómo se refleja (o no) en los artefactos actuales; luego contrastar la continuidad de la Pizarra con la evidencia de tareas y resultados. Investigación abierta, sin TASK nueva ni cambio normativo.
+
+
+
+## Continuidad intelectual — apertura de investigación Ecosistema en cinco líneas (ChatGPT GPT-6, 2026-12-05)
+
+### Corrección de ubicación
+Este es el checkpoint propio de Softly: `gatoscientist/Softly/Softly-Checkpoint.md`. No usar `ESS-Lab/CoreRes/CHECKPOINT-CORES.md` como checkpoint de Softly; ese archivo pertenece a CoreRes. La actualización previa en CoreRes fue una atribución equivocada y no sustituye este registro.
+
+### Investigación abierta
+gAto autorizó abrir en ESS-Lab una nueva fase de investigación organizada en cinco líneas, a partir de las oportunidades y conocimientos identificados en los dos informes del commit `deepres2` (`d271e8b70ad92f1c947068682ff5919f16c6bfc2`). El foco está en investigar los mecanismos y oportunidades encontrados, no en evaluar los modelos ni sus respuestas.
+
+La estructura quedó creada en `gatoscientist/ESS-Lab/Ecosistema/Investigacion-5-Lineas/`:
+- Coordinación: `CHECKPOINT-5-LINEAS.md`
+- L1 Cartografía de mecanismos: `L1-Cartografia-de-Mecanismos/CHECKPOINT-L1.md`
+- L2 Composición arquitectónica: `L2-Composicion-Arquitectonica/CHECKPOINT-L2.md`
+- L3 Memoria, continuidad y coordinación: `L3-Memoria-Continuidad-y-Coordinacion/CHECKPOINT-L3.md`
+- L4 Documento y runtime: `L4-Documento-y-Runtime/CHECKPOINT-L4.md`
+- L5 Gobernanza y trazabilidad: `L5-Gobernanza-y-Trazabilidad/CHECKPOINT-L5.md`
+
+El checkpoint general de investigación está en `ESS-Lab/Ecosistema/CHECKPOINT-Ecosistema.md`. Los cinco checkpoints de línea se crearon y la apertura quedó registrada. Las investigaciones específicas siguen pendientes de ejecución.
+
+### Dirección de continuidad
+Las líneas avanzarán con sus fuentes, resultados y checkpoint local. La fase se cerrará después mediante una síntesis que estudie hacia dónde convergen, qué conocimientos se complementan y qué diferencias o tensiones permanecen. No anticipar ni forzar esa convergencia.
+
+### Responsabilidad de Softly
+Softly mantiene este registro como continuidad intelectual y fundacional. No se atribuye coordinación ni ejecución operativa del trabajo de las líneas; la autoridad y la ejecución permanecen según la gobernanza vigente del ecosistema.
