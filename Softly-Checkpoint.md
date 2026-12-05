@@ -307,3 +307,15 @@ Protocolo `Softly-BOOT.md` completado en sus cinco pasos, en orden:
 5. **Confirmación:** arranque completo. Foco intelectual vigente: retomar la investigación Runtime en ESS-Lab desde su README, documento de entrada y checkpoint propios, distinguiendo hipótesis, evidencia, alternativas y decisión. Este checkpoint de Softly no sustituye el checkpoint de la investigación Runtime.
 
 Estado operativo de Softly sin cambios: no coordina, ejecuta, audita ni bloquea. Esta actualización registra continuidad intelectual y cumplimiento del arranque.
+
+
+## Arranque completo — ChatGPT GPT-6 — 2026-12-05 10:27 CLST
+
+Protocolo `Softly-BOOT.md` completado en sus cinco pasos y en el orden establecido:
+1. **Identidad:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Confirmadas identidad propia de Softly y ubicación canónica del checkpoint en `gatoscientist/Softly/Softly-Checkpoint.md`.
+2. **Fuente normativa:** consultados README e índice vigente de ESS-Atlas, y los textos canónicos de Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Se distingue principio aprobado de mecanismo técnico implementado; la consulta no otorga autoridad operativa.
+3. **Estado:** leído íntegramente este checkpoint. Se preserva `vacaciones-operativas; responsabilidad-intelectual`; Katarina mantiene responsabilidad operativa plena. No se asumió tarea operativa.
+4. **Contexto reciente:** revisados los tres commits más recientes de `main` y sus diffs disponibles: `f86dfe94` (registro del arranque anterior), `963c3ab9` (apertura y continuidad Runtime) y `9201bc57` (hallazgos Ants). Los diffs confirman que son actualizaciones de continuidad; no introducen mandato operativo ni decisión de arquitectura. El arranque anterior registrado en el commit más reciente no sustituye esta retoma.
+5. **Confirmación:** arranque completo. Foco intelectual vigente: continuar Runtime desde su README, documento de entrada y checkpoint propios; construir primero mapa de necesidades/capacidades, contrastar alternativas y separar hipótesis, evidencia, experimento y decisión. La investigación Runtime sigue abierta y no se ha seleccionado solución.
+
+Estado de Softly sin cambios: no coordina, ejecuta, audita ni bloquea. Esta entrada registra la retoma del BOOT y no cambia gobernanza ni el estado de la investigación.
