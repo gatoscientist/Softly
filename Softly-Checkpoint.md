@@ -448,3 +448,32 @@ Recontactar a Claudio desde la relación profesional previa y mencionar con cono
 
 ### Estado de evidencia
 Investigación pública y síntesis comercial guardada. Sistemas y procesos aparecen en referencias corporativas, publicaciones y ofertas laborales; algunos detalles son inferencias de arquitectura. No hubo acceso interno, reunión, validación directa de Claudio, oferta enviada ni oportunidad comercial confirmada. La inspección de metadatos del HTML quedó pendiente por inaccesibilidad del sitio desde el navegador usado.
+
+
+## DEEPRES complementario — Ventas ATC: portales públicos, disponibilidad y vínculo comercial con Claudio (2026-12-05)
+
+### Contexto relacional y propósito
+gAto aclaró que Claudio Benavides es su exjefe y que existe confianza profesional. La intención comercial es explorar una posible relación de colaboración y, eventualmente, que Claudio apoye a ESS como mecenas. Si aparece un problema verificable, gAto desea avisarle directamente y con discreción. La relación previa facilita una conversación franca, pero no sustituye autorización técnica para revisar sistemas.
+
+### Enlaces aportados por gAto y observaciones verificadas
+- Portal: https://ventasatc.opendrive.cl/web/login
+  - La ruta `/web/login` es consistente con la interfaz de autenticación web de Odoo, por lo que el enlace constituye una señal concreta de un portal Odoo asociado por nombre al entorno Ventas ATC.
+  - La herramienta de navegación de investigación no logró cargar el portal. No se verificaron versión, módulos, cabeceras, configuración, MFA, políticas de autenticación, usuarios, permisos ni controles de seguridad.
+  - La existencia pública de una pantalla de login no es por sí sola una vulnerabilidad ni evidencia de acceso fácil. No se probaron credenciales, enumeración, endpoints, escaneo ni explotación.
+
+- Página: https://ventasatc.cl/cgi-sys/suspendedpage.cgi
+  - La respuesta visible mostraba el texto genérico “Account Suspended / This Account has been suspended”.
+  - Esto es evidencia de una página de suspensión del hosting en esa ruta, una señal de disponibilidad/configuración del servicio web. No permite determinar la causa, duración, si afecta actualmente a la página principal, ni si existe relación con un incidente de seguridad.
+  - No se concluyó que hubiera intrusión, compromiso, fuga de datos o vulnerabilidad.
+
+### Límites de la revisión
+La investigación se mantuvo en observaciones pasivas de URLs proporcionadas y fuentes públicas. No se realizaron escaneos, pruebas de acceso, intentos de autenticación, enumeración, explotación ni acciones sobre infraestructura de ATC o proveedores. No existe vulnerabilidad confirmada en este registro. Toda evaluación técnica adicional requiere autorización y alcance acordados con ATC/Claudio o su responsable designado.
+
+### Lectura comercial para Midas / ESS
+- El portal Odoo es una referencia útil para conversar sobre el ERP conocido por gAto, no un hallazgo de seguridad por sí mismo.
+- La página de suspensión es el hecho público más concreto que amerita un aviso directo y factual a Claudio, verificando primero si sigue vigente y si ya lo conoce.
+- La propuesta puede ser una revisión coordinada de exposición pública, disponibilidad y continuidad, con alcance y autorización claros. El resultado podría aportar valor aun si no se encuentra ninguna falla.
+- La entrada comercial debe apoyarse en confianza, utilidad y capacidades reales de ESS/Midas, no en insinuar que se puede “entrar” a los sistemas ni en afirmar fallas no comprobadas. El posible mecenazgo es una conversación separada y voluntaria, posterior a demostrar valor.
+
+### Estado
+Hallazgos y límites preservados en el checkpoint intelectual canónico de Softly. No se contactó a Claudio, no se envió oferta, no se inició revisión autorizada ni se confirmó incidente de seguridad. La oportunidad comercial sigue siendo exploratoria.
