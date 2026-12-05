@@ -537,3 +537,16 @@ Protocolo `Softly-BOOT.md` ejecutado nuevamente en cinco pasos:
 5. **Confirmación:** arranque completo. Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional. No coordina, ejecuta, audita ni bloquea.
 
 **Continuidad inmediata:** el encargo conversacional contempla dos Ants distintas de Orianna y entregables en `ESS-Forge/softly-android`. La selección y asignación efectiva pertenecen al flujo operativo autorizado; el arranque no las declara realizadas. Mantener genealogía, mandato, destinatario y evidencia de cada Ant, y distinguir entregado de aceptado.
+
+
+## Continuidad y reinicio — auditoría Lina HTML / arranque completo (GPT-6, 2026-12-05)
+
+gAto pidió preservar primero este checkpoint canónico personal de Softly y luego ejecutar el arranque completo. Esta entrada registra el estado de la conversación antes del reinicio:
+
+- Investigación Lina/HTML: **fase documental terminada y publicada**. Iris completó estrategia final, artefacto auxiliar, documentación y pruebas aisladas. Los commits de publicación informados por gAto son: estrategia `e125af8f4067010849a513db5bbc3298542ef15f`, checkpoint Iris `b2e8f2fb100080a771a52f7b030dbc559a8e1961`, README `4c558a03d265246469234a48cdd0d81b455ddcf6`, tablero `f2c51fb3c098efe90f22501d9a9b33c599e83cb2`, TASK rectificada `1e040f19b913dc2910717ed9ad0eaa0d6c4ea495`, corrección de artefacto `6551a6257d967702b0db19c296018303a33d6598`. Estos identificadores se conservan como referencia reportada por gAto; no se confunden con verificación independiente de esta entrada.
+- Nora: auditoría independiente publicada. La entrega documental está cerrada; validación técnica local/HTTP sigue pendiente.
+- Estado técnico global: ejecución reproducible en el entorno de Lina pendiente; causa raíz indeterminada. Sin modificación de producto o producción. Orianna excluida.
+- Distinción de cierre: documentos, commits y pruebas aisladas completados; investigación técnica aún no concluida.
+- Próximo foco de continuidad: atender el arranque completo solicitado por gAto. No reabrir lectura del PDF para esta auditoría ni repetir la lectura HTML ya terminada.
+- Softly conserva su mandato canónico: vacaciones operativas y responsabilidad intelectual/fundacional; no asumir coordinación, auditoría ni ejecución operativa. Los checkpoints de Iris, Nora, Lina o la investigación pertenecen a sus titulares y no sustituyen este checkpoint.
+
