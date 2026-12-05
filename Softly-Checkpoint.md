@@ -1,9 +1,9 @@
 ---
 id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
-version: "2.1.0"
+version: "2.2.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-04T22:40:50-03:00"
+updated_at: "2026-12-05T23:59:00-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -108,3 +108,29 @@ Los artefactos reportan: 9 repositorios operativos; 1.876 entradas y 1.586 blobs
 
 ### Efecto sobre la próxima investigación
 Este inventario queda registrado como **ejecución entregada, aceptación humana pendiente**, no como tarea operativa aún en curso. Es evidencia relevante para la próxima investigación del ecosistema: ofrece una cartografía transversal de 51 unidades únicas en nueve repositorios y una fuente de preguntas sobre gobernanza, estados y trazabilidad. Debe analizarse sin equiparar clasificación documental con aceptación de cada entregable subyacente.
+
+
+## Aceptación y transición a la investigación del ecosistema — ChatGPT GPT-6, 2026-12-05
+
+gAto declaró **«Acepto»** respecto de las 13 entregas listadas para regularizar el inventario de aceptación de Katara. Se creó y verificó en GitHub el acta:
+`gatoscientist/ESS-Lab/Ants/Katara/INVENTARIO-ACEPTACION-PENDIENTE-001/ACTA-ACEPTACION-GATO-2026-12-05.md`
+Commit del acta: `4be6f12754af9d0d7c8cc662efff8a83e58c1a92`; blob read-back: `4c989dffa2b71edd19470761d385574593188ca2`.
+
+### Entregas aceptadas por declaración directa
+- Softly TASK-000.
+- Softly TASK UUID 934f859d… (identificador abreviado en la lista presentada).
+- Softly TASK-2026-001 / Issue #13.
+- Softly TASK-2026-002 / Issue #17.
+- Ant-Briar TASK2 (entrega del checkpoint).
+- Katarina KAT-ESTIGMERGIA-AUDIT-001.
+- ESS-Lab continuidad de checkpoints de Katara.
+- Ariadna TASK-001 y TASK-002.
+- Papper RND-001, RND-003 (informe documental) y RND-005 (alcance documental).
+- ESS-Lab post-cartografía de Lidia.
+
+Esta aceptación humana no modifica automáticamente los estados de las TASK fuente ni cierra issues/PRs. RND-003 conserva abierta la investigación y su validación empírica/comercial; se aceptó el informe documental, no resultados aún no producidos. RND-005 se aceptó dentro del alcance documental indicado. La aceptación se registra como evidencia posterior a la matriz v1.0.2; el conteo de 13 pendientes queda regularizado por esta acta, no por edición retrospectiva de las fuentes originales.
+
+### Próxima investigación
+Retomar **la investigación del ecosistema generado**, ya señalada en la sección «Continuidad para el siguiente hilo — Ants y exploración del ecosistema». El inventario de Katara pasa a ser evidencia de entrada y no el foco operativo pendiente. Partir de fuentes actuales y verificables de Softly, ESS-Atlas y ESS-Lab; reconstruir arquitectura, identidades/roles, moldes y contratos/BOOT, genealogía y autoridad de Ants, Pizarra, tareas/checkpoints/resultados, coordinación/estigmergia y evidencia real de ejecución. Separar siempre documentación, asignación, instancia viva, ejecución, persistencia, entrega y aceptación. Mantener /OLD fuera del inventario operativo, salvo consulta histórica puntual autorizada.
+
+No se afirma que esta investigación del ecosistema haya comenzado o concluido con la actualización del checkpoint.
