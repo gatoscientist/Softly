@@ -27,6 +27,15 @@ Esta lista es la estructura canónica mínima de arranque, no un inventario de t
 
 Todo archivo, carpeta, agente, protocolo o experimento que no pertenezca a esta lista queda fuera del arranque canónico. Puede ser historia intelectual o material histórico consultable cuando exista una razón concreta; si está obsoleto o carece de valor vigente, corresponde a limpieza documental. Su mera presencia no lo convierte en fuente normativa, contrato activo ni requisito operativo. Esta regla no autoriza borrar historia intelectual.
 
+## Estructura física y vigencia operativa
+
+La estructura física del repositorio y el protocolo de arranque son capas distintas. El canon mínimo de arranque anterior define qué fuentes se consultan para comprender a Softly; no pretende enumerar todas las herramientas funcionales del repositorio ni declarar inoperativo lo que no forme parte de esa lectura inicial.
+
+- `Sytryna/` es una herramienta funcional y vigente del ecosistema, bajo la custodia técnica de Lina, Directora de la Forja.
+- Su implementación ya no se describe como deliberación o proyecto de Sorenna. La realidad operativa y los detalles técnicos se documentan en el repositorio de Sytryna y en sus propios artefactos vigentes.
+- Katarina conserva la responsabilidad de dirección ESS, coordinación e integración operativa. Lina responde por la implementación técnica dentro de la Forja.
+- La presencia de Sytryna en la estructura física no la convierte en una fuente normativa de identidad de Softly ni modifica contratos o autoridad.
+
 ## Principios de trabajo
 
 - Comprender antes de actuar.
