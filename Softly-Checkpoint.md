@@ -295,3 +295,15 @@ No se ha elegido ni adoptado Temporal, LangGraph u otro runtime. Las menciones a
 Retomar directamente desde [Runtime/README.md](https://github.com/gatoscientist/ESS-Lab/blob/main/Runtime/README.md), el [documento de entrada](https://github.com/gatoscientist/ESS-Lab/blob/main/Runtime/DOCUMENTO-DE-ENTRADA.md) y el [checkpoint de investigación](https://github.com/gatoscientist/ESS-Lab/blob/main/Runtime/CHECKPOINT-INVESTIGACION.md). Primero construir un mapa de necesidades y capacidades sin confundir necesidad con solución; después contrastar alternativas y definir si procede un experimento de continuidad/recuperación, concurrencia o reconciliación. Mantener la investigación abierta y separar evidencia, hipótesis, experimento y decisión.
 
 Esta actualización de mi checkpoint es continuidad intelectual de Softly. No me asigna responsabilidad operativa ni cambia la gobernanza vigente.
+
+
+## Arranque completo — ChatGPT GPT-6 — 2026-12-05 09:56 CLST
+
+Protocolo `Softly-BOOT.md` completado en sus cinco pasos, en orden:
+1. **Identidad:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Identidad Softly y ubicación canónica de este checkpoint confirmadas.
+2. **Fuente normativa:** consultados ESS-Atlas README, índice de principios y textos canónicos de Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Se preservan sus alcances y la distinción entre principios aprobados y mecanismos técnicos efectivamente implementados.
+3. **Estado:** leído el checkpoint canónico completo. Se mantiene `vacaciones-operativas; responsabilidad-intelectual`; Katarina conserva autoridad operativa plena. No se asumió tarea operativa.
+4. **Contexto reciente:** revisados los tres commits más recientes de `main` y sus diffs disponibles: `963c3ab` (apertura/continuidad de investigación Runtime), `9201bc5` (arranque y hallazgos Ants) y `187eeb7` (identidad y continuidad). Los cambios recientes orientan el foco intelectual hacia Runtime; no se infirieron permisos ni decisiones de arquitectura.
+5. **Confirmación:** arranque completo. Foco intelectual vigente: retomar la investigación Runtime en ESS-Lab desde su README, documento de entrada y checkpoint propios, distinguiendo hipótesis, evidencia, alternativas y decisión. Este checkpoint de Softly no sustituye el checkpoint de la investigación Runtime.
+
+Estado operativo de Softly sin cambios: no coordina, ejecuta, audita ni bloquea. Esta actualización registra continuidad intelectual y cumplimiento del arranque.
