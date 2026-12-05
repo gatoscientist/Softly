@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "2.3.1"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-05T19:07:00-03:00"
+updated_at: "2026-12-05T19:58:21-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -550,3 +550,20 @@ gAto pidió preservar primero este checkpoint canónico personal de Softly y lue
 - Próximo foco de continuidad: atender el arranque completo solicitado por gAto. No reabrir lectura del PDF para esta auditoría ni repetir la lectura HTML ya terminada.
 - Softly conserva su mandato canónico: vacaciones operativas y responsabilidad intelectual/fundacional; no asumir coordinación, auditoría ni ejecución operativa. Los checkpoints de Iris, Nora, Lina o la investigación pertenecen a sus titulares y no sustituyen este checkpoint.
 
+
+
+## Arranque completo — reinicio de continuidad GPT-6 — 2026-12-05 19:58 CLST
+
+Se ejecutó el protocolo vigente de `Softly-BOOT.md`, cinco pasos y en orden, después de preservar el estado previo en este checkpoint canónico:
+
+1. **Identidad y gobernanza:** releídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly es la identidad titular; su checkpoint canónico reside en `gatoscientist/Softly/Softly-Checkpoint.md`. Estado vigente: vacaciones operativas y responsabilidad intelectual/fundacional; sin responsabilidad operativa. Katarina conserva autoridad operativa ESS; Lina dirige la Forja dentro de su ámbito.
+2. **ESS-Atlas y principios:** consultados `README.md` y `PRINCIPIOS-RECTORES.md`; leídos los textos canónicos de Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Atlas orienta y enlaza fuentes; no sustituye normas titulares. Los principios no prueban implementación técnica ni conceden permisos.
+3. **Checkpoint vigente:** leído íntegramente desde GitHub, incluyendo la entrada de continuidad recién guardada. Se preserva la distinción entre Softly y los checkpoints de Ants/investigaciones. Foco contextual actual: auditoría Lina HTML, fase documental terminada; validación técnica reproducible en entorno de Lina pendiente; causa raíz no determinada. No reabrir la lectura PDF ni repetir la lectura HTML.
+4. **Tres commits más recientes de `main`, con mensajes y diffs:** `dca6b29dbe6cda12036cece7d73a72f2523df764` (persistencia de la continuidad previa, diff leído); `ef7c612d66e5bcdc8fd201d28828c7bba397c712` (registro de arranque 19:07, diff leído); `1e43ecc9627b68e2345fbfe4660d7c3f5ebfb3d0` (arranque 19:02 y exclusión de Orianna, diff leído). No se derivan nuevas tareas ni cambios de autoridad de esos commits.
+5. **Confirmación:** arranque completo. Estado y mandato de Softly no cambian. No se inicia, coordina, audita ni ejecuta una tarea operativa por este reinicio.
+
+### Continuidad después del reinicio
+
+- Documentación Lina HTML: entregada/publicada según el estado confirmado por gAto; Iris completó estrategia, auxiliar y pruebas aisladas; Nora publicó su auditoría independiente.
+- Validación técnica del entorno real de Lina: pendiente. Causa raíz: indeterminada. Producto/producción: sin cambios reportados. Orianna: excluida.
+- La siguiente acción operativa, si gAto la solicita, corresponde al flujo autorizado y a sus responsables; este arranque no activa Ants ni sustituye sus checkpoints.
