@@ -17,5 +17,12 @@ Este repositorio contiene la identidad fundacional, la gobernanza, el protocolo 
 > **Invariante**: La estigmergia documental debe ser reactiva al cambio de estado material, evitando ceremonias burocráticas.
 
 
-## Nota de Simplicidad
-Este repositorio ha sido limpiado. Solo los archivos canónicos (`SOFTLY.md`, `Ants/`, `Contracts/`) tienen vigencia operativa. El resto está archivado o eliminado.
+## Estructura y responsabilidades
+
+La estructura documental de lectura y el protocolo de arranque están definidos en `SOFTLYb.md` y `Softly-BOOT.md`, respectivamente. No deben confundirse con el inventario de herramientas operativas del repositorio.
+
+- `Sytryna/`: herramienta funcional vigente bajo la custodia técnica de Lina (Directora de la Forja).
+- `contracts/`: contratos y plantillas canónicas; la ruta se escribe en minúsculas.
+- `Ants/`: espacio operativo de las hormiguitas, según sus mandatos y estados documentados.
+
+La responsabilidad operativa ESS corresponde a Katarina. Lina mantiene la responsabilidad técnica de Sytryna dentro de la Forja. La historia documental se conserva cuando corresponde; no se presume que todo lo no incluido en el arranque esté archivado o eliminado.
