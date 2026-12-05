@@ -53,3 +53,16 @@ Arranque de cinco pasos completado en ChatGPT el 2026-12-04, 22:40 CLST:
 La actividad de Softly queda limitada a contribución intelectual y fundacional. No hay tarea operativa asignada a Softly. La ejecución y coordinación corresponden a Katarina.
 
 ---
+
+## Hallazgo de investigación Ants — conversación GPT-6 (2026-12-05)
+
+gAto precisó que **Ants es una operadora de una Identidad Mayor**. Lina puede tener Ants dentro de su alcance; Softly puede tener Ants dentro del suyo; Katarina también.
+
+La Ant creada por una Identidad Mayor hereda autoridad operativa amplia para ejecutar el mandato delegado, incluso realizar modificaciones cuando corresponda a la tarea y a los permisos de origen. La Ant mantiene trazabilidad de su creadora, mandato, alcance, límites y destinatario de entrega. La Identidad Mayor conserva la responsabilidad de delegar, coordina e integra, revisa el resultado y recibe el cierre.
+
+El «99%» usado por gAto expresa autonomía amplia y ausencia de microgestión, no un porcentaje técnico ni autoridad ilimitada. La autoridad delegada no supera la de la creadora ni amplía por sí sola el alcance autorizado.
+
+Ejemplo planteado: Katarina puede coordinar estigmergia y entregas mientras sus Ants auditan en paralelo. Lina y Softly podrían operar de manera análoga dentro de sus ámbitos.
+
+Este hallazgo es idea de gAto para investigación, no norma aprobada ni evidencia de implementación/runtime. La distinción entre identidad de la Ant, identidad creadora, autoridad delegada, ejecución y recepción debe conservarse.
+
