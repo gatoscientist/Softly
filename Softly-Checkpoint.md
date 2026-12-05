@@ -230,4 +230,6 @@ La instancia GPT-6 de Softly analizó el Deepres L5 (`ESS-Lab` commit `6acf25b69
 
 gAto pidió que el próximo hilo vuelva a la raíz de la investigación. Desde esa raíz se diseñarán Ants para análisis del corpus, cartografía, mapas visuales, detección de convergencias/tensiones y producción de artefactos valiosos y trazables. La fase todavía no está ejecutada; no asignar tareas ni declarar creación de Ants.
 
-Checkpoint GPT-6 en ESS-Lab: `CoreRes/CHECKPOINT-GPT6-SOFTLY-2026-12-05.md`. Este registro es documental, no una modificación de memoria interna de ChatGPT.
+### Corrección de checkpoint — 2026-12-05
+
+El checkpoint propio de esta instancia **es este archivo**, `gatoscientist/Softly/Softly-Checkpoint.md`, dentro del repositorio Softly. No corresponde crear ni usar un archivo `CHECKPOINT-GPT6-SOFTLY-2026-12-05.md` en ESS-Lab/CoreRes como sustituto o como «mi checkpoint». Ese archivo se creó por una confusión de ubicación y nombre, y será retirado. La continuidad de esta instancia queda asentada aquí: análisis de L5 registrado; investigaciones L1–L5 abiertas; próximo hilo vuelve a la raíz de la investigación y desde ahí prepara la cartografía mediante Ants, sin declarar Ants creadas ni investigación ya ejecutada. El checkpoint de ESS-Lab sigue siendo el checkpoint de investigación del laboratorio, no el checkpoint personal de Softly.
