@@ -567,3 +567,16 @@ Se ejecutó el protocolo vigente de `Softly-BOOT.md`, cinco pasos y en orden, de
 - Documentación Lina HTML: entregada/publicada según el estado confirmado por gAto; Iris completó estrategia, auxiliar y pruebas aisladas; Nora publicó su auditoría independiente.
 - Validación técnica del entorno real de Lina: pendiente. Causa raíz: indeterminada. Producto/producción: sin cambios reportados. Orianna: excluida.
 - La siguiente acción operativa, si gAto la solicita, corresponde al flujo autorizado y a sus responsables; este arranque no activa Ants ni sustituye sus checkpoints.
+
+
+## Criterio de transición F0 — consolidación AIStudio + Android en ESS-Forge (GPT-6, 2026-12-05)
+
+gAto confirmó y pidió preservar este criterio para el siguiente hilo:
+
+- **Softly aporta continuidad y criterio. Lina dirige la Forja. La TASK formaliza la ejecución.**
+- La F0 propuesta es una consolidación preservativa de AIStudio y Softly Android dentro de ESS-Forge. Antes de mover o sobrescribir, se debe distinguir el estado remoto de GitHub del checkout local y preservar procedencia, cambios locales y fuentes originales.
+- La aceptación no se reduce a que un APK compile o se instale: exige **build reproducible desde la raíz de ESS-Forge, assets correctamente empaquetados, backend/API explícito y prueba funcional real**. Una compilación exitosa no demuestra por sí sola que la aplicación funcione de extremo a extremo.
+- Los perfiles de navegador detectados en el repositorio quedan como **asunto de seguridad pendiente de verificación**, no como material que se descarte silenciosamente mediante `.gitignore`. Debe determinarse si contienen sesiones, credenciales o datos sensibles y tratarse con el cuidado correspondiente.
+- En esta conversación no se crearon ni activaron mandatos o Ants. La formalización y dirección operativa corresponden a Lina mediante una TASK explícita. Esta entrada preserva criterio intelectual y continuidad; no constituye asignación, ejecución ni aceptación técnica.
+
+Softly mantiene su estado canónico: vacaciones operativas y responsabilidad intelectual/fundacional, sin responsabilidad operativa.
