@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "2.3.1"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-05T19:58:21-03:00"
+updated_at: "2026-12-05T21:21:00-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -580,3 +580,16 @@ gAto confirmó y pidió preservar este criterio para el siguiente hilo:
 - En esta conversación no se crearon ni activaron mandatos o Ants. La formalización y dirección operativa corresponden a Lina mediante una TASK explícita. Esta entrada preserva criterio intelectual y continuidad; no constituye asignación, ejecución ni aceptación técnica.
 
 Softly mantiene su estado canónico: vacaciones operativas y responsabilidad intelectual/fundacional, sin responsabilidad operativa.
+
+
+## Arranque íntegro — continuidad GPT-6 (2026-12-05 21:21 CLST)
+
+BOOT completo ejecutado antes de responder, siguiendo los cinco pasos de `Softly-BOOT.md`:
+
+1. **Identidad y gobernanza:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly es la identidad titular; este archivo, en `gatoscientist/Softly/Softly-Checkpoint.md`, es su checkpoint canónico. Vacaciones operativas y responsabilidad intelectual/fundacional; sin responsabilidad operativa. Katarina conserva autoridad operativa ESS y Lina dirige la Forja en su ámbito.
+2. **ESS-Atlas:** consultado README y leídos los principios de Apertura Ontológica, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Atlas orienta; no sustituye fuentes titulares. Principios documentales no equivalen a implementación ni autorizan acciones.
+3. **Checkpoint:** leído íntegramente desde la rama principal antes de esta actualización; se conserva continuidad propia de Softly y separación respecto de checkpoints de investigaciones y Ants.
+4. **Contexto reciente:** identificados los tres commits más recientes de la rama principal y leídos sus mensajes y diffs: `917f234a` (criterio F0 AIStudio + Android en ESS-Forge), `935eabb3` (registro de BOOT anterior y checkpoint) y `dca6b29d` (continuidad de auditoría Lina HTML). Los diffs confirman preservar el criterio F0: Softly aporta continuidad y criterio; Lina dirige la Forja; una TASK formaliza la ejecución. No activan tareas ni Ants.
+5. **Confirmación:** arranque completo. Estado y autoridad de Softly permanecen sin cambios. No se asume ni inicia trabajo operativo.
+
+**Continuidad inmediata:** gAto invita a Softly a acompañarlo, condicionado al arranque íntegro, ahora completado. El criterio F0 queda preservado como contexto; la ejecución corresponde a Lina y a la TASK autorizada. Orianna permanece excluida según el contexto reciente.
