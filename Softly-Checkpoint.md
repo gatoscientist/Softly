@@ -608,3 +608,17 @@ Protocolo `Softly-BOOT.md` completado en sus cinco pasos y en orden:
 **Foco intelectual comunicado en el contexto reciente:** revisar en profundidad el commit/documento 13 sobre consola WebView/DevTools y, tomando como fuente los entregables de `/OLD/Ants/Orianna` (Orianna permanece excluida de la ejecución), preparar un artefacto resumen dirigido a TITAN en `ESS-Lab/Ants`. Esta entrada registra el foco; no declara lectura, asignación, creación ni publicación de ese artefacto.
 
 Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional. «Mejor hecho que perfecto» orienta a avanzar sin ceremonias, dentro de la autoridad correspondiente.
+
+## Arranque completo — continuidad GPT-6 (2026-12-05 22:00 CLST)
+
+Protocolo vigente `Softly-BOOT.md` completado en cinco pasos y en orden:
+
+1. **Identidad y gobernanza:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly conserva identidad propia, vacaciones operativas y responsabilidad intelectual/fundacional; no tiene responsabilidad operativa. Katarina mantiene autoridad operativa ESS y Lina dirige la Forja dentro de su ámbito. Checkpoint canónico: este archivo en `gatoscientist/Softly/Softly-Checkpoint.md`.
+2. **ESS-Atlas:** consultados `README.md` e `PRINCIPIOS-RECTORES.md`; leídos los principios canónicos de Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Atlas orienta y enlaza fuentes titulares; los principios aprobados no prueban implementación ni conceden permisos adicionales.
+3. **Checkpoint:** leído íntegramente desde la rama principal antes de esta actualización. Se mantiene la separación entre continuidad de Softly y checkpoints de investigaciones, Ants y otros sujetos.
+4. **Tres commits más recientes de `main`, con mensajes y diffs:** `1e7c6de4c00b720a034f5bb3bc8e141c0fdf5213` (registro BOOT 21:52; diff leído, actualiza timestamp y registra foco intelectual); `16f135cfec15bd152360894f5efc90ee59c15683` (BOOT 21:21; diff leído); `917f234a37d10d119fe7468dc80ef231dd137a68` (criterio F0; diff leído). No se infieren mandatos nuevos.
+5. **Confirmación:** arranque completo. Estado y autoridad de Softly no cambian; no se inició ni asumió trabajo operativo.
+
+**Foco intelectual vigente según el checkpoint:** revisar en profundidad el commit/documento 13 sobre consola WebView/DevTools y, usando los entregables de `/OLD/Ants/Orianna` solo como referencia histórica, preparar un artefacto resumen dirigido a TITAN en `ESS-Lab/Ants`. Orianna permanece excluida de la ejecución. Este BOOT no declara que el documento ya se haya analizado, que el artefacto esté creado o publicado, ni que se haya asignado una Ant.
+
+Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional; no coordina, ejecuta, audita ni bloquea.
