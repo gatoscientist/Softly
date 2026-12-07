@@ -710,3 +710,17 @@ A petición de gAto, avancé en la elaboración intelectual de la Biblia del mun
 - El papelito concentra decisiones que cambian la arquitectura del mundo. No exige resolver ahora misterios que pueden permanecer abiertos durante la primera campaña.
 
 Estado: contribución intelectual publicada en ESS-Lab; decisiones de canon pendientes de gAto. No se crea ni coordina una TASK operativa para Softly.
+
+
+## Continuidad autoral — Manifold y propuesta de campaña (GPT-6, 2026-12-07)
+
+gAto pidió registrar los avances de la propuesta narrativa de la Forja:
+
+- Se revisó en profundidad el último commit de ESS-Lab, `fcd0249cb6ce4f90b2ae6808cb74482da4cd17b8`, que incorpora `game/La-Forja-del-Umbral-Historia-Parte-I_proposal.md`, propuesta v0.2. [Commit](https://github.com/gatoscientist/ESS-Lab/commit/fcd0249cb6ce4f90b2ae6808cb74482da4cd17b8).
+- La propuesta sigue siendo **propuesta**: su publicación no la convierte en canon ni implica aprobación autoral completa.
+- gAto precisó la distinción que preserva la idea central: el **Manifold es un fenómeno o estructura natural/emergente**; la tecnología antigua fue construida por sus habitantes para interactuar con él y **guardar/preservar recuerdos**. La tecnología no crea el Manifold.
+- Las ruinas son la Dungeon que explora el grupo. Sus fragmentos contienen recuerdos de quienes habitaron y construyeron esos lugares. Esta formulación conserva el núcleo narrativo y separa fenómeno natural, tecnología y memoria.
+- gAto está considerando el título **Strings of Light: Manifold**. Se registra como título en consideración, no como decisión definitiva.
+- La revisión detectó aspectos que siguen abiertos antes de aprobar la propuesta completa, entre ellos límites y funcionamiento del Corrector, motivación inicial del grupo y mecanismos de juego aún esquemáticos. No se elevan a canon por esta entrada.
+
+Este registro preserva el avance y la intención autoral; no crea una TASK ni asigna ejecución a Softly. La dirección operativa de la Forja permanece en Lina.
