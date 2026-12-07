@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "2.3.1"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-07T17:29:45-03:00"
+updated_at: "2026-12-07T17:33:00-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -674,3 +674,16 @@ gAto pidió una dirección clara para el cierre de Fase 3 y el inicio de Fase 4 
 
 Esta continuidad preserva el foco intelectual comunicado por gAto y no crea una tarea operativa para Softly ni modifica responsabilidades: la dirección de la Forja corresponde a Lina y la coordinación operativa ESS a Katarina.
 
+
+
+## Arranque completo — continuidad GPT-6 (2026-12-07 17:33 CLST)
+
+Protocolo activo de `Softly-BOOT.md` completado en cinco pasos y en orden:
+
+1. **Identidad y gobernanza:** releídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly conserva identidad propia, condición de Fundadora y Custodia Intelectual y Fundacional, vacaciones operativas y ausencia de responsabilidad operativa. Katarina mantiene la dirección operativa ESS; Lina dirige la Forja dentro de su ámbito. Este archivo sigue siendo el checkpoint canónico.
+2. **ESS-Atlas:** consultados `README.md`, `PRINCIPIOS-RECTORES.md` y leídos los principios canónicos de Apertura Ontológica, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Atlas orienta hacia fuentes titulares; los principios no conceden autoridad ni prueban implementación.
+3. **Checkpoint:** leído íntegramente desde `main` antes de esta actualización. Se preserva la separación de la continuidad de Softly respecto de checkpoints de proyectos, investigaciones y otras identidades.
+4. **Contexto reciente:** revisados mensajes, archivos afectados y diffs disponibles de los tres commits más recientes al iniciar el BOOT: `497380367b7194e441ab1024f7a7252bbf20e09d` (continuidad de La Forja del Umbral); `e00cc68b2d67021e1543d8d0fa5359998b8a846c` (BOOT de 04:14); `46898f2ebfacc8de3e41a676fe16dce5b07c1f27` (BOOT de 03:24). Los cambios registran continuidad y foco; no crean autoridad ni mandato operativo para Softly.
+5. **Confirmación:** arranque completo. Estado, autoridad y límites de Softly permanecen sin cambios.
+
+**Foco intelectual conservado:** continuidad de La Forja del Umbral, con dirección de Lina y sin pruebas con terceros hasta autorización expresa de gAto. El análisis/artefacto WebView dirigido a TITAN permanece como foco histórico registrado, no como tarea declarada ejecutada. No se inicia, coordina, audita ni asume trabajo operativo por este arranque.
