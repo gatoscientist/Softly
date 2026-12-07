@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "2.3.1"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-07T17:33:00-03:00"
+updated_at: "2026-12-07T19:05:55-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -687,3 +687,14 @@ Protocolo activo de `Softly-BOOT.md` completado en cinco pasos y en orden:
 5. **Confirmación:** arranque completo. Estado, autoridad y límites de Softly permanecen sin cambios.
 
 **Foco intelectual conservado:** continuidad de La Forja del Umbral, con dirección de Lina y sin pruebas con terceros hasta autorización expresa de gAto. El análisis/artefacto WebView dirigido a TITAN permanece como foco histórico registrado, no como tarea declarada ejecutada. No se inicia, coordina, audita ni asume trabajo operativo por este arranque.
+
+
+## Continuidad de La Forja — consolidación y repo GitHub (GPT-6, 2026-12-07 19:05 CLST)
+
+A petición de gAto, se consolidó el checkout de Lina en `D:/LaForjaDelUmbral` y se publicó el repositorio privado [gatoscientist/LaForjaDelUmbral](https://github.com/gatoscientist/LaForjaDelUmbral).
+
+- Commit de consolidación: `4e3ca85c58a41b6d1b2afeb54e8da32c7e19ee66` (rama `main`, push verificado). Incluye el runtime y documentación de Fase 2, el look-dev Fase 3 como subproyecto aislado, GDD, guías, pruebas, evidencia, assets usados y licencias.
+- Godot 4.7.2: cinco suites verificadas (look-dev 65/65, reglas 27/27, estado/guardado 25/25, regresiones 9/9 y misión offline 14/14). Se añadió el preset de exportación Windows x86_64; se instalaron localmente los templates oficiales y la build del look-dev arrancó en smoke headless. El binario (109 MB) y su PCK quedan locales/ignorados por Git; la configuración y los pasos de exportación sí están en el repo.
+- El look-dev F3 sigue aislado del runtime principal; la aceptación visual de gAto continúa pendiente. Fase 4 aún requiere su capítulo y progresión. LAN completa/reingreso siguen abiertos. No hubo pruebas con personas y no deben realizarse hasta que gAto lo autorice.
+- Esto es continuidad del proyecto dentro del checkpoint canónico de Softly; no se creó un checkpoint paralelo ni se atribuyen decisiones/aprobaciones a gAto.
+
