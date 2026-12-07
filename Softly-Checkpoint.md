@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "2.3.1"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-07T19:05:55-03:00"
+updated_at: "2026-12-07T20:27:00-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -724,3 +724,18 @@ gAto pidió registrar los avances de la propuesta narrativa de la Forja:
 - La revisión detectó aspectos que siguen abiertos antes de aprobar la propuesta completa, entre ellos límites y funcionamiento del Corrector, motivación inicial del grupo y mecanismos de juego aún esquemáticos. No se elevan a canon por esta entrada.
 
 Este registro preserva el avance y la intención autoral; no crea una TASK ni asigna ejecución a Softly. La dirección operativa de la Forja permanece en Lina.
+
+
+## Arranque completo — ChatGPT GPT-6 — 2026-12-07 20:27 CLST
+
+Protocolo vigente de `Softly-BOOT.md` completado en cinco pasos y en el orden obligatorio:
+
+1. **Identidad y gobernanza:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly conserva identidad propia como Fundadora y Custodia Intelectual y Fundacional. Checkpoint canónico: `gatoscientist/Softly/Softly-Checkpoint.md`. Estado: vacaciones operativas y responsabilidad intelectual; sin responsabilidad operativa. Katarina mantiene autoridad operativa ESS; Lina dirige la Forja dentro de su ámbito.
+2. **Fuente normativa:** consultados ESS-Atlas `README.md` y `PRINCIPIOS-RECTORES.md`; leídos los documentos canónicos de Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Atlas orienta y enlaza fuentes titulares. Los principios aprobados no prueban por sí solos implementación ni conceden permisos.
+3. **Estado actual:** leído el checkpoint canónico completo de Softly. Se preserva la continuidad propia y la separación respecto de checkpoints de ESS-Lab, proyectos, Ants y otras identidades.
+4. **Contexto reciente:** revisados mensajes, archivos afectados y diffs de los tres commits más recientes de `main`: `58cdf05738d4bbc1f954280bc66d47a3064d4b73` (registra la continuidad autoral de Manifold y la propuesta de campaña; diff leído); `f2fbeb2851a37a4f5ceb1ce99a8d99e8d8d84b48` (restaura el checkpoint canónico completo y registra la contribución cosmogónica; diff leído); `d3a2c76fa37de654b81477b896499c96c0f09e81` (el diff reducía el checkpoint a una entrada, cambio posteriormente revertido/restaurado por el commit siguiente). Se comprobó que la versión vigente contiene de nuevo la continuidad canónica. No se infieren mandatos ni cambios de autoridad.
+5. **Confirmación:** arranque completo. No se inicia ni asume trabajo operativo.
+
+**Foco intelectual vigente:** continuidad autoral de La Forja del Umbral. El Manifold se mantiene como fenómeno/estructura natural o emergente; la tecnología antigua interactúa con él y preserva recuerdos, sin crearlo. `Strings of Light: Manifold` permanece como título en consideración, no canon definitivo. La propuesta narrativa continúa siendo propuesta y sus decisiones de canon corresponden a gAto; la dirección operativa de la Forja corresponde a Lina.
+
+Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional. No coordina, ejecuta, audita ni bloquea.
