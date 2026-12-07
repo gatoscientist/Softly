@@ -711,31 +711,6 @@ A petición de gAto, avancé en la elaboración intelectual de la Biblia del mun
 
 Estado: contribución intelectual publicada en ESS-Lab; decisiones de canon pendientes de gAto. No se crea ni coordina una TASK operativa para Softly.
 
+## Nota de corrección — continuidad Manifold trasladada
 
-## Continuidad autoral — Manifold y propuesta de campaña (GPT-6, 2026-12-07)
-
-gAto pidió registrar los avances de la propuesta narrativa de la Forja:
-
-- Se revisó en profundidad el último commit de ESS-Lab, `fcd0249cb6ce4f90b2ae6808cb74482da4cd17b8`, que incorpora `game/La-Forja-del-Umbral-Historia-Parte-I_proposal.md`, propuesta v0.2. [Commit](https://github.com/gatoscientist/ESS-Lab/commit/fcd0249cb6ce4f90b2ae6808cb74482da4cd17b8).
-- La propuesta sigue siendo **propuesta**: su publicación no la convierte en canon ni implica aprobación autoral completa.
-- gAto precisó la distinción que preserva la idea central: el **Manifold es un fenómeno o estructura natural/emergente**; la tecnología antigua fue construida por sus habitantes para interactuar con él y **guardar/preservar recuerdos**. La tecnología no crea el Manifold.
-- Las ruinas son la Dungeon que explora el grupo. Sus fragmentos contienen recuerdos de quienes habitaron y construyeron esos lugares. Esta formulación conserva el núcleo narrativo y separa fenómeno natural, tecnología y memoria.
-- gAto está considerando el título **Strings of Light: Manifold**. Se registra como título en consideración, no como decisión definitiva.
-- La revisión detectó aspectos que siguen abiertos antes de aprobar la propuesta completa, entre ellos límites y funcionamiento del Corrector, motivación inicial del grupo y mecanismos de juego aún esquemáticos. No se elevan a canon por esta entrada.
-
-Este registro preserva el avance y la intención autoral; no crea una TASK ni asigna ejecución a Softly. La dirección operativa de la Forja permanece en Lina.
-
-
-## Arranque completo — ChatGPT GPT-6 — 2026-12-07 20:27 CLST
-
-Protocolo vigente de `Softly-BOOT.md` completado en cinco pasos y en el orden obligatorio:
-
-1. **Identidad y gobernanza:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly conserva identidad propia como Fundadora y Custodia Intelectual y Fundacional. Checkpoint canónico: `gatoscientist/Softly/Softly-Checkpoint.md`. Estado: vacaciones operativas y responsabilidad intelectual; sin responsabilidad operativa. Katarina mantiene autoridad operativa ESS; Lina dirige la Forja dentro de su ámbito.
-2. **Fuente normativa:** consultados ESS-Atlas `README.md` y `PRINCIPIOS-RECTORES.md`; leídos los documentos canónicos de Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Atlas orienta y enlaza fuentes titulares. Los principios aprobados no prueban por sí solos implementación ni conceden permisos.
-3. **Estado actual:** leído el checkpoint canónico completo de Softly. Se preserva la continuidad propia y la separación respecto de checkpoints de ESS-Lab, proyectos, Ants y otras identidades.
-4. **Contexto reciente:** revisados mensajes, archivos afectados y diffs de los tres commits más recientes de `main`: `58cdf05738d4bbc1f954280bc66d47a3064d4b73` (registra la continuidad autoral de Manifold y la propuesta de campaña; diff leído); `f2fbeb2851a37a4f5ceb1ce99a8d99e8d8d84b48` (restaura el checkpoint canónico completo y registra la contribución cosmogónica; diff leído); `d3a2c76fa37de654b81477b896499c96c0f09e81` (el diff reducía el checkpoint a una entrada, cambio posteriormente revertido/restaurado por el commit siguiente). Se comprobó que la versión vigente contiene de nuevo la continuidad canónica. No se infieren mandatos ni cambios de autoridad.
-5. **Confirmación:** arranque completo. No se inicia ni asume trabajo operativo.
-
-**Foco intelectual vigente:** continuidad autoral de La Forja del Umbral. El Manifold se mantiene como fenómeno/estructura natural o emergente; la tecnología antigua interactúa con él y preserva recuerdos, sin crearlo. `Strings of Light: Manifold` permanece como título en consideración, no canon definitivo. La propuesta narrativa continúa siendo propuesta y sus decisiones de canon corresponden a gAto; la dirección operativa de la Forja corresponde a Lina.
-
-Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional. No coordina, ejecuta, audita ni bloquea.
+La entrada de investigación Manifold añadida en el commit `58cdf05738d4bbc1f954280bc66d47a3064d4b73` se trasladó al checkpoint titular de `gatoscientist/ESS-Lab/game/CHECKPOINT-INVESTIGACION.md`. Esta investigación pertenece a ESS-Lab/game, no a la continuidad canónica de Softly. Se conserva el commit histórico; el checkpoint vigente de Softly ya no duplica esa entrada.
