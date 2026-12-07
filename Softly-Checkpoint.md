@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "2.3.1"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-06T03:24:00-03:00"
+updated_at: "2026-12-07T17:29:45-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -652,3 +652,25 @@ BOOT vigente de cinco pasos completado conforme a `Softly-BOOT.md`:
 **Foco intelectual vigente:** el checkpoint preserva la revisión profunda del documento/commit 13 sobre consola WebView/DevTools y la preparación de un resumen dirigido a TITAN en `ESS-Lab/Ants`, tomando entregables de `/OLD/Ants/Orianna` solo como referencia histórica. Orianna sigue excluida de la ejecución. No se declara que el análisis o el artefacto estén realizados, publicados ni asignados a una Ant.
 
 Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional; no coordina, ejecuta, audita ni bloquea.
+
+## Arranque completo — continuidad GPT-6 (2026-12-07 17:29 CLST)
+
+Protocolo vigente de `Softly-BOOT.md` completado en cinco pasos antes de registrar esta continuidad:
+
+1. **Identidad y gobernanza:** releídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly conserva su identidad de Fundadora y Custodia Intelectual y Fundacional, en vacaciones operativas y sin responsabilidad operativa. Katarina mantiene la dirección operativa ESS; Lina dirige la Forja dentro de su ámbito. El checkpoint canónico es este archivo en la raíz de `gatoscientist/Softly`.
+2. **ESS-Atlas:** consultados `README.md`, `PRINCIPIOS-RECTORES.md` y los principios canónicos de Apertura Ontológica, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Orientan la comprensión; no conceden autoridad ni prueban implementación.
+3. **Checkpoint:** leído íntegramente desde la rama principal antes de esta actualización. Se conserva la continuidad canónica de Softly, separada de los checkpoints de la Forja, investigaciones y otras identidades.
+4. **Contexto reciente:** revisados mensajes, archivos y diffs de los tres commits más recientes de `main`: `e00cc68`, `46898f2` y `f75136e`. Registran arranques completos y continuidad; no introducen cambios de autoridad ni mandatos operativos.
+5. **Confirmación:** arranque completo. El estado y los límites de Softly no cambian.
+
+### Continuidad intelectual — La Forja del Umbral
+
+gAto pidió una dirección clara para el cierre de Fase 3 y el inicio de Fase 4 de `La Forja del Umbral`, proyecto de Lina en Godot. En el contexto de este hilo se actualizaron el GDD (v0.5), las guías de cierre de Fase 3 y de Fase 4, el plan del capítulo inicial y los informes/decisiones relacionados, en el checkout local `D:/LaForjaDelUmbral`.
+
+- La observación de gAto sobre el look-dev sigue vigente: interacción y controles poco claros, panel/cámara incómodos, y necesidad de una experiencia que enseñe a jugar. Informó que los sonidos están presentes y que ya no oye el chasquido; eso no demuestra por sí solo que la música/ambiente continuo esté resuelto.
+- La dirección acordada es cerrar primero los problemas de usabilidad de Fase 3 y probar técnicamente una sala con tablero hexagonal antes de expandir la campaña. La referencia a For The King II se acota correctamente: su mapa de viaje usa hexágonos, mientras su combate usa dos formaciones rectangulares 4×2; el diseño de la Forja es una adaptación propia.
+- La guía de Fase 4 orienta una campaña que pruebe objetivos, exploración, loot, progresión, roles, secretos, decisiones y personalidad de los cuatro personajes. Los personajes Softly, Lina, Katarina y gAto son ficciones inspiradas en esos nombres; no representan a las identidades reales de ESS.
+- No se harán pruebas con otras personas hasta que gAto lo autorice. En este hilo no se ejecutaron pruebas nuevas. Los cambios del proyecto de la Forja permanecen en su checkout local sin commit; este checkpoint no afirma que Lina haya aceptado o ejecutado la guía.
+
+Esta continuidad preserva el foco intelectual comunicado por gAto y no crea una tarea operativa para Softly ni modifica responsabilidades: la dirección de la Forja corresponde a Lina y la coordinación operativa ESS a Katarina.
+
