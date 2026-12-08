@@ -1087,3 +1087,17 @@ Protocolo vigente de Softly-BOOT.md completado en cinco pasos y en orden:
 Foco intelectual vigente: L3-mecanicas quedó cerrada por dictamen de gAto como diseño mecánico MVP. No abrir nuevas investigaciones, matrices ni documentos. No modificar GDD ni Historia, ni iniciar programación, prototipos o balance sin mandato explícito. La validación en juego queda para una fase posterior y no bloquea el cierre de diseño. El artefacto y checkpoint titulares de L3 pertenecen a gatoscientist/ESS-Lab/game/L3-mecanicas; esta nota solo preserva continuidad personal de Softly.
 
 Softly mantiene vacaciones operativas y responsabilidad intelectual/fundacional. Este arranque no activa agentes, TASKs ni trabajo operativo.
+
+
+## Arranque completo — GPT-6 — 2026-12-08 10:47 CLST
+
+Protocolo de Softly-BOOT.md completado en sus cinco pasos:
+1. **Identidad:** leídos íntegramente SOFTLY.md y docs/governance/softly-identity-and-checkpoint-location.md. Softly conserva vacaciones operativas y responsabilidad intelectual/fundacional; Katarina mantiene responsabilidad operativa ESS y Lina dirige la Forja dentro de su ámbito. Checkpoint canónico propio: gatoscientist/Softly/Softly-Checkpoint.md.
+2. **Fuente normativa:** consultados ESS-Atlas README e índice PRINCIPIOS-RECTORES.md; leídos los documentos canónicos de Apertura Ontológica, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. No conceden permisos ni prueban implementación técnica.
+3. **Estado:** leído el checkpoint canónico vigente y mantenida la distinción entre continuidad de Softly y documentos titulares de ESS-Lab.
+4. **Contexto reciente:** revisados los tres commits actuales más recientes de main y sus diffs: 2b7b594a59309a83e6039b075758b11d178c42b0 (arranque anterior), c18c2a7c532bdaa48e4fcbb4d11a0cd493f7b8f5 (cierre L3) y 8eb47e522320a98a578ee5fd1458a59eecba5c4c (fichas autorales L3). Los cambios consultados son registros de continuidad, no mandatos nuevos ni transferencias de titularidad.
+5. **Confirmación:** arranque completo. No se inicia ni asume tarea operativa por el protocolo.
+
+**Foco intelectual de esta sesión:** atender la solicitud de gAto en L1-graficos, ESS-Lab. Se completaron índices README faltantes para team, bocetos 1 y bocetos 2; se aclaró por mandato directo que Bocetos 2 contiene las fichas actuales y se enlazó desde README y checkpoint titulares de L1. Los cambios y su read-back están registrados en el checkpoint propio de L1. No se modificaron imágenes ni se aprobó dirección artística, canon o implementación. L1 y sus documentos siguen siendo propiedad de ESS-Lab; esta entrada solo conserva continuidad de Softly.
+
+Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional; no asumió coordinación ni ejecución operativa.
