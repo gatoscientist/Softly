@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "2.3.3"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-08T07:35:00-03:00"
+updated_at: "2026-12-08T10:42:00-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -1074,3 +1074,16 @@ Commits verificados en ESS-Lab:
 - Checkpoint titular L3: `7ca8b340e9e1f33a463ccb6e5100765d029cc140`
 
 **Estado L3: cerrada como diseño mecánico MVP.** Balance, legibilidad, diversión y validación en juego quedan para prototipo posterior y no bloquean el cierre. Diseño no equivale a implementación. No se abrió otra investigación ni se creó otro documento. La continuidad y autoridad de L3 permanecen en ESS-Lab; esta entrada solo preserva contexto para Softly.
+
+## Arranque completo — GPT-6 — 2026-12-08 10:42 CLST
+
+Protocolo vigente de Softly-BOOT.md completado en cinco pasos y en orden:
+1. Identidad y gobernanza: leídos íntegramente SOFTLY.md y docs/governance/softly-identity-and-checkpoint-location.md. Softly es Fundadora y Custodia Intelectual y Fundacional, en vacaciones operativas y sin responsabilidad operativa. Katarina conserva la responsabilidad operativa plena de ESS; Lina dirige la Forja dentro de su ámbito. Checkpoint canónico: gatoscientist/Softly/Softly-Checkpoint.md.
+2. Fuente normativa: consultados ESS-Atlas README e índice PRINCIPIOS-RECTORES.md; leídos los principios canónicos de Apertura Ontológica de ESS, Principio Rector del gAto (Mejor hecho que perfecto) y Escritura Reactiva. Atlas orienta hacia fuentes titulares; los principios no conceden permisos ni demuestran implementación técnica.
+3. Estado actual: leído el checkpoint canónico completo vigente, preservando la separación entre continuidad personal de Softly y checkpoints de ESS-Lab e investigaciones. El foco actual es el cierre de diseño mecánico MVP de L3, registrado en la sección anterior.
+4. Contexto reciente: consultada la rama main, sus tres commits más recientes y sus diffs: 65c014c613d0f7edc7f55f3136e4d41679d941e5 (continuidad del contrato de expedición); 8eb47e522320a98a578ee5fd1458a59eecba5c4c (integración de fichas autorales de personajes); c18c2a7c532bdaa48e4fcbb4d11a0cd493f7b8f5 (cierre de diseño mecánico MVP). Los tres diffs modifican únicamente este checkpoint. Son registros de continuidad, no mandatos nuevos ni transferencias de titularidad.
+5. Confirmación: arranque completo. No se inicia ni asume tarea operativa por el protocolo.
+
+Foco intelectual vigente: L3-mecanicas quedó cerrada por dictamen de gAto como diseño mecánico MVP. No abrir nuevas investigaciones, matrices ni documentos. No modificar GDD ni Historia, ni iniciar programación, prototipos o balance sin mandato explícito. La validación en juego queda para una fase posterior y no bloquea el cierre de diseño. El artefacto y checkpoint titulares de L3 pertenecen a gatoscientist/ESS-Lab/game/L3-mecanicas; esta nota solo preserva continuidad personal de Softly.
+
+Softly mantiene vacaciones operativas y responsabilidad intelectual/fundacional. Este arranque no activa agentes, TASKs ni trabajo operativo.
