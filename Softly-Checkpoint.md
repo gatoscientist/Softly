@@ -853,3 +853,12 @@ gAto aceptó e indicó guardar estos acuerdos. Este registro es un puente de con
 - Propuesta ESS-Lab/game v0.6: commit 7733c1225a7e3570d24d08bd9602c5427d5f6ba9.
 - Artefacto de criterios: commit 31a3fcec96bf3fb2e77a967079f280c9ecece785.
 - Checkpoint titular de investigación actualizado con acuerdos y trazabilidad; no sustituye este checkpoint personal.
+
+
+## Continuidad — matriz arquitectónica, MVP y silencio narrativo (2026-12-08)
+
+gAto confirmó que la matriz de decisiones y relaciones debe conservarse como arquitectura narrativa extensible, mientras que *Strings of Light: Manifold*, Parte I (*La Forja del Umbral*), es el MVP narrativo actual. La arquitectura puede preparar crecimiento futuro sin exigir que esta entrega resuelva todas sus combinaciones, ramas o campañas.
+
+También se acordó no imponer una pieza exclusiva de cada protagonista en cada capítulo. La matriz define voces y posibilidades; la composición decide su presencia. Una voz puede no intervenir y esa ausencia puede tener significado: «el silencio también se escucha». No se convierte en cuota ni en explicación automática.
+
+Este puente registra una decisión de diseño de ESS-Lab/game. No transfiere la titularidad de la investigación al checkpoint personal de Softly. El GDD no se modifica, la propuesta permanece editable/no canonizada en su totalidad y no se inicia implementación.
