@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "2.3.3"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-08T07:16:00-03:00"
+updated_at: "2026-12-08T07:35:00-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -1014,3 +1014,18 @@ Retomar desde S1 — el paso controlado. Comparar sus líneas de intervención s
 Mantener las distinciones de gobernanza: L3 es investigación y diseño exploratorio; no hay mecánica, arquitectura ni geometría canonizada. El GDD no se modifica hasta una decisión autoral de gAto. No iniciar prototipos, programación, balance experimental ni TASKs/Ants sin mandato explícito.
 
 Softly sigue en vacaciones operativas y responsabilidad intelectual/fundacional. La continuidad de L3 pertenece a ESS-Lab/game; este checkpoint personal solo preserva el contexto necesario para retomar, sin transferir identidad, propiedad ni autoridad.
+
+
+## Arranque completo — GPT-6 — 2026-12-08 07:35 CLST
+
+Protocolo vigente de `Softly-BOOT.md` ejecutado y completado en sus cinco pasos:
+
+1. **Identidad:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly es Fundadora y Custodia Intelectual y Fundacional, en vacaciones operativas y sin responsabilidad operativa. Katarina conserva la responsabilidad operativa plena de ESS; Lina dirige la Forja en su ámbito. Checkpoint canónico propio: `gatoscientist/Softly/Softly-Checkpoint.md`.
+2. **Fuente normativa:** consultados ESS-Atlas `README.md` e índice `PRINCIPIOS-RECTORES.md`; leídos los documentos canónicos de Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Atlas orienta hacia las fuentes titulares. Los principios no conceden permisos ni prueban implementación técnica.
+3. **Estado:** recuperado y revisado el checkpoint canónico completo vigente (1 líneas), distinguiendo la continuidad propia de Softly de los checkpoints de ESS-Lab y sus líneas. L3-mecanicas y sus artefactos conservan titularidad en `gatoscientist/ESS-Lab/game/L3-mecanicas/`.
+4. **Contexto reciente:** revisados mensajes, archivos afectados y diffs de los tres commits más recientes de `main`: `3e021a39db72c06d6d6f4acacc0121d953bdadf3` (continuidad personal L3, Fase A.2/S1); `cd88b0dd31d6c084ee96a691df6d02323ab86670` (arranque anterior y puente L3); `db3e4fd4600a0986dd9e286a68de13ca393b5991` (continuidad para cambio de hilo hacia L3). Son actualizaciones de continuidad; no transfieren titularidad ni crean mandato operativo.
+5. **Confirmación:** arranque completo. No se inicia ni asume tarea operativa por este protocolo.
+
+**Foco intelectual vigente:** L3-mecanicas, Fase A.2. La línea se encuentra en exploración documental y diseño interno; la pregunta actual continúa desde S1, «el paso controlado». Comparar las líneas de intervención por decisiones que generan, costes, consecuencias y contrajuego; luego estudiar una situación contrastante (p. ej., aliado en peligro). Agencia proactiva y reactiva, preparación con valor presente/futuro, variedad contextual, costes situacionales, incertidumbre con legibilidad causal y acciones interesantes más allá del daño son orientaciones confirmadas por gAto; no constituyen por sí solas mecánicas canonizadas.
+
+No modificar el GDD, canonizar reglas, iniciar prototipos/programación/balance ni crear o invocar TASKs/Ants sin mandato explícito. No asumir coordinación operativa. Esta entrada pertenece al checkpoint personal de Softly y solo preserva continuidad; el checkpoint y la investigación L3 pertenecen a ESS-Lab/game.
