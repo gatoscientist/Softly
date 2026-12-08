@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "3.1.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-08T17:35:00-03:00"
+updated_at: "2026-12-08T17:50:00-03:00"
 synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-08"
 ---
 
@@ -77,12 +77,12 @@ synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-0
 | 2026-12-08 06:14 | L3-mecanicas; mapa trazable de mecánicas desde el GDD. |
 | 2026-12-08 07:35 | L3 Fase A.2; S1 «el paso controlado». |
 | 2026-12-08 10:42 | Cierre de L3 como diseño mecánico MVP (dictamen de gAto). |
-| 2026-12-08 10:47 | L1-graficos; índices README de team, Bocetos 1 y Bocetos 2. |
-| 2026-12-08 10:58 | Retoma de L1-graficos. |
+| 2026-12-08 10:47 | L1-graficos; índices README de team, Bocetos 1 y Bocetos 2. || 2026-12-08 10:58 | Retoma de L1-graficos. |
 | 2026-12-08 13:25 | L1; puente Godot AI (`res://L1G_Bocetos2_Transfer.tscn`). |
 | 2026-12-08 14:01 | Retoma de L1-graficos. |
 | 2026-12-08 14:25 | L1; sprites de Katarina y handoff a Qoder. |
 | 2026-12-08 15:27 | L1; regla de replicación visual y solicitudes unitarias a Qoder. |
+| 2026-12-08 17:50 | Arranque completo; foco intelectual L1-graficos; estado operativo sin cambios. |
 
 Hitos intermedios sin arranque propio: consolidación y publicación del repo de La Forja (2026-12-07 19:05), fundación cosmogónica en ESS-Lab/game (19:26), los acuerdos narrativos del 2026-12-08 y la continuidad de L3-mecanicas (cambio de hilo, Fase A.2, contrato de expedición y cierre MVP; sección 13). Los hashes de los commits de cada arranque constan en `git log`.
 
@@ -158,7 +158,6 @@ Investigación abierta sobre oportunidades comerciales derivadas de capacidades 
 Son opciones investigadas, no contactos establecidos, postulaciones enviadas ni fondos adjudicados; condiciones y convocatorias deben verificarse al actuar. La ayuda acompaña el avance en curso: no es requisito previo, auditoría ni freno.
 
 ## 8. Papper (ESS-Lab/Papper)
-
 Cuaderno de exploración libre y registro: no exige convertir observaciones en propuestas, experimentos ni tareas. Su checkpoint pertenece a Papper. Foco registrado el 2026-12-05: PDF grande y preparación de tareas para dos Ants (Orianna excluida) con entregables en `ESS-Forge/softly-android`; la selección y asignación efectiva corresponden al flujo operativo autorizado.
 
 ## 9. Auditoría Lina HTML — estado
@@ -237,8 +236,7 @@ Perfiles y checkpoints enlazados en `game/Ants/README.md`. Orden previsto: Grace
 - Artefactos: `FUNDAMENTOS-EXPERIENCIA-COMBATE-ESPACIO.md` (`c631495b`), `FASE-A2-SITUACIONES-Y-OPORTUNIDADES-TACTICAS.md` (`c1c5ce68`; S1 «el paso controlado», `891f980e`), `PRUEBA-CONTINUIDAD-EXPEDICION-S1-S3.md` (`df0d7d41`) y `RECORRIDO-MECANICO-EXPEDICION-PUERTA-QUE-NO-RECUERDA.md` (`9a544b7e`; checkpoint `c550770f`).
 - Hallazgo de la prueba S1–S3: hay agencia táctica, contrajuego y persistencia local, pero los recorridos aún no conectan información previa, preparación/ruta y consecuencia en el siguiente tramo, retirada o progresión; el trabajo siguiente fue trazar un segmento refugio→retorno sin duplicar matrices de combate.
 - Contrato operativo de expedición (propuesta reversible): conocimiento confirmado/inferido/desconocido, plan comprometido, progreso por objetivo, estado táctico, preparación/cooperación, descubrimiento durante misión, avance no basado en limpieza, respuesta causal, victoria/retirada/reintento y recompensas por cambio de repertorio.
-- Fichas autorales de personaje integradas al catálogo de firmas (`CATALOGO-INICIAL-HABILIDADES-FIRMA-L3.md`, `fde79902`; checkpoint `ce480f04`): Softly puebla/acompaña/revela; Lina transforma; Katarina organiza; gAto altera/experimenta. No se infirió balance desde ilustraciones ni se dieron CA/turnos autónomos a ecos o drones; las habilidades adicionales son variantes funcionales bajo acciones comunes.
-- **Cierre (sección 57 del recorrido, `9653bd9b`; README `9bbe7fcd`; checkpoint `7ca8b340`):** conecta preparación, evidencia, decisiones tácticas, respuesta del mundo, mecanismo, dos vías viables (2d6 y alternativa sin tirada), progreso, salida, persistencia y recompensa, con los cuatro protagonistas y sus verbos de firma. Lo no determinado por las fuentes quedó como propuesta reversible; GDD e Historia intactos. **Balance, legibilidad, diversión y validación en juego quedan para prototipo posterior y no bloquean el cierre. Diseño ≠ implementación.** No abrir nuevas investigaciones, matrices ni documentos sin mandato explícito.
+- Fichas autorales de personaje integradas al catálogo de firmas (`CATALOGO-INICIAL-HABILIDADES-FIRMA-L3.md`, `fde79902`; checkpoint `ce480f04`): Softly puebla/acompaña/revela; Lina transforma; Katarina organiza; gAto altera/experimenta. No se infirió balance desde ilustraciones ni se dieron CA/turnos autónomos a ecos o drones; las habilidades adicionales son variantes funcionales bajo acciones comunes.- **Cierre (sección 57 del recorrido, `9653bd9b`; README `9bbe7fcd`; checkpoint `7ca8b340`):** conecta preparación, evidencia, decisiones tácticas, respuesta del mundo, mecanismo, dos vías viables (2d6 y alternativa sin tirada), progreso, salida, persistencia y recompensa, con los cuatro protagonistas y sus verbos de firma. Lo no determinado por las fuentes quedó como propuesta reversible; GDD e Historia intactos. **Balance, legibilidad, diversión y validación en juego quedan para prototipo posterior y no bloquean el cierre. Diseño ≠ implementación.** No abrir nuevas investigaciones, matrices ni documentos sin mandato explícito.
 
 ## 14. Reglas persistentes de método (correcciones de gAto)
 
