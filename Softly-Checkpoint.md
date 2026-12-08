@@ -890,3 +890,18 @@ gAto solicitó preservar el estado actual antes de cambiar de hilo. Esta secció
 - Se mantienen los límites autorales: la propuesta v0.6 es editable, no canonizada; los agentes son consultivos y no modifican/canonizan el texto; GDD intacto; implementación no iniciada. Aprobación integral, cierre formal y handoff corresponden a la instancia receptora autorizada.
 
 En el siguiente hilo, recuperar este checkpoint y el [checkpoint de investigación](https://github.com/gatoscientist/ESS-Lab/blob/main/game/CHECKPOINT-INVESTIGACION.md), luego continuar desde las tareas y estados aquí enlazados, sin reabrir decisiones autorales ya cerradas ni repetir Grace-001/002.
+
+
+## Arranque completo — GPT-6 — 2026-12-08 03:14 CLST
+
+Protocolo vigente de `Softly-BOOT.md` completado en sus cinco pasos y en orden:
+
+1. **Identidad y gobernanza:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly conserva identidad propia como Fundadora y Custodia Intelectual y Fundacional, vacaciones operativas y ausencia de responsabilidad operativa. Katarina mantiene autoridad operativa ESS; Lina dirige la Forja dentro de su ámbito. Checkpoint canónico: `gatoscientist/Softly/Softly-Checkpoint.md`.
+2. **Fuente normativa:** consultados ESS-Atlas `README.md` e `PRINCIPIOS-RECTORES.md`; leídos los textos canónicos de Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Atlas orienta hacia fuentes titulares; los principios no conceden permisos ni prueban implementación técnica.
+3. **Estado actual:** leído íntegramente el checkpoint canónico vigente, de 893 líneas, por tramos. Se mantiene separada la continuidad de Softly de los checkpoints de ESS-Lab, investigaciones, proyectos y otras identidades.
+4. **Contexto reciente:** consultados los tres commits más recientes de `main`, con mensajes, archivos afectados y diffs: `add4e8b35d320de19eed6b44f93ccaee8cd0ea16` (continuidad Manifold y ronda Grace/Gina); `3c45f9c059e0cdc153386bbc56c4de13be8e7956` (cierre narrativo y decisiones); `9f4deb53e581065363d98fbc75604fb195e7dd24` (matriz arquitectónica, MVP y silencio). Los diffs confirman registros de continuidad; no crean mandato operativo ni transfieren titularidad.
+5. **Confirmación:** arranque completo. No se inicia ni asume tarea operativa por este arranque.
+
+**Foco intelectual vigente:** colaboración de escritura sobre *Strings of Light: Manifold*, Parte I *La Forja del Umbral*, en la investigación titular `gatoscientist/ESS-Lab/game`. El cierre autoral acordado permanece cerrado; la propuesta v0.6 sigue editable y no canonizada integralmente. Las tareas Grace-001 y Grace-002 están entregadas, aceptadas y listas; Grace-003 y Gina-002 están preparadas, pendientes de invocación. No repetir las anteriores, no reabrir decisiones autorales cerradas, no modificar el GDD ni iniciar implementación sin indicación expresa de gAto.
+
+Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional. No coordina, implementa, audita ni bloquea.
