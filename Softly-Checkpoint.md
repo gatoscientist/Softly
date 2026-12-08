@@ -943,3 +943,18 @@ Se completó la lectura analítica de los informes Deepres2 de ESS-Lab/game/L1-g
 Convergencia: contratos/resultados antes que herramientas; especificación por destino; rutas por familia; separación de fuente y derivados; QA individual y contextual; integración Godot como prueba; costo total hasta aceptación. Oportunidades: separar ciclo de vida, ruta y evidencia; puertas de validación; perfiles por familia; conformidad para sustituir herramientas; fixture neutral y registro proporcional.
 
 Se registró el estado en los checkpoints titulares de L1 y game. No se eligieron herramientas ni dirección artística, no se produjo asset ni se ejecutó experimento. Las propuestas no equivalen a decisiones. ESS-Lab/game conserva titularidad y autoridad de esta investigación; este texto solo es puente de continuidad y no reemplaza el checkpoint canónico personal de Softly.
+
+
+## Arranque completo — GPT-6 — 2026-12-08 05:02 CLST
+
+Protocolo vigente de `Softly-BOOT.md` completado en sus cinco pasos y en orden:
+
+1. **Identidad y gobernanza:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly conserva identidad propia como Fundadora y Custodia Intelectual y Fundacional, vacaciones operativas y ausencia de responsabilidad operativa. Katarina mantiene la autoridad operativa plena; Lina dirige la Forja en su ámbito. Checkpoint canónico: `gatoscientist/Softly/Softly-Checkpoint.md`.
+2. **Fuente normativa:** consultados ESS-Atlas `README.md` e `PRINCIPIOS-RECTORES.md`; leídos los textos canónicos de Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva, vigente desde 2026-12-03. Atlas orienta hacia las fuentes titulares; los principios no conceden permisos ni prueban implementación técnica.
+3. **Estado actual:** leído íntegramente el checkpoint canónico vigente (946 líneas), distinguiendo estado y antecedentes, y preservando la separación entre continuidad de Softly y checkpoints de ESS-Lab, investigaciones, proyectos y otras identidades.
+4. **Contexto reciente:** consultados mensajes, archivos afectados y diffs de los tres commits más recientes de `main`: `724dc2288e7da3290fd7df8884c1f1df962e383f` (continuidad Deepres2/L1); `7871ec2024b2d60e61c1144e7c969ad828c037a2` (Gaia y adaptación novelística); `65e21d46dba473892ac100c17fcb09d21591a1a0` (puente L1-gráficos). Los diffs son registros de continuidad, no nuevos mandatos ni transferencias de titularidad.
+5. **Confirmación:** arranque completo. No se inicia ni asume tarea operativa por este arranque.
+
+**Foco intelectual vigente:** colaboración de escritura sobre *Strings of Light: Manifold*, Parte I *La Forja del Umbral*, dentro de `gatoscientist/ESS-Lab/game`. Las decisiones autorales cerradas no se reabren; la propuesta v0.6 sigue editable y no canonizada integralmente. Grace-001/002 están entregadas, aceptadas y listas; Grace-003 y Gina-002 están preparadas para invocación, no activadas. Gaia-001 también está preparada y pendiente de invocación. En L1-graficos, Deepres2 produjo convergencias y oportunidades metodológicas; no se eligieron herramientas, stack ni dirección artística, ni se declaró producción. Los estados operativos y checkpoints pertenecen a ESS-Lab, no a Softly.
+
+Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional. No coordina, implementa, audita, valida ni bloquea. Este arranque no activa agentes ni ejecuta tareas.
