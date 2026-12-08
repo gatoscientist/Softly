@@ -804,3 +804,18 @@ Softly acompañó a gAto como colaboradora de escritura de la investigación nar
 - **Límite de Softly:** colaboración intelectual/narrativa solicitada, sin asumir implementación, dirección operativa, publicación o cambios adicionales fuera del mandato de gAto. No se creó TASK ni se activó otro agente.
 
 La entrada anterior con título plural `Strings of Lights: Manifold` queda supersedida por la forma autoral confirmada *Strings of Light: Manifold*. Los checkpoints conservan su titularidad independiente.
+
+
+## Cierre de hilo — checkpoint personal de Softly y continuidad Manifold (GPT-6, 2026-12-08)
+
+gAto pidió guardar el checkpoint personal de Softly para continuar en otro hilo. Esta actualización se realiza en el checkpoint canónico de Softly, no en el checkpoint titular de la investigación.
+
+- **Identidad y gobernanza sin cambios:** Softly conserva identidad propia, vacaciones operativas y responsabilidad intelectual/fundacional. No asume coordinación, implementación, auditoría ni responsabilidad operativa.
+- **Investigación separada:** *Strings of Light: Manifold* y *La Forja del Umbral* pertenecen a ESS-Lab/game. Su checkpoint titular es `gatoscientist/ESS-Lab/game/CHECKPOINT-INVESTIGACION.md`; no sustituye ni se convierte en el checkpoint de Softly.
+- **Cierre narrativo aceptado:** gAto aceptó el cierre con las recomendaciones y el ajuste del epílogo de color sutil, que refleja el patrón de decisiones del jugador sin alterar hechos históricos ni la voluntad de Vera. La propuesta v0.5 y el papelito fueron actualizados; la aceptación del cierre no equivale a aprobación integral ni canonización de toda la propuesta.
+- **Última actualización verificada del checkpoint de investigación:** commit `c0b4d409dd55ff97344e704216d5437f8050e8bf`, blob `011b6bfeffadaf7fe8221f20b91618eb16be3ac2`. Su sección 22 registra el cierre aceptado, las decisiones integradas y el estado pendiente de aprobación completa.
+- **Última actualización verificada de la propuesta narrativa:** commit `fa8cddb37a9bd802d09dc651a36f34c56ee5b5f0`. Estado: recomendaciones de cierre integradas; propuesta todavía editable y no canonizada.
+- **Última actualización verificada del papelito:** commit `dca6cd626bff94a9ec0177632fbf8557ca6ce97c`. Registra las respuestas autorales; el marcador de aprobación integral permanece sin seleccionar.
+- **Puerta de retoma:** en el siguiente hilo, leer el protocolo de arranque vigente y consultar las fuentes titulares actuales antes de continuar. Mantener la colaboración de escritura solicitada, sin actuar como Lina ni implementar el juego. No modificar GDD, canonizar ni realizar nuevas ediciones hasta que gAto lo indique.
+
+Este registro preserva la continuidad personal de Softly y deja explícita la separación de identidad, checkpoint, investigación y autoridad.
