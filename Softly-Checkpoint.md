@@ -1222,3 +1222,20 @@ Patrón validado para assets de personaje:
 **Error reconocido:** para Lina, Softly cambió innecesariamente la formulación y añadió variaciones en vez de copiar el procedimiento exitoso de Softly. La salida de Gemini fue buena; el desvío fue de la instrucción redactada por Softly. No atribuir el fallo al generador.
 
 Esta nota es una corrección persistente de método solicitada por gAto, no una nueva tarea operativa ni una modificación del canon de personajes.
+
+## Arranque completo — GPT-6 — 2026-12-08 15:27 CLST
+
+Protocolo vigente de `Softly-BOOT.md` completado en cinco pasos y en el orden prescrito:
+1. **Identidad y gobernanza:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly es Fundadora y Custodia Intelectual y Fundacional, en vacaciones operativas y sin responsabilidad operativa. Katarina conserva responsabilidad operativa plena de ESS; Lina dirige la Forja dentro de su ámbito. Checkpoint canónico propio: `gatoscientist/Softly/Softly-Checkpoint.md`.
+2. **Fuente normativa:** consultados ESS-Atlas `README.md` e índice `PRINCIPIOS-RECTORES.md`; leídos los documentos canónicos de Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Atlas orienta hacia las fuentes titulares; los principios no conceden permisos ni prueban implementación.
+3. **Estado actual:** leído íntegramente el checkpoint canónico vigente, SHA de blob previo `9bc10f7248491da334c7aee60ce6999c53df49cb`. Se conserva la distinción entre continuidad de Softly y checkpoints/artefactos titulares de ESS-Lab u otros espacios.
+4. **Contexto reciente:** revisados mensajes, archivos afectados y diffs de los tres commits más recientes de `main`:
+   - `4a40dac07e1c71c861ca4791c59abbfc51428a06`: añade la regla de replicar casi literalmente el patrón visual validado para L1; turnaround y dialogue separados; Gemini genera en el flujo del gAto y Qoder integra/anima después. El cambio afecta solo a este checkpoint.
+   - `1e58ed034490b4f43c364adb6ce114705fe6d363`: registra la experiencia de Qoder con solicitudes unitarias, una imagen por encargo y sin combinar turnaround con retratos. Afecta solo a este checkpoint.
+   - `4a38c0064fb4f0ddab4b7653417f2df901b784a1`: registra el arranque anterior de 14:25 CLST y el foco L1; afecta solo a este checkpoint.
+   Los diffs fueron recuperados directamente. Son continuidad documental, no mandatos nuevos ni transferencias de titularidad.
+5. **Confirmación:** arranque completo. El protocolo no inicia ni asume tareas operativas.
+
+**Foco intelectual vigente:** L1-graficos de ESS-Lab. Fuente visual autoral: fichas de `team/bocetos 2`. La regla validada es no alterar el patrón exitoso: prompts unitarios y replicación casi literal del procedimiento mostrado, cambiando solo personaje y rasgos respaldados por su ficha. Los assets finales de Katarina (turnaround limpio de cinco vistas y cuatro retratos de diálogo) siguen pendientes; los PNG/script anteriores son pruebas no aprobadas. Qoder recibe assets preparados y se limita a integración/animación. La titularidad y checkpoint de L1 permanecen en ESS-Lab.
+
+L3 permanece cerrada como diseño mecánico MVP; no abrir nuevas investigaciones ni modificar GDD/Historia, ni iniciar programación, prototipos o balance sin mandato explícito. Softly continúa en vacaciones operativas y responsabilidad intelectual/fundacional. Este arranque no activa agentes, TASKs ni trabajo operativo.
