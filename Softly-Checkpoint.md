@@ -1038,3 +1038,12 @@ Softly consultó directamente fuentes vigentes de ESS-Lab para continuar el hilo
 La línea titular es `gatoscientist/ESS-Lab/game/L3-mecanicas/`; su checkpoint de autoridad sigue siendo `CHECKPOINT-L3-MECANICAS.md`. Se publicó en esa línea `PRUEBA-CONTINUIDAD-EXPEDICION-S1-S3.md` (commit `df0d7d4129dbdbcb1cff9756f07dbab6fd2edb9c`) y se registró en su README/checkpoint. El análisis encontró que los recorridos S1–S3 contienen agencia táctica, contrajuego y persistencia local, pero aún no conectan de forma instanciada información previa, preparación/ruta y consecuencia en el siguiente tramo/retirada/progresión. El siguiente trabajo definido en ESS-Lab es trazar un segmento de expedición existente de refugio a retorno, sin duplicar matrices de combate.
 
 Esta referencia no traslada la propiedad de L3 ni convierte su checkpoint en el checkpoint de Softly. Se mantienen las condiciones de gobernanza y límites operativos ya asentados arriba.
+
+
+## Continuidad de trabajo L3 — contrato operativo de expedición (2026-12-08)
+
+Softly continuó el mandato de gAto en `gatoscientist/ESS-Lab/game/L3-mecanicas/`. Se actualizó el artefacto existente [Recorrido mecánico de expedición — La puerta que no recuerda](https://github.com/gatoscientist/ESS-Lab/blob/main/game/L3-mecanicas/RECORRIDO-MECANICO-EXPEDICION-PUERTA-QUE-NO-RECUERDA.md), commit `9a544b7eac06926e28ac6f5c2d1d04a3ddf4b8e1`, y el checkpoint titular L3, commit `c550770fc7ec797a23675a56e1ef9951632d1cf3`.
+
+El añadido convierte los puentes de expedición en un contrato mecánico operativo: conocimiento confirmado/inferido/desconocido, plan comprometido, progreso por objetivo, estado táctico, preparación/cooperación, descubrimiento durante misión, avance no basado en limpieza, respuesta causal, victoria/retirada/reintento y recompensas por cambio de repertorio.
+
+Estado: propuesta L3 reversible, no canonizada; no se modificaron GDD ni Historia, no se activó implementación, prototipo, playtest ni TASK. El trabajo pendiente es instanciar contenido mecánico concreto dentro del contrato, no volver a describir el sistema. Esta nota pertenece al checkpoint personal de Softly; L3 y su checkpoint siguen siendo propiedad de ESS-Lab.
