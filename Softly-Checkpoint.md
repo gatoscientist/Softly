@@ -915,3 +915,18 @@ En ESS-Lab/game/L1-graficos se registraron los hallazgos de deepres1 y el análi
 - Checkpoint rector de la investigación ESS-Lab/game: [CHECKPOINT-INVESTIGACION.md](https://github.com/gatoscientist/ESS-Lab/blob/main/game/CHECKPOINT-INVESTIGACION.md).
 
 Esta entrada es solo un puente de continuidad personal. La investigación y sus checkpoints pertenecen a ESS-Lab/game; no sustituyen el checkpoint canónico de Softly ni cambian su identidad o gobernanza. No se adoptaron herramientas ni estética del video, no se aprobó stack y no se declaró producción o implementación.
+
+
+## Continuidad personal — creación de Gaia para la adaptación novelística (2026-12-08)
+
+gAto solicitó la creación de Gaia, tercera Ant de ESS-Lab/game, especializada en edición literaria y adaptación narrativa, para trabajar con la historia aprobada [La Forja del Umbral, Parte I v0.6](https://github.com/gatoscientist/ESS-Lab/blob/main/game/La-Forja-del-Umbral-Historia-Parte-I_propv0.6.md).
+
+Artefactos:
+- [Perfil Gaia](https://github.com/gatoscientist/ESS-Lab/blob/main/game/Ants/Gaia.md)
+- [TASK-GAIA-001](https://github.com/gatoscientist/ESS-Lab/blob/main/game/Ants/TASK-GAIA-001-PREPARACION-EDITORIAL-NOVELA.md), preparada y pendiente de invocación
+- [Checkpoint Gaia](https://github.com/gatoscientist/ESS-Lab/blob/main/game/Ants/Gaia/CHECKPOINT-GAIA-001.md)
+- [Índice Ants](https://github.com/gatoscientist/ESS-Lab/blob/main/game/Ants/README.md)
+
+La novela se mantendrá como manuscrito separado de la fuente aprobada. Gaia no ha sido invocada ni ejecutada; la creación documental no implica producción literaria ni aceptación.
+
+Esta nota es un puente de continuidad. ESS-Lab/game conserva la titularidad de sus agentes, tareas y checkpoints; no sustituyen el checkpoint canónico ni la identidad de Softly.
