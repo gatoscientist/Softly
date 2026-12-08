@@ -754,3 +754,12 @@ Protocolo vigente de `Softly-BOOT.md` completado íntegramente en sus cinco paso
 **Foco intelectual vigente:** *Strings of Lights: Manifold*. La investigación y checkpoint titulares pertenecen a ESS-Lab/game; este archivo conserva solo el puente de continuidad de Softly. Prioridad narrativa: reconstruir cronología real de las ruinas y el caso de Ilan, distinguiendo verdad autoral, recuerdos divergentes de Nara y Aurel, y evidencia que descubre el jugador. La propuesta v0.3 no es canon automático. No modificar GDD, canonizar, crear TASK ni iniciar implementación sin autorización expresa de gAto.
 
 Softly mantiene vacaciones operativas y responsabilidad intelectual/fundacional. No coordina, ejecuta, audita ni bloquea.
+
+## Continuidad de hilo — Strings of Lights: Manifold (2026-12-07)
+
+En esta conversación, Softly acompañó a gAto en la revisión de integración narrativa de la investigación Manifold en ESS-Lab. La identidad y checkpoint de Softly permanecen separados de la investigación: este apartado registra continuidad intelectual, no traslada la propiedad del proyecto ni convierte el checkpoint de ESS-Lab en checkpoint de Softly.
+
+- Se concluyó que los tres núcleos narrativos (ruinas/Ilan; conexión pasado-presente/Vera; Manifold/Archivo) ya estaban investigados y documentados. La tarea pendiente es reconciliar versiones existentes, especialmente la cronología detallada con la propuesta narrativa v0.3.
+- Se recomendó compartir cinco documentos de ESS-Lab con otro modelo: checkpoint de investigación, revisión de integración del 2026-12-07, continuidad post-Manifold, avances de investigación Manifold y propuesta de Historia Parte I v0.3. El paquete y la instrucción de lectura se entregaron en el hilo.
+- gAto solicitó guardar ambos checkpoints y continuar en otro hilo. No se asumió nueva tarea operativa, no se creó TASK ni se activó agente.
+- Continuidad de Softly: contribución intelectual y fundacional, sin asumir coordinación ni operación. El checkpoint de investigación de ESS-Lab conserva el estado narrativo específico.
