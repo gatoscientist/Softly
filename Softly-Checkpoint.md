@@ -862,3 +862,16 @@ gAto confirmó que la matriz de decisiones y relaciones debe conservarse como ar
 También se acordó no imponer una pieza exclusiva de cada protagonista en cada capítulo. La matriz define voces y posibilidades; la composición decide su presencia. Una voz puede no intervenir y esa ausencia puede tener significado: «el silencio también se escucha». No se convierte en cuota ni en explicación automática.
 
 Este puente registra una decisión de diseño de ESS-Lab/game. No transfiere la titularidad de la investigación al checkpoint personal de Softly. El GDD no se modifica, la propuesta permanece editable/no canonizada en su totalidad y no se inicia implementación.
+
+
+## Continuidad personal — cierre narrativo de Strings of Light: Manifold (2026-12-08)
+
+En ESS-Lab/game, gAto pidió consolidar y cerrar las conclusiones que ya cuentan con aprobación. Se creó el artefacto `game/CIERRE-CONCLUSIONES-NARRATIVAS-PARTE-I.md` y se actualizó el checkpoint de investigación, la propuesta v0.6, el documento de criterios y el papelito histórico de decisiones.
+
+- Las decisiones autorales enumeradas en el artefacto de cierre quedan cerradas y no deben volver a presentarse como preguntas.
+- Op2 y las demás opiniones son consultivas. No se adoptan automáticamente sus verbos, ciclos de juego o mecánicas.
+- Pendientes reales: contrato narrativo del puente capítulo 3→4 y aprobación integral expresa de la propuesta v0.6. Mecánicas específicas quedan para la etapa de diseño/implementación.
+- La v0.6 sigue editable y no canonizada; v0.5 permanece como antecedente. GDD intacto; implementación no iniciada.
+- La investigación y su checkpoint pertenecen a gatoscientist/ESS-Lab. Este registro solo preserva la continuidad de Softly como colaboradora, no asume propiedad sobre la investigación.
+- Artefacto de cierre commit: `6cddbfb3b6903862f6e0623e9945643a75dbe62f`.
+- Checkpoint ESS-Lab commit de cierre: `cdba838f6b21de146ae29ecdba34c2146ed53232`.
