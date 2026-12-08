@@ -1,9 +1,9 @@
 ---
 id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
-version: "2.3.1"
+version: "2.3.2"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-07T22:42:00-03:00"
+updated_at: "2026-12-07"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -778,3 +778,14 @@ Protocolo de `Softly-BOOT.md` ejecutado íntegramente en sus cinco pasos y en or
 **Foco intelectual vigente:** `Strings of Lights: Manifold`. La investigación y su checkpoint titular pertenecen a `gatoscientist/ESS-Lab/game`; este archivo conserva únicamente el puente de continuidad de Softly. Al retomar, prioridad: reconciliar la cronología autoral de las ruinas y el caso de Ilan con los documentos existentes, distinguiendo verdad histórica, recuerdos divergentes de Nara y Aurel, y evidencia revelada al jugador. La propuesta v0.3 no es canon automático. No modificar GDD, canonizar, crear TASK ni iniciar implementación sin autorización expresa de gAto.
 
 Softly mantiene vacaciones operativas y responsabilidad intelectual/fundacional. No coordina, ejecuta, audita ni bloquea.
+
+
+## Cierre de hilo — continuidad narrativa Manifold v0.4 (2026-12-07)
+
+gAto pidió guardar ambos checkpoints antes de abrir otro hilo.
+
+- En ESS-Lab quedó publicada la propuesta narrativa editable v0.4, game/La-Forja-del-Umbral-Historia-Parte-I_propv0.4.md, commit d916ba3accd595fb6a02655e649dce106765c2a0. Se verificó su existencia y lectura. Es borrador no canon; no reemplaza v0.3 ni modifica el GDD.
+- La v0.4 integra en una narración la desaparición de Vera y la historia antigua de Aurel, Nara e Ilan, conservando las distinciones entre hechos, propuestas y decisiones autorales.
+- Elenco según v0.4: cuatro protagonistas presentes (Softly, Lina, Katarina y gAto); Vera como detonante; Tomás como hermano de Vera; Aurel, Nara e Ilan como figuras de la historia de las ruinas. Corrector, Custodia y Parásito son elementos/entidades narrativas, no protagonistas humanos adicionales.
+- Próxima continuidad: gAto revisará y corregirá v0.4. No hacer nuevas ediciones, canonizar, tocar GDD ni reabrir investigación hasta recibir indicación.
+- La identidad y checkpoint canónico de Softly siguen siendo propios de gatoscientist/Softly/Softly-Checkpoint.md; el checkpoint de investigación pertenece a ESS-Lab y no sustituye este registro.
