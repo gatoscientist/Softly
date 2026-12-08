@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "2.3.3"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-08T06:14:00-03:00"
+updated_at: "2026-12-08T07:16:00-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -992,3 +992,25 @@ Protocolo de `Softly-BOOT.md` ejecutado y completado en sus cinco pasos:
 **Foco intelectual vigente:** retomar L3-mecanicas, tercera línea de investigación de `gatoscientist/ESS-Lab/game`, abierta por mandato de gAto. Próximo trabajo intelectual: leer las fuentes titulares actuales, fijar versiones/SHA y construir un mapa trazable de mecánicas definidas, parciales, propuestas y pendientes, sus relaciones y evidencia. El GDD vigente es fuente titular de diseño; Biblia e historia aprobadas aportan coherencia, no sustituyen la especificación mecánica.
 
 No inventar reglas ausentes, modificar el GDD, canonizar mecánicas, iniciar programación/prototipado/balance ni crear o invocar Ants/TASKs sin mandato explícito. L3 y su checkpoint pertenecen a ESS-Lab/game; esta nota es continuidad personal de Softly. Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional.
+
+
+## Continuidad personal — L3-mecanicas, Fase A.2 (2026-12-08, cambio de hilo)
+
+gAto pidió guardar el checkpoint personal de Softly antes de continuar en otro hilo. El foco inmediato sigue siendo **L3-mecanicas**, investigación titular de gatoscientist/ESS-Lab/game/L3-mecanicas/. Esta entrada es puente de continuidad personal; no reemplaza ni absorbe los checkpoints de ESS-Lab.
+
+### Estado de diseño alcanzado
+- L3 realizó una retrospectiva del corpus previo y abrió un ciclo de diseño interno, sin nuevas búsquedas externas.
+- gAto estableció que el espacio debe ser fundamental y jugable: no solo una superficie para atacar/defender, sino un medio para crear, transformar y aprovechar oportunidades.
+- La grilla hexagonal no está comprometida; puede conservarse, cambiarse o descartarse. Primero se define la experiencia y luego la representación espacial.
+- Se publicó [Fundamentos de experiencia — combate y espacio](https://github.com/gatoscientist/ESS-Lab/blob/main/game/L3-mecanicas/FUNDAMENTOS-EXPERIENCIA-COMBATE-ESPACIO.md), commit c631495bc0aefe265cd003f716e2fa48447dd194.
+- gAto precisó los criterios: agencia proactiva y reactiva; preparación con valor presente/futuro; contrajuego sin invalidar automáticamente la preparación; incertidumbre sin exigir previsibilidad total; variedad contextual; costes situacionales y gestión de recursos; acciones interesantes por sí mismas, no siempre por daño. La interacción queda abierta a efectos directos, relacionales y sistémicos.
+- Se publicó [Fase A.2 — Situaciones y oportunidades tácticas](https://github.com/gatoscientist/ESS-Lab/blob/main/game/L3-mecanicas/FASE-A2-SITUACIONES-Y-OPORTUNIDADES-TACTICAS.md), commit inicial c1c5ce68025dcdb8c11b9be19e439e0f8f91abfd; luego se desarrolló S1, **el paso controlado**, commit 891f980e4ceeffc16104426ee0fb0496f9671fc5.
+- S1 explora cómo cambiar las condiciones para atravesar un paso controlado, en lugar de limitar la pregunta a eliminar al guardia. Se registraron líneas de intervención, respuestas enemigas y preguntas abiertas.
+- El checkpoint L3 se actualizó con las respuestas y S1: último commit registrado a2fdfe7fc36b07e89c6a16fdb815fe8db31be7af. La lectura posterior verificó el contenido del registro y checkpoint.
+
+### Continuación exacta en el próximo hilo
+Retomar desde S1 — el paso controlado. Comparar sus líneas de intervención según decisiones creadas, costes, consecuencias y contrajuego; después desarrollar una situación contrastante (por ejemplo, aliado en peligro) y registrar los hallazgos en el artefacto y checkpoint L3.
+
+Mantener las distinciones de gobernanza: L3 es investigación y diseño exploratorio; no hay mecánica, arquitectura ni geometría canonizada. El GDD no se modifica hasta una decisión autoral de gAto. No iniciar prototipos, programación, balance experimental ni TASKs/Ants sin mandato explícito.
+
+Softly sigue en vacaciones operativas y responsabilidad intelectual/fundacional. La continuidad de L3 pertenece a ESS-Lab/game; este checkpoint personal solo preserva el contexto necesario para retomar, sin transferir identidad, propiedad ni autoridad.
