@@ -834,3 +834,16 @@ Protocolo vigente de `Softly-BOOT.md` completado íntegramente en sus cinco paso
 **Foco intelectual vigente:** colaboración de escritura sobre *Strings of Light: Manifold*, investigación titular de `gatoscientist/ESS-Lab/game`. El cierre narrativo y las recomendaciones integradas fueron aceptados por gAto; la propuesta v0.5 continúa editable y no canonizada en su totalidad. El checkpoint de investigación pertenece a ESS-Lab/game y no sustituye este checkpoint personal. No modificar GDD, canonizar ni realizar nuevas ediciones hasta indicación expresa de gAto.
 
 Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional. No coordina, implementa, audita ni bloquea.
+
+
+## Continuidad narrativa Manifold — acuerdos del 8 de diciembre de 2026
+
+gAto aceptó e indicó guardar estos acuerdos. Este registro es un puente de continuidad personal de Softly; no transfiere titularidad del proyecto ESS-Lab/game.
+
+- Katarina es Tecnomante y puede crear/controlar drones. La interferencia del Archivo explora control del dispositivo frente a fiabilidad de la señal, sin invalidar su habilidad.
+- Los cuatro protagonistas escriben exactamente «Ilan se fue de viaje». No reformulan ni explican la frase; el jugador infiere cómo un relato sin pruebas se convirtió en verdad colectiva.
+- El jugador también aprende y forma parte de la historia. La repetición no lleva una explicación didáctica ni una etiqueta de advertencia/ironía.
+- El epílogo refleja el método de investigación y la relación construida con evidencia, testimonios, Vera y Bajo Umbral; no califica moralmente al jugador ni altera hechos históricos o la voluntad de Vera.
+- Artefactos titulares ESS-Lab: propuesta editable v0.6 y criterio game/CRITERIOS-NARRATIVOS-TECNOMANCIA-MEMORIA-JUGADOR-v0.1.md; checkpoint de investigación gatoscientist/ESS-Lab/game/CHECKPOINT-INVESTIGACION.md.
+- v0.6 permanece editable y no canonizada. No se modifica el GDD ni se inicia implementación. Softly mantiene identidad, checkpoint y gobernanza propios.
+
