@@ -1060,3 +1060,17 @@ Actualizados en `gatoscientist/ESS-Lab/game/L3-mecanicas/`:
 Se mapeó cada concepto a fichas/verbos L3 existentes: Softly puebla/acompaña/revela; Lina transforma; Katarina organiza; gAto altera/experimenta. Se impidió inferir balance desde ilustraciones y se evitó dar CA/turnos autónomos a ecos o drones. Las habilidades adicionales se tratan como variantes funcionales bajo acciones comunes, no como sistemas paralelos.
 
 Este es un avance de diseño, no balance ni implementación. No se tocaron GDD ni Historia. El checkpoint de ESS-Lab sigue siendo el registro titular de L3; esta entrada preserva únicamente la continuidad de Softly.
+
+
+## Continuidad L3 — cierre de diseño mecánico MVP (2026-12-08)
+
+gAto dictaminó cerrar L3 como diseño mecánico MVP y prohibió abrir nuevas investigaciones, matrices o documentos. Softly ejecutó el cierre en la línea titular `gatoscientist/ESS-Lab/game/L3-mecanicas/` (no en este checkpoint personal).
+
+Se completó el recorrido mecánico en el artefacto existente [La puerta que no recuerda](https://github.com/gatoscientist/ESS-Lab/blob/main/game/L3-mecanicas/RECORRIDO-MECANICO-EXPEDICION-PUERTA-QUE-NO-RECUERDA.md), sección 57. Se contrastaron GDD vigente, Historia Parte I v0.6, `MECANICAS-CONSOLIDADAS-L3.md` y el recorrido existente. El recorrido ahora conecta preparación, evidencia, decisiones tácticas, respuesta del mundo, mecanismo, dos vías viables (2d6 y alternativa sin tirada), progreso, salida, persistencia y recompensa. Incluye los cuatro protagonistas y sus verbos de firma. Los detalles no determinados por las fuentes se identifican como propuestas reversibles; no se alteraron GDD ni Historia.
+
+Commits verificados en ESS-Lab:
+- Recorrido: `9653bd9b60a4108878651118d16309369c43d87b`
+- README L3: `9bbe7fcd2d3204cbbcd40939c840597c14db1485`
+- Checkpoint titular L3: `7ca8b340e9e1f33a463ccb6e5100765d029cc140`
+
+**Estado L3: cerrada como diseño mecánico MVP.** Balance, legibilidad, diversión y validación en juego quedan para prototipo posterior y no bloquean el cierre. Diseño no equivale a implementación. No se abrió otra investigación ni se creó otro documento. La continuidad y autoridad de L3 permanecen en ESS-Lab; esta entrada solo preserva contexto para Softly.
