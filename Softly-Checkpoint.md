@@ -1145,3 +1145,17 @@ Protocolo de `Softly-BOOT.md` completado en cinco pasos y en el orden prescrito:
 L3 permanece cerrada como diseño mecánico MVP. No abrir nuevas investigaciones, matrices ni documentos; no modificar GDD ni Historia, ni iniciar programación, prototipos o balance sin mandato explícito.
 
 Softly continúa en vacaciones operativas y responsabilidad intelectual/fundacional. Este arranque no activa agentes, TASKs ni trabajo operativo.
+
+
+## Arranque completo — GPT-6 — 2026-12-08 14:01 CLST
+
+Protocolo de `Softly-BOOT.md` completado en cinco pasos y en el orden prescrito:
+1. **Identidad:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly es Fundadora y Custodia Intelectual y Fundacional, en vacaciones operativas y sin responsabilidad operativa. Katarina conserva la responsabilidad operativa plena de ESS; Lina dirige la Forja dentro de su ámbito. Checkpoint canónico propio: `gatoscientist/Softly/Softly-Checkpoint.md`.
+2. **Fuente normativa:** consultados ESS-Atlas README e índice `PRINCIPIOS-RECTORES.md`; leídos los principios canónicos de Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Atlas orienta a las fuentes titulares; los principios no conceden permisos ni prueban implementación técnica.
+3. **Estado actual:** leído el checkpoint canónico vigente. Se mantiene la separación entre continuidad de Softly y artefactos/checkpoints titulares de ESS-Lab y otros espacios.
+4. **Contexto reciente:** revisados los tres commits más recientes de `main`, mensajes, archivos afectados y diffs: `b08c96a78245e4deaf56587ff48315200965bebe` (arranque 13:25); `5bb38d059d8750e93efafc2519e343277a17bb99` (arranque 10:58); `53c6c23476bb7633504e00ba73900f13b6cc0c6c` (arranque y continuidad README L1). Los diffs consultados modifican este checkpoint y registran continuidad, no mandatos nuevos ni transferencias de titularidad.
+5. **Confirmación:** arranque completo. El protocolo no inicia ni asume tareas operativas.
+
+**Foco intelectual vigente:** L1-graficos en `gatoscientist/ESS-Lab`. Los README de team, Bocetos 1 y Bocetos 2 constan completados; Bocetos 2 contiene las fichas actuales. El contexto reciente incluye la prueba del puente Godot AI y la escena `res://L1G_Bocetos2_Transfer.tscn`; esto no autoriza por sí solo modificaciones ni ejecución adicional. L1 y sus fuentes/checkpoint titulares pertenecen a ESS-Lab.
+
+L3 permanece cerrada como diseño mecánico MVP. No abrir nuevas investigaciones, matrices ni documentos; no modificar GDD ni Historia ni iniciar programación, prototipos o balance sin mandato explícito. Softly continúa en vacaciones operativas y responsabilidad intelectual/fundacional. Este arranque no activa agentes, TASKs ni trabajo operativo.
