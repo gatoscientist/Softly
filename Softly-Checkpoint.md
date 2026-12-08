@@ -1175,3 +1175,20 @@ gAto precisó la división de trabajo para el pipeline de personajes. Esta entra
 El script `assets/sprites/derivar_sprites.py` y los PNG estáticos que Qoder produjo son una prueba de extracción mediante recorte y segmentación, con reconstrucciones manuales puntuales. No son los assets finales aprobados ni prueban animación/integración. Se mantienen como derivados de prueba, no como canon.
 
 Estado al cambio de hilo: pipeline y responsabilidades acordados; preparación final del turnaround y retratos de Katarina pendiente; integración/animación por Qoder pendiente de recibir el paquete. No afirmar que esos assets ya existen ni que Qoder ya los animó.
+
+## Arranque completo — GPT-6 — 2026-12-08 14:25 CLST
+
+Protocolo vigente de `Softly-BOOT.md` completado en sus cinco pasos y en el orden prescrito:
+1. **Identidad y gobernanza:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly es Fundadora y Custodia Intelectual y Fundacional, en vacaciones operativas y sin responsabilidad operativa. Katarina conserva responsabilidad operativa plena de ESS; Lina dirige la Forja dentro de su ámbito. Checkpoint canónico propio: `gatoscientist/Softly/Softly-Checkpoint.md`.
+2. **Fuente normativa:** consultados ESS-Atlas README e índice `PRINCIPIOS-RECTORES.md`; leídos Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Atlas orienta a las fuentes titulares; los principios no conceden permisos ni prueban implementación.
+3. **Estado:** leído íntegramente el checkpoint canónico vigente. Se conserva la distinción entre continuidad personal de Softly y documentos/checkpoints titulares de ESS-Lab u otros espacios.
+4. **Contexto reciente:** consultados los tres commits más recientes de `main`, sus mensajes y diffs:
+   - `4e47a21812fbf4754447e0371b10701eae975154`: continuidad L1 de preparación de sprites y handoff a Qoder; registra turnaround de cinco vistas y cuatro retratos de diálogo pendientes, con Qoder limitado a integración/animación tras recibir paquete validado.
+   - `214b9e10c86f9372dbe5789356a557079b3a5f11`: registro del arranque 14:01 CLST.
+   - `b08c96a78245e4deaf56587ff48315200965bebe`: registro del arranque 13:25 CLST y continuidad L1.
+   Los cambios consultados son registros de continuidad; no transfieren titularidad ni introducen por sí solos nuevos mandatos.
+5. **Confirmación:** arranque completo. El protocolo no inicia ni asume tareas operativas.
+
+**Foco intelectual vigente:** L1-graficos de ESS-Lab. La fuente visual actual son las fichas de `team/bocetos 2`. El trabajo acordado es preparar correctamente los recursos de Katarina: turnaround limpio de cinco vistas y cuatro retratos faciales de diálogo, preservando el diseño autoral. Los PNG y el script de extracción anteriores son pruebas no aprobadas, no assets finales. Qoder debe recibir el paquete preparado y encargarse exclusivamente de integración y animación en Godot. El checkpoint titular de L1 permanece en ESS-Lab; esta entrada solo preserva continuidad de Softly.
+
+L3 permanece cerrada como diseño mecánico MVP. No abrir nuevas investigaciones, matrices ni documentos; no modificar GDD ni Historia ni iniciar programación, prototipos o balance sin mandato explícito. Softly continúa en vacaciones operativas y responsabilidad intelectual/fundacional. Este arranque no activa agentes, TASKs ni trabajo operativo.
