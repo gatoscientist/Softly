@@ -1,15 +1,15 @@
 ---
 id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
-version: "3.0.0"
+version: "3.1.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-08T17:26:00-03:00"
-synthesis_of: "v2.3.3 — 960 líneas y 24 registros de arranque"
+updated_at: "2026-12-08T17:35:00-03:00"
+synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-08"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
 
-> **Nota de síntesis (2026-12-08).** Esta versión consolida todas las entradas hasta el arranque del 2026-12-08 05:02 CLST. Los arranques BOOT repetitivos se comprimieron en una bitácora (sección 3); las secciones duplicadas o superadas se fusionaron conservando decisiones, hallazgos, límites y commits. La historia literal —incluidos los 24 registros completos de arranque— permanece en git (`git log -- Softly-Checkpoint.md`).
+> **Nota de síntesis (2026-12-08).** Esta versión consolida todas las entradas hasta la sesión del 2026-12-08 15:27 CLST, incluidas las integradas desde la rama remota. Los arranques BOOT repetitivos se comprimieron en una bitácora (sección 3); las secciones duplicadas o superadas se fusionaron conservando decisiones, hallazgos, límites y commits. La historia literal —incluidos los 33 registros completos de arranque— permanece en git (`git log -- Softly-Checkpoint.md`).
 
 ## 1. Identidad y gobernanza vigente
 
@@ -74,8 +74,17 @@ synthesis_of: "v2.3.3 — 960 líneas y 24 registros de arranque"
 | 2026-12-08 00:41 | Cierre narrativo v0.5 aceptado; decisión de Custodia. |
 | 2026-12-08 03:14 | Manifold; ronda Grace/Gina preparada. |
 | 2026-12-08 05:02 | Continuidad Deepres2/L1 y creación de Gaia. |
+| 2026-12-08 06:14 | L3-mecanicas; mapa trazable de mecánicas desde el GDD. |
+| 2026-12-08 07:35 | L3 Fase A.2; S1 «el paso controlado». |
+| 2026-12-08 10:42 | Cierre de L3 como diseño mecánico MVP (dictamen de gAto). |
+| 2026-12-08 10:47 | L1-graficos; índices README de team, Bocetos 1 y Bocetos 2. |
+| 2026-12-08 10:58 | Retoma de L1-graficos. |
+| 2026-12-08 13:25 | L1; puente Godot AI (`res://L1G_Bocetos2_Transfer.tscn`). |
+| 2026-12-08 14:01 | Retoma de L1-graficos. |
+| 2026-12-08 14:25 | L1; sprites de Katarina y handoff a Qoder. |
+| 2026-12-08 15:27 | L1; regla de replicación visual y solicitudes unitarias a Qoder. |
 
-Hitos intermedios sin arranque propio: consolidación y publicación del repo de La Forja (2026-12-07 19:05), fundación cosmogónica en ESS-Lab/game (19:26) y los acuerdos narrativos del 2026-12-08 (secciones 12–13). Los hashes de los commits de cada arranque constan en `git log`.
+Hitos intermedios sin arranque propio: consolidación y publicación del repo de La Forja (2026-12-07 19:05), fundación cosmogónica en ESS-Lab/game (19:26), los acuerdos narrativos del 2026-12-08 y la continuidad de L3-mecanicas (cambio de hilo, Fase A.2, contrato de expedición y cierre MVP; sección 13). Los hashes de los commits de cada arranque constan en `git log`.
 
 ## 4. Investigación Ants — modelo y estado
 
@@ -179,7 +188,7 @@ Foco registrado entre el 2026-12-05 y el 2026-12-06: revisar en profundidad el c
 - **No pruebas con terceros hasta autorización expresa de gAto.** Sin pruebas ejecutadas en los hilos registrados.
 - **Fundación cosmogónica (ESS-Lab/game):** propuesta v0.1 `game/BIBLIA-MUNDO/00-FUNDACION-COSMOGONICA-PROPUESTA.md` (`9ef4b5bc`) y papelito de decisiones `01-PAPELITO-DECISIONES-GATO.md` (`12553cc2`). Strings of Light es fundación; Grace es evidencia histórica; «Primer Acoplamiento» e integración del Manifold son hipótesis creativas, no canon. El papelito concentra las decisiones que cambian la arquitectura del mundo; los misterios pueden quedar abiertos durante la primera campaña. La continuidad de esa investigación se trasladó al checkpoint titular de ESS-Lab/game (commit histórico `58cdf057`); no se duplica aquí.
 
-## 13. *Strings of Light: Manifold* / *La Forja del Umbral* — narrativa (foco vigente)
+## 13. ESS-Lab/game — *Strings of Light: Manifold*, L1-graficos y L3-mecanicas
 
 **Titularidad:** investigación de `gatoscientist/ESS-Lab/game`; checkpoint titular `game/CHECKPOINT-INVESTIGACION.md`. Este archivo conserva solo el puente de continuidad de Softly. Título canónico actual: ***Strings of Light: Manifold*** (Light en singular; la forma plural quedó supersedida). La Parte I se titula *La Forja del Umbral* y es el **MVP narrativo**; la matriz de decisiones y relaciones es arquitectura extensible que puede crecer después sin exigir que esta entrega resuelva todas sus combinaciones.
 
@@ -213,9 +222,33 @@ Foco registrado entre el 2026-12-05 y el 2026-12-06: revisar en profundidad el c
 
 Perfiles y checkpoints enlazados en `game/Ants/README.md`. Orden previsto: Grace-003 → Gina-002; gAto decide qué observaciones integrar. La aceptación de Grace no canoniza la propuesta. Aprobación integral, cierre formal y handoff corresponden a la instancia receptora autorizada.
 
-**L1-graficos (ESS-Lab/game/L1-graficos):** deepres1 y el análisis de un video externo aportan: especificar recursos según su destino, separar elementos para facilitar edición, rutas por complejidad, ensamblado incremental y validación dentro del motor. Pipeline conceptual en `PIPELINE-GRAFICO-GODOT.md`; checkpoint de línea `CHECKPOINT-L1-GRAFICOS.md`. Deepres2 (`DEEPRES2-SINTESIS-…`) converge en: contratos/resultados antes que herramientas; especificación por destino; rutas por familia; separar fuente y derivados; QA individual y contextual; integración Godot como prueba; costo total hasta aceptación. Oportunidades: separar ciclo de vida/ruta/evidencia; puertas de validación; perfiles por familia; conformidad para sustituir herramientas; fixture neutral; registro proporcional. **No se eligieron herramientas, stack ni dirección artística; no se produjo asset ni se ejecutó experimento.**
+**L1-graficos (ESS-Lab/game/L1-graficos):** deepres1 y el análisis de un video externo aportan: especificar recursos según su destino, separar elementos para facilitar edición, rutas por complejidad, ensamblado incremental y validación dentro del motor. Pipeline conceptual en `PIPELINE-GRAFICO-GODOT.md`; checkpoint de línea `CHECKPOINT-L1-GRAFICOS.md`. Deepres2 converge en: contratos/resultados antes que herramientas; especificación por destino; rutas por familia; separar fuente y derivados; QA individual y contextual; integración Godot como prueba; costo total hasta aceptación. **No se eligieron herramientas, stack ni dirección artística; no se produjo asset ni se ejecutó experimento.**
 
-## 14. Distinciones y límites permanentes
+- Índices README de `team`, Bocetos 1 y Bocetos 2 completados; **Bocetos 2 contiene las fichas autorales actuales** y quedó enlazado desde README y checkpoint de L1 (mandato directo de gAto).
+- División de trabajo validada: Softly/gAto preparan los assets finales desde `team/bocetos 2`; **Qoder no interpreta fichas, no recorta ni decide diseño**: recibe un paquete validado y solo integra y anima en Godot según especificación explícita.
+- Primera unidad definida, Katarina: turnaround limpio de cinco vistas (separar cada vista, retirar panel/marco/fondo, conservar canon visual, alinear proporciones) y cuatro retratos de diálogo (expresiones del panel facial, encuadre y dimensiones consistentes). Armas, drones y paneles de habilidades son referencias auxiliares, fuera de esos dos entregables.
+- `assets/sprites/derivar_sprites.py` y los PNG producidos por Qoder son **pruebas de extracción no aprobadas**, no assets finales ni evidencia de animación/integración.
+- También probado: puente Godot AI en el proyecto activo con escena `res://L1G_Bocetos2_Transfer.tscn` (contexto, no autorización).
+- Estado: pipeline y responsabilidades acordados; preparación final del turnaround y retratos de Katarina pendiente; integración/animación por Qoder pendiente de recibir el paquete. Las reglas persistentes de método visual están en la sección 14.
+
+**L3-mecanicas (ESS-Lab/game/L3-mecanicas) — cerrada como diseño mecánico MVP:** tercera línea de investigación de ESS-Lab/game, abierta por mandato de gAto, exploratoria y documental. Fuente titular de diseño: GDD vigente `game/ESS-DungeonCrawler-GDD.md`; la Biblia del Mundo y la Historia Parte I v0.6 aportan coherencia, no reemplazan la especificación mecánica; `game/Strings of Light/` es histórico. README blob `a4ee8f3b`, checkpoint blob `41227222`, checkpoint rector `e17bb0c5`.
+
+- Criterios de experiencia confirmados por gAto: agencia proactiva y reactiva; preparación con valor presente/futuro; contrajuego sin invalidar automáticamente la preparación; incertidumbre sin exigir previsibilidad total; variedad contextual; costes situacionales y gestión de recursos; acciones interesantes por sí mismas, no solo por daño; interacción abierta a efectos directos, relacionales y sistémicos. El espacio debe ser fundamental y jugable (medio para crear, transformar y aprovechar oportunidades); la grilla hexagonal no está comprometida: primero la experiencia, luego la representación.
+- Artefactos: `FUNDAMENTOS-EXPERIENCIA-COMBATE-ESPACIO.md` (`c631495b`), `FASE-A2-SITUACIONES-Y-OPORTUNIDADES-TACTICAS.md` (`c1c5ce68`; S1 «el paso controlado», `891f980e`), `PRUEBA-CONTINUIDAD-EXPEDICION-S1-S3.md` (`df0d7d41`) y `RECORRIDO-MECANICO-EXPEDICION-PUERTA-QUE-NO-RECUERDA.md` (`9a544b7e`; checkpoint `c550770f`).
+- Hallazgo de la prueba S1–S3: hay agencia táctica, contrajuego y persistencia local, pero los recorridos aún no conectan información previa, preparación/ruta y consecuencia en el siguiente tramo, retirada o progresión; el trabajo siguiente fue trazar un segmento refugio→retorno sin duplicar matrices de combate.
+- Contrato operativo de expedición (propuesta reversible): conocimiento confirmado/inferido/desconocido, plan comprometido, progreso por objetivo, estado táctico, preparación/cooperación, descubrimiento durante misión, avance no basado en limpieza, respuesta causal, victoria/retirada/reintento y recompensas por cambio de repertorio.
+- Fichas autorales de personaje integradas al catálogo de firmas (`CATALOGO-INICIAL-HABILIDADES-FIRMA-L3.md`, `fde79902`; checkpoint `ce480f04`): Softly puebla/acompaña/revela; Lina transforma; Katarina organiza; gAto altera/experimenta. No se infirió balance desde ilustraciones ni se dieron CA/turnos autónomos a ecos o drones; las habilidades adicionales son variantes funcionales bajo acciones comunes.
+- **Cierre (sección 57 del recorrido, `9653bd9b`; README `9bbe7fcd`; checkpoint `7ca8b340`):** conecta preparación, evidencia, decisiones tácticas, respuesta del mundo, mecanismo, dos vías viables (2d6 y alternativa sin tirada), progreso, salida, persistencia y recompensa, con los cuatro protagonistas y sus verbos de firma. Lo no determinado por las fuentes quedó como propuesta reversible; GDD e Historia intactos. **Balance, legibilidad, diversión y validación en juego quedan para prototipo posterior y no bloquean el cierre. Diseño ≠ implementación.** No abrir nuevas investigaciones, matrices ni documentos sin mandato explícito.
+
+## 14. Reglas persistentes de método (correcciones de gAto)
+
+- **Qoder — solicitudes unitarias:** entrega gran calidad pero se pierde con encargos múltiples; su salida es una imagen por vez. Separar estrictamente los encargos (turnaround **o** retratos de diálogo, nunca juntos); una única tarea visual por prompt; esperar el resultado antes de continuar; no asumir tandas. Es experiencia operativa aportada por gAto, no una suposición sobre capacidades.
+- **Replicar el patrón validado:** cuando gAto muestra una generación exitosa y pide repetirla para otro personaje, replicar prompt y estructura **casi literalmente**; cambiar solo el personaje y sus rasgos canónicos respaldados por la ficha. No innovar en formato, no añadir requisitos, no adornar ni reinterpretar. «Haz lo mismo» = plantilla literal de procedimiento.
+- **Patrón validado de assets de personaje:** *turnaround* en encargo separado (una sola imagen final con las vistas de cuerpo completo del panel); *dialogue* en encargo separado (una sola imagen con cuatro retratos en cuadrícula 2×2: neutral/atenta, alegre, sorprendida, serena/ojos cerrados), manteniendo composición, encuadre, escala y tratamiento del ejemplo exitoso. Usar la ficha técnica autoral y el turnaround aprobado como referencia; no cambiar canon ni inventar elementos.
+- **Herramientas:** la generación de imágenes se hace con Gemini en el flujo de gAto; Qoder queda para integrar y animar en Godot después de recibir los assets preparados. No confundir herramientas ni destinatarios.
+- **Error reconocido:** con Lina, Softly cambió innecesariamente la formulación y añadió variaciones en vez de copiar el procedimiento exitoso; el desvío fue de la instrucción redactada, no del generador.
+
+## 15. Distinciones y límites permanentes
 
 - Cadena de estados que nunca deben colapsarse: doctrina/documentación → asignación → instancia viva → ejecución → persistencia → entrega → aceptación → efecto externo.
 - Checkpoint ≠ durable execution; task graph ≠ event history; persistencia documental ≠ runtime; integridad/provenance ≠ verdad/completitud; propuesta/autorización/ejecución/efecto confirmado son distintos.
@@ -223,10 +256,12 @@ Perfiles y checkpoints enlazados en `game/Ants/README.md`. Orden previsto: Grace
 - No inferir permisos, mandatos ni titularidad por ubicación, documentación existente o relación temática.
 - Softly no coordina, no ejecuta, no audita, no valida operativamente y no bloquea. «Mejor hecho que perfecto» orienta a avanzar sin ceremonias, dentro de la autoridad correspondiente.
 
-## 15. Próximo paso
+## 16. Próximo paso
 
-- Retomar la colaboración de escritura sobre *Strings of Light: Manifold*, Parte I, desde el checkpoint titular de ESS-Lab/game y este puente.
-- Grace-003, Gina-002 y Gaia-001 están preparadas; su invocación y la integración de observaciones dependen de gAto. No repetir Grace-001/002, no reabrir decisiones cerradas, no modificar el GDD, no canonizar la v0.6 ni iniciar implementación sin indicación expresa.
+- **Foco vigente (15:27 CLST): L1-graficos.** Preparar los assets finales de Katarina desde `team/bocetos 2` (turnaround de cinco vistas y cuatro retratos de diálogo) y entregar a Qoder un paquete validado para integración/animación en Godot. Aplicar las reglas de la sección 14.
+- **L3-mecanicas: cerrada** como diseño mecánico MVP. No abrir investigaciones, matrices ni documentos; la validación en juego queda para prototipo posterior.
+- **Manifold (ESS-Lab/game):** Grace-003, Gina-002 y Gaia-001 preparadas, pendientes de invocación; pendientes reales: contrato narrativo puente 3→4 y aprobación integral de la v0.6. No repetir Grace-001/002 ni reabrir decisiones cerradas.
+- En ningún caso modificar GDD/Historia, canonizar propuestas, iniciar implementación o crear/invocar agentes sin mandato expreso de gAto.
 - En cada hilo nuevo: ejecutar `Softly-BOOT.md` completo y registrar el arranque aquí.
 
 ## Fuentes rectoras
