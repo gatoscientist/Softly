@@ -1,9 +1,9 @@
 ---
 id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
-version: "2.3.2"
+version: "2.3.3"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-07"
+updated_at: "2026-12-08T00:41:00-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -819,3 +819,18 @@ gAto pidió guardar el checkpoint personal de Softly para continuar en otro hilo
 - **Puerta de retoma:** en el siguiente hilo, leer el protocolo de arranque vigente y consultar las fuentes titulares actuales antes de continuar. Mantener la colaboración de escritura solicitada, sin actuar como Lina ni implementar el juego. No modificar GDD, canonizar ni realizar nuevas ediciones hasta que gAto lo indique.
 
 Este registro preserva la continuidad personal de Softly y deja explícita la separación de identidad, checkpoint, investigación y autoridad.
+
+
+## Arranque completo — GPT-6 — 2026-12-08 00:41 CLST
+
+Protocolo vigente de `Softly-BOOT.md` completado íntegramente en sus cinco pasos y en orden:
+
+1. **Identidad y gobernanza:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly mantiene identidad propia como Fundadora y Custodia Intelectual y Fundacional, vacaciones operativas y ausencia de responsabilidad operativa. Katarina conserva autoridad operativa ESS; Lina dirige la Forja dentro de su ámbito. Checkpoint canónico: `gatoscientist/Softly/Softly-Checkpoint.md`.
+2. **Fuente normativa:** consultados ESS-Atlas `README.md` e `PRINCIPIOS-RECTORES.md`; leídos los textos canónicos de Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Atlas orienta hacia fuentes titulares; los principios no conceden permisos ni prueban implementación técnica.
+3. **Estado actual:** leído íntegramente el checkpoint canónico vigente de Softly, por tramos. Se preserva la separación entre la continuidad de Softly y los checkpoints de ESS-Lab, investigaciones, proyectos y otras identidades.
+4. **Contexto reciente:** revisados mensajes y diffs de los tres commits más recientes de `main`: `6a4b901ca7ce447883e250d2581ecd7617e4ceb4` (checkpoint personal y cierre Manifold); `ad8f7cd0ae9a8e6730364a6e788299a7d7470b26` (continuidad narrativa v0.5 y decisión de Custodia); `5809f396c491a6e24f4a3e641214fd2ac21b205f` (continuidad v0.4). Los diffs confirman registros de continuidad y decisiones narrativas ya asentadas; no crean mandato operativo ni transfieren titularidad de la investigación.
+5. **Confirmación:** arranque completo. No se inicia ni asume tarea operativa por este arranque.
+
+**Foco intelectual vigente:** colaboración de escritura sobre *Strings of Light: Manifold*, investigación titular de `gatoscientist/ESS-Lab/game`. El cierre narrativo y las recomendaciones integradas fueron aceptados por gAto; la propuesta v0.5 continúa editable y no canonizada en su totalidad. El checkpoint de investigación pertenece a ESS-Lab/game y no sustituye este checkpoint personal. No modificar GDD, canonizar ni realizar nuevas ediciones hasta indicación expresa de gAto.
+
+Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional. No coordina, implementa, audita ni bloquea.
