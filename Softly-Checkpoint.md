@@ -930,3 +930,16 @@ Artefactos:
 La novela se mantendrá como manuscrito separado de la fuente aprobada. Gaia no ha sido invocada ni ejecutada; la creación documental no implica producción literaria ni aceptación.
 
 Esta nota es un puente de continuidad. ESS-Lab/game conserva la titularidad de sus agentes, tareas y checkpoints; no sustituyen el checkpoint canónico ni la identidad de Softly.
+
+
+## Continuidad personal — Deepres2 y avances metodológicos L1 (2026-12-08)
+
+Se completó la lectura analítica de los informes Deepres2 de ESS-Lab/game/L1-graficos, buscando convergencias, oportunidades y necesidades, no errores de autor. La síntesis y el registro de continuidad pertenecen a ESS-Lab:
+- [Síntesis Deepres2](https://github.com/gatoscientist/ESS-Lab/blob/main/game/L1-graficos/DEEPRES2-SINTESIS-CONVERGENCIAS-OPORTUNIDADES-Y-NECESIDADES.md)
+- [Checkpoint L1](https://github.com/gatoscientist/ESS-Lab/blob/main/game/L1-graficos/CHECKPOINT-L1-GRAFICOS.md)
+- [Pipeline gráfico Godot](https://github.com/gatoscientist/ESS-Lab/blob/main/game/L1-graficos/PIPELINE-GRAFICO-GODOT.md)
+- [Checkpoint rector game](https://github.com/gatoscientist/ESS-Lab/blob/main/game/CHECKPOINT-INVESTIGACION.md)
+
+Convergencia: contratos/resultados antes que herramientas; especificación por destino; rutas por familia; separación de fuente y derivados; QA individual y contextual; integración Godot como prueba; costo total hasta aceptación. Oportunidades: separar ciclo de vida, ruta y evidencia; puertas de validación; perfiles por familia; conformidad para sustituir herramientas; fixture neutral y registro proporcional.
+
+Se registró el estado en los checkpoints titulares de L1 y game. No se eligieron herramientas ni dirección artística, no se produjo asset ni se ejecutó experimento. Las propuestas no equivalen a decisiones. ESS-Lab/game conserva titularidad y autoridad de esta investigación; este texto solo es puente de continuidad y no reemplaza el checkpoint canónico personal de Softly.
