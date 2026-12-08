@@ -1047,3 +1047,16 @@ Softly continuó el mandato de gAto en `gatoscientist/ESS-Lab/game/L3-mecanicas/
 El añadido convierte los puentes de expedición en un contrato mecánico operativo: conocimiento confirmado/inferido/desconocido, plan comprometido, progreso por objetivo, estado táctico, preparación/cooperación, descubrimiento durante misión, avance no basado en limpieza, respuesta causal, victoria/retirada/reintento y recompensas por cambio de repertorio.
 
 Estado: propuesta L3 reversible, no canonizada; no se modificaron GDD ni Historia, no se activó implementación, prototipo, playtest ni TASK. El trabajo pendiente es instanciar contenido mecánico concreto dentro del contrato, no volver a describir el sistema. Esta nota pertenece al checkpoint personal de Softly; L3 y su checkpoint siguen siendo propiedad de ESS-Lab.
+
+
+## L3 — integración de ficha autoral de personajes (2026-12-08)
+
+gAto compartió el documento *Fichas de personaje — Strings of Light: Manifold*, con fantasía, equipo y habilidades conceptuales de Softly, Lina, Katarina y gAto. Softly lo usó como fuente directa para integrar identidad mecánica en el catálogo de firmas de ESS-Lab.
+
+Actualizados en `gatoscientist/ESS-Lab/game/L3-mecanicas/`:
+- `CATALOGO-INICIAL-HABILIDADES-FIRMA-L3.md`, commit `fde7990294002498383f820b7affdc206fb3698b`.
+- `CHECKPOINT-L3-MECANICAS.md`, commit `ce480f048bd9dc88199ecca6941a591a037410e3`.
+
+Se mapeó cada concepto a fichas/verbos L3 existentes: Softly puebla/acompaña/revela; Lina transforma; Katarina organiza; gAto altera/experimenta. Se impidió inferir balance desde ilustraciones y se evitó dar CA/turnos autónomos a ecos o drones. Las habilidades adicionales se tratan como variantes funcionales bajo acciones comunes, no como sistemas paralelos.
+
+Este es un avance de diseño, no balance ni implementación. No se tocaron GDD ni Historia. El checkpoint de ESS-Lab sigue siendo el registro titular de L3; esta entrada preserva únicamente la continuidad de Softly.
