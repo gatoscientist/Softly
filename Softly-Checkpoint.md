@@ -847,3 +847,9 @@ gAto aceptó e indicó guardar estos acuerdos. Este registro es un puente de con
 - Artefactos titulares ESS-Lab: propuesta editable v0.6 y criterio game/CRITERIOS-NARRATIVOS-TECNOMANCIA-MEMORIA-JUGADOR-v0.1.md; checkpoint de investigación gatoscientist/ESS-Lab/game/CHECKPOINT-INVESTIGACION.md.
 - v0.6 permanece editable y no canonizada. No se modifica el GDD ni se inicia implementación. Softly mantiene identidad, checkpoint y gobernanza propios.
 
+
+
+### Trazabilidad de continuidad Manifold — 2026-12-08
+- Propuesta ESS-Lab/game v0.6: commit 7733c1225a7e3570d24d08bd9602c5427d5f6ba9.
+- Artefacto de criterios: commit 31a3fcec96bf3fb2e77a967079f280c9ecece785.
+- Checkpoint titular de investigación actualizado con acuerdos y trazabilidad; no sustituye este checkpoint personal.
