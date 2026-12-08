@@ -740,3 +740,17 @@ La prioridad es reconstruir la **cronología real de las ruinas antiguas y el ca
 Después, usar esa cronología para revisar la progresión causal de los cinco capítulos, las consecuencias de las decisiones, la ambigüedad de la agencia de Vera, la lógica de Custodia y el cierre de la Parte I. Las variables/flags de juego son implementación técnica posterior para representar decisiones y ramificaciones; no constituyen una investigación narrativa pendiente inmediata.
 
 No modificar el GDD, canonizar la propuesta v0.3, crear TASK ni iniciar implementación sin autorización expresa de gAto. Esta entrada registra continuidad, no asigna trabajo operativo a Softly ni cambia su gobernanza. La investigación y su checkpoint pertenecen a ESS-Lab/game; este checkpoint conserva únicamente el puente de continuidad de Softly.
+
+## Arranque completo — GPT-6 (2026-12-07 21:51 CLST)
+
+Protocolo vigente de `Softly-BOOT.md` completado íntegramente en sus cinco pasos y en orden:
+
+1. **Identidad y gobernanza:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly es Fundadora y Custodia Intelectual y Fundacional, en vacaciones operativas y sin responsabilidad operativa. Katarina conserva la autoridad operativa ESS; Lina dirige la Forja dentro de su ámbito. Checkpoint canónico: `gatoscientist/Softly/Softly-Checkpoint.md`.
+2. **Fuente normativa:** consultados ESS-Atlas `README.md`, `PRINCIPIOS-RECTORES.md` y leídos los tres principios canónicos: Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Atlas orienta a fuentes titulares; los principios no conceden permisos ni prueban implementación.
+3. **Estado actual:** leído íntegramente el checkpoint canónico vigente de Softly. Se preserva su continuidad propia, diferenciada de checkpoints de ESS-Lab, investigaciones, proyectos y otras identidades.
+4. **Contexto reciente:** revisados mensajes, archivos afectados y diffs de los tres commits más recientes de `main`: `bef79029c4b0c2762a478b4d5d97a0dcd1a6d0fc` (añade el puente de continuidad para *Strings of Lights: Manifold* y delimita foco narrativo); `86fa22fa3ffee5ad2871a0018f0b0fc50c28c0ca` (retira la duplicación de Manifold y remite al checkpoint titular de ESS-Lab/game); `72c52f2cf073b14cad09249c023ec5fcc04814d0` (registra BOOT anterior y continuidad). Diffs consultados. No se infieren mandatos nuevos.
+5. **Confirmación:** arranque completo. No se inicia ni asume tarea operativa.
+
+**Foco intelectual vigente:** *Strings of Lights: Manifold*. La investigación y checkpoint titulares pertenecen a ESS-Lab/game; este archivo conserva solo el puente de continuidad de Softly. Prioridad narrativa: reconstruir cronología real de las ruinas y el caso de Ilan, distinguiendo verdad autoral, recuerdos divergentes de Nara y Aurel, y evidencia que descubre el jugador. La propuesta v0.3 no es canon automático. No modificar GDD, canonizar, crear TASK ni iniciar implementación sin autorización expresa de gAto.
+
+Softly mantiene vacaciones operativas y responsabilidad intelectual/fundacional. No coordina, ejecuta, audita ni bloquea.
