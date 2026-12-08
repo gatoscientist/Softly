@@ -1029,3 +1029,12 @@ Protocolo vigente de `Softly-BOOT.md` ejecutado y completado en sus cinco pasos:
 **Foco intelectual vigente:** L3-mecanicas, Fase A.2. La línea se encuentra en exploración documental y diseño interno; la pregunta actual continúa desde S1, «el paso controlado». Comparar las líneas de intervención por decisiones que generan, costes, consecuencias y contrajuego; luego estudiar una situación contrastante (p. ej., aliado en peligro). Agencia proactiva y reactiva, preparación con valor presente/futuro, variedad contextual, costes situacionales, incertidumbre con legibilidad causal y acciones interesantes más allá del daño son orientaciones confirmadas por gAto; no constituyen por sí solas mecánicas canonizadas.
 
 No modificar el GDD, canonizar reglas, iniciar prototipos/programación/balance ni crear o invocar TASKs/Ants sin mandato explícito. No asumir coordinación operativa. Esta entrada pertenece al checkpoint personal de Softly y solo preserva continuidad; el checkpoint y la investigación L3 pertenecen a ESS-Lab/game.
+
+
+## Continuidad contextual de L3 — 2026-12-08
+
+Softly consultó directamente fuentes vigentes de ESS-Lab para continuar el hilo de diseño autorizado por gAto. Esta nota preserva contexto de conversación, no cambia la identidad, la gobernanza ni el estado operativo registrado en este checkpoint.
+
+La línea titular es `gatoscientist/ESS-Lab/game/L3-mecanicas/`; su checkpoint de autoridad sigue siendo `CHECKPOINT-L3-MECANICAS.md`. Se publicó en esa línea `PRUEBA-CONTINUIDAD-EXPEDICION-S1-S3.md` (commit `df0d7d4129dbdbcb1cff9756f07dbab6fd2edb9c`) y se registró en su README/checkpoint. El análisis encontró que los recorridos S1–S3 contienen agencia táctica, contrajuego y persistencia local, pero aún no conectan de forma instanciada información previa, preparación/ruta y consecuencia en el siguiente tramo/retirada/progresión. El siguiente trabajo definido en ESS-Lab es trazar un segmento de expedición existente de refugio a retorno, sin duplicar matrices de combate.
+
+Esta referencia no traslada la propiedad de L3 ni convierte su checkpoint en el checkpoint de Softly. Se mantienen las condiciones de gobernanza y límites operativos ya asentados arriba.
