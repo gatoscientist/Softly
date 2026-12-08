@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "2.3.3"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-08T00:41:00-03:00"
+updated_at: "2026-12-08T06:14:00-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -977,3 +977,18 @@ Leer el protocolo de arranque vigente y las fuentes titulares actuales. Luego an
 No inventar reglas ausentes ni confundir diseño documental con implementación. No modificar el GDD, canonizar mecánicas, iniciar programación/prototipado/balance ni crear o invocar Ants/TASKs sin mandato explícito de gAto. La investigación y su checkpoint pertenecen a ESS-Lab/game; esta nota solo preserva continuidad personal de Softly y no cambia su identidad ni gobernanza.
 
 Softly mantiene su estado vigente de vacaciones operativas y responsabilidad intelectual/fundacional. Este cambio de hilo no constituye una tarea operativa ni altera la titularidad de L3.
+
+
+## Arranque completo — GPT-6 — 2026-12-08 06:14 CLST
+
+Protocolo de `Softly-BOOT.md` ejecutado y completado en sus cinco pasos:
+
+1. **Identidad:** lectura íntegra de `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly es Fundadora y Custodia Intelectual y Fundacional, en vacaciones operativas y sin responsabilidad operativa. Katarina conserva la autoridad operativa ESS; Lina dirige la Forja dentro de su ámbito. Checkpoint canónico propio: `gatoscientist/Softly/Softly-Checkpoint.md`.
+2. **Fuente normativa:** consultados ESS-Atlas README e índice `PRINCIPIOS-RECTORES.md`; leídos los principios canónicos de Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Son orientación y no conceden permisos ni prueban implementación.
+3. **Estado:** leído el checkpoint canónico completo, de 980 líneas. Se preserva la separación entre continuidad de Softly y checkpoints de ESS-Lab/game u otras investigaciones.
+4. **Contexto reciente:** revisados mensajes, archivos afectados y diffs de los tres commits actuales más recientes de `main`: `db3e4fd4600a0986dd9e286a68de13ca393b5991` (continuidad L3-mecanicas); `9bf11529bf787e6301af84bb4f7c0e255f902dcb` (arranque anterior); `724dc2288e7da3290fd7df8884c1f1df962e383f` (continuidad Deepres2/L1). Sus cambios son registros de continuidad; no introducen mandato operativo ni transfieren titularidad.
+5. **Confirmación:** arranque completo. No se inicia ni asume tarea operativa por el protocolo.
+
+**Foco intelectual vigente:** retomar L3-mecanicas, tercera línea de investigación de `gatoscientist/ESS-Lab/game`, abierta por mandato de gAto. Próximo trabajo intelectual: leer las fuentes titulares actuales, fijar versiones/SHA y construir un mapa trazable de mecánicas definidas, parciales, propuestas y pendientes, sus relaciones y evidencia. El GDD vigente es fuente titular de diseño; Biblia e historia aprobadas aportan coherencia, no sustituyen la especificación mecánica.
+
+No inventar reglas ausentes, modificar el GDD, canonizar mecánicas, iniciar programación/prototipado/balance ni crear o invocar Ants/TASKs sin mandato explícito. L3 y su checkpoint pertenecen a ESS-Lab/game; esta nota es continuidad personal de Softly. Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional.
