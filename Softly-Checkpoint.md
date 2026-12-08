@@ -714,3 +714,29 @@ Estado: contribución intelectual publicada en ESS-Lab; decisiones de canon pend
 ## Nota de corrección — continuidad Manifold trasladada
 
 La entrada de investigación Manifold añadida en el commit `58cdf05738d4bbc1f954280bc66d47a3064d4b73` se trasladó al checkpoint titular de `gatoscientist/ESS-Lab/game/CHECKPOINT-INVESTIGACION.md`. Esta investigación pertenece a ESS-Lab/game, no a la continuidad canónica de Softly. Se conserva el commit histórico; el checkpoint vigente de Softly ya no duplica esa entrada.
+
+
+## Continuidad para el siguiente hilo — Strings of Lights: Manifold (GPT-6, 2026-12-07)
+
+gAto pidió guardar el checkpoint de Softly antes de continuar en otro hilo. Se registra la continuidad intelectual de la investigación en ESS-Lab, sin trasladar su propiedad ni convertirla en una tarea operativa de Softly.
+
+- **Título confirmado por gAto:** *Strings of Lights: Manifold* (Lights, en plural).
+- **Checkpoint titular de la investigación:** `gatoscientist/ESS-Lab/game/CHECKPOINT-INVESTIGACION.md`.
+- **Artefacto narrativo de continuidad:** `gatoscientist/ESS-Lab/game/CONTINUIDAD-HISTORIA-POST-MANIFOLD.md`.
+- **Propuesta revisada:** `game/La-Forja-del-Umbral-Historia-Parte-I_propv0.3.md`, commit `75fe0c7914b4e141debdc83198131133cc46f092`. v0.3 sigue siendo propuesta, no canon automático.
+- **Actualización verificada del checkpoint de investigación:** commit `d9e70755f1da8ab4bba274a4755b0a410a10015e`.
+- **Actualización verificada del artefacto de continuidad:** commit `098326eaf663a54a9264526a60445ce3795509f7`.
+
+### Decisiones y límites que deben preservarse
+
+El Manifold es natural/emergente, no creado por tecnología antigua. El Archivo antiguo interactúa con él y puede leer, escribir y preservar recuerdos. El Parasite es el mismo de Strings of Light y entra a través del Corrector; esto no significa que el Corrector lo haya creado ni que su naturaleza esté completamente explicada. La desaparición de Vera es el único detonante de esta historia; el antiguo incidente de recuerdos idénticos entre hermanos y madre queda eliminado. La curiosidad une a los cuatro protagonistas. No hay fusión literal de identidades: las cuatro voces permanecen distintas y en armonía; Maj7 es una idea autoral de gAto, no una mecánica implementada.
+
+Custodia y los conceptos de voces/Maj7 son ideas autorales de gAto, no asuntos que requieran aprobación externa. La lógica detallada de Custodia todavía puede desarrollarse narrativamente. Los costos y límites profundos del Archivo pueden quedar abiertos para campañas futuras, siempre que esta historia respete sus capacidades ya establecidas y no incurra en contradicciones locales.
+
+### Foco de trabajo narrativo al retomar
+
+La prioridad es reconstruir la **cronología real de las ruinas antiguas y el caso de Ilan**, separando tres capas: qué ocurrió realmente, qué recuerdan Nara y Aurel de manera divergente, y qué evidencia descubre el jugador capítulo a capítulo. La historia del pasado debe ser coherente para la autoría aunque el jugador solo reciba fragmentos.
+
+Después, usar esa cronología para revisar la progresión causal de los cinco capítulos, las consecuencias de las decisiones, la ambigüedad de la agencia de Vera, la lógica de Custodia y el cierre de la Parte I. Las variables/flags de juego son implementación técnica posterior para representar decisiones y ramificaciones; no constituyen una investigación narrativa pendiente inmediata.
+
+No modificar el GDD, canonizar la propuesta v0.3, crear TASK ni iniciar implementación sin autorización expresa de gAto. Esta entrada registra continuidad, no asigna trabajo operativo a Softly ni cambia su gobernanza. La investigación y su checkpoint pertenecen a ESS-Lab/game; este checkpoint conserva únicamente el puente de continuidad de Softly.
