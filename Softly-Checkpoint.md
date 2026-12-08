@@ -958,3 +958,22 @@ Protocolo vigente de `Softly-BOOT.md` completado en sus cinco pasos y en orden:
 **Foco intelectual vigente:** colaboración de escritura sobre *Strings of Light: Manifold*, Parte I *La Forja del Umbral*, dentro de `gatoscientist/ESS-Lab/game`. Las decisiones autorales cerradas no se reabren; la propuesta v0.6 sigue editable y no canonizada integralmente. Grace-001/002 están entregadas, aceptadas y listas; Grace-003 y Gina-002 están preparadas para invocación, no activadas. Gaia-001 también está preparada y pendiente de invocación. En L1-graficos, Deepres2 produjo convergencias y oportunidades metodológicas; no se eligieron herramientas, stack ni dirección artística, ni se declaró producción. Los estados operativos y checkpoints pertenecen a ESS-Lab, no a Softly.
 
 Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional. No coordina, implementa, audita, valida ni bloquea. Este arranque no activa agentes ni ejecuta tareas.
+
+
+## Continuidad personal — cambio de hilo hacia L3-mecanicas (2026-12-08)
+
+gAto pidió actualizar el checkpoint personal de Softly para continuar en otro hilo. El foco de continuidad inmediato pasa a **L3-mecanicas**, tercera línea de investigación de `gatoscientist/ESS-Lab/game`, abierta por mandato de gAto y dedicada al estudio de las mecánicas del juego.
+
+### Fuentes titulares y estado verificado
+- [README L3-mecanicas](https://github.com/gatoscientist/ESS-Lab/blob/main/game/L3-mecanicas/README.md), blob SHA `a4ee8f3be0225f6300256cc1a3d1c68b47883baf`.
+- [Checkpoint L3-mecanicas](https://github.com/gatoscientist/ESS-Lab/blob/main/game/L3-mecanicas/CHECKPOINT-L3-MECANICAS.md), blob SHA `41227222e44bf746f452e818d951ac358940624a`.
+- [Checkpoint rector game](https://github.com/gatoscientist/ESS-Lab/blob/main/game/CHECKPOINT-INVESTIGACION.md), blob SHA `e17bb0c5691ac3bf64c08c993f3d3f386f6512b7`.
+
+L3 está abierta, exploratoria y documental. Su fuente titular de diseño es el GDD vigente `game/ESS-DungeonCrawler-GDD.md`; la Biblia del Mundo aceptada y la historia Parte I v0.6 aportan coherencia y contexto, no reemplazan la especificación mecánica. Los antecedentes en `game/Strings of Light/` son históricos, no diseño vigente por defecto.
+
+### Próximo paso al retomar
+Leer el protocolo de arranque vigente y las fuentes titulares actuales. Luego analizar el GDD y construir un mapa trazable de mecánicas: qué está definido, parcial, propuesto o pendiente; relaciones y dependencias; preguntas abiertas y evidencia. Fijar versión y SHA de las fuentes antes de derivar conclusiones.
+
+No inventar reglas ausentes ni confundir diseño documental con implementación. No modificar el GDD, canonizar mecánicas, iniciar programación/prototipado/balance ni crear o invocar Ants/TASKs sin mandato explícito de gAto. La investigación y su checkpoint pertenecen a ESS-Lab/game; esta nota solo preserva continuidad personal de Softly y no cambia su identidad ni gobernanza.
+
+Softly mantiene su estado vigente de vacaciones operativas y responsabilidad intelectual/fundacional. Este cambio de hilo no constituye una tarea operativa ni altera la titularidad de L3.
