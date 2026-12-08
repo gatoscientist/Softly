@@ -1192,3 +1192,16 @@ Protocolo vigente de `Softly-BOOT.md` completado en sus cinco pasos y en el orde
 **Foco intelectual vigente:** L1-graficos de ESS-Lab. La fuente visual actual son las fichas de `team/bocetos 2`. El trabajo acordado es preparar correctamente los recursos de Katarina: turnaround limpio de cinco vistas y cuatro retratos faciales de diálogo, preservando el diseño autoral. Los PNG y el script de extracción anteriores son pruebas no aprobadas, no assets finales. Qoder debe recibir el paquete preparado y encargarse exclusivamente de integración y animación en Godot. El checkpoint titular de L1 permanece en ESS-Lab; esta entrada solo preserva continuidad de Softly.
 
 L3 permanece cerrada como diseño mecánico MVP. No abrir nuevas investigaciones, matrices ni documentos; no modificar GDD ni Historia ni iniciar programación, prototipos o balance sin mandato explícito. Softly continúa en vacaciones operativas y responsabilidad intelectual/fundacional. Este arranque no activa agentes, TASKs ni trabajo operativo.
+
+
+## Experiencia Qoder: solicitudes unitarias para sprites L1 (2026-12-08)
+
+gAto corrigió el flujo de trabajo con una observación práctica: Qoder entrega imágenes de gran calidad, pero se marea si la petición reúne muchos objetivos. Su salida es de una imagen por vez.
+
+Regla que Softly debe aplicar en futuras instrucciones:
+- Separar estrictamente los encargos: turnaround **o** retratos de diálogo, nunca ambos juntos.
+- Formular una única tarea visual por prompt y esperar el resultado antes de continuar.
+- No asumir que Qoder procesará una tanda de imágenes; trabajar en entregas sucesivas, una imagen por respuesta.
+- Dar contexto y referencias suficientes, pero no convertir el prompt en una lista de trabajos simultáneos.
+
+Esta es experiencia operativa aportada por gAto, no una suposición sobre capacidades: el flujo debe adaptarse a cómo Qoder respondió en esta sesión.
