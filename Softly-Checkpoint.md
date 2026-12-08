@@ -1159,3 +1159,19 @@ Protocolo de `Softly-BOOT.md` completado en cinco pasos y en el orden prescrito:
 **Foco intelectual vigente:** L1-graficos en `gatoscientist/ESS-Lab`. Los README de team, Bocetos 1 y Bocetos 2 constan completados; Bocetos 2 contiene las fichas actuales. El contexto reciente incluye la prueba del puente Godot AI y la escena `res://L1G_Bocetos2_Transfer.tscn`; esto no autoriza por sí solo modificaciones ni ejecución adicional. L1 y sus fuentes/checkpoint titulares pertenecen a ESS-Lab.
 
 L3 permanece cerrada como diseño mecánico MVP. No abrir nuevas investigaciones, matrices ni documentos; no modificar GDD ni Historia ni iniciar programación, prototipos o balance sin mandato explícito. Softly continúa en vacaciones operativas y responsabilidad intelectual/fundacional. Este arranque no activa agentes, TASKs ni trabajo operativo.
+
+
+## Continuidad de L1-graficos — preparación de sprites antes de Qoder (2026-12-08)
+
+gAto precisó la división de trabajo para el pipeline de personajes. Esta entrada preserva continuidad personal; la titularidad documental y operativa de L1 permanece en `gatoscientist/ESS-Lab/game/L1-graficos/`, cuyo checkpoint propio es `CHECKPOINT-L1-GRAFICOS.md`.
+
+**Regla de flujo:** Softly/gAto preparan y dejan los assets finales listos desde las fichas autorales de `team/bocetos 2`; Qoder no debe interpretar fichas, recortar ilustraciones, quitar fondos ni decidir el diseño. Qoder recibe un paquete validado y su única responsabilidad es integrarlo y animarlo en Godot conforme a una especificación explícita.
+
+**Katarina, primera unidad definida:**
+- Turnaround de cinco vistas según su ficha: separar cada vista, retirar panel/marco/fondo, conservar canon visual y alinear proporciones/escala. Es material de referencia, no animación automática.
+- Retratos de diálogo: separar las cuatro expresiones del panel facial, mantener encuadre y dimensiones consistentes para presentación clásica de diálogos.
+- Armas, drones y paneles de habilidades quedan como referencias auxiliares, fuera de esos dos entregables prioritarios.
+
+El script `assets/sprites/derivar_sprites.py` y los PNG estáticos que Qoder produjo son una prueba de extracción mediante recorte y segmentación, con reconstrucciones manuales puntuales. No son los assets finales aprobados ni prueban animación/integración. Se mantienen como derivados de prueba, no como canon.
+
+Estado al cambio de hilo: pipeline y responsabilidades acordados; preparación final del turnaround y retratos de Katarina pendiente; integración/animación por Qoder pendiente de recibir el paquete. No afirmar que esos assets ya existen ni que Qoder ya los animó.
