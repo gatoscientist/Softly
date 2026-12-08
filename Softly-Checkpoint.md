@@ -875,3 +875,18 @@ En ESS-Lab/game, gAto pidió consolidar y cerrar las conclusiones que ya cuentan
 - La investigación y su checkpoint pertenecen a gatoscientist/ESS-Lab. Este registro solo preserva la continuidad de Softly como colaboradora, no asume propiedad sobre la investigación.
 - Artefacto de cierre commit: `6cddbfb3b6903862f6e0623e9945643a75dbe62f`.
 - Checkpoint ESS-Lab commit de cierre: `cdba838f6b21de146ae29ecdba34c2146ed53232`.
+
+
+## Continuidad para el siguiente hilo — Strings of Light: Manifold / Grace y Gina (2026-12-08)
+
+gAto solicitó preservar el estado actual antes de cambiar de hilo. Esta sección registra la continuidad de Softly; el detalle operativo pertenece al checkpoint de la investigación ESS-Lab.
+
+- Las tareas previas de Grace TASK-001 y TASK-002 fueron declaradas por gAto **delivered, accepted y ready**. No se repiten y su aceptación no canoniza la propuesta narrativa.
+- Nueva tarea preparada para Grace: [TASK-GRACE-003 — Auditoría de continuidad narrativa v0.6](https://github.com/gatoscientist/ESS-Lab/blob/main/game/Ants/TASK-GRACE-003-AUDITORIA-CONTINUIDAD-MANIFOLD.md). Debe reconstruir causalidad, cronología, continuidad por capítulo, evidencia/revelaciones, conocimiento de personajes, estados Custodia/Archivo, agencia de Vera y vacíos.
+- Nueva tarea preparada para Gina: [TASK-GINA-002 — Revisión adversarial independiente v0.6](https://github.com/gatoscientist/ESS-Lab/blob/main/game/Ants/TASK-GINA-002-REVISION-ADVERSARIAL-MANIFOLD.md). Revisión crítica independiente, sin editar ni canonizar; contrastará los mapas de Grace cuando estén disponibles.
+- Perfiles y checkpoints específicos se actualizaron: [Grace](https://github.com/gatoscientist/ESS-Lab/blob/main/game/Ants/Grace.md), [checkpoint Grace-003](https://github.com/gatoscientist/ESS-Lab/blob/main/game/Ants/Grace/CHECKPOINT-GRACE-003.md), [Gina](https://github.com/gatoscientist/ESS-Lab/blob/main/game/Ants/Gina.md), [checkpoint Gina-002](https://github.com/gatoscientist/ESS-Lab/blob/main/game/Ants/Gina/CHECKPOINT-GINA-002.md) y [registro Gina-002](https://github.com/gatoscientist/ESS-Lab/blob/main/game/Ants/Gina/REGISTRO-DE-LECTURA-Y-AVANCE-GINA-002.md). Índice: [game/Ants/README.md](https://github.com/gatoscientist/ESS-Lab/blob/main/game/Ants/README.md).
+- Las tareas nuevas están **preparadas para invocación**, no activadas ni ejecutadas por esta actualización. La aceptación previa de Grace sí es una decisión explícita de gAto.
+- Orden previsto: Grace ejecuta TASK-003; Gina realiza la revisión independiente TASK-002 y puede comenzar lectura de fuentes mientras espera los mapas; gAto decide qué observaciones integrar.
+- Se mantienen los límites autorales: la propuesta v0.6 es editable, no canonizada; los agentes son consultivos y no modifican/canonizan el texto; GDD intacto; implementación no iniciada. Aprobación integral, cierre formal y handoff corresponden a la instancia receptora autorizada.
+
+En el siguiente hilo, recuperar este checkpoint y el [checkpoint de investigación](https://github.com/gatoscientist/ESS-Lab/blob/main/game/CHECKPOINT-INVESTIGACION.md), luego continuar desde las tareas y estados aquí enlazados, sin reabrir decisiones autorales ya cerradas ni repetir Grace-001/002.
