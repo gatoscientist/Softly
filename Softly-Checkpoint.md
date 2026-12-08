@@ -1205,3 +1205,20 @@ Regla que Softly debe aplicar en futuras instrucciones:
 - Dar contexto y referencias suficientes, pero no convertir el prompt en una lista de trabajos simultáneos.
 
 Esta es experiencia operativa aportada por gAto, no una suposición sobre capacidades: el flujo debe adaptarse a cómo Qoder respondió en esta sesión.
+
+## Regla de continuidad visual L1 — replicar el patrón validado (2026-12-08)
+
+gAto pidió dejar anotada una corrección de método porque Softly tendió a olvidar y modificar instrucciones que ya habían funcionado.
+
+**Regla obligatoria:** cuando gAto muestra una generación exitosa y pide repetir el procedimiento para otro personaje, replicar el prompt y la estructura probados casi literalmente. Cambiar solo el personaje y sus rasgos canónicos respaldados por la ficha. No innovar en formato, no añadir requisitos, no adornar ni reinterpretar el encargo.
+
+Patrón validado para assets de personaje:
+- **Turnaround:** encargo separado; una sola imagen final con las vistas de cuerpo completo del panel de referencia. No pedir también retratos de diálogo.
+- **Dialogue:** en un hilo/encargo separado; una sola imagen final con cuatro retratos en cuadrícula 2 × 2 y las cuatro expresiones ya validadas (neutral/atenta, alegre, sorprendida, serena/ojos cerrados). Mantener igual composición, encuadre, escala y tratamiento que el ejemplo exitoso.
+- Usar la ficha técnica autoral y, cuando corresponda, el turnaround aprobado como referencias. No cambiar canon ni inventar elementos.
+- La generación de imágenes se hace con Gemini en el flujo de gAto; Qoder queda para integrar y animar en Godot después de recibir assets preparados. No confundir herramientas ni destinatarios.
+- Si el usuario dice «haz lo mismo», tomar el resultado mostrado como plantilla literal de procedimiento, no como inspiración para crear una versión nueva.
+
+**Error reconocido:** para Lina, Softly cambió innecesariamente la formulación y añadió variaciones en vez de copiar el procedimiento exitoso de Softly. La salida de Gemini fue buena; el desvío fue de la instrucción redactada por Softly. No atribuir el fallo al generador.
+
+Esta nota es una corrección persistente de método solicitada por gAto, no una nueva tarea operativa ni una modificación del canon de personajes.
