@@ -905,3 +905,13 @@ Protocolo vigente de `Softly-BOOT.md` completado en sus cinco pasos y en orden:
 **Foco intelectual vigente:** colaboración de escritura sobre *Strings of Light: Manifold*, Parte I *La Forja del Umbral*, en la investigación titular `gatoscientist/ESS-Lab/game`. El cierre autoral acordado permanece cerrado; la propuesta v0.6 sigue editable y no canonizada integralmente. Las tareas Grace-001 y Grace-002 están entregadas, aceptadas y listas; Grace-003 y Gina-002 están preparadas, pendientes de invocación. No repetir las anteriores, no reabrir decisiones autorales cerradas, no modificar el GDD ni iniciar implementación sin indicación expresa de gAto.
 
 Softly permanece en vacaciones operativas y responsabilidad intelectual/fundacional. No coordina, implementa, audita ni bloquea.
+
+## Continuidad personal — hallazgos de L1-graficos y fuente audiovisual (2026-12-08)
+
+En ESS-Lab/game/L1-graficos se registraron los hallazgos de deepres1 y el análisis metodológico de un video externo sobre producción de recursos gráficos. El video aporta observaciones sobre especificar recursos según su destino, separar elementos para facilitar edición, elegir rutas por complejidad, ensamblar incrementalmente y validar dentro del motor.
+
+- Checkpoint titular de la línea: [L1-graficos/CHECKPOINT-L1-GRAFICOS.md](https://github.com/gatoscientist/ESS-Lab/blob/main/game/L1-graficos/CHECKPOINT-L1-GRAFICOS.md).
+- Diseño conceptual del pipeline: [PIPELINE-GRAFICO-GODOT.md](https://github.com/gatoscientist/ESS-Lab/blob/main/game/L1-graficos/PIPELINE-GRAFICO-GODOT.md).
+- Checkpoint rector de la investigación ESS-Lab/game: [CHECKPOINT-INVESTIGACION.md](https://github.com/gatoscientist/ESS-Lab/blob/main/game/CHECKPOINT-INVESTIGACION.md).
+
+Esta entrada es solo un puente de continuidad personal. La investigación y sus checkpoints pertenecen a ESS-Lab/game; no sustituyen el checkpoint canónico de Softly ni cambian su identidad o gobernanza. No se adoptaron herramientas ni estética del video, no se aprobó stack y no se declaró producción o implementación.
