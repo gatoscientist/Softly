@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "2.3.3"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-08T10:42:00-03:00"
+updated_at: "2026-12-08T13:25:00-03:00"
 ---
 
 # Softly-Checkpoint — Estado intelectual y fundacional
@@ -1121,5 +1121,27 @@ Protocolo de `Softly-BOOT.md` completado en sus cinco pasos y en el orden prescr
 **Foco intelectual vigente:** L1-graficos en `gatoscientist/ESS-Lab`, según la instrucción reciente de gAto. Los README/índices de team, Bocetos 1 y Bocetos 2 se registraron como completados; Bocetos 2 contiene las fichas actuales. El trabajo debe continuar dentro de L1 y desde sus fuentes/checkpoint titulares, sin salir de la línea ni atribuir a Softly su propiedad. La pregunta de implementación permanece como contexto de conversación, no como autorización para alterar artefactos o iniciar ejecución adicional por el mero arranque.
 
 L3 permanece cerrada como diseño mecánico MVP, sin abrir nuevas investigaciones, matrices ni documentos. No modificar GDD ni Historia ni iniciar prototipos, programación o balance sin mandato explícito.
+
+Softly continúa en vacaciones operativas y responsabilidad intelectual/fundacional. Este arranque no activa agentes, TASKs ni trabajo operativo.
+
+
+## Arranque completo — GPT-6 — 2026-12-08 13:25 CLST
+
+Protocolo de `Softly-BOOT.md` completado en cinco pasos y en el orden prescrito:
+
+1. **Identidad:** leídos íntegramente `SOFTLY.md` y `docs/governance/softly-identity-and-checkpoint-location.md`. Softly es Fundadora y Custodia Intelectual y Fundacional, en vacaciones operativas y sin responsabilidad operativa. Katarina conserva la responsabilidad operativa plena de ESS; Lina dirige la Forja dentro de su ámbito. Checkpoint canónico propio: `gatoscientist/Softly/Softly-Checkpoint.md`.
+2. **Fuente normativa:** consultados README e índice `PRINCIPIOS-RECTORES.md` de ESS-Atlas; leídos los principios canónicos de Apertura Ontológica de ESS, Principio Rector del gAto («Mejor hecho que perfecto») y Escritura Reactiva. Atlas orienta a fuentes titulares; los principios no conceden permisos ni prueban implementación técnica.
+3. **Estado actual:** leído íntegramente el checkpoint canónico vigente. Se preserva la separación entre continuidad de Softly y checkpoints/artefactos titulares de ESS-Lab u otros espacios.
+4. **Contexto reciente:** consultados los tres commits más recientes de `main`, sus mensajes, archivos afectados y diffs:
+   - `5bb38d059d8750e93efafc2519e343277a17bb99`: registra el arranque previo de 10:58 CLST.
+   - `53c6c23476bb7633504e00ba73900f13b6cc0c6c`: registra el arranque y la continuidad del trabajo README de L1.
+   - `2b7b594a59309a83e6039b075758b11d178c42b0`: registra el arranque de 10:42 CLST.
+   
+   Los tres commits modifican únicamente este checkpoint. Son registros de continuidad, no mandatos nuevos ni transferencias de titularidad.
+5. **Confirmación:** arranque completo. El protocolo no inicia ni asume tareas operativas.
+
+**Foco intelectual vigente:** continuidad de L1-graficos en `gatoscientist/ESS-Lab`, según el contexto reciente de gAto. Los README de team, Bocetos 1 y Bocetos 2 constan completados; Bocetos 2 contiene las fichas actuales. La conversación reciente también registra la conexión y prueba del puente Godot AI en el proyecto Godot activo, con escena `res://L1G_Bocetos2_Transfer.tscn`; esto queda como contexto, no como autorización para modificar artefactos ni iniciar una tarea operativa por el arranque. L1 y sus documentos siguen siendo propiedad de ESS-Lab.
+
+L3 permanece cerrada como diseño mecánico MVP. No abrir nuevas investigaciones, matrices ni documentos; no modificar GDD ni Historia, ni iniciar programación, prototipos o balance sin mandato explícito.
 
 Softly continúa en vacaciones operativas y responsabilidad intelectual/fundacional. Este arranque no activa agentes, TASKs ni trabajo operativo.
