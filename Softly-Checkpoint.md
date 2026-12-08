@@ -789,3 +789,18 @@ gAto pidió guardar ambos checkpoints antes de abrir otro hilo.
 - Elenco según v0.4: cuatro protagonistas presentes (Softly, Lina, Katarina y gAto); Vera como detonante; Tomás como hermano de Vera; Aurel, Nara e Ilan como figuras de la historia de las ruinas. Corrector, Custodia y Parásito son elementos/entidades narrativas, no protagonistas humanos adicionales.
 - Próxima continuidad: gAto revisará y corregirá v0.4. No hacer nuevas ediciones, canonizar, tocar GDD ni reabrir investigación hasta recibir indicación.
 - La identidad y checkpoint canónico de Softly siguen siendo propios de gatoscientist/Softly/Softly-Checkpoint.md; el checkpoint de investigación pertenece a ESS-Lab y no sustituye este registro.
+
+## Continuidad de hilo — cierre narrativo v0.5 y decisión de Custodia (2026-12-07)
+
+Softly acompañó a gAto como colaboradora de escritura de la investigación narrativa ESS-Lab/game. Esta entrada conserva el puente de continuidad; no transfiere a Softly la titularidad ni la gobernanza de la investigación.
+
+- **Proyecto correcto:** *Strings of Light: Manifold* (Light en singular). La historia de la Parte I se titula *La Forja del Umbral*.
+- **Checkpoint titular de investigación:** `gatoscientist/ESS-Lab/game/CHECKPOINT-INVESTIGACION.md`. El checkpoint canónico de Softly sigue siendo este archivo, `gatoscientist/Softly/Softly-Checkpoint.md`.
+- **Propuesta narrativa vigente:** `game/La-Forja-del-Umbral-Historia-Parte-I_propv0.5.md`. Se integraron las respuestas del papelito y las decisiones de autoría ya registradas. v0.5 permanece editable y no canonizada; gAto aprobó la recomendación sobre las consecuencias de la Custodia, no la aprobación integral/canonización de toda la historia.
+- **Decisión de Custodia aprobada:** autorizar = protección/estabilidad con restricciones; desactivar = autonomía de investigación con exposición y responsabilidad; pedir tiempo = contención provisional y opciones abiertas. Las rutas afectan acceso, autoridad y riesgo del Archivo, nunca la voluntad de Vera.
+- **Límite del Parásito:** el brote se interrumpe localmente y la manifestación cesa; el Parásito no se destruye, no se derrota globalmente ni se revela. Sigue siendo el jefe final todavía desconocido.
+- **Continuidad narrativa:** Vera recupera la capacidad de elegir y el grupo no decide por ella. La historia de Aurel, Nara e Ilan se integra en la búsqueda presente, no como una campaña separada.
+- **Alcance del trabajo:** se actualizaron la propuesta v0.5, el papelito de decisiones y el checkpoint de ESS-Lab/game; las actualizaciones fueron verificadas mediante lectura posterior. No se modificó el GDD ni se canonizó la propuesta completa.
+- **Límite de Softly:** colaboración intelectual/narrativa solicitada, sin asumir implementación, dirección operativa, publicación o cambios adicionales fuera del mandato de gAto. No se creó TASK ni se activó otro agente.
+
+La entrada anterior con título plural `Strings of Lights: Manifold` queda supersedida por la forma autoral confirmada *Strings of Light: Manifold*. Los checkpoints conservan su titularidad independiente.
