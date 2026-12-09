@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "3.1.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-08T17:50:00-03:00"
+updated_at: "2026-12-08T22:29:00-03:00"
 synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-08"
 ---
 
@@ -83,6 +83,7 @@ synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-0
 | 2026-12-08 14:25 | L1; sprites de Katarina y handoff a Qoder. |
 | 2026-12-08 15:27 | L1; regla de replicación visual y solicitudes unitarias a Qoder. |
 | 2026-12-08 17:50 | Arranque completo; foco intelectual L1-graficos; estado operativo sin cambios. |
+| 2026-12-08 22:29 | Arranque completo; revisión de continuidad y handoff GDD; estado operativo sin cambios. |
 
 Hitos intermedios sin arranque propio: consolidación y publicación del repo de La Forja (2026-12-07 19:05), fundación cosmogónica en ESS-Lab/game (19:26), los acuerdos narrativos del 2026-12-08 y la continuidad de L3-mecanicas (cambio de hilo, Fase A.2, contrato de expedición y cierre MVP; sección 13). Los hashes de los commits de cada arranque constan en `git log`.
 
