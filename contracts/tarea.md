@@ -16,7 +16,32 @@ authority: "<instrumento habilitante>"
 acceptance_authority: "<identidad o autoridad aceptante>"
 repository: "<owner/repository>"
 base_ref: "<branch-or-ref>"
-snapshot_sha: "<commit-sha>"
+snapshot_sha: "<commit-sha, opcional cuando no sea necesario>"
+work_branch: "<rama exclusiva de esta TASK>"
+last_progress_at: "<ISO-8601; progreso sustantivo verificable>"
+execution:
+  instance_id: "<instancia ejecutora>"
+  lease_expires_at: "<ISO-8601 o criterio de revisión>"
+  lease_policy: "<criterio proporcional definido por operational_owner>"
+  previous_instance_id: "<instancia reemplazada, si hubo recuperación>"
+  recovery_checkpoint: "<último checkpoint verificado, si hubo recuperación>"
+mandate_record:
+  invoked_by: "<emisor>"
+  invoked_at: "<ISO-8601>"
+  source: "<prompt o fuente normativa>"
+  summary: "<objetivo, alcance, límites y resultado esperado>"
+  prompt_artifact: "<ruta/enlace al prompt íntegro, si está persistido>"
+  prompt_hash: "<algoritmo:valor, solo si fue calculado>"
+# Solo TASK de Ants; completar al iniciar la ejecución:
+activation:
+  invoked_by: "<gAto o identidad emisora autorizada>"
+  invoked_at: "<ISO-8601>"
+  identity_id_confirmed: "<ID canónico confirmado>"
+  identity_confirmed_at: "<ISO-8601>"
+  mandate_confirmed_at: "<ISO-8601>"
+  persistence_target_confirmed: "<ruta o destino>"
+  persistence_confirmed_at: "<ISO-8601>"
+  started_at: "<ISO-8601>"
 ```
 
 Los campos específicos de Ant identifican el encargo y su marco operacional. No se infieren desde `owner`, `created_by`, `created_under` ni desde el territorio anfitrión. Para encargos que no correspondan a una Ant, estos campos no son obligatorios.
@@ -45,6 +70,36 @@ Los campos específicos de Ant identifican el encargo y su marco operacional. No
 - **Decisiones relevantes:**
 - **Última actualización y responsable:**
 - **Siguiente acción habilitada:**
+
+### Invocación e inicio de ejecución (solo TASK de Ants)
+
+La Identidad Mayor propietaria prepara el prompt y lo entrega a gAto. gAto emite la invocación humana a la Ant. La invocación no crea permisos ni amplía el mandato.
+
+El preflight requerido contiene únicamente tres comprobaciones:
+
+1. **Identidad:** el ID solicitado coincide con el ID declarado en la ficha canónica de la Ant. El nombre del archivo no sustituye al ID.
+2. **Mandato:** la TASK o el prompt identifica qué hacer, el alcance esencial y el resultado esperado.
+3. **Persistencia:** existe al menos un destino concreto y utilizable para registrar el trabajo, normalmente esta TASK y, cuando corresponda, checkpoint y entrega.
+
+La falta de antecedentes, contexto secundario, dependencias no críticas, snapshot opcional o checkpoint previo no bloquea el inicio. La rama de trabajo se declara en la TASK; por defecto cada TASK utiliza una rama exclusiva. La Ant recupera o resuelve esos elementos durante la ejecución y registra incertidumbres cuando corresponda.
+
+Cuando las tres comprobaciones están satisfechas, la Ant completa el bloque activation, registra el inicio y cambia directamente de ready a in_progress. No existe un estado adicional invoked o activated ni se requiere una confirmación intermedia de gAto.
+
+Si falta uno de los tres elementos esenciales, la Ant registra el problema concreto y bloquea solo la parte que realmente no pueda ejecutar. Si puede avanzar válidamente en otra parte del mandato, continúa.
+
+Al iniciar, registra también resumen fiel del mandato, emisor, timestamp, fuente y referencia al prompt íntegro persistido cuando exista. Un hash solo se consigna si fue calculado.
+
+last_progress_at se actualiza ante progreso sustantivo verificable. El lease lo define operational_owner para cada TASK; su vencimiento solo señala posible orfandad. La propietaria confirma recuperación y registra instancia anterior/nueva, timestamp, motivo, lease nuevo y checkpoint base. La instancia sustituida no puede reanudar automáticamente.
+
+La rama de trabajo por defecto es exclusiva por TASK. Los registros se persisten allí y se integran mediante PR o mecanismo equivalente. Escritura directa a main requiere autorización expresa y ausencia de concurrencia conflictiva. Una TASK tiene un único ejecutor activo.
+
+El bloque activation es un registro del evento de invocación y comienzo; no constituye una segunda fuente de estado. El campo superior status sigue siendo la única fuente de verdad del ciclo de vida. Este mecanismo aplica a nuevas TASK de Ants y no exige reescribir tareas históricas.
+
+### Postflight y evidencia de entrega
+
+Antes de cambiar a delivered, la Ant persiste el resultado y registra rutas exactas, rama, commit SHA, PR si existe, artefactos modificados y read-back posterior. Para persistencias no Git se registra evidencia equivalente. delivered no significa aceptada.
+
+Solo acceptance_authority puede cambiar a accepted tras revisar entrega y evidencia. La Ant no puede autoaceptar. No se agregan estados done ni review.
 
 ### Estados canónicos y ciclo de vida
 
@@ -86,7 +141,7 @@ La TASK es la Fuente Única de Verdad del estado y ciclo de vida del encargo.
 
 Todo estado, transición, bloqueo, entrega, devolución, cancelación o aceptación debe poder consultarse en la propia TASK. Ningún paquete, checkpoint, entregable, handoff o registro auxiliar constituye una fuente paralela de estado.
 
-El campo YAML `status` expresa el estado actual confirmado. El historial Git aporta trazabilidad de los cambios, pero no sustituye el estado declarado en la TASK.
+El campo YAML `status` expresa el estado actual confirmado. El historial Git aporta trazabilidad de los cambios, pero no sustituye el estado declarado en la TASK. Cada TASK tiene un solo ejecutor activo; no se permiten escrituras paralelas sobre el mismo documento TASK.
 
 ## Cierre de tarea
 - **Resultado/entregable enlazado:**
@@ -151,3 +206,8 @@ Si falla la escritura, se conserva el último estado confirmado. No se comunica 
 - La normalización no reescribe ni invalida aceptaciones históricas.
 
 Una tarea tiene un responsable único en cada estado. Cambios de responsable, estado o prioridad se registran en la propia tarea y en el historial Git; no requieren un buzón ni un archivo de handoff separado.
+
+
+### Compatibilidad con activación Ants v2
+
+Para nuevas TASK de Ants, el bloque activation documenta quién invocó, cuándo se confirmó identidad, mandato y destino de persistencia, y cuándo comenzó el trabajo. No se agrega invoked ni activated al conjunto de estados. La transición ordinaria es ready -> in_progress una vez satisfechos los tres elementos esenciales. La ausencia de antecedentes secundarios no es causa suficiente para blocked.
