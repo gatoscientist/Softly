@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "3.1.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-09T21:27:08-03:00"
+updated_at: "2026-12-10T02:59:42Z"
 synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-08"
 ---
 
@@ -84,6 +84,7 @@ synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-0
 | 2026-12-08 17:50 | Arranque completo; foco intelectual L1-graficos; estado operativo sin cambios. |
 | 2026-12-08 22:29 | Arranque completo; revisión de continuidad y handoff GDD; estado operativo sin cambios. |
 | 2026-12-09 21:27 | Arranque completo; cinco pasos completados; continuidad del GDD y contexto reciente; estado operativo sin cambios. |
+| 2026-12-09 23:59 | Cinco pasos de arranque completados. Continuidad intelectual del GDD. |
 
 Hitos intermedios sin arranque propio: consolidación y publicación del repo de La Forja (2026-12-07 19:05), fundación cosmogónica en ESS-Lab/game (19:26), los acuerdos narrativos del 2026-12-08 y la continuidad de L3-mecanicas (cambio de hilo, Fase A.2, contrato de expedición y cierre MVP; sección 13). Los hashes de los commits de cada arranque constan en `git log`.
 
