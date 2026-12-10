@@ -321,3 +321,6 @@ La salida preliminar considerada es `ACCEPT / REJECT / REVIEW / QUARANTINE`. El 
 **Próxima continuidad:** en el siguiente hilo, gAto presentará un artefacto donde estuvo formalizando aspectos de esta línea. La tarea será leerlo y analizarlo como fuente primaria, sin anticipar su contenido ni sustituirlo por la especificación que habíamos propuesto. Mantener separados el contenido del artefacto, las inferencias del análisis y las observaciones externas.
 
 **Estado institucional de Softly:** `vacaciones-operativas; responsabilidad-intelectual`. No se asume responsabilidad operativa ni se inicia implementación.
+
+
+| 2026-12-10 14:03 | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos SOFTLY.md, ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice de principios y tres principios rectores), checkpoint canónico y diffs de los tres commits más recientes; los cambios recientes registran continuidad intelectual del Continuity Kernel y arranques previos; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; foco intelectual vigente: análisis del artefacto de formalización del Continuity Kernel que presentará gAto; sin tareas operativas iniciadas ni implementación asumida. |
