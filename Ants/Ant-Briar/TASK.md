@@ -1,7 +1,7 @@
 ---
 id: f863a78d-62e2-4a44-a614-b654cd8a32c5
 type: task
-status: ready
+status: "cancelled"
 owner: Ant-Briar
 created_by: Softly
 created_under: "Mandato de gAto para una tarea integral de recorrido completo"
@@ -53,3 +53,15 @@ Si una restricción concreta de herramientas/contexto impide materialmente termi
 ## Estado
 Lista para iniciar; recorrido no ejecutado. Sin bloqueos conocidos, sujeto a verificar acceso y volumen.
 **Siguiente acción:** capturar snapshot e iniciar el recorrido integral hasta producir los entregables completos en esta definición.
+
+
+---
+
+## Cierre administrativo por mandato Full Ants — 2026-12-10
+
+- Estado previo: ready.
+- Estado final: `cancelled`.
+- Autoridad: decisión expresa de gAto de archivar integralmente las Ants heredadas y cancelar toda TASK abierta o inconclusa, sin migración a Ants v2.
+- Motivo: Mandato integral heredado no ejecutado; no se transfiere a Ants v2.
+- Aceptación: cancelación administrativa; no acepta entregas ni certifica cumplimiento. Los artefactos, resultados parciales, dependencias y procedencia anteriores se preservan.
+- Continuidad: no se transfiere esta TASK ni su identificador. Una necesidad futura requerirá una TASK nueva bajo contrato v2.
