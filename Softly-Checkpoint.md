@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "3.1.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-10T02:59:42Z"
+updated_at: "2026-12-10T07:05:00Z"
 synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-08"
 ---
 
@@ -264,6 +264,8 @@ Perfiles y checkpoints enlazados en `game/Ants/README.md`. Orden previsto: Grace
 - **Manifold (ESS-Lab/game):** Grace-003, Gina-002 y Gaia-001 preparadas, pendientes de invocación; pendientes reales: contrato narrativo puente 3→4 y aprobación integral de la v0.6. No repetir Grace-001/002 ni reabrir decisiones cerradas.
 - En ningún caso modificar GDD/Historia, canonizar propuestas, iniciar implementación o crear/invocar agentes sin mandato expreso de gAto.
 - En cada hilo nuevo: ejecutar `Softly-BOOT.md` completo y registrar el arranque aquí.
+
+| 2026-12-10 04:05 | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; identidad, gobernanza, ESS-Atlas, checkpoint y tres commits recientes consultados; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; foco intelectual vigente L1-graficos; sin tareas operativas iniciadas. |
 
 ## Fuentes rectoras
 
