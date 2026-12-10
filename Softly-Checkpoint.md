@@ -350,3 +350,6 @@ Se analizó la revisión general `ESS-Lab/Ckpt/FMS_Continuity-Kernel_Grev.md` y 
 **Próximo hilo:** continuar desde el artefacto que presente gAto, leyendo su contenido como fuente primaria. Mantener separados documento fuente, análisis de Softly, hipótesis derivadas y resultados efectivamente verificados. No asumir implementación ni autoridad operativa.
 
 **Estado institucional de Softly:** `vacaciones-operativas; responsabilidad-intelectual`. Sin tareas operativas iniciadas.
+
+
+| 2026-12-10 15:11 | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos íntegramente SOFTLY.md, documento de identidad y ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice de principios y tres principios rectores), checkpoint canónico y diffs de los tres commits más recientes; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; foco intelectual vigente: análisis del nuevo artefacto de formalización del FMS Continuity Kernel que presentará gAto, como fuente primaria de la siguiente deliberación; se mantiene separada la titularidad de la investigación ESS-Lab de la continuidad intelectual de Softly; sin tareas operativas iniciadas ni implementación asumida. |
