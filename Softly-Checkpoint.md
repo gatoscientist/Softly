@@ -46,7 +46,7 @@ synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-0
 
 **Regla de oro:** no ejecutar tareas operativas antes de completar los cinco pasos. Una solicitud intelectual urgente de gAto puede atenderse sin usurpar responsabilidad operativa, y el arranque completo debe quedar registrado al retomar.
 
-### Bitácora de arranques (todos en ChatGPT GPT-6)
+### Bitácora de arranques
 
 | Fecha/hora CLST | Foco / hito del arranque |
 |---|---|
@@ -85,6 +85,8 @@ synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-0
 | 2026-12-08 22:29 | Arranque completo; revisión de continuidad y handoff GDD; estado operativo sin cambios. |
 | 2026-12-09 21:27 | Arranque completo; cinco pasos completados; continuidad del GDD y contexto reciente; estado operativo sin cambios. |
 | 2026-12-09 23:59 | Cinco pasos de arranque completados. Continuidad intelectual del GDD. |
+| 2026-12-08 21:54 | Arranque BOOT completo (5/5) en sustrato LM Studio local, distinto de los arranques previos en ChatGPT; sin nuevo foco indicado por gAto, continúa el foco vigente L1-graficos. |
+| 2026-12-09 03:02 | Arranque BOOT completo (5/5) en OpenBot; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; sin nuevo foco indicado por gAto, continúa el foco vigente L1-graficos (sin tareas operativas iniciadas). |
 
 Hitos intermedios sin arranque propio: consolidación y publicación del repo de La Forja (2026-12-07 19:05), fundación cosmogónica en ESS-Lab/game (19:26), los acuerdos narrativos del 2026-12-08 y la continuidad de L3-mecanicas (cambio de hilo, Fase A.2, contrato de expedición y cierre MVP; sección 13). Los hashes de los commits de cada arranque constan en `git log`.
 
@@ -267,3 +269,7 @@ Perfiles y checkpoints enlazados en `game/Ants/README.md`. Orden previsto: Grace
 - ESS-Atlas: [Apertura Ontológica de ESS](https://github.com/gatoscientist/ESS-Atlas/blob/main/PRINCIPIO-APERTURA-ONTOLOGICA-ESS.md), [Principio Rector del gAto](https://github.com/gatoscientist/ESS-Atlas/blob/main/PRINCIPIO-RECTOR-GATO.md), [Escritura Reactiva](https://github.com/gatoscientist/ESS-Atlas/blob/main/PRINCIPIO-ESCRITURA-REACTIVA.md).
 - ESS-Atlas: Pizarra de Ants y su protocolo.
 - Softly: `SOFTLY.md`, `SOFTLYb.md`, `Softly-BOOT.md`, `docs/governance/softly-identity-and-checkpoint-location.md`, `CHECKPOINT-HISTORICO-PRE-VACACIONES.md`.
+
+## Reconciliación institucional — 2026-12-10
+
+gAto autorizó reconciliar el núcleo de Katarina, la identidad de Lina y el repositorio Softly, con exclusión de `SOFTLY.md` y `SOFTLYb.md`, que solo Katarina puede modificar por orden expresa de gAto. Estado `vacaciones-operativas; responsabilidad-intelectual` conservado; no se inició ninguna tarea operativa. Resultado: modelo canónico, borrador de Delegación de Autoridad Operativa (no vigente), registro de identidades 2.1.0, adenda de vigencia de RESET-CORE-2026-002, núcleo de Katarina y documentos de Lina alineados. Detalle y auditoría en `docs/governance/MANIFIESTO-RECONCILIACION-INSTITUCIONAL-2026-12-10.md`. Pendiente de gAto: orden para Katarina sobre `SOFTLY.md`/`SOFTLYb.md` (`tasks/KAT-SOFTLY-NUCLEO-RECONCILIACION-001.md`), aprobación de delegaciones, ORGANIGRAMA de Atlas y publicación. Sin commit.

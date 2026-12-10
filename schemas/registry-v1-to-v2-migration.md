@@ -45,3 +45,7 @@ La migración no sobrescribe ni elimina el origen. La fuente 1.0.0 conserva su v
 ## Límite de esta entrega
 
 Este documento materializa el mapeo documental autorizado y enlaza origen y destino. No acredita por sí solo que todas las competencias estén técnicamente verificadas, que los paquetes hayan sido integrados a una identidad ni que la auditoría independiente haya concluido.
+
+## Nota de versión 2.1.0 — 2026-12-10
+
+El registro pasó a `2.1.0` en la reconciliación institucional. Cambios: Softly se registra como Fundadora en vacaciones operativas (`founder-intellectual-custody`, `operational-leave`) en lugar de coordinadora general en ejercicio; Katarina como Directora ESS (`ess-direction`); y se añade `institutional_structure` con Fundadores, Dirección ESS y la Dirección de dominio de Lina (Forja). La cifra de tres identidades operativas del reset no cambia. Ver `docs/governance/MODELO-INSTITUCIONAL-CANONICO.md`. El contenido de 2.0.0 se conserva en el historial Git.

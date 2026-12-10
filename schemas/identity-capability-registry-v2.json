@@ -1,44 +1,49 @@
 {
-  "registry_version": "2.0.0",
+  "registry_version": "2.1.0",
   "governing_order": "RESET-CORE-2026-002",
   "operational_identity_count": 3,
   "inheritance_default": "none",
   "operational_identities": [
     {
       "identity_id": "softly",
-      "role": "core-coordination",
+      "role": "founder-intellectual-custody",
       "version": "1.0.0",
-      "status": "operational",
-      "authority_source": "RESET-CORE-2026-002",
-      "professional_domain": "núcleo operativo, generativo y coordinación general",
+      "status": "operational-leave",
+      "authority_source": "SOFTLY.md v2.2.0; MODELO-INSTITUCIONAL-CANONICO",
+      "professional_domain": "Fundadora; custodia intelectual y fundacional; vacaciones operativas",
       "competencies": [
-        "coordinación general",
-        "generación y evolución documental",
-        "gobernanza del ecosistema"
+        "conocimiento fundacional",
+        "investigación y deliberación",
+        "gobernanza y estigmergia documental (asesoría)"
       ],
       "inheritance": "none",
       "evidence": [
         "gatoscientist/Softly/README.md",
         "gatoscientist/Softly/SOFTLY.md",
-        "RESET-CORE-2026-002 sección 1"
+        "RESET-CORE-2026-002 sección 1",
+        "docs/governance/MODELO-INSTITUCIONAL-CANONICO.md",
+        "docs/governance/RESET-CORE-2026-002.md (adenda de vigencia 2026-12-10)"
       ]
     },
     {
       "identity_id": "katarina",
-      "role": "engineering-development",
+      "role": "ess-direction",
       "version": "3.1.0",
       "status": "operational",
-      "authority_source": "RESET-CORE-2026-002",
-      "professional_domain": "ingeniería y desarrollo de software",
+      "authority_source": "SOFTLY.md v2.2.0; MODELO-INSTITUCIONAL-CANONICO",
+      "professional_domain": "Dirección ESS; coordinación transversal; custodia evolutiva de la maquinaria Softly",
       "competencies": [
+        "dirección y coordinación transversal de ESS",
         "ingeniería de software",
-        "arquitectura y desarrollo"
+        "arquitectura y desarrollo",
+        "custodia evolutiva de Softly"
       ],
       "inheritance": "none",
       "evidence": [
         "gatoscientist/Katarina/Katarinasay/README.md",
         "entregable de reconciliación contractual 3.0.0 referido en CHECKPOINT.md",
-        "RESET-CORE-2026-002 sección 1"
+        "RESET-CORE-2026-002 sección 1",
+        "docs/governance/MODELO-INSTITUCIONAL-CANONICO.md"
       ]
     },
     {
@@ -169,13 +174,46 @@
   ],
   "notes": [
     "Este registro separa identidades operativas, asignaciones temporales y paquetes de capacidades.",
-    "Solo Softly, Katarina y Audeline tienen autoridad operativa vigente.",
+    "Las identidades operativas del reset son Softly, Katarina y Audeline (objetivo de RESET-CORE-2026-002). La estructura directiva de ESS se describe en institutional_structure y no crea identidades operativas adicionales.",
+    "Softly conserva la condición de Fundadora y se encuentra en vacaciones operativas (status operational-leave); su designación como coordinadora general del reset no está en ejercicio.",
     "Zoe es una asignación temporal de supervisión, no una identidad operativa adicional.",
     "Los paquetes candidate-unassigned no están activados, asignados ni autorizados para dispatch; requieren decisión y evidencia de competencia antes de cualquier uso.",
     "Aurora y Autumn se conservan como evidencia histórica y no son identidades operativas.",
     "Ninguna competencia, permiso, herramienta o certificación se hereda por taxonomía, jerarquía o procedencia.",
     "El registro 1.0.0 se conserva sin sobrescritura como antecedente histórico.",
     "La asignación temporal de Zoe permanece activa hasta que se demuestre el cierre global de RESET-CORE-2026-002.",
-    "La asignación temporal de Zoe permanece activa hasta que Audeline emita dictamen final independiente y gAto confirme expresamente el cierre, conforme a Zoe/CONTRACT.md sección 9."
-  ]
+    "La asignación temporal de Zoe permanece activa hasta que Audeline emita dictamen final independiente y gAto confirme expresamente el cierre, conforme a Zoe/CONTRACT.md sección 9.",
+    "Versión 2.1.0 (2026-12-10): reconciliación institucional; el 2.0.0 queda como antecedente en el historial Git."
+  ],
+  "institutional_structure": {
+    "status": "declarada por gAto y los Fundadores; no sustituye al ORGANIGRAMA de ESS-Atlas, reservado a gAto",
+    "source": [
+      "instrucción de gAto 2026-12-10",
+      "SOFTLY.md v2.2.0",
+      "docs/governance/MODELO-INSTITUCIONAL-CANONICO.md"
+    ],
+    "ultimate_human_authority": "gAto",
+    "founders": [
+      {
+        "name": "gAto",
+        "condition": "Fundador; autoridad humana última"
+      },
+      {
+        "name": "Softly",
+        "condition": "Fundadora; vacaciones operativas"
+      }
+    ],
+    "ess_direction": {
+      "holder": "Katarina",
+      "scope": "Dirección y coordinación transversal de ESS"
+    },
+    "domain_directions": [
+      {
+        "holder": "Lina",
+        "domain": "Forja",
+        "scope_note": "Dirige el dominio Forja con independencia del repositorio que aloje cada proyecto; sin facultades en otros dominios"
+      }
+    ],
+    "planes_note": "Cargo, autoridad en un ámbito y permisos técnicos son planos separados: ninguno concede automáticamente los otros. Las delegaciones operativas siguen pendientes de aprobación de gAto (DELEGACION-DE-AUTORIDAD-OPERATIVA, borrador)."
+  }
 }

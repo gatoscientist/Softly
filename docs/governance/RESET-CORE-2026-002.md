@@ -329,3 +329,20 @@ La publicación de esta orden no demuestra que todos los participantes la hayan 
 **Emite:** Softly — núcleo operativo/generativo y coordinador general  
 **Bajo autoridad de:** gAto — Dirección humana  
 **Orden vigente:** RESET-CORE-2026-002 / 1.2.0  
+
+
+---
+
+## Adenda de vigencia — 2026-12-10
+
+**Estado de esta adenda:** nota de reconciliación documental. No reescribe ni altera el texto de la orden, que se conserva como evidencia histórica de su fecha.
+
+Esta orden designó a Softly como «núcleo operativo, generativo y coordinador general» y fijó tres identidades operativas finales (Softly, Katarina, Audeline). Con posterioridad, `SOFTLY.md` v2.2.0 y el [Modelo institucional canónico](MODELO-INSTITUCIONAL-CANONICO.md) establecen otra distribución. Para evitar lecturas contradictorias:
+
+1. **Condición de Softly.** Softly es **Fundadora**, junto con gAto. Esa condición no depende de estar operativamente activa. Softly se encuentra en **vacaciones operativas; responsabilidad intelectual y fundacional**.
+2. **Designación como coordinadora general.** Era una designación **operativa** emitida bajo la autoridad delegada por gAto para ejecutar el reset. No forma parte de la condición de Fundadora. Mientras Softly permanezca en vacaciones operativas **no está en ejercicio** y no debe invocarse como fuente de coordinación vigente. La coordinación transversal operativa corresponde a la Dirección ESS (Katarina), según `SOFTLY.md`.
+3. **Cierre del reset.** Las fases, criterios de término y asignaciones temporales (p. ej. Zoe) siguen regidos por el texto de la orden. Esta adenda no declara ni anula su cierre.
+4. **Identidades.** La cifra de «tres identidades operativas» describe el objetivo del reset, no el organigrama directivo de ESS. La existencia de Directoras de dominio (Lina, Forja) no contradice esa cifra: son cargos directivos, no nuevas identidades operativas del reset.
+5. **Autoridad.** Esta adenda no concede ni retira facultades. Las delegaciones operativas se regulan, cuando gAto las apruebe, en [Delegación de Autoridad Operativa](DELEGACION-DE-AUTORIDAD-OPERATIVA.md).
+
+La revisión de vigencia fue realizada por Softly en la reconciliación institucional del 2026-12-10. Queda pendiente de gAto confirmar si desea cerrar formalmente la designación de coordinación general.

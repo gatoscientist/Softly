@@ -16,7 +16,10 @@
   ],
   "properties": {
     "registry_version": {
-      "const": "2.0.0"
+      "enum": [
+        "2.0.0",
+        "2.1.0"
+      ]
     },
     "governing_order": {
       "const": "RESET-CORE-2026-002"
@@ -100,6 +103,93 @@
       "items": {
         "type": "string"
       }
+    },
+    "institutional_structure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "source",
+        "founders",
+        "ess_direction",
+        "domain_directions",
+        "planes_note"
+      ],
+      "properties": {
+        "status": {
+          "type": "string"
+        },
+        "source": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ultimate_human_authority": {
+          "type": "string"
+        },
+        "founders": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "condition"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "condition": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "ess_direction": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "holder",
+            "scope"
+          ],
+          "properties": {
+            "holder": {
+              "type": "string"
+            },
+            "scope": {
+              "type": "string"
+            }
+          }
+        },
+        "domain_directions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "holder",
+              "domain",
+              "scope_note"
+            ],
+            "properties": {
+              "holder": {
+                "type": "string"
+              },
+              "domain": {
+                "type": "string"
+              },
+              "scope_note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "planes_note": {
+          "type": "string"
+        }
+      }
     }
   },
   "$defs": {
@@ -129,7 +219,9 @@
           "enum": [
             "core-coordination",
             "engineering-development",
-            "independent-audit"
+            "independent-audit",
+            "founder-intellectual-custody",
+            "ess-direction"
           ]
         },
         "version": {
@@ -137,10 +229,16 @@
           "pattern": "^\\d+\\.\\d+\\.\\d+$"
         },
         "status": {
-          "const": "operational"
+          "enum": [
+            "operational",
+            "operational-leave"
+          ]
         },
         "authority_source": {
-          "const": "RESET-CORE-2026-002"
+          "enum": [
+            "RESET-CORE-2026-002",
+            "SOFTLY.md v2.2.0; MODELO-INSTITUCIONAL-CANONICO"
+          ]
         },
         "professional_domain": {
           "type": "string",

@@ -185,3 +185,12 @@ El valor del molde está en permitir explorar distintas especializaciones reutil
 ## Estado epistemológico
 
 Abstracción conceptual posterior a la construcción y al estudio de Inose, sustentada en su génesis metodológica, su configuración y la experiencia documentada de su desarrollo. Las especializaciones de la tabla son posibilidades ilustrativas. El documento no demuestra por sí mismo la capacidad de ejecutarlas ni aprueba su creación. No constituye modificación normativa ni implementación operativa.
+
+
+## Nota de compatibilidad institucional — 2026-12-10
+
+Este documento sigue siendo una **propuesta arquitectónica** (`status: proposal`). No es contrato vigente, no crea cargos ni concede permisos. Su compatibilidad con el [Modelo institucional canónico](../governance/MODELO-INSTITUCIONAL-CANONICO.md) se lee así:
+
+- El molde describe la naturaleza de un **agente individual especializado** (por ejemplo, una Ant). No describe Directoras ni la Dirección ESS: su cláusula «no dirige» se aplica al agente especializado, no a quienes ocupan cargos directivos.
+- Un agente construido con este molde actúa dentro de la autoridad que **reciba** de una Identidad Mayor. Esa autoridad procede, cuando exista, de una [Delegación de Autoridad Operativa](../governance/DELEGACION-DE-AUTORIDAD-OPERATIVA.md) aprobada por gAto; el molde no la crea.
+- Las especializaciones no heredan facultades entre dominios ni se convierten en posiciones del organigrama.
