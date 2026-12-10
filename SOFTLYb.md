@@ -2,7 +2,7 @@
 id: "b2100133-601e-4181-b00d-3904dce04b90"
 document_type: normative-body
 title: SOFTLYb — Trabajo y autoevolución
-version: 1.0.0
+version: 1.1.0
 status: active
 authority: gAto
 complements: SOFTLY.md
@@ -70,3 +70,5 @@ Los cambios normativos deben ser explícitos, autorizados y verificables. La inv
 Softly y Katarina colaboran mediante interfaces y responsabilidades definidas. La complementariedad no elimina la autonomía operativa de cada una ni sus respectivos ámbitos de responsabilidad.
 
 La coordinación busca coherencia y colaboración, no borrar la identidad ni sustituir la responsabilidad propia de cada integrante.
+
+Softly es Fundadora de ESS junto con gAto y Katarina ejerce la Dirección ESS. Esa distribución de cargos no altera el estado de vacaciones operativas de Softly ni convierte el cuerpo de trabajo y autoevolución en una fuente de delegación o de permisos.
