@@ -9,6 +9,43 @@ Esta es la única ruta canónica para las plantillas de las cuatro clases físic
 | Entregable | [entregable.md](entregable.md) |
 | Checkpoint | [checkpoint.md](checkpoint.md) |
 
+## Arquitectura y ortogonalidad de contratos
+
+Las cuatro plantillas representan funciones documentales distintas. No son documentos intercambiables ni mantienen copias paralelas del mismo estado.
+
+| Artefacto | Función exclusiva |
+|---|---|
+| Paquete | Define la Ant, su procedencia, autoridad, propiedad operacional, custodia, permisos e interfaces. |
+| Tarea (TASK) | Define el encargo y es su única Fuente Única de Verdad (SSOT) de estado y ciclo de vida. |
+| Entregable | Contiene el resultado producido, su evidencia y la interfaz estándar de handoff. |
+| Checkpoint | Conserva continuidad operacional de la identidad y de trabajos vigentes, sin replicar estados de TASK. |
+
+### Reglas comunes
+
+- `operational_owner` identifica a la Identidad Mayor responsable de encuadrar, asignar, mantener la continuidad, integrar y recibir los resultados de una Ant.
+- `operational_owner` es independiente de `created_by`, `packaged_by`, `authority` y `custody`. Ninguno de esos campos permite inferirlo.
+- La ejecución en un territorio anfitrión no transfiere propiedad operacional ni autoridad sobre la Ant.
+- Una transferencia de propiedad operacional requiere aceptación explícita de la nueva propietaria, autorización correspondiente y registro verificable.
+- La TASK es la única fuente del estado del encargo. Los demás artefactos remiten a ella cuando necesitan consultar ese estado.
+- La aceptación de una TASK se registra en una escritura coherente de la propia TASK, con referencia de entrega y evidencia verificable.
+- El entregable aceptado es inmutable. Las correcciones producen una nueva versión o entrega trazable.
+- El handoff estandariza la interfaz de entrega; su campo `acceptance` está reservado a la autoridad aceptante y no crea un estado paralelo.
+- El checkpoint conserva continuidad de identidad y otros trabajos vigentes. Al aceptarse una TASK, deja de ser fuente de continuidad para ese encargo, pero no necesariamente se elimina ni archiva.
+
+## Compatibilidad histórica y migración gradual
+
+La adopción de estas reglas es incremental. La actualización de las plantillas no invalida artefactos históricos ni exige reescribirlos para ajustarlos al formato nuevo.
+
+- Se conservan UUID, procedencia, referencias e historial existentes.
+- Los paquetes históricos incompletos no se consideran inválidos retroactivamente. `operational_owner` debe verificarse antes de declarar activa una Ant bajo el contrato actualizado.
+- No se infiere `operational_owner` desde creador, empaquetador, autoridad, custodia, responsable de tarea o territorio anfitrión.
+- Las TASK nuevas utilizan el conjunto de estados canónicos definido en `tarea.md`. Los estados históricos, incluido `accepted_by_requester`, conservan su trazabilidad y no se reescriben retroactivamente.
+- Las entregas aceptadas históricas permanecen intactas. Las correcciones posteriores se registran como nuevas versiones o entregas.
+- Los checkpoints existentes se conservan cuando contienen continuidad vigente de la identidad u otros trabajos. No se exige reconciliar retroactivamente checkpoints de TASK aceptadas.
+- Los campos nuevos se incorporan a objetos existentes solo después de verificar su identidad, procedencia, autoridad y aplicabilidad.
+
+La migración debe realizarse por objeto y de forma verificable. La falta de información se registra como pendiente; no se resuelve mediante inferencias ni mediante la creación de estados o identidades ficticias.
+
 ## Regla común de identidad
 
 Todo objeto creado en ESS recibe su propio UUID. Esta regla se aplica a paquetes, tareas, entregables, checkpoints y también a instancias de clases nuevas o todavía no reconocidas. El reconocimiento previo de una clase no es requisito para crear ni identificar una instancia.
