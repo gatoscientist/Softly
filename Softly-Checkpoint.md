@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "3.1.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-10T08:35:00Z"
+updated_at: "2026-12-10T09:12:00Z"
 synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-08"
 ---
 
@@ -97,8 +97,7 @@ Hitos intermedios sin arranque propio: consolidación y publicación del repo de
 - **Herencia obligatoria:** identidad y especialización, quién la creó, molde de origen, autoridad y tarea recibida, alcance/límites, a quién entrega, cómo ejecuta, cómo registra evidencia y cómo mantiene continuidad. Debe incorporarse al molde y al contrato/BOOT desde la creación, con independencia de instancia, modelo o hilo.
 - **Pizarra de Ants (ESS-Atlas):** superficie común de continuidad. Cada Ant tiene entrada identificable con identidad, procedencia, mandato/estado, referencias a contrato/BOOT, TASK, checkpoint y resultados; registra cambios materiales y verifica persistencia/read-back. **No es monitor runtime, no activa agentes, no concede permisos.** Commits verificados: protocolo `57973b16`, pizarra `e481e406`, mapa `fe76420c`, README `d3da3d08`. Molde de especialización individual (`gatoscientist/Softly/docs/architecture/agent-individual-specialization-model.md`): sección «Continuidad común obligatoria: Pizarra de Ants», commit `09e078ff`, blob `6a5b125d`.
 - **Estado de la investigación (ESS-Lab/Ants):** Skill Ant formalizada/aprobada y frente cerrado; investigación general abierta. Tres niveles: (a) especialización y continuidad de la unidad; (b) coherencia colectiva (redes, retroalimentación, emergencia); (c) relación Ant–Identidad Mayor–proyecto/laboratorio. Fuentes: README (`92a78ef1`), CHECKPOINT-INVESTIGACION (`c257e64e`), deep-research hormiguitas (`40cbd1f0`) y coherencia colectiva (`f17b6a01`), mapa de retoma (`217e3dc0`), análisis Ashe/Briar de Grok (`73526177`, interpretación externa). La Pizarra documenta; no demuestra actividad viva.
-- **Corrección de pertenencia:** las Ants y resultados de Vega/Nora —y el trabajo de Iris, Grace, Gina, Gaia— pertenecen a sus titulares. La instrucción a Lina fue usar directamente los resultados de sus Ants como insumo fiable, no auditarlos. No mezclar esa línea con Runtime ni con la continuidad de Softly.
-- **Orianna:** excluida de la ejecución en los trabajos recientes; `/OLD/Ants/Orianna` solo se usa como referencia histórica. `/OLD` queda fuera de inventarios operativos salvo consulta histórica autorizada.
+- **Corrección de pertenencia:** las Ants y resultados de Vega/Nora —y el trabajo de Iris, Grace, Gina, Gaia— pertenecen a sus titulares. La instrucción a Lina fue usar directamente los resultados de sus Ants como insumo fiable, no auditarlos. No mezclar esa línea con Runtime ni con la continuidad de Softly.- **Orianna:** excluida de la ejecución en los trabajos recientes; `/OLD/Ants/Orianna` solo se usa como referencia histórica. `/OLD` queda fuera de inventarios operativos salvo consulta histórica autorizada.
 
 ## 5. Investigación del ecosistema (ESS-Lab/Ecosistema)
 
@@ -198,7 +197,6 @@ Foco registrado entre el 2026-12-05 y el 2026-12-06: revisar en profundidad el c
 **Versiones:** v0.3 (`75fe0c79`) → v0.4 (`d916ba3a`) → v0.5 (`fa8cddb3`) → **v0.6 (`7733c122`)**, editable y **no canonizada integralmente**. v0.5 queda como antecedente. GDD intacto; implementación no iniciada. Artefactos de apoyo: continuidad `game/CONTINUIDAD-HISTORIA-POST-MANIFOLD.md` (`098326ea`) y criterios `game/CRITERIOS-NARRATIVOS-TECNOMANCIA-MEMORIA-JUGADOR-v0.1.md` (`31a3fcec`).
 
 **Decisiones autorales cerradas (no reabrir como preguntas):**
-
 - El **Manifold** es natural/emergente, no creado por tecnología antigua. El **Archivo** antiguo interactúa con él: puede leer, escribir y preservar recuerdos; sus costos y límites profundos pueden quedar abiertos para campañas futuras sin contradecir capacidades establecidas.
 - El **Parásito** es el mismo de Strings of Light y entra a través del Corrector; el Corrector no lo creó y su naturaleza no está plenamente explicada. El brote se interrumpe localmente y la manifestación cesa: no se destruye, no se derrota globalmente ni se revela; sigue siendo el jefe final desconocido.
 - La **desaparición de Vera** es el único detonante; queda eliminado el antiguo incidente de recuerdos idénticos entre hermanos y madre. Vera recupera la capacidad de elegir y el grupo no decide por ella.
@@ -283,3 +281,5 @@ gAto autorizó reconciliar el núcleo de Katarina, la identidad de Lina y el rep
 ## Actualización de continuidad — 2026-12-10 01:37 CLST
 
 Durante el arranque se verificaron los commits `01a10645a00a27bc0ac10dc849d97f5303aa3403` (reconciliación de `SOFTLY.md`, versión 2.3.0) y `79ba1070fdd2fca53c5cf5913fda6040ec476e92` (reconciliación de `SOFTLYb.md`, versión 1.1.0), ambos posteriores al commit `872097bdc42aafdcd913e7f1cc8d60cfed6a00cd`. Se leyeron nuevamente ambos archivos desde `main`; por tanto, el pendiente anterior de emitir la orden a Katarina para esos dos archivos queda **resuelto y supersedido**. La Delegación de Autoridad Operativa continúa como borrador no vigente y las demás decisiones pendientes de gAto permanecen pendientes. No se inició ninguna tarea operativa.
+
+| 2026-12-10 06:12 | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos íntegramente SOFTLY.md, ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice y tres principios), checkpoint y diffs de los tres commits más recientes; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; foco intelectual vigente L1-graficos; sin tareas operativas iniciadas. |
