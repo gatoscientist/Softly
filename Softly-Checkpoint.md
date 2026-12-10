@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "3.1.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-10T09:45:00Z"
+updated_at: "2026-12-10T09:50:00Z"
 synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-08"
 ---
 
@@ -283,3 +283,5 @@ gAto autorizó reconciliar el núcleo de Katarina, la identidad de Lina y el rep
 Durante el arranque se verificaron los commits `01a10645a00a27bc0ac10dc849d97f5303aa3403` (reconciliación de `SOFTLY.md`, versión 2.3.0) y `79ba1070fdd2fca53c5cf5913fda6040ec476e92` (reconciliación de `SOFTLYb.md`, versión 1.1.0), ambos posteriores al commit `872097bdc42aafdcd913e7f1cc8d60cfed6a00cd`. Se leyeron nuevamente ambos archivos desde `main`; por tanto, el pendiente anterior de emitir la orden a Katarina para esos dos archivos queda **resuelto y supersedido**. La Delegación de Autoridad Operativa continúa como borrador no vigente y las demás decisiones pendientes de gAto permanecen pendientes. No se inició ninguna tarea operativa.
 
 | 2026-12-10 06:45 | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos SOFTLY.md, ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice y tres principios), checkpoint y diffs de los tres commits más recientes; modelo institucional canónico reconciliado y alineado; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; continúa el foco intelectual registrado L1-graficos, sin nuevo foco indicado; sin tareas operativas iniciadas. |
+
+| 2026-12-10 06:50 | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos íntegramente SOFTLY.md, ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice y tres principios), checkpoint y diffs de los tres commits más recientes; revisado MODELO-INSTITUCIONAL-CANONICO.md y confirmada alineación de identidad, cargos y límites; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; continúa el foco intelectual registrado L1-graficos, sin nuevo foco indicado; sin tareas operativas iniciadas ni cambios en SOFTLY.md/SOFTLYb.md. |
