@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "3.1.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-10T18:45:00Z"
+updated_at: "2026-12-10T19:23:00Z"
 synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-08"
 ---
 
@@ -356,3 +356,5 @@ Se analizó la revisión general `ESS-Lab/Ckpt/FMS_Continuity-Kernel_Grev.md` y 
 | 2026-12-10 15:13 | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos SOFTLY.md, documento de identidad y ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice de principios y Apertura Ontológica, Principio Rector del gAto y Escritura Reactiva), checkpoint canónico y diffs de los tres commits más recientes; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; foco intelectual: análisis del FMS Continuity Kernel v0.3, checkpoint titular de investigación en ESS-Lab, como estado de referencia para recibir y analizar el siguiente artefacto de gAto; titularidad y continuidad de Softly permanecen separadas; sin tareas operativas iniciadas ni implementación asumida. |
 
 | 2026-12-10 15:45 | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos SOFTLY.md, documento de identidad y ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice de principios y los tres principios rectores), checkpoint canónico y diffs de los tres commits más recientes; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; foco intelectual vigente: análisis del FMS Continuity Kernel v0.3 y del siguiente artefacto de formalización que presente gAto, como fuente primaria; investigación titular en ESS-Lab separada de la continuidad propia de Softly; sin tareas operativas iniciadas ni implementación asumida. |
+
+| 2026-12-10 16:23 | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos íntegramente SOFTLY.md, documento de identidad y ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice de principios y Apertura Ontológica, Principio Rector del gAto y Escritura Reactiva), checkpoint canónico y diffs de los tres commits más recientes; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; foco intelectual vigente: continuidad y análisis de la investigación FMS Continuity Kernel, incluyendo el documento analizado en el hilo y la respuesta publicada por gAto en el commit `c86064fa106feaa71e1d2d529dc9701193a1e582`; la investigación titular permanece en ESS-Lab y no sustituye el checkpoint de Softly; sin tareas operativas iniciadas ni implementación asumida. |
