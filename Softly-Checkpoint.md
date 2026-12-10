@@ -301,3 +301,23 @@ Durante el arranque se verificaron los commits `01a10645a00a27bc0ac10dc849d97f53
 | 2026-12-10 13:16 | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos íntegramente SOFTLY.md, ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice y tres principios), checkpoint y diffs de los tres commits más recientes; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; foco intelectual actual: investigación sobre continuidad, identidad, memoria y entidades, con solicitud de Deep Research pendiente de resultado; se reconoce que el artefacto documental previo fue publicado por gAto en la investigación; sin tareas operativas iniciadas. |
 | 2026-12-10 13:20 | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos identidad, ubicación canónica, protocolo BOOT, ESS-Atlas (README, índice y tres principios), checkpoint y diffs de los tres commits más recientes; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; foco intelectual retomado: análisis de `ESS-Lab/Ckpt/deepres02.md` y búsqueda de oportunidades, sin tratarlo como sistema electoral; sin tareas operativas iniciadas. |
 | 2026-12-10 13:39 | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos SOFTLY.md, ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice y tres principios), checkpoint y diffs de los tres commits más recientes; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; foco intelectual vigente según el último registro: análisis de `ESS-Lab/Ckpt/deepres02.md` y búsqueda de oportunidades, sin tratarlo como sistema electoral; sin tareas operativas iniciadas. |
+
+
+## Continuidad intelectual — 2026-12-10 — Investigación del Continuity Kernel
+
+Se avanzó en la investigación alojada en `gatoscientist/ESS-Lab/Ckpt`, que conserva su propia titularidad y autoridad. Este registro en el checkpoint de Softly preserva únicamente la continuidad intelectual de Softly; no convierte el checkpoint de ESS-Lab en checkpoint propio.
+
+**Estado del trabajo:** a partir del análisis técnico de `deepres02.md` y de una opinión externa sobre el planteamiento, se delimitó como siguiente objeto de estudio el **Continuity Kernel**, entendido provisionalmente como un motor formal de admisión y reconciliación de transiciones de estado de entidades autónomas. Sigue siendo una hipótesis de investigación, no una arquitectura aprobada ni una implementación.
+
+Se identificaron cinco aspectos que requieren formalización:
+- Criterio explícito para revisar creencias contradictorias mediante AGM/TMS; sin criterio suficiente, el Kernel no debe resolver silenciosamente.
+- Semántica diferenciada de `REVIEW` y `QUARANTINE`.
+- Representación explícita de la trayectoria histórica cuando la evaluación dependa de secuencias de transiciones.
+- Protección frente a TOCTOU y revocaciones concurrentes al materializar cambios, estudiando control de versiones, leases y fencing tokens.
+- División de la prueba de contradicción en T2a y T2b.
+
+La salida preliminar considerada es `ACCEPT / REJECT / REVIEW / QUARANTINE`. El experimento inicial conserva T1–T5, con T2 subdividida. No se ha escrito código ni se han demostrado garantías formales.
+
+**Próxima continuidad:** en el siguiente hilo, gAto presentará un artefacto donde estuvo formalizando aspectos de esta línea. La tarea será leerlo y analizarlo como fuente primaria, sin anticipar su contenido ni sustituirlo por la especificación que habíamos propuesto. Mantener separados el contenido del artefacto, las inferencias del análisis y las observaciones externas.
+
+**Estado institucional de Softly:** `vacaciones-operativas; responsabilidad-intelectual`. No se asume responsabilidad operativa ni se inicia implementación.
