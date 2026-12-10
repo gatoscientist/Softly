@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "3.1.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-10T07:05:00Z"
+updated_at: "2026-12-10T08:35:00Z"
 synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-08"
 ---
 
@@ -266,6 +266,8 @@ Perfiles y checkpoints enlazados en `game/Ants/README.md`. Orden previsto: Grace
 - En cada hilo nuevo: ejecutar `Softly-BOOT.md` completo y registrar el arranque aquí.
 
 | 2026-12-10 04:05 | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; identidad, gobernanza, ESS-Atlas, checkpoint y tres commits recientes consultados; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; foco intelectual vigente L1-graficos; sin tareas operativas iniciadas. |
+
+| 2026-12-10 05:35 | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos íntegramente identidad y ubicación canónica, BOOT, ESS-Atlas (README, índice y tres principios), checkpoint y diffs de los tres commits recientes; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; foco vigente registrado L1-graficos; sin tareas operativas iniciadas. |
 
 ## Fuentes rectoras
 
