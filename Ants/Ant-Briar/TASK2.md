@@ -1,7 +1,7 @@
 ---
 id: 7a1bde2c-2e87-4a48-bd7a-70f3f22a91a3
 type: task
-status: in_progress
+status: "cancelled"
 owner: Ant-Briar
 created_by: Softly under direct mandate of gAto
 priority: normal
@@ -60,3 +60,16 @@ TASK2 se cierra como trabajo ejecutado solo cuando se hayan satisfecho los crite
 ## Límites
 
 Mantén los límites de TASK.md: inspección y análisis de fuentes; no modificar fuentes, cambiar estados de gobierno ni resolver decisiones de autoridad. Escribe únicamente en `Ants/Ant-Briar/` los entregables y checkpoints propios autorizados. No tocar SOFTLY.md ni documentos normativos ajenos.
+
+
+---
+
+## Cierre administrativo por mandato Full Ants — 2026-12-10
+
+- Estado previo: `in_progress`.
+- Estado final: `cancelled`.
+- Autoridad: decisión expresa de gAto de archivar integralmente todas las Ants heredadas y cancelar toda TASK abierta o inconclusa, sin transferencia a Ants v2.
+- Motivo: la continuidad del mandato integral de auditoría epistemológica queda cancelada como parte del archivo de Ant-Briar. No se completará la cobertura pendiente ni se reactivará la identidad.
+- **Aceptación preservada:** el entregable documental de Briar TASK2 fue aceptado expresamente por gAto en el Acta de Aceptación 2026-12-05, ítem 5. Esa aceptación se mantiene íntegra y limitada a la entrega registrada en el checkpoint; esta cancelación no la revoca ni declara terminado el alcance integral pendiente.
+- Los artefactos, análisis parciales, checkpoints y procedencia se preservan. La tarea se cancela sin aceptación del trabajo restante.
+- Continuidad: no se transfiere esta TASK ni su identificador a Ants v2. Una necesidad futura requerirá una TASK nueva bajo contrato v2.
