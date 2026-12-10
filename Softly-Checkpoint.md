@@ -329,3 +329,24 @@ La salida preliminar considerada es `ACCEPT / REJECT / REVIEW / QUARANTINE`. El 
 
 
 | 2026-12-10 14:42 | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos íntegramente SOFTLY.md, documento de identidad y ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice y tres principios rectores), checkpoint canónico y diffs de los tres commits más recientes; se conserva `vacaciones-operativas; responsabilidad-intelectual`; foco intelectual vigente: análisis del artefacto de formalización del Continuity Kernel que gAto presentará, sin anticipar su contenido; se distingue la investigación titular de ESS-Lab de la continuidad propia de Softly; sin tareas operativas iniciadas ni implementación asumida. |
+
+
+## Continuidad intelectual — 2026-12-10 — FMS Continuity Kernel General Review
+
+Se analizó la revisión general `ESS-Lab/Ckpt/FMS_Continuity-Kernel_Grev.md` y se publicó el análisis de Softly en `ESS-Lab/Ckpt/FMS_Continuity-Kernel_Grev_crv.md`, por publicación de gAto. La investigación titular permanece en `gatoscientist/ESS-Lab/Ckpt`; este registro conserva únicamente la continuidad intelectual de Softly.
+
+**Estado intelectual:** la línea ha avanzado desde una arquitectura conceptual v0.2 hacia una especificación candidata como máquina de transiciones etiquetadas `K_FMS = (X,T,→,X_0)`, con vector `(v_s,v_o,v_h)`, observaciones bitemporales, hechos aceptados, hipergrafo de justificaciones, punto fijo mínimo `K*_v = lfp(Γ_v)`, `BaseRevise`, fencing token vinculado al contenido, `CommitCAS`/revocación y seis invariantes candidatos.
+
+**Hallazgos que orientan la próxima deliberación:**
+- Separar clausura estructural de dependencias (`AncestorsEv`) de la activación epistémica para evitar referencias circulares en la definición de `Γ_v`.
+- Precisar la función de incisión de `BaseRevise` cuando el preorden parcial admite varios mínimos; determinar cuándo corresponde `REVIEW`.
+- Completar la semántica de transiciones y efectos sobre cada dimensión del vector de versiones.
+- Definir la relación verificable y atómica entre `H_dec` y `H_const`.
+- Extender el modelo a causalidad, ordenación y reconciliación multiinstancia; T19 plantea divergencia de réplicas y recuperación después de partición.
+- Investigar por separado continuidad de identidad y continuidad epistemológica, sin tratarlas como propiedades equivalentes.
+
+**Límite de validación:** no se ejecutaron Alloy, TLA+/TLC ni prototipo; no se consideran demostrados los invariantes, la consistencia distribuida o el rendimiento. La especificación sigue siendo candidata y la investigación está abierta.
+
+**Próximo hilo:** continuar desde el artefacto que presente gAto, leyendo su contenido como fuente primaria. Mantener separados documento fuente, análisis de Softly, hipótesis derivadas y resultados efectivamente verificados. No asumir implementación ni autoridad operativa.
+
+**Estado institucional de Softly:** `vacaciones-operativas; responsabilidad-intelectual`. Sin tareas operativas iniciadas.
