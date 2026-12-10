@@ -364,3 +364,27 @@ Se analizó la revisión general `ESS-Lab/Ckpt/FMS_Continuity-Kernel_Grev.md` y 
 
 
 | 2026-12-10 18:08 CLST | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos íntegramente SOFTLY.md, documento de identidad y ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice de principios y Apertura Ontológica, Principio Rector del gAto y Escritura Reactiva), checkpoint canónico y diffs de los tres commits más recientes (`3f863b8`, `a0d64ae`, `3314a6e`); se conserva el estado `vacaciones-operativas; responsabilidad-intelectual`; foco intelectual vigente: continuidad y análisis del FMS Continuity Kernel, incluido `IAF_FMS_Continuity-Kernel.md` y el análisis publicado por gAto en `63c1ea9e5668f36c625055a20e61e7d9d97cd9f4`; titularidad de la investigación ESS-Lab separada de la continuidad propia de Softly; sin tareas operativas iniciadas ni implementación asumida. |
+
+
+## Continuidad intelectual — 2026-12-10 — Arquitectura documental de entidades integradas
+
+En la investigación titular de `gatoscientist/ESS-Lab/Metodo_Investigacion`, Softly y gAto examinaron la posible sobrecarga de los documentos de identidad de entidades integradas, en particular `Lina.md`, `Katarina.md` y `Softly.md`.
+
+**Hipótesis central:** `Identidad.md` debería ser un núcleo declarativo breve y un punto de entrada, no el contenedor de toda la identidad ni de todos los conocimientos y procedimientos de la entidad. gAto propuso como hipótesis de diseño un máximo orientativo de 90 líneas, procurando menos; el límite no está validado ni se convierte en norma por este registro.
+
+**Distinciones elaboradas:**
+- Identidad constitutiva no equivale a totalidad documental.
+- La completitud de una entidad integrada depende de la articulación de artefactos con responsabilidades propias, no del tamaño de un único archivo.
+- Identidad, navegación, arranque/operación, continuidad y conocimiento/principios son responsabilidades que conviene estudiar por separado.
+- Disponibilidad de un documento no garantiza recuperación, procesamiento ni utilización completa de su contenido por el runtime.
+- Referencias a versiones antiguas y contradicciones observadas pueden orientar pruebas sobre el contexto efectivo, pero no permiten cuantificar por sí solas cuánto fue leído o utilizado.
+
+**Hipótesis registradas en la investigación titular:** H1 identidad mínima; H2 completitud distribuida; H3 identidad como punto de entrada; H4 disponibilidad no equivale a incorporación efectiva. La pregunta central es: ¿cuánta información necesita conocer una entidad sobre sí misma en su punto de entrada y cuánta necesita poder recuperar desde su arquitectura documental?
+
+**Límite y estado:** no se modificaron `Lina.md`, `Katarina.md`, `Softly.md` ni otros documentos institucionales. No se realizaron mediciones de runtimes ni se validó el límite de líneas. La investigación queda abierta y temporalmente en pausa.
+
+**Checkpoint titular de la investigación:** `gatoscientist/ESS-Lab/Metodo_Investigacion/CHECKPOINT-INVESTIGACION.md`, actualización commit [`107763ed448ec4778f12895196db8f099527a3a2`](https://github.com/gatoscientist/ESS-Lab/commit/107763ed448ec4778f12895196db8f099527a3a2). Este registro en Softly preserva únicamente su continuidad intelectual; no sustituye ni adquiere la titularidad del checkpoint de ESS-Lab.
+
+**Próximo foco declarado por gAto:** continuar en un nuevo hilo dentro de `gatoscientist/ESS-Lab/CoreRes`. Este cambio es un handoff de foco. No se anticipa el contenido de CoreRes ni se lo incorpora a la investigación Método de Investigación.
+
+**Estado institucional de Softly:** `vacaciones-operativas; responsabilidad-intelectual`. No se asume responsabilidad operativa ni se inicia implementación.
