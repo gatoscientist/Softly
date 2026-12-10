@@ -19,3 +19,15 @@ Sarina debe recorrer cada carpeta y archivo de `/Softly` para:
 ## Fuente Normativa
 -   `SOFTLY.md` (para entender la identidad actual).
 -   `SOFTLYb.md` (para entender el funcionamiento esperado).
+
+
+---
+
+## Registro de archivo Full Ants — 2026-12-10
+
+- Estado documental previo: no explicit status.
+- Estado de identidad: `retired`; archivo histórico.
+- Autoridad: decisión expresa de gAto de archivar integralmente todas las Ants heredadas y comenzar Ants v2 desde cero.
+- La identidad no se migra, reactiva ni reutiliza. No se altera la autoría ni la procedencia.
+- Las TASK y entregas asociadas conservan sus registros; las tareas no terminales se cancelan por separado. Las aceptaciones existentes permanecen válidas dentro de su alcance.
+- Preservación: se mantienen íntegros este artefacto, sus referencias, historial Git y entregables relacionados.
