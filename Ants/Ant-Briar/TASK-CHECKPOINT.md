@@ -74,3 +74,10 @@ El inventario, análisis y entrega están persistidos en `main`. La relectura de
 
 **Estado de trabajo:** recorrido completo; análisis y artefactos entregados.  
 **Aceptación:** reservada a gAto. Un commit de Briar no constituye aceptación.
+
+
+---
+
+## Cierre de continuidad por decisión Full Ants — 2026-12-10
+
+Ant-Briar queda retirada y archivada. Su TASK2, que figuraba `in_progress`, queda `cancelled` por decisión expresa de gAto. **La aceptación del entregable documental registrado en el Acta de Aceptación 2026-12-05, ítem 5, se conserva** y no se revoca. La aceptación no equivale a terminar la cobertura integral pendiente; el trabajo restante queda cancelado sin aceptación. Este checkpoint permanece como evidencia histórica, no como instrucción de continuidad. No reactivar ni borrar.
