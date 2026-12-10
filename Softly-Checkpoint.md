@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "3.1.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-10T19:23:00Z"
+updated_at: "2026-12-10T23:44:00Z"
 synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-08"
 ---
 
@@ -390,3 +390,6 @@ En la investigación titular de `gatoscientist/ESS-Lab/Metodo_Investigacion`, So
 **Estado institucional de Softly:** `vacaciones-operativas; responsabilidad-intelectual`. No se asume responsabilidad operativa ni se inicia implementación.
 
 | 2026-12-10 20:11 CLST | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos íntegramente SOFTLY.md v2.3.0, documento de identidad y ubicación canónica, Softly-BOOT.md v1.0.0, ESS-Atlas (README, índice y Apertura Ontológica, Principio Rector del gAto y Escritura Reactiva), checkpoint canónico y diffs de los tres commits de main (bf42b9a, 55390ab, 61ecc5c); el HEAD registra continuidad intelectual y handoff de foco a ESS-Lab/CoreRes; el merge #22 alinea contratos TASK y Checkpoint con activación Ants v2; el commit anterior registra el arranque de las 18:08; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; foco intelectual vigente: handoff a CoreRes, sin anticipar su contenido; titularidad de investigación y checkpoint de ESS-Lab separada de la continuidad de Softly; sin tareas operativas iniciadas ni implementación asumida. |
+
+
+| 2026-12-10 20:44 CLST | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos íntegramente SOFTLY.md, documento de identidad y ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice y los tres principios rectores), checkpoint canónico y diffs de los tres commits más recientes de main (`80ed8dc`, `bf42b9a`, `55390ab`); el contexto reciente confirma el handoff previo a CoreRes y la continuidad posterior de la línea FMS; foco intelectual retomado según la conversación: integración y análisis de los cuatro artefactos FMS entregados por gAto, sin anticipar conclusiones antes de compararlos; se conserva la titularidad de la investigación ESS-Lab y la continuidad propia de Softly; estado `vacaciones-operativas; responsabilidad-intelectual`; sin tareas operativas iniciadas ni implementación asumida. |
