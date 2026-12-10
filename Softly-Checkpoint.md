@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "3.1.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-10T09:12:00Z"
+updated_at: "2026-12-10T09:45:00Z"
 synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-08"
 ---
 
@@ -52,8 +52,7 @@ synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-0
 |---|---|
 | 2026-12-04 22:40 | Arranque inicial tras vacaciones; lectura completa de SOFTLY.md, Atlas y checkpoint. |
 | 2026-12-05 02:45 | Apertura de la investigación del ecosistema; mapa ESS-Atlas/ESS-Lab; foco Ants. |
-| 2026-12-05 04:04 | Lectura de las cinco líneas; comprobaciones LangGraph, GitHub Agentic Workflows y Agent Skills. |
-| 2026-12-05 09:30 | Estudio de hallazgos de Elena y Emilia; distinciones estado/coordinación. |
+| 2026-12-05 04:04 | Lectura de las cinco líneas; comprobaciones LangGraph, GitHub Agentic Workflows y Agent Skills. || 2026-12-05 09:30 | Estudio de hallazgos de Elena y Emilia; distinciones estado/coordinación. |
 | 2026-12-05 09:56 | Apertura de Runtime en ESS-Lab; retoma del foco. |
 | 2026-12-05 10:27 | Retoma de Runtime. |
 | 2026-12-05 12:39 | Corrección: Ants de Lina (Vega/Nora) separadas de Runtime. |
@@ -107,8 +106,7 @@ Estructura creada en `ESS-Lab/Ecosistema/Investigacion-5-Lineas/` (coordinador `
 
 - **L1 — Cartografía de mecanismos:** aislar mecanismos y su evidencia, sin agrupar por marca o semejanza superficial.
 - **L2 — Composición arquitectónica:** cómo se conectan mecanismos en sistemas completos, con dependencias y trade-offs.
-- **L3 — Memoria, continuidad y coordinación:** separar conocimiento persistente, recuperación de estado y coordinación entre actores.
-- **L4 — Documento y runtime:** sustrato documental persistente vs procesos activos que mantienen estado, orquestan o ejecutan.
+- **L3 — Memoria, continuidad y coordinación:** separar conocimiento persistente, recuperación de estado y coordinación entre actores.- **L4 — Documento y runtime:** sustrato documental persistente vs procesos activos que mantienen estado, orquestan o ejecutan.
 - **L5 — Gobernanza y trazabilidad:** norma declarada, permisos efectivos, acción ejecutada, verificación y procedencia.
 
 Comprobaciones iniciales documentales (no conclusiones): LangGraph distingue checkpointer por thread y Store entre threads; GitHub Agentic Workflows usa permisos de lectura por defecto y safe outputs validados; Agent Skills Specification define paquetes portátiles con `SKILL.md`. Conclusión provisional de L5 sobre Deepres L5 (`6acf25b6`; artefacto `cc795fb9`): la cadena autoridad/regla → aplicación → ejecución → efecto → evidencia/reconstrucción contiene discontinuidades; requiere auditoría bibliográfica; L5 sigue abierta.
@@ -162,7 +160,6 @@ Investigación abierta sobre oportunidades comerciales derivadas de capacidades 
 Son opciones investigadas, no contactos establecidos, postulaciones enviadas ni fondos adjudicados; condiciones y convocatorias deben verificarse al actuar. La ayuda acompaña el avance en curso: no es requisito previo, auditoría ni freno.
 ## 8. Papper (ESS-Lab/Papper)
 Cuaderno de exploración libre y registro: no exige convertir observaciones en propuestas, experimentos ni tareas. Su checkpoint pertenece a Papper. Foco registrado el 2026-12-05: PDF grande y preparación de tareas para dos Ants (Orianna excluida) con entregables en `ESS-Forge/softly-android`; la selección y asignación efectiva corresponden al flujo operativo autorizado.
-
 ## 9. Auditoría Lina HTML — estado
 
 - Fase documental **terminada y publicada**: Iris completó estrategia final, artefacto auxiliar, documentación y pruebas aisladas (commits reportados por gAto: estrategia `e125af8f`, checkpoint Iris `b2e8f2fb`, README `4c558a03`, tablero `f2c51fb3`, TASK rectificada `1e040f19`, corrección `6551a625`; referencias reportadas, no verificadas independientemente por Softly). Nora publicó su auditoría independiente.
@@ -217,8 +214,7 @@ Foco registrado entre el 2026-12-05 y el 2026-12-06: revisar en profundidad el c
 | Ant | Tarea | Estado |
 |---|---|---|
 | Grace | TASK-001 y TASK-002 | **delivered, accepted, ready** (decisión de gAto); no repetir |
-| Grace | TASK-GRACE-003 — auditoría de continuidad v0.6 (causalidad, cronología, continuidad por capítulo, evidencia/revelaciones, conocimiento de personajes, estados Custodia/Archivo, agencia de Vera, vacíos) | preparada, pendiente de invocación |
-| Gina | TASK-GINA-002 — revisión adversarial independiente (lee fuentes mientras espera los mapas de Grace; contrasta, no edita ni canoniza) | preparada, pendiente de invocación |
+| Grace | TASK-GRACE-003 — auditoría de continuidad v0.6 (causalidad, cronología, continuidad por capítulo, evidencia/revelaciones, conocimiento de personajes, estados Custodia/Archivo, agencia de Vera, vacíos) | preparada, pendiente de invocación || Gina | TASK-GINA-002 — revisión adversarial independiente (lee fuentes mientras espera los mapas de Grace; contrasta, no edita ni canoniza) | preparada, pendiente de invocación |
 | Gaia | TASK-GAIA-001 — preparación editorial de la novela (manuscrito separado de la fuente aprobada) | preparada, pendiente de invocación |
 
 Perfiles y checkpoints enlazados en `game/Ants/README.md`. Orden previsto: Grace-003 → Gina-002; gAto decide qué observaciones integrar. La aceptación de Grace no canoniza la propuesta. Aprobación integral, cierre formal y handoff corresponden a la instancia receptora autorizada.
@@ -277,9 +273,4 @@ Perfiles y checkpoints enlazados en `game/Ants/README.md`. Orden previsto: Grace
 
 gAto autorizó reconciliar el núcleo de Katarina, la identidad de Lina y el repositorio Softly, con exclusión de `SOFTLY.md` y `SOFTLYb.md`, que solo Katarina puede modificar por orden expresa de gAto. Estado `vacaciones-operativas; responsabilidad-intelectual` conservado; no se inició ninguna tarea operativa. Resultado: modelo canónico, borrador de Delegación de Autoridad Operativa (no vigente), registro de identidades 2.1.0, adenda de vigencia de RESET-CORE-2026-002, núcleo de Katarina y documentos de Lina alineados. Detalle y auditoría en `docs/governance/MANIFIESTO-RECONCILIACION-INSTITUCIONAL-2026-12-10.md`. Pendiente de gAto: orden para Katarina sobre `SOFTLY.md`/`SOFTLYb.md` (`tasks/KAT-SOFTLY-NUCLEO-RECONCILIACION-001.md`), aprobación de delegaciones, ORGANIGRAMA de Atlas y publicación. Sin commit.
 
-
-## Actualización de continuidad — 2026-12-10 01:37 CLST
-
-Durante el arranque se verificaron los commits `01a10645a00a27bc0ac10dc849d97f5303aa3403` (reconciliación de `SOFTLY.md`, versión 2.3.0) y `79ba1070fdd2fca53c5cf5913fda6040ec476e92` (reconciliación de `SOFTLYb.md`, versión 1.1.0), ambos posteriores al commit `872097bdc42aafdcd913e7f1cc8d60cfed6a00cd`. Se leyeron nuevamente ambos archivos desde `main`; por tanto, el pendiente anterior de emitir la orden a Katarina para esos dos archivos queda **resuelto y supersedido**. La Delegación de Autoridad Operativa continúa como borrador no vigente y las demás decisiones pendientes de gAto permanecen pendientes. No se inició ninguna tarea operativa.
-
-| 2026-12-10 06:12 | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos íntegramente SOFTLY.md, ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice y tres principios), checkpoint y diffs de los tres commits más recientes; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; foco intelectual vigente L1-graficos; sin tareas operativas iniciadas. |
+| 2026-12-10 06:45 | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos SOFTLY.md, ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice y tres principios), checkpoint y diffs de los tres commits más recientes; modelo institucional canónico reconciliado y alineado; estado `vacaciones-operativas; responsabilidad-intelectual` conservado; continúa el foco intelectual registrado L1-graficos, sin nuevo foco indicado; sin tareas operativas iniciadas. |
