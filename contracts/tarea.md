@@ -17,6 +17,16 @@ acceptance_authority: "<identidad o autoridad aceptante>"
 repository: "<owner/repository>"
 base_ref: "<branch-or-ref>"
 snapshot_sha: "<commit-sha>"
+# Solo TASK de Ants; completar al iniciar la ejecución:
+activation:
+  invoked_by: "<gAto o identidad emisora autorizada>"
+  invoked_at: "<ISO-8601>"
+  identity_id_confirmed: "<ID canónico confirmado>"
+  identity_confirmed_at: "<ISO-8601>"
+  mandate_confirmed_at: "<ISO-8601>"
+  persistence_target_confirmed: "<ruta o destino>"
+  persistence_confirmed_at: "<ISO-8601>"
+  started_at: "<ISO-8601>"
 ```
 
 Los campos específicos de Ant identifican el encargo y su marco operacional. No se infieren desde `owner`, `created_by`, `created_under` ni desde el territorio anfitrión. Para encargos que no correspondan a una Ant, estos campos no son obligatorios.
@@ -45,6 +55,24 @@ Los campos específicos de Ant identifican el encargo y su marco operacional. No
 - **Decisiones relevantes:**
 - **Última actualización y responsable:**
 - **Siguiente acción habilitada:**
+
+### Invocación e inicio de ejecución (solo TASK de Ants)
+
+La Identidad Mayor propietaria prepara el prompt y lo entrega a gAto. gAto emite la invocación humana a la Ant. La invocación no crea permisos ni amplía el mandato.
+
+El preflight requerido contiene únicamente tres comprobaciones:
+
+1. **Identidad:** el ID solicitado coincide con el ID declarado en la ficha canónica de la Ant. El nombre del archivo no sustituye al ID.
+2. **Mandato:** la TASK o el prompt identifica qué hacer, el alcance esencial y el resultado esperado.
+3. **Persistencia:** existe al menos un destino concreto y utilizable para registrar el trabajo, normalmente esta TASK y, cuando corresponda, checkpoint y entrega.
+
+La falta de antecedentes, contexto secundario, dependencias no críticas, snapshot opcional o checkpoint previo no bloquea el inicio. La Ant recupera o resuelve esos elementos durante la ejecución y registra incertidumbres cuando corresponda.
+
+Cuando las tres comprobaciones están satisfechas, la Ant completa el bloque activation, registra el inicio y cambia directamente de ready a in_progress. No existe un estado adicional invoked o activated ni se requiere una confirmación intermedia de gAto.
+
+Si falta uno de los tres elementos esenciales, la Ant registra el problema concreto y bloquea solo la parte que realmente no pueda ejecutar. Si puede avanzar válidamente en otra parte del mandato, continúa.
+
+El bloque activation es un registro del evento de invocación y comienzo; no constituye una segunda fuente de estado. El campo superior status sigue siendo la única fuente de verdad del ciclo de vida. Este mecanismo aplica a nuevas TASK de Ants y no exige reescribir tareas históricas.
 
 ### Estados canónicos y ciclo de vida
 
@@ -151,3 +179,8 @@ Si falla la escritura, se conserva el último estado confirmado. No se comunica 
 - La normalización no reescribe ni invalida aceptaciones históricas.
 
 Una tarea tiene un responsable único en cada estado. Cambios de responsable, estado o prioridad se registran en la propia tarea y en el historial Git; no requieren un buzón ni un archivo de handoff separado.
+
+
+### Compatibilidad con activación Ants v2
+
+Para nuevas TASK de Ants, el bloque activation documenta quién invocó, cuándo se confirmó identidad, mandato y destino de persistencia, y cuándo comenzó el trabajo. No se agrega invoked ni activated al conjunto de estados. La transición ordinaria es ready -> in_progress una vez satisfechos los tres elementos esenciales. La ausencia de antecedentes secundarios no es causa suficiente para blocked.
