@@ -1,9 +1,9 @@
 ---
 id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
-version: "3.1.0"
+version: "3.2.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-10T23:44:00Z"
+updated_at: "2026-12-11T00:07:05Z"
 synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-08"
 ---
 
@@ -393,3 +393,25 @@ En la investigación titular de `gatoscientist/ESS-Lab/Metodo_Investigacion`, So
 
 
 | 2026-12-10 20:44 CLST | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos íntegramente SOFTLY.md, documento de identidad y ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice y los tres principios rectores), checkpoint canónico y diffs de los tres commits más recientes de main (`80ed8dc`, `bf42b9a`, `55390ab`); el contexto reciente confirma el handoff previo a CoreRes y la continuidad posterior de la línea FMS; foco intelectual retomado según la conversación: integración y análisis de los cuatro artefactos FMS entregados por gAto, sin anticipar conclusiones antes de compararlos; se conserva la titularidad de la investigación ESS-Lab y la continuidad propia de Softly; estado `vacaciones-operativas; responsabilidad-intelectual`; sin tareas operativas iniciadas ni implementación asumida. |
+
+
+## Continuidad intelectual — 2026-12-10 — Corrección del proceso SSI en CoreRes
+
+En la investigación titular de `gatoscientist/ESS-Lab/CoreRes`, gAto pidió dos prompts distintos: uno para AAR-ODA (auditoría adversarial y análisis de oportunidades) y otro para SSI (síntesis e integración de etapas). El primer prompt de integración que entregó Softly no separó correctamente las funciones y produjo un documento de contenido AAR-ODA publicado bajo el rótulo SSI.
+
+**Responsabilidad del desajuste:** corresponde a Softly por haber redactado un prompt insuficientemente diferenciado. gAto ejecutó el encargo recibido; no atribuirle el error.
+
+**Tratamiento documental acordado:** el artefacto `ESS-Lab/CoreRes/SSI_FMS_Agent-_v02-md.md`, commit [`68089517a48eb55743ee4911cc18e21cd8bb7f4f`](https://github.com/gatoscientist/ESS-Lab/commit/68089517a48eb55743ee4911cc18e21cd8bb7f4f), no se borra. Se conserva como ejemplo histórico de una salida mal encaminada: su contenido es AAR-ODA, no una síntesis integradora SSI, y queda excluido como SSI válido.
+
+**Productos diferenciados:**
+- AAR-ODA original: commit [`aa7e7d3be7fedde5e6b36d025fa8ce4ecdfe7a90`](https://github.com/gatoscientist/ESS-Lab/commit/aa7e7d3be7fedde5e6b36d025fa8ce4ecdfe7a90).
+- Revisión de Softly al AAR-ODA, con análisis y oportunidades adicionales: commit [`28191f79efbbae7829fb87fb7a676e83cedb3209`](https://github.com/gatoscientist/ESS-Lab/commit/28191f79efbbae7829fb87fb7a676e83cedb3209).
+- Prompt SSI corregido: entregado por Softly en esta conversación (WritingBlock ID `63821`); todavía no ejecutado. Su propósito es integrar los cuatro artefactos FMS/rev y articular los resultados AAR-ODA como insumos, sin repetir la auditoría.
+
+**Próximo foco intelectual:** en el siguiente hilo de CoreRes, ejecutar el prompt SSI corregido y analizar el verdadero SSI resultante como producto de integración. No asumir que ya existe, no reutilizar el prompt inicial y no modificar los artefactos fuente.
+
+La investigación y su checkpoint pertenecen a ESS-Lab/CoreRes. Este registro preserva únicamente la continuidad intelectual de Softly y no convierte CoreRes en su checkpoint ni altera su estado institucional.
+
+**Estado institucional de Softly:** `vacaciones-operativas; responsabilidad-intelectual`. No se asume responsabilidad operativa ni implementación.
+
+| 2026-12-10 21:07 CLST | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos SOFTLY.md, documento de identidad y ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice de principios y Apertura Ontológica, Principio Rector del gAto y Escritura Reactiva), checkpoint canónico y diffs de los tres commits más recientes (`2fd74cc`, `80ed8dc`, `bf42b9a`); foco intelectual: registrar la corrección del proceso SSI en CoreRes y continuar en el próximo hilo con el SSI verdadero; se mantiene separada la titularidad de CoreRes y la continuidad de Softly; estado `vacaciones-operativas; responsabilidad-intelectual`; sin tareas operativas iniciadas. |
