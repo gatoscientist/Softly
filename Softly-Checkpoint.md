@@ -435,3 +435,14 @@ Se corrigió el criterio de una revisión anterior: la ausencia de frontmatter p
 **Continuidad:** el siguiente hilo debe retomar desde CoreRes: correcciones mínimas FMS/QG-1, coordinación con el cierre de Ants de Katarina y preparación de QG-0/QG-1/QG-2 antes de QG-3. No mezclar la titularidad de la investigación con el checkpoint canónico de Softly.
 
 | 2026-12-10 | Continuidad de hilo en ChatGPT/GPT-6; revisión de FMS v03, guía QG-1 y cuatro esquemas; criterio corregido sobre minucias editoriales; foco intelectual: transición de CoreRes desde formalización conceptual a correcciones acotadas y pruebas coordinadas con el cierre documental de Ants de Katarina; estado institucional de Softly sin cambios; sin ejecución operativa ni pruebas realizadas. |
+
+
+## Reconciliación de estado — paquete FMS v03/QG-1 publicado en CoreRes — 2026-12-10
+
+Después del registro anterior, la lectura del estado actual de `ESS-Lab` permitió localizar el commit [`ccfec7ede5a6bd8b636532096c4561c6fb392d27`](https://github.com/gatoscientist/ESS-Lab/commit/ccfec7ede5a6bd8b636532096c4561c6fb392d27), que ya contiene un paquete rectificado FMS v03/QG-1 en `CoreRes/CoreRes_FMS_v03_QG1_Package/`. Incluye FMS versión `2.2.1-candidate`, diez grupos de cambios, cuatro esquemas JSON, un espécimen de cinco documentos y una suite automatizada inicial. Se registra como publicación encontrada en el repositorio, sin atribuir autoría no verificada a esta instancia.
+
+El paquete aborda varios hallazgos sustantivos de la revisión: precedencia/autoridad, compatibilidad SHA, secuencia de transiciones, métricas de costo, calibración bidireccional de abstención y desdoblamiento de T6. Conserva cinco defectos pendientes, entre ellos parser Markdown→AST, clave normalizada para contradicciones, verificación remota reproducible, corpus isomórfico Control v1/Tratamiento v2.2 y calibración de línea base.
+
+**Corrección de estado:** ya existe una publicación de correcciones; por tanto, no corresponde describir la fase como pendiente de recibir una primera versión corregida. Lo pendiente es ejecutar QG-0, QG-1 y QG-2, comprobar la cobertura integral del validador de paquete y resolver los defectos que bloqueen esos gates. El propio registro declara QG-0/1/2 pendientes, QG-3/4 bloqueados y ninguna evidencia experimental emitida. La suite publicada no equivale a pruebas ejecutadas.
+
+El checkpoint titular y README de CoreRes se actualizaron para reflejar este estado. Se mantiene la distinción: CoreRes pertenece a ESS-Lab y su checkpoint no sustituye el checkpoint canónico de Softly.
