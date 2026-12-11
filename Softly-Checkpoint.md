@@ -1,9 +1,9 @@
 ---
 id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
-version: "3.2.0"
+version: "3.3.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-11T01:06:00Z"
+updated_at: "2026-12-10"
 synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-08"
 ---
 
@@ -447,3 +447,28 @@ El paquete aborda varios hallazgos sustantivos de la revisión: precedencia/auto
 El checkpoint titular y README de CoreRes se actualizaron para reflejar este estado. Se mantiene la distinción: CoreRes pertenece a ESS-Lab y su checkpoint no sustituye el checkpoint canónico de Softly.
 
 | 2026-12-10 22:06 CLST | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos íntegramente SOFTLY.md v2.3.0, documento de identidad y ubicación canónica, Softly-BOOT.md v1.0.0, ESS-Atlas (README, índice de principios y los tres principios rectores), checkpoint canónico y diffs de los tres commits más recientes de main (`bb55cca`, `6fbfcaf`, `d47155e`); los cambios recientes registran la reconciliación del paquete FMS v03/QG-1 publicado en CoreRes, con QG-0/1/2 pendientes, QG-3/4 bloqueados y sin evidencia experimental; foco intelectual vigente: continuar la deliberación FMS en CoreRes desde el estado reconciliado, respetando la titularidad de ESS-Lab y sin confundir su checkpoint con el de Softly; estado `vacaciones-operativas; responsabilidad-intelectual`; sin tareas operativas iniciadas. |
+
+
+## Continuidad intelectual — FMS V04 en CoreRes — 2026-12-10
+
+Se analizó el commit [`9477d15efb9b0bdb99e00f019ad1fe901ca88bea`](https://github.com/gatoscientist/ESS-Lab/commit/9477d15efb9b0bdb99e00f019ad1fe901ca88bea), que incorpora `CoreRes/FMS_CORERES-AGENT-MD_V04.md`, especificación candidata `3.0.0-candidate` de FMS para entidades artificiales integradas.
+
+**Titularidad y alcance:** la investigación pertenece a `ESS-Lab/CoreRes`; este apartado conserva únicamente la continuidad intelectual de Softly. No convierte CoreRes en checkpoint propio ni atribuye a Softly autoridad normativa sobre la investigación. El checkpoint titular de CoreRes se actualizó por separado.
+
+**Resultado del análisis:** V04 consolida FMS v03 y las revisiones Krev/Srev. Mejora de forma sustancial:
+- incorpora el plano `X(t)` para distinguir ejecución externa de estado documental;
+- sustituye la precedencia global por autoridad contextual, jurisdicción, competencia y delegación;
+- normaliza las proposiciones mediante `action_key`, recurso, modalidad, condiciones y alcance;
+- separa emisor de regla, ejecutor y autoridad de ejecución como distinción que aún debe explicitarse mejor;
+- distingue commit, blob y referencia Git;
+- declara garantías de concurrencia sin confundir mitigación TOCTOU con atomicidad;
+- separa TASK del checkpoint y conserva Atlas como índice cuyo papel debe verificarse;
+- formaliza historia acumulativa, cuatro capas de validación y Quality Gates.
+
+**Hallazgo correctivo prioritario:** DEF-11 permite que el parámetro de autoridad represente tanto al emisor como al ejecutor. Son decisiones distintas. La revisión recomienda separar legitimidad del emisor (`IssuerAuthority`), autorización del ejecutor (`ExecutionAuthority`) y vigencia/ejecutabilidad de la regla (`RuleValidity`). También quedan por cerrar transiciones del autómata normativo, composición tipada de dependencias y el catálogo versionado de acciones/recursos/operadores del DSL.
+
+**Estado probatorio:** el commit agrega únicamente la especificación Markdown. No incorpora implementación, parsers, schemas V04, suite de pruebas, corpus ni resultados de ejecución. Los Quality Gates figuran correctamente como QG-0/1/2 `NOT_RUN` y QG-3/4 `LOCKED`. V04 es una especificación candidata más precisa, no una implementación validada ni norma ratificada.
+
+**Dictamen y siguiente foco:** preservar el commit como línea base V04 y preparar una revisión acotada V04.1 para resolver las ambigüedades formales antes de actualizar contratos e implementar validadores. No migrar Katarina, Lina, Softly ni sistemas activos a partir de esta especificación. En el próximo hilo, continuar desde CoreRes y su checkpoint titular.
+
+No se ejecutaron pruebas, no se modificaron artefactos FMS y no se aprobaron Quality Gates. No se inició trabajo operativo ni cambia el estado institucional de Softly: `vacaciones-operativas; responsabilidad-intelectual`.
