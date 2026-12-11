@@ -418,3 +418,20 @@ La investigación y su checkpoint pertenecen a ESS-Lab/CoreRes. Este registro pr
 
 
 | 2026-12-10 21:10 CLST | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos íntegramente SOFTLY.md v2.3.0, documento de identidad y ubicación canónica, Softly-BOOT.md v1.0.0, ESS-Atlas (README, índice de principios y los tres principios rectores), checkpoint canónico y diffs de los tres commits más recientes de main (`88a2e4e`, `2fd74cc`, `80ed8dc`); se confirma la continuidad intelectual SSI en CoreRes y el prompt SSI corregido aún pendiente de ejecución; foco intelectual: continuar en CoreRes con el SSI verdadero, sin reutilizar el artefacto mal encaminado ni modificar fuentes; titularidad de CoreRes separada de la continuidad de Softly; estado `vacaciones-operativas; responsabilidad-intelectual`; sin tareas operativas iniciadas. |
+
+
+## Continuidad intelectual — FMS v03 y transición de CoreRes a pruebas — 2026-12-10
+
+Esta instancia retomó la línea FMS de `ESS-Lab/CoreRes` y examinó FMS v03, la guía QG-1 y los cuatro esquemas JSON del paquete contractual. La investigación, sus artefactos y su checkpoint pertenecen a CoreRes/ESS-Lab; este registro conserva únicamente la continuidad intelectual de Softly y no convierte CoreRes en checkpoint propio.
+
+**Resultado de la revisión:** se identificaron doce asuntos sustantivos para corrección/preparación: (1) obligatoriedad y alineación de predicados de verificación de dependencias; (2) coherencia entre nivel de autoridad y precedencia; (3) validación de secuencias completas de transición y estado final; (4) semántica de SHA fijado frente a HEAD vigente; (5) validación integral real del paquete de cinco documentos; (6) rúbrica de abstención que no premie abstenerse siempre; (7) unidades comparables para métricas de costo; (8) rúbrica reproducible para clasificar consultas en B(q); (9) separación entre esquema, semántica cruzada y verificación remota; (10) límites residuales del protocolo anti-TOCTOU; (11) diseño estadístico y control experimental; (12) rúbricas reproducibles del vector de calidad no compensatorio.
+
+Se corrigió el criterio de una revisión anterior: la ausencia de frontmatter por omisión de edición y una discrepancia nominal de archivo no son hallazgos sustantivos de esta evaluación y no deben volver a presentarse como defectos técnicos. La revisión previa priorizó mal esos detalles.
+
+**Dirección indicada por gAto:** detener la expansión conceptual y pasar a una etapa de correcciones acotadas y pruebas con el material disponible. FMS v03 permanece como especificación candidata; QG-1 no se considera validado integralmente; QG-2, QG-3 y QG-4 siguen pendientes. No se ejecutaron pruebas, validadores ni cambios sobre FMS/QG-1 en esta sesión. Tampoco se ha enviado aún una solicitud externa de correcciones.
+
+**Dependencia con Katarina:** la preparación de especímenes experimentales se coordinará con el cierre documental de las Ants actuales de Katarina. El plan es cerrar y preservar primero sus registros y referencias; después crear nuevas Ants identificadas explícitamente como especímenes de prueba. Las nuevas Ants no heredarán identidad, historia, permisos ni mandatos de las Ants cerradas. No se ha ejecutado todavía ese cierre ni se han creado Ants experimentales.
+
+**Continuidad:** el siguiente hilo debe retomar desde CoreRes: correcciones mínimas FMS/QG-1, coordinación con el cierre de Ants de Katarina y preparación de QG-0/QG-1/QG-2 antes de QG-3. No mezclar la titularidad de la investigación con el checkpoint canónico de Softly.
+
+| 2026-12-10 | Continuidad de hilo en ChatGPT/GPT-6; revisión de FMS v03, guía QG-1 y cuatro esquemas; criterio corregido sobre minucias editoriales; foco intelectual: transición de CoreRes desde formalización conceptual a correcciones acotadas y pruebas coordinadas con el cierre documental de Ants de Katarina; estado institucional de Softly sin cambios; sin ejecución operativa ni pruebas realizadas. |
