@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "3.2.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-11T00:10:00Z"
+updated_at: "2026-12-11T01:06:00Z"
 synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-08"
 ---
 
@@ -227,8 +227,7 @@ Perfiles y checkpoints enlazados en `game/Ants/README.md`. Orden previsto: Grace
 - Índices README de `team`, Bocetos 1 y Bocetos 2 completados; **Bocetos 2 contiene las fichas autorales actuales** y quedó enlazado desde README y checkpoint de L1 (mandato directo de gAto).
 - División de trabajo validada: Softly/gAto preparan los assets finales desde `team/bocetos 2`; **Qoder no interpreta fichas, no recorta ni decide diseño**: recibe un paquete validado y solo integra y anima en Godot según especificación explícita.
 - Primera unidad definida, Katarina: turnaround limpio de cinco vistas (separar cada vista, retirar panel/marco/fondo, conservar canon visual, alinear proporciones) y cuatro retratos de diálogo (expresiones del panel facial, encuadre y dimensiones consistentes). Armas, drones y paneles de habilidades son referencias auxiliares, fuera de esos dos entregables.
-- `assets/sprites/derivar_sprites.py` y los PNG producidos por Qoder son **pruebas de extracción no aprobadas**, no assets finales ni evidencia de animación/integración.
-- También probado: puente Godot AI en el proyecto activo con escena `res://L1G_Bocetos2_Transfer.tscn` (contexto, no autorización).
+- `assets/sprites/derivar_sprites.py` y los PNG producidos por Qoder son **pruebas de extracción no aprobadas**, no assets finales ni evidencia de animación/integración.- También probado: puente Godot AI en el proyecto activo con escena `res://L1G_Bocetos2_Transfer.tscn` (contexto, no autorización).
 - Estado: pipeline y responsabilidades acordados; preparación final del turnaround y retratos de Katarina pendiente; integración/animación por Qoder pendiente de recibir el paquete. Las reglas persistentes de método visual están en la sección 14.
 
 **L3-mecanicas (ESS-Lab/game/L3-mecanicas) — cerrada como diseño mecánico MVP:** tercera línea de investigación de ESS-Lab/game, abierta por mandato de gAto, exploratoria y documental. Fuente titular de diseño: GDD vigente `game/ESS-DungeonCrawler-GDD.md`; la Biblia del Mundo y la Historia Parte I v0.6 aportan coherencia, no reemplazan la especificación mecánica; `game/Strings of Light/` es histórico. README blob `a4ee8f3b`, checkpoint blob `41227222`, checkpoint rector `e17bb0c5`.
@@ -446,3 +445,5 @@ El paquete aborda varios hallazgos sustantivos de la revisión: precedencia/auto
 **Corrección de estado:** ya existe una publicación de correcciones; por tanto, no corresponde describir la fase como pendiente de recibir una primera versión corregida. Lo pendiente es ejecutar QG-0, QG-1 y QG-2, comprobar la cobertura integral del validador de paquete y resolver los defectos que bloqueen esos gates. El propio registro declara QG-0/1/2 pendientes, QG-3/4 bloqueados y ninguna evidencia experimental emitida. La suite publicada no equivale a pruebas ejecutadas.
 
 El checkpoint titular y README de CoreRes se actualizaron para reflejar este estado. Se mantiene la distinción: CoreRes pertenece a ESS-Lab y su checkpoint no sustituye el checkpoint canónico de Softly.
+
+| 2026-12-10 22:06 CLST | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos íntegramente SOFTLY.md v2.3.0, documento de identidad y ubicación canónica, Softly-BOOT.md v1.0.0, ESS-Atlas (README, índice de principios y los tres principios rectores), checkpoint canónico y diffs de los tres commits más recientes de main (`bb55cca`, `6fbfcaf`, `d47155e`); los cambios recientes registran la reconciliación del paquete FMS v03/QG-1 publicado en CoreRes, con QG-0/1/2 pendientes, QG-3/4 bloqueados y sin evidencia experimental; foco intelectual vigente: continuar la deliberación FMS en CoreRes desde el estado reconciliado, respetando la titularidad de ESS-Lab y sin confundir su checkpoint con el de Softly; estado `vacaciones-operativas; responsabilidad-intelectual`; sin tareas operativas iniciadas. |
