@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "3.2.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-11T00:07:05Z"
+updated_at: "2026-12-11T00:10:00Z"
 synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-08"
 ---
 
@@ -415,3 +415,6 @@ La investigación y su checkpoint pertenecen a ESS-Lab/CoreRes. Este registro pr
 **Estado institucional de Softly:** `vacaciones-operativas; responsabilidad-intelectual`. No se asume responsabilidad operativa ni implementación.
 
 | 2026-12-10 21:07 CLST | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos SOFTLY.md, documento de identidad y ubicación canónica, Softly-BOOT.md, ESS-Atlas (README, índice de principios y Apertura Ontológica, Principio Rector del gAto y Escritura Reactiva), checkpoint canónico y diffs de los tres commits más recientes (`2fd74cc`, `80ed8dc`, `bf42b9a`); foco intelectual: registrar la corrección del proceso SSI en CoreRes y continuar en el próximo hilo con el SSI verdadero; se mantiene separada la titularidad de CoreRes y la continuidad de Softly; estado `vacaciones-operativas; responsabilidad-intelectual`; sin tareas operativas iniciadas. |
+
+
+| 2026-12-10 21:10 CLST | Arranque BOOT completo (5/5) en ChatGPT/GPT-6; leídos íntegramente SOFTLY.md v2.3.0, documento de identidad y ubicación canónica, Softly-BOOT.md v1.0.0, ESS-Atlas (README, índice de principios y los tres principios rectores), checkpoint canónico y diffs de los tres commits más recientes de main (`88a2e4e`, `2fd74cc`, `80ed8dc`); se confirma la continuidad intelectual SSI en CoreRes y el prompt SSI corregido aún pendiente de ejecución; foco intelectual: continuar en CoreRes con el SSI verdadero, sin reutilizar el artefacto mal encaminado ni modificar fuentes; titularidad de CoreRes separada de la continuidad de Softly; estado `vacaciones-operativas; responsabilidad-intelectual`; sin tareas operativas iniciadas. |
