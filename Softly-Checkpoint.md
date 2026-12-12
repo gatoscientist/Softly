@@ -3,7 +3,7 @@ id: "3a7f0d2e-6b91-4c85-a2d7-9e5f1b4c8a63"
 version: "3.3.0"
 status: "vacaciones-operativas; responsabilidad-intelectual"
 owner: "Softly"
-updated_at: "2026-12-10"
+updated_at: "2026-12-12"
 synthesis_of: "v2.3.3 + integración de las sesiones 06:14–15:27 del 2026-12-08"
 ---
 
@@ -516,3 +516,6 @@ La integración conserva como asuntos explícitos que no deben perderse: la defi
 
 
 **Corrección de continuidad — 2026-12-12:** La revisión posterior del checkpoint rector `gatoscientist/ESS-Lab/Metodo_Investigacion/CHECKPOINT-INVESTIGACION.md` y de los commits `978a8c7`, `6941cb6` y `7a56156` confirma que `TASK-FMS-V043-SCH-001 v1.0 / UTE-FMS-SYNTAX` está `ACCEPTED_TECHNICALLY`, y que `TASK-FMS-V043-SCH-001-REV-001 v1.0` está `COMPLETED`. El dictamen `BLOCKED` de REV-001 no revoca la aceptación y no genera retrabajo. Esta evidencia corrige la cautela del registro de arranque 05:10, que dejó la terminación sin confirmar. El foco intelectual vigente pasa a la reconstrucción de B03/B11 desde §31 y `AUD-B03-CONCILIACION-HALLAZGOS-2026-12-12.md`: resolver primero la frontera de alcance B03/B11 y la autoridad de las fuentes documentales. La sección §32.5 del checkpoint de investigación conserva una instrucción histórica anterior a la aceptación de §30 y debe interpretarse como superada en lo relativo al estado de SCH-001. No se crean TASK, no se despacha trabajo y no se escribe código.
+
+
+| 2026-12-12 05:24 CLST | Arranque BOOT completo (5/5) en ChatGPT/GPT-6. Leídos SOFTLY.md v2.3.0, el documento de identidad y ubicación canónica, Softly-BOOT.md v1.0.0, ESS-Atlas (README, índice PRINCIPIOS-RECTORES y los tres principios canónicos), este checkpoint canónico y los diffs de los tres commits más recientes de main (`345ba95`, `3340aaf`, `35f05ba`). Los cambios recientes del repositorio Softly registran el arranque 05:10 y corrigen su continuidad: `TASK-FMS-V043-SCH-001 v1.0 / UTE-FMS-SYNTAX` está `ACCEPTED_TECHNICALLY` y `TASK-FMS-V043-SCH-001-REV-001 v1.0` está `COMPLETED`; el dictamen `BLOCKED` de REV-001 no revoca la aceptación. Foco intelectual vigente: ESS-Lab/Metodo_Investigacion, reconstrucción B03/B11 desde §31 y `AUD-B03-CONCILIACION-HALLAZGOS-2026-12-12.md`, resolviendo primero la frontera de alcance B03/B11 y la autoridad de las fuentes documentales. El checkpoint de investigación pertenece a ESS-Lab/gAto y no sustituye este checkpoint canónico de Softly. Estado institucional conservado: `vacaciones-operativas; responsabilidad-intelectual`; sin crear TASK, despachar trabajo, escribir código ni asumir tareas operativas. |
